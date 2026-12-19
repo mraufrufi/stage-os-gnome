@@ -3094,6 +3094,11 @@
 #panel.stage-bar.stage-e.stage-status-part .stage-now-button .stage-pill {
   border-left: 1px solid rgba(255, 255, 255, 0.1); border-radius: 0; margin-left: 4px; padding: 0 4px 0 12px; spacing: 12px; }
 .stage-light #panel.stage-bar.stage-e.stage-status-part .stage-now-button .stage-pill { border-left: 1px solid rgba(20, 20, 27, 0.1); border-radius: 0; }
+/* Wi-Fi, sound and battery on Now's button: close together, as one group (19 Dec: GNOME's system-status-icon padding
+   left wide gaps between them) */
+#panel.stage-bar.stage-e.stage-status-part .stage-now-button .stage-pill-status { spacing: 10px; }
+#panel.stage-bar.stage-e.stage-status-part .stage-now-button .stage-pill-status .system-status-icon,
+#panel.stage-bar.stage-e.stage-status-part .stage-now-button .stage-pill-lights .system-status-icon { padding: 0; margin: 0; }
 #panel.stage-bar.stage-e .stage-pill-battery { spacing: 5px; color: #E5484D; font-family: IBM Plex Sans, Ubuntu Sans, sans-serif; font-size: 13px; font-weight: 600; }
 #panel.stage-bar.stage-e .stage-pill-battery .system-status-icon { color: #E5484D; }
 .stage-light #panel.stage-bar.stage-e .stage-pill-battery, .stage-light #panel.stage-bar.stage-e .stage-pill-battery .system-status-icon { color: #D7263D; }

@@ -92,12 +92,14 @@ export class UpdateBar {
             return Clutter.EVENT_STOP;
         }));
 
-        // behind the bar: its lower edge hidden under the bar's top
+        // behind the bar: its lower edge hidden under the bar's top. Not trackFullscreen: GNOME shows every such actor
+        // again when the overview or a fullscreen window changes, which brought up an empty strip with all its buttons
+        // when nothing was newer. sync() follows the panel's own visibility, so a fullscreen window hides it anyway.
         for (const a of [this.actor, this.line]) {
-            lm.addChrome(a, {trackFullscreen: true});
+            lm.addChrome(a, {trackFullscreen: false});
             lm.uiGroup.set_child_below_sibling(a, lm.panelBox);
         }
-        lm.addTopChrome(this.notes, {trackFullscreen: true});
+        lm.addTopChrome(this.notes, {trackFullscreen: false});
 
         this._gone = new WeakSet();
         this._watched = [lm.panelBox, Main.panel];

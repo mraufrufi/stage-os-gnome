@@ -52,6 +52,24 @@ try {
         assert(r.cal.x + r.cal.w <= r.now.x + 1 && r.now.x + r.now.w <= r.bar.x + r.bar.w + 1, JSON.stringify(r));
     });
 
+    // 19 Dec: on a laptop the battery icon came after the bar was laid out; the status kept its width and the time
+    // showed as "15:…". And GNOME's icon padding left wide gaps between Wi-Fi, sound and battery.
+    await check('an icon appearing on Now\'s button later: the time stays whole; the icons sit close together', async () => {
+        const clock = `const c = E.takeover.bar.clock; return {w: Math.round(c.width), nat: Math.round(c.get_preferred_width(-1)[1]), cut: c.clutter_text.get_layout().is_ellipsized()}`;
+        await sh(`const St = imports.gi.St; globalThis.__extraIcon = new St.Icon({style_class: 'system-status-icon', icon_name: 'battery-good-symbolic'});
+            now.button.status.add_child(__extraIcon); return 1`);
+        await S.sleep(800);
+        const r = await sh(clock);
+        const gaps = await sh(`const k = now.button.status.get_children().filter(i => i.visible).map(rect);
+            return k.slice(1).map((b, i) => b.x - (k[i].x + k[i].w))`);
+        await sh(`__extraIcon.destroy(); delete globalThis.__extraIcon; return 1`);
+        await S.sleep(800);
+        const back = await sh(clock);
+        assert(!r.cut && r.w >= r.nat, `the time cut with one more icon: ${JSON.stringify(r)}`);
+        assert(!back.cut && back.w >= back.nat, `the time cut after: ${JSON.stringify(back)}`);
+        assert(gaps.length && gaps.every(g => g <= 12), `gaps between the icons: ${JSON.stringify(gaps)}`);
+    });
+
     await check('a click on the time opens the calendar above it: today, its events, Tomorrow', async () => {
         const c = await sh('return rect(cal)');
         await S.input.click(c.cx, c.cy);

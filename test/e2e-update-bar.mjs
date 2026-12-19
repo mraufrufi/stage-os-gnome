@@ -59,6 +59,16 @@ try {
         assert(await sh(`return B.shown === null && !B.actor.visible && !B.line.visible`), 'shown with nothing newer');
     });
 
+    // GNOME shows every fullscreen-tracked chrome actor again when the overview or a fullscreen window changes: an
+    // empty strip with all its buttons once came up on a desktop with nothing newer (the owner, 19 Dec)
+    await check('nothing newer: the overview opening and closing, and a fullscreen change, bring no bar back', async () => {
+        await sh(`M.overview.show(); return 1`); await S.sleep(1200);
+        await sh(`M.overview.hide(); return 1`); await S.sleep(1200);
+        await sh(`M.layoutManager._updateVisibility(); return 1`); await S.sleep(300);
+        const r = await sh(`return {bar: B.actor.visible, line: B.line.visible, notes: B.notes.visible}`);
+        assert(!r.bar && !r.line && !r.notes, `shown again: ${JSON.stringify(r)}`);
+    });
+
     await check('a newer one: the blue strip behind the top of the ask bar, as wide as the bar; the notes scroll', async () => {
         latest = answer(newer);
         await checkNow();
@@ -75,6 +85,22 @@ try {
         const x1 = await sh(`return B.notesLine.translation_x`);
         assert(x1 < x0, `not moving: ${x0} → ${x1}`);
         S.screenshot('update-bar');
+    });
+
+    await check('a full-screen app hides the strip with the bar; out of full screen it comes back; the overview leaves it', async () => {
+        S.launch('gnome-clocks');
+        await S.waitFor(() => sh(`return global.get_window_actors().some(a => a.meta_window.get_title() === 'Clocks')`), {timeout: 20000, what: 'Clocks'});
+        const clocks = `global.get_window_actors().map(a => a.meta_window).find(w => w.get_title() === 'Clocks')`;
+        await sh(`const w = ${clocks}; w.activate(global.get_current_time()); w.make_fullscreen(); return 1`);
+        await S.waitFor(() => sh(`return M.layoutManager.primaryMonitor.inFullscreen`), {what: 'full screen'});
+        await S.waitFor(() => sh(`return !B.actor.visible && !B.line.visible`), {what: 'the strip hidden in full screen'});
+        await sh(`const w = ${clocks}; w.unmake_fullscreen(); return 1`);
+        await S.waitFor(() => sh(`return !M.layoutManager.primaryMonitor.inFullscreen && B.shown === 'bar'`), {what: 'the strip back'});
+        await sh(`${clocks}.delete(global.get_current_time()); return 1`);
+        await sh(`M.overview.show(); return 1`); await S.sleep(1200);
+        await sh(`M.overview.hide(); return 1`); await S.sleep(1200);
+        const r = await sh(`return {shown: B.shown, title: B.title.text, cancel: B.cancelButton.visible, open: B.openButton.visible, retry: B.retryButton.visible}`);
+        assert(r.shown === 'bar' && r.title === `Stage OS ${newer} is ready` && !r.cancel && !r.open && !r.retry, JSON.stringify(r));
     });
 
     await check('the pointer on the notes stops them; away, they go on', async () => {

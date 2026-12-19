@@ -142,7 +142,8 @@ export function splitBar({bar, panel, undo: u, settings, now}) {
     const layout = () => {
         const m = lm.primaryMonitor;if(!m)return;
         filterIndicators();
-        const statusWidth = Math.min(520,panel._leftBox.get_preferred_width(-1)[1] + panel._rightBox.get_preferred_width(-1)[1] + 8);
+        const natural = statusNatural();measured = Math.round(natural);
+        const statusWidth = Math.min(520,natural + 8);
         const appsHeight = panel._centerBox.get_preferred_height(42)[1] + 14;
         const layout = settings.get_string('bar-layout') === 'wide' ? 'wide' : 'centred';
         const z = iconSizes(settings.get_string('app-icon-size'));
@@ -168,6 +169,19 @@ export function splitBar({bar, panel, undo: u, settings, now}) {
         const adj = statusScroll.get_hadjustment?.() ?? statusScroll.get_hscroll_bar().get_adjustment();adj.value = Math.max(adj.lower,adj.upper-adj.page_size);
     };
     const queue = () => {queued ||= GLib.idle_add(GLib.PRIORITY_DEFAULT,guard('takeover/split-bar', ()=>{queued=0;layout();return GLib.SOURCE_REMOVE;}));};
+    // An icon or label deep inside the status (Now's Wi-Fi, sound and battery, the system monitor) that appears or
+    // grows changes no width the signals below see: the status kept its old width and the time was squeezed to "15:…"
+    // (19 Dec). Any relayout inside it is checked once, on idle; only a new natural width lays the bar out again.
+    let measured = -1, checking = 0;
+    const statusNatural = () => panel._leftBox.get_preferred_width(-1)[1] + panel._rightBox.get_preferred_width(-1)[1];
+    const check = () => {checking ||= GLib.idle_add(GLib.PRIORITY_DEFAULT_IDLE,guard('takeover/split-bar', ()=>{
+        checking=0;
+        const w = Math.round(statusNatural());
+        if (w !== measured) {measured = w;queue();}
+        return GLib.SOURCE_REMOVE;
+    }));};
+    statusContent.connectObject('queue-relayout',guard('takeover/split-bar', check),owner);
+    u.push(() => {statusContent.disconnectObject(owner);if(checking)GLib.source_remove(checking);checking=0;}, 'status size watch');
     for(const actor of [box,panel._leftBox,panel._rightBox,panel._centerBox,bar.apps])
         actor.connectObject('notify::width',guard('takeover/split-bar', queue),'notify::height',guard('takeover/split-bar', queue),owner);
     for(const actor of [panel._leftBox,panel._rightBox,panel._centerBox,bar.apps])
