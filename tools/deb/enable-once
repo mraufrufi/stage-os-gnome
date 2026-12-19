@@ -1,0 +1,48 @@
+#!/bin/sh
+# Stage OS (the stage-os package): switches Stage OS on for this user, once. Started at log-in by
+# /etc/xdg/autostart/stage-os.desktop. After the first time it does nothing, so a user who switches Stage OS off in
+# the Extensions app keeps it off. A user who had already switched it off before the package came is left off too.
+# It writes only ~/.local/state/stage-os/switched-on-once. Never ~/.config, never Mantiq.
+# Also at every log-in (and once for each user when the package is installed, with --old-copy-only): an older Stage OS
+# left in this user's own extensions folder by a zip install is moved aside, because GNOME loads the user's copy
+# before the package's (18 Dec: 1.2.8 from a zip kept running after the 1.2.11 package). A copy as new as the package
+# or newer is left alone. Moved to ~/.local/share/stage-os-old-copies/, never deleted.
+UUID=stage-world@invoxity.com
+SYSTEM=/usr/share/gnome-shell/extensions/$UUID
+DATA="${XDG_DATA_HOME:-$HOME/.local/share}"
+USERCOPY="$DATA/gnome-shell/extensions/$UUID"
+version_of() {
+  sed -n 's/.*"version-name"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/p' "$1/metadata.json" 2>/dev/null | head -n 1
+}
+move_old_copy() {
+  [ -d "$SYSTEM" ] && [ -d "$USERCOPY" ] && [ ! -L "$USERCOPY" ] || return 1
+  pkg="$(version_of "$SYSTEM")"; own="$(version_of "$USERCOPY")"
+  [ -n "$pkg" ] || return 1
+  # the user's copy is newer than the package: theirs to keep
+  if [ -n "$own" ] && [ "$own" != "$pkg" ] && [ "$(printf '%s\n%s\n' "$own" "$pkg" | sort -V | tail -n 1)" = "$own" ]; then return 1; fi
+  dest="$DATA/stage-os-old-copies/stage-world-${own:-unknown}-$(date +%Y%m%d-%H%M%S)"
+  mkdir -p "$DATA/stage-os-old-copies" && mv "$USERCOPY" "$dest" || return 1
+  echo "Stage OS: moved the older copy (${own:-unknown}) from $USERCOPY to $dest; Stage OS $pkg is used from the next log-in."
+  return 0
+}
+if [ "${1:-}" = --old-copy-only ]; then move_old_copy; exit 0; fi
+if move_old_copy >/dev/null && command -v notify-send >/dev/null 2>&1; then
+  # this log-in still runs the old copy: one more log-out and in
+  notify-send -a "Stage OS" "Stage OS was updated" "An older copy was in your home folder. Log out and back in once more to use the new version." || true
+fi
+STATE="${XDG_STATE_HOME:-$HOME/.local/state}/stage-os"
+MARK="$STATE/switched-on-once"
+[ -e "$MARK" ] && exit 0
+command -v gnome-extensions >/dev/null 2>&1 || exit 0
+mkdir -p "$STATE" || exit 0
+# GNOME Shell may still be starting: wait up to 30 s until it knows the extension
+i=0
+until gnome-extensions info "$UUID" >/dev/null 2>&1; do
+  i=$((i + 1)); [ "$i" -ge 30 ] && exit 0
+  sleep 1
+done
+case "$(gsettings get org.gnome.shell disabled-extensions 2>/dev/null)" in
+  *"'$UUID'"*) : ;;                                  # switched off by this user before: leave it off
+  *) gnome-extensions enable "$UUID" || exit 0 ;;
+esac
+touch "$MARK"

@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 30.200481 30.34693"
+   width="154.62646"
+   height="155.37628"
+   role="img"
+   aria-label="Invoxity Inc."
+   version="1.1"
+   id="svg12"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <title
+     id="title1">Invoxity Inc.</title>
+  <defs
+     id="defs6">
+    <linearGradient
+       id="linearGradient29"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="0"
+       x2="100"
+       y2="100"
+       gradientTransform="matrix(0.42705652,0,0,0.42705652,-31.261103,66.961657)">
+      <stop
+         offset="0"
+         stop-color="#EE2F3E"
+         id="stop28" />
+      <stop
+         offset="1"
+         stop-color="#F2673D"
+         id="stop29"
+         style="stop-color:#e11b26;stop-opacity:1;" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient27"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="0"
+       x2="100"
+       y2="100"
+       gradientTransform="matrix(0.42705652,0,0,0.42705652,-31.261103,66.961657)">
+      <stop
+         offset="0"
+         stop-color="#EE2F3E"
+         id="stop26" />
+      <stop
+         offset="1"
+         stop-color="#F2673D"
+         id="stop27"
+         style="stop-color:#db121c;stop-opacity:1;" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient26"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="0"
+       x2="100"
+       y2="100"
+       gradientTransform="matrix(0.42705652,0,0,0.42705652,-31.261103,66.961657)">
+      <stop
+         offset="0"
+         stop-color="#EE2F3E"
+         id="stop15" />
+      <stop
+         offset="1"
+         stop-color="#F2673D"
+         id="stop16"
+         style="stop-color:#db111b;stop-opacity:1;" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient14"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="0"
+       x2="100"
+       y2="100"
+       gradientTransform="matrix(0.42705652,0,0,0.42705652,-31.261103,66.961657)">
+      <stop
+         offset="0"
+         stop-color="#EE2F3E"
+         id="stop13" />
+      <stop
+         offset="1"
+         stop-color="#F2673D"
+         id="stop14"
+         style="stop-color:#dc121d;stop-opacity:1;" />
+    </linearGradient>
+    <linearGradient
+       id="linearGradient12"
+       gradientUnits="userSpaceOnUse"
+       x1="0"
+       y1="0"
+       x2="100"
+       y2="100"
+       gradientTransform="matrix(0.42705652,0,0,0.42705652,-31.261103,66.961657)">
+      <stop
+         offset="0"
+         stop-color="#EE2F3E"
+         id="stop11"
+         style="stop-color:#ee2f43;stop-opacity:1;" />
+      <stop
+         offset="1"
+         stop-color="#F2673D"
+         id="stop12"
+         style="stop-color:#d3050b;stop-opacity:1;" />
+    </linearGradient>
+    <linearGradient
+       xlink:href="#linearGradient29"
+       id="linearGradient21"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.42705652,0,0,0.42705652,-32.996983,27.196369)"
+       x1="0"
+       y1="0"
+       x2="100"
+       y2="100" />
+    <linearGradient
+       xlink:href="#linearGradient26"
+       id="linearGradient22"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.42705652,0,0,0.42705652,-23.829479,27.129463)"
+       x1="0"
+       y1="0"
+       x2="100"
+       y2="100" />
+    <linearGradient
+       xlink:href="#linearGradient12"
+       id="linearGradient23"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.42705652,0,0,0.42705652,-14.508906,36.346153)"
+       x1="0"
+       y1="0"
+       x2="100"
+       y2="100" />
+    <linearGradient
+       xlink:href="#linearGradient27"
+       id="linearGradient24"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.42705652,0,0,0.42705652,-14.530059,27.115354)"
+       x1="0"
+       y1="0"
+       x2="100"
+       y2="100" />
+    <linearGradient
+       xlink:href="#linearGradient14"
+       id="linearGradient25"
+       gradientUnits="userSpaceOnUse"
+       gradientTransform="matrix(0.42705652,0,0,0.42705652,-23.75518,36.439551)"
+       x1="0"
+       y1="0"
+       x2="100"
+       y2="100" />
+  </defs>
+  <g
+     id="g26"
+     transform="translate(210.05573,-45.695696)">
+    <g
+       id="g29"
+       transform="translate(-243.39266,10.214743)">
+      <circle
+         cx="7.6768808"
+         cy="62.988091"
+         r="3.6299806"
+         fill="url(#ixc4A)"
+         id="circle11-7"
+         style="fill:url(#linearGradient24);stroke-width:0.427056"
+         transform="rotate(-45)" />
+      <circle
+         cx="-1.5482408"
+         cy="72.312294"
+         r="3.6299806"
+         fill="url(#ixc4A)"
+         id="circle11-7-0"
+         style="fill:url(#linearGradient25);stroke-width:0.427056"
+         transform="rotate(-45)" />
+      <circle
+         cx="-10.790044"
+         cy="63.069111"
+         r="3.6299806"
+         fill="url(#ixc4A)"
+         id="circle11-7-9"
+         style="fill:url(#linearGradient21);stroke-width:0.427056"
+         transform="rotate(-45)" />
+      <circle
+         cx="-1.6225388"
+         cy="63.002209"
+         r="3.6299806"
+         fill="url(#ixc4A)"
+         id="circle11-7-9-5"
+         style="fill:url(#linearGradient22);stroke-width:0.427056"
+         transform="rotate(-45)" />
+      <circle
+         cx="7.6980348"
+         cy="72.218903"
+         r="3.6299806"
+         fill="url(#ixc4A)"
+         id="circle11-7-9-5-7"
+         style="fill:url(#linearGradient23);stroke-width:0.427056"
+         transform="rotate(-45)" />
+      <circle
+         cx="-1.6196144"
+         cy="83.541389"
+         r="5.609961"
+         fill="url(#ixc4B)"
+         id="circle8-6-8"
+         style="fill:#ffb300;fill-opacity:1;stroke-width:1.01999"
+         transform="rotate(-45)" />
+    </g>
+  </g>
+</svg>

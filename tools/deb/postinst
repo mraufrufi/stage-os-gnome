@@ -1,0 +1,13 @@
+#!/bin/sh
+set -e
+if [ "$1" = configure ]; then
+  # an older Stage OS in a user's own extensions folder (from a zip install) would be loaded instead of this one:
+  # moved aside for each user, by that user (/usr/libexec/stage-os/enable-once --old-copy-only)
+  getent passwd | while IFS=: read -r name _ uid _ _ home _; do
+    [ "$uid" -ge 1000 ] 2>/dev/null && [ "$uid" -lt 60000 ] || continue
+    [ -d "$home/.local/share/gnome-shell/extensions/stage-world@invoxity.com" ] || continue
+    runuser -u "$name" -- env HOME="$home" /usr/libexec/stage-os/enable-once --old-copy-only || true
+  done
+  echo "Stage OS is installed. Log out and in: it switches on for each user at their next log-in."
+fi
+exit 0

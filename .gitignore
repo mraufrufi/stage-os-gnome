@@ -1,0 +1,10 @@
+.nested/
+node_modules/
+*.zip
+test/scratch/
+stage-ui/dist/
+stage-ui/dist-native/
+stage-ui/test-results/
+stage-compositor/target/
+stage-sys/target/
+output/

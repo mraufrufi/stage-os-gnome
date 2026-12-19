@@ -1,0 +1,7 @@
+{
+  "uuid": "stage-test-driver@invoxity.com",
+  "name": "Stage test driver",
+  "description": "Only for the headless test session: lets the test scripts use Eval and Screenshot. Never install in a real desktop.",
+  "shell-version": ["46", "50"],
+  "session-modes": ["user", "unlock-dialog"]
+}

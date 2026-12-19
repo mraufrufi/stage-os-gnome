@@ -1,0 +1,18 @@
+{
+  "_about": "Stage contract v1 (work/design/stage-contract.md, section 7): the fields Stage OS reads. Never removed or renamed within version 1; new fields may appear. Mantiq's tests/contract.test.mjs checks the live Stage against this file; Stage OS's fake Stages serve it.",
+  "contract": 1,
+  "shared": { "decide": "1.1" },
+  "awaySeen": 1797500000000,
+  "busy": false,
+  "doneToday": 3,
+  "nowBar": { "running": [{ "text": "Installing personality v2", "step": "tests", "kind": "build", "progress": 40 }], "next": [{ "text": "Mail check", "at": 1797503600000 }] },
+  "cards": [
+    { "id": "contract-card", "kind": "task", "title": "Contract card", "lines": ["First line"], "status": "live", "importance": "normal", "project": "stage-os", "pin": false,
+      "links": [], "between": [], "media": [], "steps": [], "progress": 40, "actions": [{ "label": "Open", "say": "open it" }], "size": "m",
+      "createdAt": 1797500000000, "updatedAt": 1797500000000 }
+  ],
+  "decisions": [
+    { "id": "contract-dec", "title": "A contract decision", "detail": "Why it matters", "source": "mantiq", "options": [], "at": 1797500000000,
+      "explain": ["What: a test", "Undo: nothing to undo"], "plan": null, "explained": 0, "explainAsked": 0, "planSeen": 0, "simple": false }
+  ]
+}

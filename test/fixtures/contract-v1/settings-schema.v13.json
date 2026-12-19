@@ -1,0 +1,410 @@
+{
+  "contract": "1.1",
+  "sections": [
+    {
+      "id": "engines",
+      "title": "AI engines",
+      "line": "Which engine answers you, and the one that answers when it can't.",
+      "fields": [
+        {
+          "path": "engines.main.status",
+          "type": "info",
+          "label": "Main engine",
+          "value": "Claude Code \u00b7 Signed out"
+        },
+        {
+          "path": "engines.main.mode",
+          "type": "choice",
+          "label": "How Mantiq answers",
+          "value": "subscription",
+          "options": [
+            [
+              "subscription",
+              "A plan you pay for (Claude or ChatGPT)"
+            ],
+            [
+              "apikey",
+              "An API key"
+            ]
+          ]
+        },
+        {
+          "path": "engines.main.subscription",
+          "type": "choice",
+          "label": "Plan",
+          "value": "claude-code",
+          "options": [
+            [
+              "claude-code",
+              "Claude"
+            ],
+            [
+              "codex",
+              "ChatGPT"
+            ]
+          ],
+          "when": {
+            "path": "engines.main.mode",
+            "equals": "subscription"
+          }
+        },
+        {
+          "path": "engines.main.signin.status",
+          "type": "info",
+          "label": "Sign-in",
+          "value": "Signed out"
+        },
+        {
+          "path": "engines.main.signin.start",
+          "type": "action",
+          "label": "Sign in",
+          "run": "/api/settings/run",
+          "id": "signin"
+        },
+        {
+          "path": "engines.main.signin.code",
+          "type": "secret",
+          "label": "Sign-in code",
+          "save": "/signin/code",
+          "set": false
+        },
+        {
+          "path": "engines.main.signin.token",
+          "type": "secret",
+          "label": "Token",
+          "save": "/secrets/engine-token",
+          "set": false
+        },
+        {
+          "path": "engines.key.anthropic",
+          "type": "secret",
+          "label": "Anthropic API key",
+          "line": "Stored on this laptop only. Billed by Anthropic to your own account, not through Mantiq.",
+          "save": "/settings/save",
+          "set": false,
+          "when": {
+            "path": "engines.main.mode",
+            "equals": "apikey"
+          }
+        },
+        {
+          "path": "engines.main.problem",
+          "type": "info",
+          "label": "Missing",
+          "value": "Sign in to Claude, or paste a token from a computer where Claude Code is signed in."
+        },
+        {
+          "path": "engines.second.on",
+          "type": "toggle",
+          "label": "Second engine",
+          "line": "Answers when the main engine can't, for example at a usage limit.",
+          "value": false
+        }
+      ]
+    },
+    {
+      "id": "voice",
+      "title": "Voice",
+      "line": "How Mantiq speaks, and when it may speak up.",
+      "fields": [
+        {
+          "path": "voice.lang",
+          "type": "choice",
+          "label": "I speak",
+          "value": "en",
+          "options": [
+            [
+              "en",
+              "English"
+            ],
+            [
+              "ur",
+              "Urdu"
+            ]
+          ]
+        },
+        {
+          "path": "voice.rate",
+          "type": "number",
+          "label": "Speed",
+          "value": 1.05,
+          "min": 0.8,
+          "max": 1.4,
+          "step": 0.05,
+          "unit": "\u00d7"
+        },
+        {
+          "path": "watch.checkIn",
+          "type": "toggle",
+          "label": "Check in by itself",
+          "value": true,
+          "line": "Mantiq may look around and tell you what moved, without being asked."
+        },
+        {
+          "path": "watch.checkInEvery",
+          "type": "choice",
+          "label": "How often it may check in",
+          "value": 10,
+          "options": [
+            [
+              10,
+              "Every 10 minutes"
+            ],
+            [
+              20,
+              "Every 20 minutes"
+            ],
+            [
+              30,
+              "Every 30 minutes"
+            ],
+            [
+              60,
+              "Every 60 minutes"
+            ]
+          ],
+          "when": {
+            "path": "watch.checkIn",
+            "equals": true
+          }
+        },
+        {
+          "path": "watch.tellMe",
+          "type": "toggle",
+          "label": "Say important news out loud",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Mail and accounts",
+      "line": "Which mailboxes Mantiq watches for you.",
+      "fields": [
+        {
+          "path": "watch.allMail",
+          "type": "toggle",
+          "label": "Check all mailboxes every hour",
+          "value": false,
+          "line": "You hear only about mail that matters."
+        },
+        {
+          "path": "watch.meetings",
+          "type": "toggle",
+          "label": "Remind me before meetings",
+          "value": true
+        },
+        {
+          "path": "mail.box.0",
+          "type": "info",
+          "label": "me@example.com",
+          "value": "Connected"
+        },
+        {
+          "path": "mail.add",
+          "type": "action",
+          "label": "Add a mailbox",
+          "opens": "/settings#mail",
+          "line": "Opens Mantiq's sign-in page."
+        }
+      ]
+    },
+    {
+      "id": "routines",
+      "title": "Routines",
+      "line": "What Mantiq does by itself on a schedule.",
+      "fields": [
+        {
+          "path": "morningBrief.enabled",
+          "type": "toggle",
+          "label": "Morning brief",
+          "value": true
+        },
+        {
+          "path": "morningBrief.time",
+          "type": "text",
+          "label": "Brief time",
+          "value": "09:00",
+          "pattern": "^([01]\\d|2[0-3]):[0-5]\\d$",
+          "line": "Like 09:00.",
+          "when": {
+            "path": "morningBrief.enabled",
+            "equals": true
+          }
+        },
+        {
+          "path": "weeklyReview.enabled",
+          "type": "toggle",
+          "label": "Weekly review",
+          "value": true
+        },
+        {
+          "path": "weeklyReview.day",
+          "type": "choice",
+          "label": "Review day",
+          "value": 0,
+          "options": [
+            [
+              0,
+              "Sunday"
+            ],
+            [
+              1,
+              "Monday"
+            ],
+            [
+              2,
+              "Tuesday"
+            ],
+            [
+              3,
+              "Wednesday"
+            ],
+            [
+              4,
+              "Thursday"
+            ],
+            [
+              5,
+              "Friday"
+            ],
+            [
+              6,
+              "Saturday"
+            ]
+          ],
+          "when": {
+            "path": "weeklyReview.enabled",
+            "equals": true
+          }
+        },
+        {
+          "path": "weeklyReview.time",
+          "type": "text",
+          "label": "Review time",
+          "value": "18:00",
+          "pattern": "^([01]\\d|2[0-3]):[0-5]\\d$",
+          "when": {
+            "path": "weeklyReview.enabled",
+            "equals": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "cards",
+      "title": "Cards",
+      "line": "How long finished cards stay on the Stage.",
+      "fields": [
+        {
+          "path": "stage.dotAfterHours",
+          "type": "choice",
+          "label": "Shrink a quiet card to a dot after",
+          "value": 24,
+          "options": [
+            [
+              6,
+              "6 hours"
+            ],
+            [
+              12,
+              "12 hours"
+            ],
+            [
+              24,
+              "1 day"
+            ],
+            [
+              72,
+              "3 days"
+            ],
+            [
+              0,
+              "Never"
+            ]
+          ]
+        },
+        {
+          "path": "stage.maxDots",
+          "type": "choice",
+          "label": "Most dots on the Stage",
+          "value": 12,
+          "options": [
+            [
+              6,
+              "6"
+            ],
+            [
+              8,
+              "8"
+            ],
+            [
+              12,
+              "12"
+            ],
+            [
+              16,
+              "16"
+            ],
+            [
+              24,
+              "24"
+            ],
+            [
+              0,
+              "No limit"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "title": "Health",
+      "line": "Check that every part of Mantiq works.",
+      "fields": [
+        {
+          "path": "health.run",
+          "type": "action",
+          "label": "Run a health check",
+          "run": "/api/settings/run",
+          "id": "health"
+        }
+      ]
+    },
+    {
+      "id": "licence",
+      "title": "Licence",
+      "fields": [
+        {
+          "path": "licence.status",
+          "type": "info",
+          "label": "Status",
+          "value": "Active. Updates until 2027-12-17."
+        },
+        {
+          "path": "licence.check",
+          "type": "action",
+          "label": "Check now",
+          "run": "/api/settings/run",
+          "id": "licence-check"
+        },
+        {
+          "path": "licence.remove",
+          "type": "action",
+          "label": "Remove the key from this computer",
+          "run": "/api/settings/run",
+          "id": "licence-remove",
+          "line": "Mantiq turns off here; your licence stays in your account."
+        },
+        {
+          "path": "licence.manage",
+          "type": "action",
+          "label": "Manage your licence",
+          "opens": "https://account.invoxity.com/account"
+        }
+      ]
+    }
+  ],
+  "rev": "v13-ff2fcf02c2d7"
+}

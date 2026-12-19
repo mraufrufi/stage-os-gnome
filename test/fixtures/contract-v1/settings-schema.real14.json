@@ -1,0 +1,689 @@
+{
+  "contract": "1.4",
+  "sections": [
+    {
+      "id": "engines",
+      "title": "AI engines",
+      "line": "Which engine answers you, and the one that answers when it can't.",
+      "fields": []
+    },
+    {
+      "id": "voice",
+      "title": "Voice",
+      "line": "How Mantiq speaks, and when it may speak up.",
+      "fields": [
+        {
+          "path": "owner.name",
+          "type": "text",
+          "label": "Your name",
+          "value": "Sam",
+          "line": "What Mantiq calls you."
+        },
+        {
+          "path": "voice.lang",
+          "type": "choice",
+          "label": "I speak",
+          "value": "en",
+          "options": [
+            [
+              "en",
+              "English"
+            ],
+            [
+              "ur",
+              "Urdu"
+            ]
+          ]
+        },
+        {
+          "path": "voice.rate",
+          "type": "number",
+          "label": "Speed",
+          "value": 1.05,
+          "min": 0.8,
+          "max": 1.4,
+          "step": 0.05,
+          "unit": "×"
+        },
+        {
+          "path": "watch.checkIn",
+          "type": "toggle",
+          "label": "Check in by itself",
+          "value": true,
+          "line": "Mantiq may look around and tell you what moved, without being asked."
+        },
+        {
+          "path": "watch.checkInEvery",
+          "type": "choice",
+          "label": "How often it may check in",
+          "value": 10,
+          "options": [
+            [
+              10,
+              "Every 10 minutes"
+            ],
+            [
+              20,
+              "Every 20 minutes"
+            ],
+            [
+              30,
+              "Every 30 minutes"
+            ],
+            [
+              60,
+              "Every 60 minutes"
+            ]
+          ],
+          "when": {
+            "path": "watch.checkIn",
+            "equals": true
+          }
+        },
+        {
+          "path": "watch.tellMe",
+          "type": "toggle",
+          "label": "Say important news out loud",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Mail and calendar",
+      "line": "Which mailboxes Mantiq reads for you. Watch-only boxes are read for what is serious and never drafted from.",
+      "fields": [
+        {
+          "path": "watch.allMail",
+          "type": "toggle",
+          "label": "Check all mailboxes every hour",
+          "value": true,
+          "line": "You hear only about mail that matters. Nothing is marked read."
+        },
+        {
+          "path": "watch.meetings",
+          "type": "toggle",
+          "label": "Remind me before meetings",
+          "value": true
+        },
+        {
+          "path": "mail.box.0",
+          "type": "info",
+          "label": "personal",
+          "value": "sam@gmail.com · read and drafts",
+          "actions": [
+            {
+              "label": "Remove",
+              "id": "mailbox-remove",
+              "args": {
+                "name": "personal"
+              },
+              "confirm": "Remove sam@gmail.com from Mantiq?"
+            }
+          ]
+        },
+        {
+          "path": "mail.box.1",
+          "type": "info",
+          "label": "work",
+          "value": "sam@example.com · watch only",
+          "actions": [
+            {
+              "label": "Remove",
+              "id": "mailbox-remove",
+              "args": {
+                "name": "work"
+              },
+              "confirm": "Remove sam@example.com from Mantiq?"
+            }
+          ]
+        },
+        {
+          "path": "mail.add",
+          "type": "form",
+          "label": "Add a mailbox",
+          "line": "For Gmail use an app password; for other mail the mailbox password. It is tested right away.",
+          "inputs": [
+            {
+              "name": "name",
+              "label": "Short name",
+              "kind": "text",
+              "placeholder": "work",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9 _-]{0,23}$"
+            },
+            {
+              "name": "address",
+              "label": "Address",
+              "kind": "text",
+              "placeholder": "you@example.com"
+            },
+            {
+              "name": "host",
+              "label": "Mail server (optional)",
+              "kind": "text",
+              "placeholder": "imap.example.com",
+              "optional": true
+            },
+            {
+              "name": "password",
+              "label": "Password",
+              "kind": "password"
+            },
+            {
+              "name": "mode",
+              "label": "Use",
+              "kind": "choice",
+              "options": [
+                [
+                  "watch",
+                  "Watch only (business)"
+                ],
+                [
+                  "full",
+                  "Read and drafts"
+                ]
+              ],
+              "value": "watch"
+            }
+          ],
+          "submit": {
+            "label": "Save and test",
+            "save": "/secrets/mailbox"
+          }
+        },
+        {
+          "path": "mail.calendar",
+          "type": "secret",
+          "label": "Calendar link",
+          "set": true,
+          "save": "/secrets/calendar",
+          "line": "Google Calendar › Settings › your calendar › \"Secret address in iCal format\". Mantiq reminds you before meetings."
+        },
+        {
+          "path": "browser.open",
+          "type": "action",
+          "label": "Open Mantiq's browser",
+          "run": "/api/settings/run",
+          "id": "browser",
+          "line": "Sign in to websites there once; Mantiq uses them for you."
+        }
+      ]
+    },
+    {
+      "id": "day",
+      "title": "My day",
+      "line": "What Mantiq does by itself, and when it stays quiet.",
+      "fields": [
+        {
+          "path": "morningBrief.enabled",
+          "type": "toggle",
+          "label": "Morning brief",
+          "value": true
+        },
+        {
+          "path": "morningBrief.time",
+          "type": "time",
+          "label": "Brief time",
+          "value": "09:00",
+          "when": {
+            "path": "morningBrief.enabled",
+            "equals": true
+          }
+        },
+        {
+          "path": "weeklyReview.enabled",
+          "type": "toggle",
+          "label": "Weekly review",
+          "value": true
+        },
+        {
+          "path": "weeklyReview.day",
+          "type": "choice",
+          "label": "Review day",
+          "value": 0,
+          "options": [
+            [
+              0,
+              "Sunday"
+            ],
+            [
+              1,
+              "Monday"
+            ],
+            [
+              2,
+              "Tuesday"
+            ],
+            [
+              3,
+              "Wednesday"
+            ],
+            [
+              4,
+              "Thursday"
+            ],
+            [
+              5,
+              "Friday"
+            ],
+            [
+              6,
+              "Saturday"
+            ]
+          ],
+          "when": {
+            "path": "weeklyReview.enabled",
+            "equals": true
+          }
+        },
+        {
+          "path": "weeklyReview.time",
+          "type": "time",
+          "label": "Review time",
+          "value": "18:00",
+          "when": {
+            "path": "weeklyReview.enabled",
+            "equals": true
+          }
+        },
+        {
+          "path": "watch.quietHours.from",
+          "type": "time",
+          "label": "Quiet from",
+          "value": "22:30",
+          "line": "No spoken or phone alerts in quiet hours, except your own reminders and urgent mail."
+        },
+        {
+          "path": "watch.quietHours.to",
+          "type": "time",
+          "label": "Quiet until",
+          "value": "07:00"
+        },
+        {
+          "path": "routine.0",
+          "type": "info",
+          "label": "Stretch",
+          "value": "10:30 · weekdays",
+          "actions": [
+            {
+              "label": "Pause",
+              "id": "routine-pause",
+              "args": {
+                "id": "stretch"
+              }
+            },
+            {
+              "label": "Remove",
+              "id": "routine-remove",
+              "args": {
+                "id": "stretch"
+              },
+              "confirm": "Remove the routine \"Stretch\"?"
+            }
+          ]
+        },
+        {
+          "path": "routine.1",
+          "type": "info",
+          "label": "Drink water",
+          "value": "15:00 · every day · paused",
+          "actions": [
+            {
+              "label": "Resume",
+              "id": "routine-resume",
+              "args": {
+                "id": "water"
+              }
+            },
+            {
+              "label": "Remove",
+              "id": "routine-remove",
+              "args": {
+                "id": "water"
+              },
+              "confirm": "Remove the routine \"Drink water\"?"
+            }
+          ]
+        },
+        {
+          "path": "routine.add",
+          "type": "form",
+          "label": "Add a routine",
+          "line": "Or just say it: \"every weekday at 8, remind me to…\".",
+          "inputs": [
+            {
+              "name": "title",
+              "label": "Name",
+              "kind": "text",
+              "placeholder": "Stretch"
+            },
+            {
+              "name": "time",
+              "label": "Time",
+              "kind": "time"
+            },
+            {
+              "name": "days",
+              "label": "Days",
+              "kind": "choice",
+              "options": [
+                [
+                  "daily",
+                  "Every day"
+                ],
+                [
+                  "weekdays",
+                  "Weekdays"
+                ],
+                [
+                  "weekends",
+                  "Weekends"
+                ]
+              ],
+              "value": "daily"
+            },
+            {
+              "name": "action",
+              "label": "What happens",
+              "kind": "choice",
+              "options": [
+                [
+                  "remind",
+                  "Remind me"
+                ],
+                [
+                  "ask",
+                  "Mantiq does it and answers"
+                ],
+                [
+                  "job",
+                  "Background job"
+                ]
+              ],
+              "value": "remind"
+            },
+            {
+              "name": "text",
+              "label": "Text or task",
+              "kind": "text",
+              "placeholder": "Stand up and stretch"
+            }
+          ],
+          "submit": {
+            "label": "Add routine",
+            "save": "/routines/save"
+          }
+        }
+      ]
+    },
+    {
+      "id": "connections",
+      "title": "Connections",
+      "line": "Other places Mantiq works with.",
+      "fields": [
+        {
+          "path": "invoverse.status",
+          "type": "info",
+          "label": "Invoverse",
+          "value": "Connected · https://iverse.si/c/example",
+          "actions": [
+            {
+              "label": "Disconnect",
+              "id": "invoverse-disconnect",
+              "args": {},
+              "confirm": "Disconnect Invoverse from Mantiq?"
+            }
+          ]
+        },
+        {
+          "path": "watch.invoverse",
+          "type": "toggle",
+          "label": "Watch the Invoverse board",
+          "value": true
+        },
+        {
+          "path": "watch.invoverseWaitMin",
+          "type": "choice",
+          "label": "Wait before showing its decisions",
+          "value": 10,
+          "options": [
+            [
+              0,
+              "None, show at once"
+            ],
+            [
+              2,
+              "2 min"
+            ],
+            [
+              5,
+              "5 min"
+            ],
+            [
+              10,
+              "10 min"
+            ],
+            [
+              15,
+              "15 min"
+            ],
+            [
+              30,
+              "30 min"
+            ],
+            [
+              60,
+              "60 min"
+            ]
+          ],
+          "when": {
+            "path": "watch.invoverse",
+            "equals": true
+          }
+        },
+        {
+          "path": "search.status",
+          "type": "info",
+          "label": "Local search",
+          "value": "Running on this computer"
+        },
+        {
+          "path": "remote.enabled",
+          "type": "toggle",
+          "label": "Phone access",
+          "value": true,
+          "line": "At https://mantiq.example.com"
+        },
+        {
+          "path": "phone.password",
+          "type": "form",
+          "label": "Change the login password",
+          "line": "Used to sign in from the phone. Changing it signs every phone out.",
+          "inputs": [
+            {
+              "name": "current",
+              "label": "Current password",
+              "kind": "password"
+            },
+            {
+              "name": "password",
+              "label": "New password",
+              "kind": "password"
+            },
+            {
+              "name": "again",
+              "label": "New password again",
+              "kind": "password"
+            }
+          ],
+          "submit": {
+            "label": "Save password",
+            "save": "/secrets/stage-password"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cards",
+      "title": "Cards",
+      "line": "How long finished cards stay on the Stage.",
+      "fields": [
+        {
+          "path": "stage.dotAfterHours",
+          "type": "choice",
+          "label": "Shrink a quiet card to a dot after",
+          "value": 24,
+          "options": [
+            [
+              6,
+              "6 hours"
+            ],
+            [
+              12,
+              "12 hours"
+            ],
+            [
+              24,
+              "1 day"
+            ],
+            [
+              72,
+              "3 days"
+            ],
+            [
+              0,
+              "Never"
+            ]
+          ]
+        },
+        {
+          "path": "stage.maxDots",
+          "type": "choice",
+          "label": "Most dots on the Stage",
+          "value": 12,
+          "options": [
+            [
+              6,
+              "6"
+            ],
+            [
+              8,
+              "8"
+            ],
+            [
+              12,
+              "12"
+            ],
+            [
+              16,
+              "16"
+            ],
+            [
+              24,
+              "24"
+            ],
+            [
+              0,
+              "No limit"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "title": "Brain and health",
+      "line": "Mantiq's memory, its backups, and checks that every part works.",
+      "fields": [
+        {
+          "path": "health.run",
+          "type": "action",
+          "label": "Run a health check",
+          "run": "/api/settings/run",
+          "id": "health"
+        },
+        {
+          "path": "health.errorReports",
+          "type": "toggle",
+          "label": "Send error reports",
+          "value": false,
+          "line": "When Mantiq fails, send the kind of error and where in Mantiq's own code it happened, to fix it. No messages, files or names."
+        },
+        {
+          "path": "brain.backup",
+          "type": "info",
+          "label": "Last backup",
+          "value": "2026-12-18-0900",
+          "actions": [
+            {
+              "label": "Back up now",
+              "id": "backup",
+              "args": {}
+            }
+          ]
+        },
+        {
+          "path": "brain.offsite",
+          "type": "secret",
+          "label": "Off-site copy",
+          "set": true,
+          "save": "/secrets/offsite",
+          "line": "Copies go to example/mantiq-brain. Paste another private Git address (SSH) to change it."
+        },
+        {
+          "path": "usage.today",
+          "type": "info",
+          "label": "Used today",
+          "value": "12 answers · 2 jobs · 5 check-ins"
+        },
+        {
+          "path": "voice.engines",
+          "type": "info",
+          "label": "Voice engines",
+          "value": "Natural voice: yes · Recognition: yes · Local speech: no",
+          "actions": [
+            {
+              "label": "Install local speech",
+              "id": "stt-install",
+              "args": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "licence",
+      "title": "Licence",
+      "fields": [
+        {
+          "path": "licence.status",
+          "type": "info",
+          "label": "Status",
+          "value": "Active. Updates until 2027-12-17."
+        },
+        {
+          "path": "licence.check",
+          "type": "action",
+          "label": "Check now",
+          "run": "/api/settings/run",
+          "id": "licence-check"
+        },
+        {
+          "path": "licence.remove",
+          "type": "action",
+          "label": "Remove the key from this computer",
+          "run": "/api/settings/run",
+          "id": "licence-remove",
+          "line": "Mantiq turns off here; your licence stays in your account."
+        },
+        {
+          "path": "licence.manage",
+          "type": "action",
+          "label": "Manage your licence",
+          "opens": "https://account.invoxity.com/account"
+        }
+      ]
+    }
+  ],
+  "rev": "43c3ab1cf03e"
+}

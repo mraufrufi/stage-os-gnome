@@ -1,0 +1,10 @@
+{
+  "uuid": "stage-world@invoxity.com",
+  "name": "Stage OS",
+  "description": "Stage OS as the desktop: the Stage bar, the Stage's ground, and the world (your windows as live tiles in one zoomable space, sorted into places) as home. Off brings GNOME back exactly as it was.",
+  "shell-version": [
+    "50"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.stage-world",
+  "version-name": "1.2.22"
+}

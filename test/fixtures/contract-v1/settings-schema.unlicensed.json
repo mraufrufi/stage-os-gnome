@@ -1,0 +1,33 @@
+{
+  "contract": "1.1",
+  "sections": [
+    {
+      "id": "licence",
+      "title": "Licence",
+      "line": "Enter your Mantiq licence key to turn Mantiq on.",
+      "fields": [
+        {
+          "path": "licence.status",
+          "type": "info",
+          "label": "Status",
+          "value": "No licence key on this computer."
+        },
+        {
+          "path": "licence.key",
+          "type": "secret",
+          "label": "Licence key",
+          "set": false,
+          "save": "/licence/activate",
+          "line": "From your account at account.invoxity.com."
+        },
+        {
+          "path": "licence.get",
+          "type": "action",
+          "label": "Get Mantiq",
+          "opens": "https://account.invoxity.com/app/mantiq"
+        }
+      ]
+    }
+  ],
+  "rev": "cc19415e843e"
+}

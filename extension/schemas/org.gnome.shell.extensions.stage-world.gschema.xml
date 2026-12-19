@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.stage-world" path="/org/gnome/shell/extensions/stage-world/">
+    <key name="dot-hours" type="d">
+      <default>3.0</default>
+      <summary>Hours without use before a window shrinks to a dot (0: never)</summary>
+    </key>
+    <key name="motion-minutes" type="i">
+      <default>60</default>
+      <summary>Minutes a window counts as in motion after it was last used</summary>
+    </key>
+    <key name="projects-root" type="s">
+      <default>'~/Invo-Services'</default>
+      <summary>Folder whose subfolders are projects</summary>
+    </key>
+    <key name="projects" type="s">
+      <default>''</default>
+      <summary>Project groups as JSON [{"name", "dirs": [], "words": []}]; empty: Voxity, Invoverse, PSEB, Mantiq</summary>
+    </key>
+    <key name="assignments" type="s">
+      <default>'[]'</default>
+      <summary>Windows dragged to a group (JSON, kept by app and title)</summary>
+    </key>
+    <key name="usage-log" type="b">
+      <default>true</default>
+      <summary>Keep the week-of-use log in ~/.local/state/stage-world/usage.jsonl (this laptop only; no window titles)</summary>
+    </key>
+    <key name="show-chip" type="b">
+      <default>true</default>
+      <summary>Show the Mantiq chip in the top bar</summary>
+    </key>
+    <key name="bar-style" type="s">
+      <choices><choice value="e"/><choice value="classic"/></choices>
+      <default>'e'</default>
+      <summary>The bar: four floating parts (Super, Ask, date and Now, app icons), or the classic full-width bar</summary>
+    </key>
+    <key name="app-dock-side" type="s">
+      <choices><choice value="left"/><choice value="right"/></choices>
+      <default>'left'</default>
+      <summary>Screen edge for the floating app icon strip</summary>
+    </key>
+    <key name="app-icon-size" type="s">
+      <choices><choice value="small"/><choice value="medium"/><choice value="large"/></choices>
+      <default>'medium'</default>
+      <summary>Size of the app icons in the floating strip and in Applications</summary>
+    </key>
+    <key name="accent" type="s">
+      <choices><choice value="amber"/><choice value="blue"/><choice value="green"/><choice value="violet"/><choice value="pink"/><choice value="teal"/></choices>
+      <default>'amber'</default>
+      <summary>The Stage's accent colour: what needs you, Approve and the counts</summary>
+    </key>
+    <key name="system-monitor" type="s">
+      <choices><choice value="off"/><choice value="bar"/><choice value="card"/></choices>
+      <default>'bar'</default>
+      <summary>The system monitor (CPU, memory, disk, network): off, on the bar beside the battery, or a card in the world</summary>
+    </key>
+    <key name="app-switch" type="s">
+      <choices><choice value="fly"/><choice value="slide"/><choice value="instant"/></choices>
+      <default>'fly'</default>
+      <summary>How one app gives way to another: the camera flies, slides, or the app comes at once</summary>
+    </key>
+    <key name="bar-position" type="s">
+      <choices><choice value="bottom"/><choice value="top"/></choices>
+      <default>'bottom'</default>
+      <summary>Where the classic Stage bar sits: along the bottom (as in the Stage OS template) or the top (Mantiq's ask bar is always at the bottom)</summary>
+    </key>
+    <key name="stage-ground" type="b">
+      <default>true</default>
+      <summary>Show the Stage's dark ground behind the windows instead of the wallpaper</summary>
+    </key>
+    <key name="hide-ubuntu-dock" type="b">
+      <default>true</default>
+      <summary>Hide Ubuntu Dock while Stage OS is on (the bar lists the open apps); it comes back when Stage OS is off</summary>
+    </key>
+    <key name="home-when-empty" type="b">
+      <default>true</default>
+      <summary>Open the world when the last window on the workspace closes</summary>
+    </key>
+    <key name="now-key" type="as">
+      <default>['&lt;Alt&gt;v']</default>
+      <summary>Opens and closes Now (GNOME's Super+V and Super+S open it too)</summary>
+    </key>
+    <key name="mantiq-shop-url" type="s">
+      <default>'https://account.invoxity.com'</default>
+      <summary>Where Stage OS asks for Mantiq when a Mantiq key is entered (https only; the tests use one on this computer)</summary>
+    </key>
+    <key name="mantiq-shop-key" type="s">
+      <default>''</default>
+      <summary>Tests only: a public key file for a shop on this computer (ignored for any other shop)</summary>
+    </key>
+    <key name="stage-url" type="s">
+      <default>'http://127.0.0.1:8796'</default>
+      <summary>The Stage the Mantiq chip reads and opens (this computer only)</summary>
+    </key>
+    <key name="web-search" type="s">
+      <default>'https://duckduckgo.com/?q=%s'</default>
+      <summary>Where the composer's web row searches (%s is the words); nothing is sent until that row is chosen</summary>
+    </key>
+    <key name="snap-layouts" type="as">
+      <default>['&lt;Super&gt;z']</default>
+      <summary>Opens the snap layouts for the focused window (the template's Alt+Z; Alt+Z is left to the apps)</summary>
+    </key>
+    <key name="mantiq-licence" type="b">
+      <default>true</default>
+      <summary>Show Mantiq's parts only with a Mantiq licence (GET /api/licence) (on since contract v1, 17 Dec)</summary>
+    </key>
+    <key name="mantiq-licence-cache" type="s">
+      <default>''</default>
+      <summary>The last licence answer, kept for a day so a Stage restart does not hide Mantiq</summary>
+    </key>
+    <key name="app-order" type="as">
+      <default>[]</default>
+      <summary>The order of the apps in Running apps (left to right), as the user arranged them by dragging</summary>
+    </key>
+    <key name="magnetic-tiles" type="s">
+      <default>'[]'</default>
+      <summary>Window arrangements created by dragging apps together</summary>
+    </key>
+    <key name="app-sets" type="s">
+      <default>'[]'</default>
+      <summary>Deprecated compatibility key; magnetic tiling uses magnetic-tiles</summary>
+    </key>
+    <key name="manage-app-sets" type="as">
+      <default>[]</default>
+      <summary>Deprecated compatibility key; no App sets manager is registered</summary>
+    </key>
+    <key name="focus-mode" type="s">
+      <choices>
+        <choice value="off"/>
+        <choice value="dnd"/>
+        <choice value="work"/>
+        <choice value="meeting"/>
+        <choice value="presenting"/>
+        <choice value="travel"/>
+        <choice value="sleep"/>
+        <choice value="prayer"/>
+      </choices>
+      <default>'off'</default>
+      <summary>The mode: off, dnd, work, meeting (an hour), presenting, travel, sleep, prayer (20 minutes)</summary>
+    </key>
+    <key name="focus-until" type="x">
+      <default>0</default>
+      <summary>When a timed focus mode ends by itself (ms since 1970), 0 for none</summary>
+    </key>
+    <key name="focus-banners-before" type="b">
+      <default>true</default>
+      <summary>GNOME's banners switch before the focus mode began (given back when Stage OS is off)</summary>
+    </key>
+    <key name="panels" type="s">
+      <choices>
+        <choice value="solid"/>
+        <choice value="clear"/>
+      </choices>
+      <default>'solid'</default>
+      <summary>The Stage's panels (bar, cards, Now, menus): solid, or transparent (the flat look, see-through, no blur)</summary>
+    </key>
+    <key name="theme" type="s">
+      <choices>
+        <choice value="dark"/>
+        <choice value="light"/>
+        <choice value="follow"/>
+      </choices>
+      <default>'follow'</default>
+      <summary>The Stage's look: dark (the template's), light, or follow GNOME's Dark Style switch</summary>
+    </key>
+    <key name="nastaliq" type="b">
+      <default>true</default>
+      <summary>Urdu in the shell in Nastaliq (Noto Nastaliq Urdu); Latin text keeps Ubuntu Sans</summary>
+    </key>
+    <key name="clipboard-key" type="as">
+      <default>['&lt;Super&gt;&lt;Shift&gt;v']</default>
+      <summary>Opens the clipboard history</summary>
+    </key>
+    <key name="emoji-key" type="as">
+      <default>['&lt;Super&gt;&lt;Shift&gt;e']</default>
+      <summary>Opens the emoji picker</summary>
+    </key>
+    <key name="keys-key" type="as">
+      <default>['&lt;Super&gt;slash']</default>
+      <summary>Opens the keys sheet</summary>
+    </key>
+    <key name="clipboard-history" type="b">
+      <default>true</default>
+      <summary>Keeps what you copy (in memory only, the last 50; a copy a password manager marks is never kept)</summary>
+    </key>
+    <key name="clipboard-pins" type="as">
+      <default>[]</default>
+      <summary>The copies you pinned (these are written down; the rest of the history is not)</summary>
+    </key>
+    <key name="emoji-recent" type="as">
+      <default>[]</default>
+      <summary>The emoji you picked lately</summary>
+    </key>
+    <key name="usual" type="s">
+      <default>'{}'</default>
+      <summary>What is usual (JSON): taken once from the first state seen, then changed by Keep as usual in Now</summary>
+    </key>
+    <key name="mode-switches-before" type="s">
+      <default>'{}'</default>
+      <summary>What the switches a mode set were before it (JSON), to put them back when it ends</summary>
+    </key>
+    <key name="focus-work-apps" type="as">
+      <default>['org.gnome.Calendar', 'org.gnome.Evolution', 'org.gnome.Evolution-alarm-notify', 'thunderbird', 'update-manager', 'org.gnome.Software']</default>
+      <summary>The apps whose banners Work lets through (app ids)</summary>
+    </key>
+    <key name="views" type="s">
+      <default>'[]'</default>
+      <summary>Named views: where each window was, saved by name ("save this as morning"), as JSON</summary>
+    </key>
+    <key name="apps-view" type="s">
+      <choices><choice value="overview"/><choice value="launcher"/></choices>
+      <default>'overview'</default>
+      <summary>Deprecated compatibility key; Applications always opens the Library</summary>
+    </key>
+    <key name="app-groups" type="s">
+      <default>'{}'</default>
+      <summary>Apps moved to another group with "Move to another group" (JSON: app id to group)</summary>
+    </key>
+    <key name="apps-learn" type="b">
+      <default>true</default>
+      <summary>Learns which apps you open when (For now, Most used, Quiet), kept only on this laptop</summary>
+    </key>
+    <key name="fullscreen-corner" type="b">
+      <default>true</default>
+      <summary>The top-left screen corner opens the world from a full-screen app</summary>
+    </key>
+    <key name="places-off" type="as">
+      <default>[]</default>
+      <summary>Places switched off in Settings (today, motion, projects, found, library, memory); Needs you, Running apps and Applications always show</summary>
+    </key>
+    <key name="ground" type="s">
+      <choices>
+        <choice value="stars"/>
+        <choice value="plain"/>
+        <choice value="dots"/>
+        <choice value="paper"/>
+        <choice value="dusk"/>
+        <choice value="contours"/>
+        <choice value="horizon"/>
+        <choice value="wallpaper"/>
+        <choice value="aurora"/>
+        <choice value="ridges"/>
+        <choice value="northern"/>
+        <choice value="ocean"/>
+        <choice value="forest"/>
+        <choice value="dunes"/>
+        <choice value="lake"/>
+        <choice value="mist"/>
+        <choice value="sand"/>
+        <choice value="glacier"/>
+      </choices>
+      <default>'stars'</default>
+      <summary>The Stage's background, in the world and on the desktop</summary>
+    </key>
+    <key name="ground-drift" type="b">
+      <default>true</default>
+      <summary>The background drifts a little with the lens</summary>
+    </key>
+    <key name="smooth-motion" type="b">
+      <default>true</default>
+      <summary>The lens flies and cards grow; off, they jump (GNOME's animations switch still wins)</summary>
+    </key>
+    <key name="bar-layout" type="s">
+      <choices>
+        <choice value="centred"/>
+        <choice value="wide"/>
+      </choices>
+      <default>'centred'</default>
+      <summary>The one bar at the bottom: centred, at most 860 px (A), or edge to edge with the ask field in the middle (B)</summary>
+    </key>
+    <key name="strip-shows" type="s">
+      <choices>
+        <choice value="pinned"/>
+        <choice value="running"/>
+      </choices>
+      <default>'pinned'</default>
+      <summary>The app strip on the main display: pinned apps and running ones, or running apps only</summary>
+    </key>
+    <key name="super-opens" type="s">
+      <choices>
+        <choice value="running-apps"/>
+        <choice value="home"/>
+      </choices>
+      <default>'running-apps'</default>
+      <summary>What the first press of Super opens when apps are running</summary>
+    </key>
+    <key name="addons-off" type="as">
+      <default>[]</default>
+      <summary>Add-ons switched off in Settings (media, notifications, magnetic); clipboard history has its own key</summary>
+    </key>
+    <key name="swipe-right" type="s">
+      <choices>
+        <choice value="previous-app"/>
+        <choice value="next-app"/>
+        <choice value="stage"/>
+        <choice value="back"/>
+        <choice value="applications"/>
+        <choice value="now"/>
+        <choice value="notifications"/>
+        <choice value="nothing"/>
+      </choices>
+      <default>'previous-app'</default>
+      <summary>Three fingers on the touchpad, left to right</summary>
+    </key>
+    <key name="swipe-left" type="s">
+      <choices>
+        <choice value="previous-app"/>
+        <choice value="next-app"/>
+        <choice value="stage"/>
+        <choice value="back"/>
+        <choice value="applications"/>
+        <choice value="now"/>
+        <choice value="notifications"/>
+        <choice value="nothing"/>
+      </choices>
+      <default>'next-app'</default>
+      <summary>Three fingers on the touchpad, right to left</summary>
+    </key>
+    <key name="swipe-up" type="s">
+      <choices>
+        <choice value="previous-app"/>
+        <choice value="next-app"/>
+        <choice value="stage"/>
+        <choice value="back"/>
+        <choice value="applications"/>
+        <choice value="now"/>
+        <choice value="notifications"/>
+        <choice value="nothing"/>
+      </choices>
+      <default>'stage'</default>
+      <summary>Three fingers on the touchpad, bottom to top</summary>
+    </key>
+    <key name="swipe-down" type="s">
+      <choices>
+        <choice value="previous-app"/>
+        <choice value="next-app"/>
+        <choice value="stage"/>
+        <choice value="back"/>
+        <choice value="applications"/>
+        <choice value="now"/>
+        <choice value="notifications"/>
+        <choice value="nothing"/>
+      </choices>
+      <default>'back'</default>
+      <summary>Three fingers on the touchpad, top to bottom</summary>
+    </key>
+    <key name="swipes" type="b">
+      <default>true</default>
+      <summary>Three-finger swipes do Stage OS's actions (off: GNOME's own workspace and overview swipes)</summary>
+    </key>
+    <key name="check-stage-updates" type="b">
+      <default>true</default>
+      <summary>Once a day, ask the shop (mantiq-shop-url) for the newest Stage OS version number, to say when a newer one is out. Nothing about the user is sent</summary>
+    </key>
+    <key name="stage-update-skip" type="s">
+      <default>''</default>
+      <summary>The newer Stage OS the user said Not now to: no notification for it (Settings still names it)</summary>
+    </key>
+    <key name="send-error-reports" type="b">
+      <default>false</default>
+      <summary>Send error reports: when Stage OS fails, the kind of error and where in Stage OS's own code (Controxity). Off until the user turns it on</summary>
+    </key>
+    <key name="error-reports-url" type="s">
+      <default>''</default>
+      <summary>Tests only: a local http://127.0.0.1 address that receives the error reports instead of Controxity</summary>
+    </key>
+  </schema>
+</schemalist>

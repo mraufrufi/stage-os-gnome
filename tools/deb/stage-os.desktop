@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Stage OS (first log-in)
+Comment=Switches Stage OS on once for each user; afterwards the Extensions app decides
+Exec=/usr/libexec/stage-os/enable-once
+OnlyShowIn=GNOME;
+NoDisplay=true
+X-GNOME-Autostart-Phase=Applications
+X-GNOME-Autostart-enabled=true

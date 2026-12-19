@@ -1,0 +1,7 @@
+{
+  "_about": "Stage contract v1: example events (name -> data) Stage OS handles. Clients ignore events and fields they don't know.",
+  "seen": { "at": 1797500000000 },
+  "done": { "today": 3 },
+  "live": { "text": "Restored 2 cards from before the clear", "tone": "ok", "at": 1797500000000 },
+  "now": { "running": [], "next": [] }
+}
