@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {compareVersions, readLatest, updateToShow} from '../../extension/lib/stage-update.js';
+import {compareVersions, readLatest, updateToShow, readNotes, fileName, stripRect} from '../../extension/lib/stage-update.js';
 
 const SHOP = 'https://account.invoxity.com';
 const answer = {product: 'stage-os', version: '1.2.7',
@@ -17,8 +17,8 @@ test('versions: numbers part by part, a release after its pre-release, nonsense 
 });
 
 test('the shop\'s answer: the .deb first, only from the shop under /download/', () => {
-    assert.deepEqual(readLatest(answer, SHOP), {version: '1.2.7', url: `${SHOP}/download/stage-os.deb`, kind: 'deb'});
-    assert.deepEqual(readLatest({...answer, deb: undefined}, SHOP), {version: '1.2.7', url: `${SHOP}/download/stage-os`, kind: 'zip'});
+    assert.deepEqual(readLatest(answer, SHOP), {version: '1.2.7', url: `${SHOP}/download/stage-os.deb`, kind: 'deb', sha256: 'a'.repeat(64), notes: []});
+    assert.deepEqual(readLatest({...answer, deb: undefined}, SHOP), {version: '1.2.7', url: `${SHOP}/download/stage-os`, kind: 'zip', sha256: 'b'.repeat(64), notes: []});
     assert.equal(readLatest({...answer, deb: {version: '1.2.7', url: 'https://evil.example/download/x.deb'}, zip: undefined}, SHOP), null);
     assert.equal(readLatest({...answer, deb: {version: '1.2.7', url: `${SHOP}/other/x.deb`}, zip: undefined}, SHOP), null);
     assert.equal(readLatest({...answer, product: 'mantiq'}, SHOP), null);
@@ -36,8 +36,32 @@ test('what to show: only a newer one; the one the user said Not now to stays qui
 test('the shop\'s live answer (zip only, public 1.1.0): read, and nothing newer for 1.2.7', () => {
     const live = {product: 'stage-os', version: '1.1.0', zip: {version: '1.1.0', url: 'https://account.invoxity.com/download/stage-os', sha256: 'a'.repeat(64)}};
     const l = readLatest(live, 'https://account.invoxity.com');
-    assert.deepEqual(l, {version: '1.1.0', url: 'https://account.invoxity.com/download/stage-os', kind: 'zip'});
+    assert.deepEqual(l, {version: '1.1.0', url: 'https://account.invoxity.com/download/stage-os', kind: 'zip', sha256: 'a'.repeat(64), notes: []});
     assert.equal(updateToShow(l, '1.2.7'), null);
     assert.equal(updateToShow(l, '1.1.0'), null);
     assert.equal(updateToShow(l, '1.0.3')?.version, '1.1.0');
+});
+
+test('what\'s new: 1 to 6 short plain lines; markup, control characters and long lines dropped', () => {
+    assert.deepEqual(readNotes(['  Calendar from the time  ', 'Now button\non the right', 42, '', 'x'.repeat(91)]),
+        ['Calendar from the time', 'Now button on the right']);
+    assert.deepEqual(readNotes(['<b>bold</b>']), ['b bold /b']);
+    assert.deepEqual(readNotes('not a list'), []);
+    assert.equal(readNotes(Array(9).fill('a')).length, 6);
+    assert.deepEqual(readLatest({...answer, notes: ['One', 'Two']}, SHOP).notes, ['One', 'Two']);
+    assert.equal(readLatest({...answer, deb: {...answer.deb, sha256: 'nope'}}, SHOP).sha256, null);
+});
+
+test('the saved file name: from the url, never a path', () => {
+    assert.equal(fileName(`${SHOP}/download/stage-os_1.2.23_all.deb`, '1.2.23', 'deb'), 'stage-os_1.2.23_all.deb');
+    assert.equal(fileName(`${SHOP}/download/stage-os`, '1.2.23', 'zip'), 'stage-os-1.2.23.zip');
+    assert.equal(fileName(`${SHOP}/download/..`, '1.2.23', 'deb'), 'stage-os-1.2.23.deb');
+    assert.equal(fileName(`${SHOP}/download/x.deb?a=1`, '1.2.23', 'deb'), 'x.deb');
+});
+
+test('the strip: as wide as the bar less its insets, behind its top edge; under a bar at the top', () => {
+    const monitor = {y: 0, h: 1080};
+    assert.deepEqual(stripRect({bar: {x: 500, y: 1000, w: 920, h: 64}, monitor}), {x: 518, y: 968, w: 884, h: 40, below: false});
+    assert.deepEqual(stripRect({bar: {x: 500, y: 1000, w: 920, h: 64}, monitor, folded: true}), {x: 518, y: 992, w: 884, h: 16, below: false});
+    assert.deepEqual(stripRect({bar: {x: 0, y: 0, w: 1920, h: 40}, monitor}), {x: 18, y: 32, w: 1884, h: 40, below: true});
 });

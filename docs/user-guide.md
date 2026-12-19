@@ -60,23 +60,34 @@ it doesn't remove when uninstalled.
 | Remove | `./uninstall.sh`: Stage OS and its fonts go; your Stage OS settings stay for a later install |
 | Remove everything | `./uninstall.sh --purge`: also removes its settings (`/org/gnome/shell/extensions/stage-world/`) |
 
+**When a newer Stage OS is ready**, a thin blue bar rises from behind the top of the ask bar. It shows the new version and
+what's new, scrolling (point at it to stop it).
+- **What's new** shows the whole list.
+- **Download** saves the file in your Downloads folder and checks it is whole. **Open** then hands it to your computer's
+  installer; log out and back in afterwards. Stage OS never installs anything by itself.
+- The **arrow** folds the bar: a thin blue line stays along the bar's top. Click the line to open the bar again.
+- Stage OS asks for a newer version once a day. Switch it off in Settings › Privacy › Check for Stage OS updates.
+
 ## Finding your way
 
 - **The bar** at the bottom has:
   - the Stage mark (it opens Applications);
   - the search field (apps, files, settings and a calculator);
   - your pinned and running apps;
-  - the bell, CPU and RAM, privacy lights, and the clock.
+  - the bell, CPU and RAM, privacy lights, the time, and Now's button (Wi-Fi, sound and battery) at the right end.
 - **A new notification** comes up out of the bell, just above the bar, and goes back into it after a few seconds
   (the pointer on it keeps it there). Click it to open the app, or ✕ to close it. Everything stays in the bell's
   list. Urgent ones, and Mantiq's needs-you in amber, stay until you close them. With Do Not Disturb on, only those
   come.
 - **Super** shows the world: your running apps, each in its own place. Press **Super twice** for Applications.
-- **Now** (the clock in the bar, or Alt+V) holds:
-  - notifications;
+- **The calendar** (click the time): the month, today in white, a dot under days with events. Below it, the day you
+  pick, with Tomorrow under today. The events are your calendars in GNOME (Online Accounts: Google, Microsoft,
+  Nextcloud). Click an event, or Open Calendar, to open your calendar app.
+- **Now** (the Wi-Fi, sound and battery icons at the bar's right end, Super+S or Alt+V) holds:
   - Wi-Fi, Bluetooth, sound and brightness;
   - modes (Work, Meeting, Focus, Presenting, Travel, Night);
-  - the calendar: Day, Week and Month.
+  - screenshot, settings, lock and power.
+  The battery's percentage shows on the button below 20 %, in red below 10 %. Notifications are in the bell.
 - **Settings** is at the top right of the world. Choose places, the look (dark or light, accent colour, solid or
   transparent panels, backgrounds), the bar and apps, touchpad swipes, displays and add-ons. With Mantiq, its own
   settings are there too (see Mantiq below).

@@ -74,15 +74,17 @@ async function main() {
     await S.waitFor(() => sh(`const m = now.button.menu; m.open(); await sleep(1500); const ok = m.isOpen; m.close(); await sleep(300);
         return ok`), {timeout: 30000, what: 'menus staying open'});
 
-    await check('the pill sits at the bar\'s right end: the bell, what is not usual, the time', async () => {
+    await check('Now\'s button sits at the bar\'s right end after the time: the bell, what is not usual, then the time', async () => {
         const r = await sh(`const b = now.button;
-            return {last: P._rightBox.get_last_child() === b.container, clock: b.pill.contains(now.button.clock),
+            const k0 = P._rightBox.get_children();
+            return {last: k0[k0.length - 1] === b.container && k0[k0.length - 2] === now.calendar.container && now.calendar.contains(E.takeover.bar.clock),
+                clock: !b.contains(E.takeover.bar.clock),
                 gnome: [qs.container.visible, dm.container.visible],
                 usual: ['_network', '_volumeOutput', '_system', '_bluetooth', '_powerProfiles', '_brightness']
                     .filter(k => qs[k] && b.lights.contains(qs[k])),
                 unsafe: b.lights.contains(qs._unsafeMode) && qs._unsafeMode.visible,
-                bell: (k => k.indexOf(now.bell.container) === k.indexOf(b.container) - 1 - (k[k.indexOf(b.container) - 1]?.get_first_child?.()?.has_style_class_name?.('stage-sys-button') ? 1 : 0))(P._rightBox.get_children()), pill: rect(b.pill), bar: rect(Main.layoutManager.panelBox)}`);
-        assert(r.last && r.clock, `the pill with the time is not at the right end: ${JSON.stringify(r)}`);
+                bell: (k => k.indexOf(now.bell.container) === k.indexOf(now.calendar.container) - 1 - (k[k.indexOf(now.calendar.container) - 1]?.get_first_child?.()?.has_style_class_name?.('stage-sys-button') ? 1 : 0))(P._rightBox.get_children()), pill: rect(b.pill), bar: rect(Main.layoutManager.panelBox)}`);
+        assert(r.last && r.clock, `the time, then Now's button, are not at the right end: ${JSON.stringify(r)}`);
         assert(!r.gnome[0] && !r.gnome[1], `GNOME's own buttons still show: ${r.gnome}`);
         assert(!r.usual.length, `usual icons in the pill: ${r.usual}`);
         // the test driver turns on GNOME's unsafe mode: a "not usual" state, so its icon is in the pill
@@ -137,9 +139,11 @@ async function main() {
         await sh(`qs.menu.open(false); return 1`);
         await waitOpen(true, 'Now open when GNOME\'s quick settings menu is asked to open');
         await close();
+        // GNOME's date menu asked to open: the calendar from the time opens (19 Dec), not Now
         await sh(`dm.menu.open(false); return 1`);
-        await waitOpen(true, 'Now open when GNOME\'s calendar menu is asked to open');
-        await close();
+        await S.waitFor(() => sh('return now.calendar.menu.isOpen && !now.button.menu.isOpen'), {timeout: 4000, what: 'the calendar open when GNOME\'s calendar menu is asked to open'});
+        await sh('now.calendar.menu.close(false); return 1');
+        await S.waitFor(() => sh('return !now.calendar.menu.isOpen'), {what: 'the calendar closed'});
         // the world stays as it was (Super alone opens it, Super+V must not)
         assert(await sh(`return E.world.state`) === 'closed', 'Super+V opened the world');
     });

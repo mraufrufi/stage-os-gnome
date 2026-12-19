@@ -142,7 +142,7 @@ async function main() {
                 activities: P.statusArea.activities?.container.visible,
                 left: P._leftBox.get_children().filter(c => c.visible).map(c => c.constructor.name),
                 center: P._centerBox.get_children().filter(c => c.visible).map(c => c.constructor.name),
-                rightLast: P._rightBox.get_last_child() === P.statusArea['stage-now']?.container && t.bar.now.pill.contains(t.bar.clock),
+                rightLast: P._rightBox.get_last_child() === P.statusArea['stage-now']?.container && t.bar.calendar?.contains(t.bar.clock) && P._rightBox.get_children().at(-2) === t.bar.calendar?.container,
                 pill: (() => { const p = t.bar.pill, [x, y] = p.get_transformed_position();
                     return {x, y, w: p.width, h: p.height, mw: m.width, boxes: t.bar.status.contains(P._leftBox) && t.bar.status.contains(P._rightBox) && t.bar.dock.contains(P._centerBox),
                         panelShown: P.visible, one: (() => { const [ox, oy] = t.bar.one.get_transformed_position(); return {x: ox, y: oy, w: t.bar.one.width, h: t.bar.one.height}; })()}; })(),
@@ -168,7 +168,7 @@ async function main() {
             return c?.get_parent() === Main.panel._rightBox && at(c) < at(sa['stage-notifications']) &&
                 at(sa['stage-notifications']) < at(sa['stage-now']) && kids.at(-1) === sa['stage-now'].container`),
             'the needs-you chip, the bell and the time are not in order');
-        assert(r.rightLast, 'Now\'s pill with the clock is not at the right end');
+        assert(r.rightLast, 'Now\'s button, with the time just before it, is not at the right end');
         assert(/^\d{1,2}:\d{2}( [AP]M)?\n\w{3} \d{1,2} \w{3}$/.test(r.clock), `clock "${r.clock}"`);   // the time over the day
         assert(!r.gnome[0] && !r.gnome[1], `GNOME's clock or status icons still shown beside Now: ${r.gnome}`);
         assert(r.ground === 'stage-ground', `top of the background group: ${r.ground}`);

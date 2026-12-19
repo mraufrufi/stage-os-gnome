@@ -31,7 +31,8 @@ export function readLatest(data, base) {
         const url = String(f.url ?? '');
         if (!VERSION_RE.test(version)) continue;
         if (!url.toLowerCase().startsWith(`${String(base).toLowerCase()}/download/`) || /[\s"'<>]/.test(url) || url.length > 300) continue;
-        return {version, url, kind};
+        const sha256 = /^[0-9a-f]{64}$/i.test(String(f.sha256 ?? '')) ? String(f.sha256).toLowerCase() : null;
+        return {version, url, kind, sha256, notes: readNotes(data.notes)};
     }
     return null;
 }
@@ -40,4 +41,31 @@ export function readLatest(data, base) {
 export function updateToShow(latest, running, skipped = '') {
     if (!latest || compareVersions(latest.version, running) !== 1) return null;
     return {...latest, quiet: latest.version === skipped};
+}
+
+// What's new (19 Dec: the update bar scrolls them): 1 to 6 short plain lines from the shop's answer; anything else, none.
+export function readNotes(notes) {
+    if (!Array.isArray(notes)) return [];
+    return notes.filter(n => typeof n === 'string')
+        .map(n => n.replace(/[\u0000-\u001f\u007f<>]/g, ' ').replace(/\s+/g, ' ').trim())
+        .filter(n => n.length > 0 && n.length <= 90).slice(0, 6);
+}
+
+// The file name the download is saved as, from its url: "stage-os_1.2.23_all.deb"; never a path
+export function fileName(url, version, kind) {
+    const last = String(url ?? '').split('?')[0].split('/').pop() ?? '';
+    const safe = /^[A-Za-z0-9._-]{1,80}$/.test(last) && !last.startsWith('.') ? last : 'stage-os';
+    const ext = kind === 'deb' ? '.deb' : '.zip';
+    if (safe.endsWith(ext)) return safe;
+    return `${safe.replace(/\.(deb|zip)$/, '')}-${version}${ext}`;
+}
+
+// Where the update bar sits: as wide as the bar less `inset` each side, its lower `overlap` px behind the bar's top
+// edge (or under a bar at the top of the screen, behind its bottom edge). bar, monitor: {x, y, w, h} / {y, h}
+export function stripRect({bar, monitor, h = 40, inset = 18, overlap = 8, folded = false, line = 8}) {
+    const x = Math.round(bar.x + inset), w = Math.max(0, Math.round(bar.w - 2 * inset));
+    const top = bar.y - monitor.y < monitor.h / 2;   // the bar at the top of the screen
+    const show = folded ? line + overlap : h;
+    const y = top ? Math.round(bar.y + bar.h - overlap) : Math.round(bar.y - show + overlap);
+    return {x, y, w, h: show, below: top};
 }

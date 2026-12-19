@@ -23,6 +23,7 @@ import {showOsd} from './compat.js';
 import {MantiqGate} from './stage/licence.js';
 import {MantiqInstaller} from './stage/installer.js';
 import {StageUpdate} from './stage/stage-update.js';
+import {UpdateBar} from './now/update-bar.js';
 import {ALWAYS_ALLOWED} from './lib/licence.js';
 import {MagneticTiling} from './windows/magnetic.js';
 import {Focus, FocusChip} from './focus/focus.js';
@@ -329,6 +330,9 @@ export default class StageWorldExtension extends Extension {
             onAppLaunch: app => {this._applicationPlaces?.prepare(app.get_id()); this._world.closeNow('apps');},
         });
         this._takeover.apply();
+        // a newer Stage OS: the blue update bar behind the top of the ask bar (19 Dec 2026)
+        this._updateBar = new UpdateBar(this._stageUpdate, {onDownload: () => this.downloadStageUpdate(),
+            bar: () => this._takeover?.bar?.one ?? null});
 
         // one search in the world: typing in the world, the bar's field, typing in the app grid
         this._composer = new Composer({
@@ -668,13 +672,14 @@ export default class StageWorldExtension extends Extension {
     // a newer Stage OS: Settings names it; one notification for each version, with Download and Not now
     _stageUpdateChanged(available, changed) {
         for (const p of this._settingsPanels()) p.stageUpdateChanged?.();
+        this._updateBar?.sync();
         // the world shows it as a card in This laptop (18 Dec: a card, not a GNOME pop-up)
         if (changed) for (const l of this._world?.lenses?.values?.() ?? []) l._queueRelayout?.();
     }
 
+    // Download (the bar, the card, Settings): into Downloads, checked; the bar shows how far, then Open
     downloadStageUpdate() {
-        const url = this._stageUpdate?.available?.url;
-        if (url) Gio.AppInfo.launch_default_for_uri(url, global.create_app_launch_context(0, -1));
+        this._stageUpdate?.download().catch(e => console.warn(`stage-world: the Stage OS download: ${e.message}`));
     }
 
     // A notification from Mantiq (opening it shows Needs you)
@@ -1073,6 +1078,8 @@ export default class StageWorldExtension extends Extension {
         this._apps = null;
         const focusFailed = this._focusUndo?.run() ?? [];
         this._focusUndo = null;
+        try {this._updateBar?.destroy();} catch (e) {console.warn(`stage-world: the update bar: ${e.message}`);}
+        this._updateBar = null;
         const toolsFailed = this._tools?.destroy() ?? [];
         this._tools = null;
         const winFailed = this._windows?.destroy() ?? [];

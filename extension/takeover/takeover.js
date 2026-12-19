@@ -186,7 +186,8 @@ export class Takeover {
         replaced.forEach(keep);
         const nowButton = this.now.apply();
         this.bar.now = nowButton;
-        this.bar.clock = nowButton.clock;
+        this.bar.calendar = this.now.calendar;
+        this.bar.clock = this.now.calendar.clock;
         const place = () => {
             activities?.hide();
             for (const c of replaced) c.hide();
@@ -231,7 +232,7 @@ export class Takeover {
                 onMic: () => this._onMic?.()}), panel._leftBox, 1, 'ask field');
             this.bar.composer = this.bar.ask.field;
             this.bar.apps = add(new BarApps(this._appActions), panel._centerBox, 0, 'apps');
-            nowButton.clock.short = false;
+            this.bar.clock.short = false;
             this._applyPill();
         } else {
             this.bar.apps = add(new BarApps(this._appActions), panel._leftBox, panel._leftBox.get_n_children(), 'apps');

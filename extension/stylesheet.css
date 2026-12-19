@@ -1197,6 +1197,84 @@
 #uiGroup { font-family: Ubuntu Sans, Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif; }
 #uiGroup.stage-plain-urdu { font-family: Ubuntu Sans, sans-serif; }
 
+
+/* ===== the calendar from the time on the bar (19 Dec 2026) ===== */
+#panel.stage-bar .stage-cal-button { -natural-hpadding: 4px; -minimum-hpadding: 4px; }
+.stage-cal-pill { height: 34px; padding: 0 10px; }
+.popup-menu-content.stage-cal {
+  padding: 0; border-radius: 20px;
+  background-color: #16161D;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: none;
+}
+.stage-cal-panel { width: 360px; padding: 16px 16px 14px; spacing: 0; color: #F2F2F5; }
+.stage-cal-head { spacing: 8px; padding: 0 2px; }
+.stage-cal-weekday { font-size: 20px; font-weight: 600; color: #F2F2F5; }
+.stage-cal-date { font-size: 13px; color: #9A9AA8; padding-top: 2px; }
+.stage-cal-nav { spacing: 2px; }
+.stage-cal-arrow { width: 32px; height: 32px; border-radius: 8px; color: #C9C9D3; }
+.stage-cal-arrow:hover, .stage-cal-arrow:focus { background-color: #262631; color: #F2F2F5; }
+.stage-cal-month { height: 32px; padding: 0 10px; border-radius: 8px; background-color: #262631; color: #F2F2F5; font-size: 13px; font-weight: 500; }
+.stage-cal-month:hover, .stage-cal-month:focus { background-color: #2A2A35; }
+.stage-cal-grid { padding-top: 14px; }
+.stage-cal-letter { font-family: Ubuntu Sans Mono, Ubuntu Mono, monospace; font-size: 11px; color: #8A8A98; padding: 2px 0 4px; }
+.stage-cal-day { height: 40px; border-radius: 10px; color: #D8D8E0; font-size: 13.5px; }
+.stage-cal-day:hover, .stage-cal-day:focus { background-color: #262631; color: #F2F2F5; }
+.stage-cal-day.other { color: #55555F; }
+.stage-cal-day.picked { background-color: #2A2A35; color: #F2F2F5; }
+.stage-cal-day.today, .stage-cal-day.today:hover, .stage-cal-day.today:focus { background-color: #F2F2F5; color: #16161D; font-weight: 600; }
+.stage-cal-num { font-feature-settings: "tnum"; }
+.stage-cal-dot { width: 4px; height: 4px; margin-top: 3px; border-radius: 2px; background-color: #9A9AA8; }
+.stage-cal-dot.none { background-color: transparent; }
+.stage-cal-day.today .stage-cal-dot { background-color: #16161D; }
+.stage-cal-day.today .stage-cal-dot.none { background-color: transparent; }
+.stage-cal-divider { height: 1px; margin: 14px 0 12px; background-color: #2A2A35; }
+.stage-cal-caption { font-family: Ubuntu Sans Mono, Ubuntu Mono, monospace; font-size: 11px; letter-spacing: 1px; color: #9A9AA8; padding: 0 2px 4px; }
+.stage-cal-list { spacing: 2px; padding-bottom: 6px; }
+.stage-cal-list.tomorrow { padding-bottom: 2px; }
+.stage-cal-empty { font-size: 13.5px; color: #8A8A98; padding: 10px 10px 8px; }
+.stage-cal-event { border-radius: 10px; padding: 7px 10px; color: #F2F2F5; }
+.stage-cal-event:hover, .stage-cal-event:focus, .stage-cal-event.now { background-color: #1D1D26; }
+.stage-cal-event:hover, .stage-cal-event:focus { background-color: #262631; }
+.stage-cal-mark { width: 3px; border-radius: 2px; background-color: #9A9AA8; margin-right: 10px; }
+.stage-cal-event.past .stage-cal-mark { background-color: #3A3A48; }
+.stage-cal-time { width: 100px; font-family: Ubuntu Sans Mono, Ubuntu Mono, monospace; font-size: 12px; color: #B4B4C0; }
+.stage-cal-summary { font-size: 13.5px; font-weight: 500; color: #F2F2F5; }
+.stage-cal-event.past .stage-cal-summary, .stage-cal-event.past .stage-cal-time { color: #8A8A98; }
+.stage-cal-now { font-size: 11px; color: #F2F2F5; background-color: #2A2A35; border-radius: 6px; padding: 1px 6px; margin-left: 8px; }
+.stage-cal-none { font-size: 13.5px; color: #B4B4C0; padding: 4px 2px 10px; }
+.stage-cal-foot { spacing: 8px; padding-top: 8px; }
+.stage-cal-open { height: 36px; border-radius: 10px; border: 1px solid #3A3A48; background-color: #262631; color: #F2F2F5; font-size: 13px; }
+.stage-cal-open:hover, .stage-cal-open:focus { background-color: #2A2A35; }
+.stage-pill-status { spacing: 9px; }
+
+/* ===== the update bar behind the top of the ask bar (19 Dec 2026): blue, never the accent ===== */
+.stage-upbar { background-color: #1b3354; border: 1px solid #2c4f7c; border-bottom-width: 0; border-radius: 12px 12px 0 0;
+    padding: 0 6px 8px 14px; spacing: 10px; color: #d4e6ff; font-size: 12.5px; }
+.stage-upbar.below { border-bottom-width: 1px; border-top-width: 0; border-radius: 0 0 12px 12px; padding: 8px 6px 0 14px; }
+.stage-upbar.failed { background-color: #3a1d24; border-color: #6b2f3a; color: #ffd9de; }
+.stage-upbar-icon { color: #8fbaf5; }
+.stage-upbar-title { font-weight: 700; color: #eef5ff; }
+.stage-upbar-notes-line, .stage-upbar-state { color: #b8d3f7; }
+.stage-upbar-track { width: 120px; height: 4px; border-radius: 2px; background-color: #2c4f7c; }
+.stage-upbar-fill { height: 4px; border-radius: 2px; background-color: #8fbaf5; }
+.stage-upbar-button { padding: 3px 10px; border-radius: 8px; color: #d4e6ff; font-weight: 600; font-size: 12px; }
+.stage-upbar-button:hover, .stage-upbar-button:focus, .stage-upbar-button.open { background-color: #24436b; }
+.stage-upbar-button.primary { background-color: #3d7be0; color: #ffffff; }
+.stage-upbar-button.primary:hover, .stage-upbar-button.primary:focus { background-color: #4f8bef; }
+.stage-upbar-fold { padding: 4px 6px; border-radius: 8px; color: #b8d3f7; }
+.stage-upbar-fold:hover, .stage-upbar-fold:focus { background-color: #24436b; color: #ffffff; }
+.stage-upbar-line { background-color: #3d7be0; border-radius: 3px 3px 0 0; }
+.stage-upbar-line:hover, .stage-upbar-line:focus { background-color: #5b95f2; }
+.stage-upbar-line.below { border-radius: 0 0 3px 3px; }
+.stage-upbar-panel { background-color: #16161D; border: 1px solid #2c4f7c; border-radius: 12px; padding: 12px 14px; spacing: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.45); }
+.stage-upbar-panel-head { font-weight: 700; color: #eef5ff; font-size: 13px; }
+.stage-upbar-panel-list { spacing: 5px; }
+.stage-upbar-panel-row { spacing: 8px; }
+.stage-upbar-panel-dot { color: #8fbaf5; }
+.stage-upbar-panel-text { color: #d8d8e0; font-size: 12.5px; }
+
 /* ===== light: generated by tools/light.py from the rules above; do not edit (run it again) ===== */
 .stage-light .stage-world { color: #14141b; }
 .stage-light .stage-home-prompt { color: #14141b; }
@@ -1575,9 +1653,58 @@
 .stage-light .stage-apps-facts { border-top: 1px solid #dcdce4; }
 .stage-light .stage-apps-fact-k { color: #6a6a78; }
 .stage-light .stage-apps-fact-v { color: #383845; }
+.stage-light .popup-menu-content.stage-cal { background-color: #ffffff; border: 1px solid rgba(20, 20, 27, 0.08); }
+.stage-light .stage-cal-panel { color: #14141b; }
+.stage-light .stage-cal-weekday { color: #14141b; }
+.stage-light .stage-cal-date { color: #5f5f6d; }
+.stage-light .stage-cal-arrow { color: #383845; }
+.stage-light .stage-cal-arrow:hover, .stage-light .stage-cal-arrow:focus { background-color: #f0f0f4; color: #14141b; }
+.stage-light .stage-cal-month { background-color: #f0f0f4; color: #14141b; }
+.stage-light .stage-cal-month:hover, .stage-light .stage-cal-month:focus { background-color: #dcdce4; }
+.stage-light .stage-cal-letter { color: #6a6a78; }
+.stage-light .stage-cal-day { color: #383845; }
+.stage-light .stage-cal-day:hover, .stage-light .stage-cal-day:focus { background-color: #f0f0f4; color: #14141b; }
+.stage-light .stage-cal-day.other { color: #a3a3b0; }
+.stage-light .stage-cal-day.picked { background-color: #dcdce4; color: #14141b; }
+.stage-light .stage-cal-day.today, .stage-light .stage-cal-day.today:hover, .stage-light .stage-cal-day.today:focus { background-color: #14141b; color: #ffffff; }
+.stage-light .stage-cal-dot { background-color: #5f5f6d; }
+.stage-light .stage-cal-day.today .stage-cal-dot { background-color: #ffffff; }
+.stage-light .stage-cal-divider { background-color: #dcdce4; }
+.stage-light .stage-cal-caption { color: #5f5f6d; }
+.stage-light .stage-cal-empty { color: #6a6a78; }
+.stage-light .stage-cal-event { color: #14141b; }
+.stage-light .stage-cal-event:hover, .stage-light .stage-cal-event:focus, .stage-light .stage-cal-event.now { background-color: #ffffff; }
+.stage-light .stage-cal-event:hover, .stage-light .stage-cal-event:focus { background-color: #f0f0f4; }
+.stage-light .stage-cal-mark { background-color: #5f5f6d; }
+.stage-light .stage-cal-event.past .stage-cal-mark { background-color: #bdbdc9; }
+.stage-light .stage-cal-time { color: #4a4a58; }
+.stage-light .stage-cal-summary { color: #14141b; }
+.stage-light .stage-cal-event.past .stage-cal-summary, .stage-light .stage-cal-event.past .stage-cal-time { color: #6a6a78; }
+.stage-light .stage-cal-now { color: #14141b; background-color: #dcdce4; }
+.stage-light .stage-cal-none { color: #4a4a58; }
+.stage-light .stage-cal-open { border: 1px solid #bdbdc9; background-color: #f0f0f4; color: #14141b; }
+.stage-light .stage-cal-open:hover, .stage-light .stage-cal-open:focus { background-color: #dcdce4; }
+.stage-light .stage-upbar-panel { background-color: #ffffff; box-shadow: 0 10px 30px rgba(20, 20, 30, 0.135); }
+.stage-light .stage-upbar-panel-text { color: #383845; }
 /* ===== light: end of the generated rules ===== */
 
 /* ===== light: by hand (what the generated twins can't say) ===== */
+
+/* the update bar, light: a pale blue strip, dark blue words */
+.stage-light .stage-upbar { background-color: #e3eeff; border-color: #b9d0f5; color: #0b3f80; }
+.stage-light .stage-upbar.failed { background-color: #ffe6e9; border-color: #f1b6bf; color: #8a1c2b; }
+.stage-light .stage-upbar-icon, .stage-light .stage-upbar-panel-dot { color: #2f6fd6; }
+.stage-light .stage-upbar-title, .stage-light .stage-upbar-panel-head { color: #0b3f80; }
+.stage-light .stage-upbar-notes-line, .stage-light .stage-upbar-state, .stage-light .stage-upbar-fold { color: #24548f; }
+.stage-light .stage-upbar-button { color: #0b3f80; }
+.stage-light .stage-upbar-button:hover, .stage-light .stage-upbar-button:focus, .stage-light .stage-upbar-button.open,
+.stage-light .stage-upbar-fold:hover, .stage-light .stage-upbar-fold:focus { background-color: #cfe0fb; color: #0b3f80; }
+.stage-light .stage-upbar-button.primary { background-color: #2f6fd6; color: #ffffff; }
+.stage-light .stage-upbar-track { background-color: #b9d0f5; }
+.stage-light .stage-upbar-fill { background-color: #2f6fd6; }
+.stage-light .stage-upbar-line { background-color: #2f6fd6; }
+.stage-light .stage-upbar-panel { border-color: #b9d0f5; box-shadow: 0 10px 30px rgba(20,20,40,0.15); }
+.stage-light .stage-cal-dot.none, .stage-light .stage-cal-day.today .stage-cal-dot.none { background-color: transparent; }
 /* the ask bar's amber in the light look (the Stage's light tokens) */
 .stage-light #panel.stage-bar.stage-e .stage-chip.stage-chip-needs { border: 1px solid #E9C677; background-color: #FFF4DA; color: #8A5800; }
 .stage-light #panel.stage-bar.stage-e .stage-chip.stage-chip-needs .stage-chip-label,
@@ -3216,9 +3343,7 @@
 .stage-light.stage-accent-blue #panel.stage-bar.stage-e .stage-chip.stage-chip-needs .stage-chip-label { color: #0B5CAD; }
 .stage-light.stage-accent-blue #panel.stage-bar.stage-e .stage-chip.stage-chip-needs .stage-chip-hand { color: #0B5CAD; }
 .stage-light.stage-accent-blue #panel.stage-bar.stage-e .stage-chip.stage-chip-needs .stage-chip-count { background-color: transparent; color: #0B5CAD; }
-.stage-accent-blue #panel.stage-bar.stage-e .stage-pill-battery { color: #E5484D; }
 .stage-accent-blue #panel.stage-bar.stage-e .stage-pill-battery .system-status-icon { color: #E5484D; }
-.stage-light.stage-accent-blue #panel.stage-bar.stage-e .stage-pill-battery { color: #D7263D; }
 .stage-light.stage-accent-blue #panel.stage-bar.stage-e .stage-pill-battery .system-status-icon { color: #D7263D; }
 .stage-accent-blue .stage-banner.needs { border-color: #18304A; }
 .stage-accent-blue .stage-banner.needs .stage-banner-iconbox { background-color: #0F1E2E; }
@@ -3233,6 +3358,10 @@
 .stage-light.stage-accent-blue .stage-banner.needs .stage-banner-iconbox { background-color: #E3F0FF; }
 .stage-light.stage-accent-blue .stage-banner.needs .stage-banner-icon { color: #0B5CAD; }
 .stage-light.stage-accent-blue .stage-banner.needs .stage-banner-app { color: #0B5CAD; }
+.stage-accent-blue #panel.stage-bar.stage-e .stage-pill-battery { color: #C9C9D3; }
+.stage-accent-blue #panel.stage-bar.stage-e .stage-pill-battery.critical { color: #E5484D; }
+.stage-light.stage-accent-blue #panel.stage-bar.stage-e .stage-pill-battery { color: #383845; }
+.stage-light.stage-accent-blue #panel.stage-bar.stage-e .stage-pill-battery.critical { color: #D7263D; }
 .stage-accent-blue .stage-clear .stage-card { background-color: rgba(22, 22, 27, 0.62); }
 .stage-accent-blue .stage-clear .stage-card:hover { background-color: rgba(27, 27, 33, 0.70); }
 .stage-accent-blue .stage-clear .stage-top-count { background-color: rgba(22, 22, 27, 0.62); }
@@ -3480,9 +3609,7 @@
 .stage-light.stage-accent-green #panel.stage-bar.stage-e .stage-chip.stage-chip-needs .stage-chip-label { color: #0E7A47; }
 .stage-light.stage-accent-green #panel.stage-bar.stage-e .stage-chip.stage-chip-needs .stage-chip-hand { color: #0E7A47; }
 .stage-light.stage-accent-green #panel.stage-bar.stage-e .stage-chip.stage-chip-needs .stage-chip-count { background-color: transparent; color: #0E7A47; }
-.stage-accent-green #panel.stage-bar.stage-e .stage-pill-battery { color: #E5484D; }
 .stage-accent-green #panel.stage-bar.stage-e .stage-pill-battery .system-status-icon { color: #E5484D; }
-.stage-light.stage-accent-green #panel.stage-bar.stage-e .stage-pill-battery { color: #D7263D; }
 .stage-light.stage-accent-green #panel.stage-bar.stage-e .stage-pill-battery .system-status-icon { color: #D7263D; }
 .stage-accent-green .stage-banner.needs { border-color: #17352A; }
 .stage-accent-green .stage-banner.needs .stage-banner-iconbox { background-color: #0F2219; }
@@ -3497,6 +3624,10 @@
 .stage-light.stage-accent-green .stage-banner.needs .stage-banner-iconbox { background-color: #E0F7EC; }
 .stage-light.stage-accent-green .stage-banner.needs .stage-banner-icon { color: #0E7A47; }
 .stage-light.stage-accent-green .stage-banner.needs .stage-banner-app { color: #0E7A47; }
+.stage-accent-green #panel.stage-bar.stage-e .stage-pill-battery { color: #C9C9D3; }
+.stage-accent-green #panel.stage-bar.stage-e .stage-pill-battery.critical { color: #E5484D; }
+.stage-light.stage-accent-green #panel.stage-bar.stage-e .stage-pill-battery { color: #383845; }
+.stage-light.stage-accent-green #panel.stage-bar.stage-e .stage-pill-battery.critical { color: #D7263D; }
 .stage-accent-green .stage-clear .stage-card { background-color: rgba(22, 22, 27, 0.62); }
 .stage-accent-green .stage-clear .stage-card:hover { background-color: rgba(27, 27, 33, 0.70); }
 .stage-accent-green .stage-clear .stage-top-count { background-color: rgba(22, 22, 27, 0.62); }
@@ -3744,9 +3875,7 @@
 .stage-light.stage-accent-violet #panel.stage-bar.stage-e .stage-chip.stage-chip-needs .stage-chip-label { color: #5B3FC4; }
 .stage-light.stage-accent-violet #panel.stage-bar.stage-e .stage-chip.stage-chip-needs .stage-chip-hand { color: #5B3FC4; }
 .stage-light.stage-accent-violet #panel.stage-bar.stage-e .stage-chip.stage-chip-needs .stage-chip-count { background-color: transparent; color: #5B3FC4; }
-.stage-accent-violet #panel.stage-bar.stage-e .stage-pill-battery { color: #E5484D; }
 .stage-accent-violet #panel.stage-bar.stage-e .stage-pill-battery .system-status-icon { color: #E5484D; }
-.stage-light.stage-accent-violet #panel.stage-bar.stage-e .stage-pill-battery { color: #D7263D; }
 .stage-light.stage-accent-violet #panel.stage-bar.stage-e .stage-pill-battery .system-status-icon { color: #D7263D; }
 .stage-accent-violet .stage-banner.needs { border-color: #2A2448; }
 .stage-accent-violet .stage-banner.needs .stage-banner-iconbox { background-color: #1C1830; }
@@ -3761,6 +3890,10 @@
 .stage-light.stage-accent-violet .stage-banner.needs .stage-banner-iconbox { background-color: #EFEAFE; }
 .stage-light.stage-accent-violet .stage-banner.needs .stage-banner-icon { color: #5B3FC4; }
 .stage-light.stage-accent-violet .stage-banner.needs .stage-banner-app { color: #5B3FC4; }
+.stage-accent-violet #panel.stage-bar.stage-e .stage-pill-battery { color: #C9C9D3; }
+.stage-accent-violet #panel.stage-bar.stage-e .stage-pill-battery.critical { color: #E5484D; }
+.stage-light.stage-accent-violet #panel.stage-bar.stage-e .stage-pill-battery { color: #383845; }
+.stage-light.stage-accent-violet #panel.stage-bar.stage-e .stage-pill-battery.critical { color: #D7263D; }
 .stage-accent-violet .stage-clear .stage-card { background-color: rgba(22, 22, 27, 0.62); }
 .stage-accent-violet .stage-clear .stage-card:hover { background-color: rgba(27, 27, 33, 0.70); }
 .stage-accent-violet .stage-clear .stage-top-count { background-color: rgba(22, 22, 27, 0.62); }
@@ -4008,9 +4141,7 @@
 .stage-light.stage-accent-pink #panel.stage-bar.stage-e .stage-chip.stage-chip-needs .stage-chip-label { color: #A3155F; }
 .stage-light.stage-accent-pink #panel.stage-bar.stage-e .stage-chip.stage-chip-needs .stage-chip-hand { color: #A3155F; }
 .stage-light.stage-accent-pink #panel.stage-bar.stage-e .stage-chip.stage-chip-needs .stage-chip-count { background-color: transparent; color: #A3155F; }
-.stage-accent-pink #panel.stage-bar.stage-e .stage-pill-battery { color: #E5484D; }
 .stage-accent-pink #panel.stage-bar.stage-e .stage-pill-battery .system-status-icon { color: #E5484D; }
-.stage-light.stage-accent-pink #panel.stage-bar.stage-e .stage-pill-battery { color: #D7263D; }
 .stage-light.stage-accent-pink #panel.stage-bar.stage-e .stage-pill-battery .system-status-icon { color: #D7263D; }
 .stage-accent-pink .stage-banner.needs { border-color: #40203A; }
 .stage-accent-pink .stage-banner.needs .stage-banner-iconbox { background-color: #2A1522; }
@@ -4025,6 +4156,10 @@
 .stage-light.stage-accent-pink .stage-banner.needs .stage-banner-iconbox { background-color: #FDE7F2; }
 .stage-light.stage-accent-pink .stage-banner.needs .stage-banner-icon { color: #A3155F; }
 .stage-light.stage-accent-pink .stage-banner.needs .stage-banner-app { color: #A3155F; }
+.stage-accent-pink #panel.stage-bar.stage-e .stage-pill-battery { color: #C9C9D3; }
+.stage-accent-pink #panel.stage-bar.stage-e .stage-pill-battery.critical { color: #E5484D; }
+.stage-light.stage-accent-pink #panel.stage-bar.stage-e .stage-pill-battery { color: #383845; }
+.stage-light.stage-accent-pink #panel.stage-bar.stage-e .stage-pill-battery.critical { color: #D7263D; }
 .stage-accent-pink .stage-clear .stage-card { background-color: rgba(22, 22, 27, 0.62); }
 .stage-accent-pink .stage-clear .stage-card:hover { background-color: rgba(27, 27, 33, 0.70); }
 .stage-accent-pink .stage-clear .stage-top-count { background-color: rgba(22, 22, 27, 0.62); }
@@ -4272,9 +4407,7 @@
 .stage-light.stage-accent-teal #panel.stage-bar.stage-e .stage-chip.stage-chip-needs .stage-chip-label { color: #0F766E; }
 .stage-light.stage-accent-teal #panel.stage-bar.stage-e .stage-chip.stage-chip-needs .stage-chip-hand { color: #0F766E; }
 .stage-light.stage-accent-teal #panel.stage-bar.stage-e .stage-chip.stage-chip-needs .stage-chip-count { background-color: transparent; color: #0F766E; }
-.stage-accent-teal #panel.stage-bar.stage-e .stage-pill-battery { color: #E5484D; }
 .stage-accent-teal #panel.stage-bar.stage-e .stage-pill-battery .system-status-icon { color: #E5484D; }
-.stage-light.stage-accent-teal #panel.stage-bar.stage-e .stage-pill-battery { color: #D7263D; }
 .stage-light.stage-accent-teal #panel.stage-bar.stage-e .stage-pill-battery .system-status-icon { color: #D7263D; }
 .stage-accent-teal .stage-banner.needs { border-color: #123A35; }
 .stage-accent-teal .stage-banner.needs .stage-banner-iconbox { background-color: #0D2421; }
@@ -4289,6 +4422,10 @@
 .stage-light.stage-accent-teal .stage-banner.needs .stage-banner-iconbox { background-color: #DDF7F3; }
 .stage-light.stage-accent-teal .stage-banner.needs .stage-banner-icon { color: #0F766E; }
 .stage-light.stage-accent-teal .stage-banner.needs .stage-banner-app { color: #0F766E; }
+.stage-accent-teal #panel.stage-bar.stage-e .stage-pill-battery { color: #C9C9D3; }
+.stage-accent-teal #panel.stage-bar.stage-e .stage-pill-battery.critical { color: #E5484D; }
+.stage-light.stage-accent-teal #panel.stage-bar.stage-e .stage-pill-battery { color: #383845; }
+.stage-light.stage-accent-teal #panel.stage-bar.stage-e .stage-pill-battery.critical { color: #D7263D; }
 .stage-accent-teal .stage-clear .stage-card { background-color: rgba(22, 22, 27, 0.62); }
 .stage-accent-teal .stage-clear .stage-card:hover { background-color: rgba(27, 27, 33, 0.70); }
 .stage-accent-teal .stage-clear .stage-top-count { background-color: rgba(22, 22, 27, 0.62); }
@@ -4457,6 +4594,19 @@
 .stage-light .stage-banner.needs, .stage-light .stage-banner-point.needs { border-color: #E9C677; }
 .stage-light .stage-banner.needs .stage-banner-iconbox { background-color: #FFF4DA; }
 .stage-light .stage-banner.needs .stage-banner-icon, .stage-light .stage-banner.needs .stage-banner-app { color: #8A5800; }
+
+
+/* ===== the bar's right end since 19 Dec 2026: the time (the calendar), then Now's button ===== */
+#panel.stage-bar.stage-e.stage-status-part .stage-cal-pill {
+  border-left: 1px solid rgba(255, 255, 255, 0.1); margin-left: 4px; padding: 0 8px 0 12px; }
+.stage-light #panel.stage-bar.stage-e.stage-status-part .stage-cal-pill { border-left: 1px solid rgba(20, 20, 27, 0.1); }
+#panel.stage-bar.stage-e.stage-status-part .stage-now-button .stage-pill,
+.stage-light #panel.stage-bar.stage-e.stage-status-part .stage-now-button .stage-pill {
+  border-left: 0; margin-left: 0; padding: 0 8px; spacing: 9px; }
+#panel.stage-bar.stage-e .stage-pill-battery { color: #C9C9D3; }
+#panel.stage-bar.stage-e .stage-pill-battery.critical { color: #E5484D; }
+.stage-light #panel.stage-bar.stage-e .stage-pill-battery { color: #383845; }
+.stage-light #panel.stage-bar.stage-e .stage-pill-battery.critical { color: #D7263D; }
 
 /* ===== transparent: generated by tools/clear.py; do not edit (run it again) ===== */
 /* dark */

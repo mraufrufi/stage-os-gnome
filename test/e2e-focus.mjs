@@ -147,7 +147,7 @@ async function main() {
 
     await check('a setting that rebuilds the bar keeps Now\'s focus row and the chip beside Now', async () => {
         const read = () => sh(`const right = Main.panel._rightBox, kids = right.get_children();
-            const now = E.takeover.bar.now.container;
+            const now = (E.takeover.bar.calendar ?? E.takeover.bar.now).container;   // the time (the calendar since 19 Dec)
             // between the focus chip and the time only the "needs you" chip, the bell and the system monitor (16 Dec) may sit
             const needs = Main.panel.statusArea['stage-world-mantiq']?.container;
             const between = kids.slice(kids.indexOf(E.focusChip) + 1, kids.indexOf(now));

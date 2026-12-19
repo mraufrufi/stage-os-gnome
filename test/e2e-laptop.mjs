@@ -15,7 +15,7 @@ try {
    const parent=i%2?Main.panel._leftBox:Main.panel._rightBox;parent.add_child(a);__legacy.push([a,parent]);}return 1`);
   await S.waitFor(()=>sh('return __legacy.every(([a])=>!a.visible)'),{what:'legacy panel indicators hidden'});
   const r=await sh('return{status:box(B.status),clock:box(B.clock)};');
-  assert(r.status.w<=w0+2&&r.status.w<=420&&r.clock.x>=r.status.x&&r.clock.x+r.clock.w<=r.status.x+r.status.w,JSON.stringify(r));
+  assert(r.status.w<=w0+2&&r.status.w<=500&&r.clock.x>=r.status.x&&r.clock.x+r.clock.w<=r.status.x+r.status.w,JSON.stringify(r));
  });
  await check('Home keeps the original central mark, side cards and readable typography in both themes',async()=>{
   await sh(`const {lensPlaces}=await import(ext.dir.get_child('lib/lens.js').get_uri());

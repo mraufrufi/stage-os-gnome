@@ -14,7 +14,7 @@ try {
  await S.waitFor(()=>sh('return !!B?.parts&&!!E._sysmon'),{timeout:20000,what:'the bar with the system monitor'});await S.sleep(2500);
  await check('on the bar (the default): CPU with a tiny graph and RAM, between the bell and the time, inside the bar',async()=>{
   const s=await sh(`const R=Main.panel._rightBox,k=R.get_children().filter(a=>a.visible);
-   const i=a=>k.indexOf(a);const sys=E._sysmon.container,now=B.now.container,bell=E._takeover.now.bell?.container;
+   const i=a=>k.indexOf(a);const sys=E._sysmon.container,now=(B.calendar??B.now).container,bell=E._takeover.now.bell?.container;
    return {order:[i(bell),i(sys),i(now)],cpu:E._sysmon._cpu.text,ram:E._sysmon._ram.text,sys:rect(sys),status:rect(B.parts.status),
     clock:rect(B.clock),place:E._settings.get_string('system-monitor')};`);
   assert(s.place==='bar'&&/^\d+%$/.test(s.cpu)&&/^\d+%$/.test(s.ram),JSON.stringify(s));

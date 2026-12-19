@@ -36,7 +36,7 @@ try {
             post('Calendar', 'x-office-calendar-symbolic', 'Call with Ali in 30 min', '19:30 · Google Meet', 0);
             return 1`);
         await S.waitFor(() => sh('return bell.count.text === "6"'), {timeout: 8000, what: 'the bell at 6'});
-        const r = await sh(`const status = E.takeover.bar.status; return {bell: rect(bell), clock: rect(now.button.clock), status: rect(status),
+        const r = await sh(`const status = E.takeover.bar.status; return {bell: rect(bell), clock: rect(now.calendar.clock), status: rect(status),
             inStatus: status.contains(bell), unread: bell.bell.has_style_class_name('unread'), notesInNow: !!now.button.panel.notes}`);
         assert(r.inStatus && r.bell.x + r.bell.w <= r.clock.x + 2 && r.unread && !r.notesInNow, JSON.stringify(r));
     });
@@ -103,14 +103,15 @@ try {
         const bellAt = await sh('return rect(bell)');
         await S.input.click(bellAt.cx, bellAt.cy);
         await S.waitFor(() => sh('return bell.menu.isOpen'), {what: 'Notifications open by a click'});
-        const clock = await sh('return rect(now.button.clock)');
+        const clock = await sh('return rect(now.calendar.clock)');
         for (let i = 0; i <= 6; i++) await S.input.move(bellAt.cx + (clock.cx - bellAt.cx) * i / 6, clock.cy);
         await S.sleep(400);
         const r = await sh('return {bell: bell.menu.isOpen, now: now.button.menu.isOpen}');
         assert(r.bell && !r.now, JSON.stringify(r));
+        // a click on the time switches to the calendar (19 Dec: the time opens the calendar, Now has its own button)
         await S.input.click(clock.cx, clock.cy);
-        await S.waitFor(() => sh('return now.button.menu.isOpen && !bell.menu.isOpen'), {what: 'Now open by a click on the clock'});
-        await sh('now.button.menu.close(false); return 1');
+        await S.waitFor(() => sh('return now.calendar.menu.isOpen && !bell.menu.isOpen'), {what: 'the calendar open by a click on the time'});
+        await sh('now.calendar.menu.close(false); return 1');
     });
 
     await check('Now, design C: happening now first (in use, with Stop), the mode as chips, then the device; no calendar', async () => {

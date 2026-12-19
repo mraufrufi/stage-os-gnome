@@ -29,7 +29,7 @@ import {PopupAnimation} from 'resource:///org/gnome/shell/ui/boxpointer.js';
 import * as MessageList from 'resource:///org/gnome/shell/ui/messageList.js';
 
 import {batteryPill, dayStrip, nowTitle, startOfDay, weekDays, weekRange} from '../lib/now.js';
-import {BarClock} from '../takeover/items.js';
+import {CalendarButton, gnomeEvents} from './calendar.js';
 import {NotificationsButton} from './notifications.js';
 import {Banner} from './banner.js';
 import {addonOn} from '../lib/settings.js';
@@ -54,10 +54,10 @@ const toDate = dt => new Date(dt.to_unix() * 1000);
 
 export const NowButton = GObject.registerClass(
 class StageNowButton extends PanelMenu.Button {
-    _init(wallClock) {
+    _init() {
         super._init(0.5, 'Now', false);
         this.add_style_class_name('stage-now-button');
-        this.accessible_name = 'Now: controls, modes and calendar';
+        this.accessible_name = 'Now: controls and modes';
 
         this.pill = new St.BoxLayout({style_class: 'stage-pill', y_align: Clutter.ActorAlign.CENTER});
         this.add_child(this.pill);
@@ -65,12 +65,13 @@ class StageNowButton extends PanelMenu.Button {
         this.unseen = new St.Bin({style_class: 'stage-pill-unseen', y_align: Clutter.ActorAlign.CENTER});
         this.battery = new St.BoxLayout({style_class: 'stage-pill-battery', visible: false,
             y_align: Clutter.ActorAlign.CENTER});
-        this.batteryIcon = new St.Icon({style_class: 'system-status-icon'});
+        // the percentage, only when the battery is low (its icon is with Wi-Fi and sound)
         this.batteryLabel = new St.Label({y_align: Clutter.ActorAlign.CENTER});
-        this.battery.add_child(this.batteryIcon);
         this.battery.add_child(this.batteryLabel);
-        this.clock = new BarClock(wallClock);
-        for (const a of [this.lights, this.unseen, this.battery, this.clock]) this.pill.add_child(a);
+        // Wi-Fi (or cable), sound and battery: GNOME's own icons, shown as they are (19 Dec 2026, the user's design:
+        // this button opens Now; the time beside it opens the calendar)
+        this.status = new St.BoxLayout({style_class: 'stage-pill-status', y_align: Clutter.ActorAlign.CENTER});
+        for (const a of [this.lights, this.unseen, this.status, this.battery]) this.pill.add_child(a);
 
         this.menu.box.add_style_class_name('stage-now');
         this.panel = new NowPanel(this);
@@ -363,7 +364,7 @@ export class Now {
             put();
             global.compositor.get_laters().add(Meta.LaterType.BEFORE_REDRAW, put);
         }, 'quick settings submenu offsets');
-        const button = this.button = new NowButton(this._wallClock);
+        const button = this.button = new NowButton();
         button._now = this;
         panel.addToStatusArea('stage-now', button, panel._rightBox.get_n_children(), 'right');
         u.push(() => {
@@ -416,20 +417,39 @@ export class Now {
             } catch {}
             tray.bannerBlocked = !!this._bannersBlocked;
         }, 'Stage OS banners');
-        // one of the two open at a time
-        bell.menu.connectObject('open-state-changed', guard('now/now', (m, open) => {if (open) button.menu.close(false);}), this);
-        button.menu.connectObject('open-state-changed', guard('now/now', (m, open) => {if (open) bell.menu.close(false);}), this);
-        u.push(() => {bell.menu.disconnectObject(this);}, 'one panel at a time');
+        // ---- the calendar, from the time just before Now's button (19 Dec 2026) ----
+        const cal = this.calendar = new CalendarButton(this._wallClock, this.calendarSource ?? gnomeEvents());
+        panel.addToStatusArea('stage-calendar', cal, Math.max(0, panel._rightBox.get_children().indexOf(button.container)), 'right');
+        u.push(() => {
+            cal.menu.close(false);
+            cal.destroy();
+            this.calendar = null;
+        }, 'calendar');
+        // one of them open at a time
+        const menus = [bell.menu, button.menu, cal.menu];
+        for (const m of menus) {
+            m.connectObject('open-state-changed', guard('now/now', (o, open) => {
+                if (open) for (const other of menus) if (other !== m) other.close(false);
+            }), this);
+        }
+        u.push(() => {bell.menu.disconnectObject(this);cal.menu.disconnectObject(this);}, 'one panel at a time');
         // the bell stays right beside the clock, whatever chips are added to the bar later
         const right = panel._rightBox;
         const beside = () => {
-            // the system monitor on the bar sits between them
-            const sys = right.get_children().find(k => k.get_first_child?.()?.has_style_class_name?.('stage-sys-button'));
-            if (sys && button.container.get_parent() === right) {
+            // bell, system monitor, time, Now: the time right before Now's button
+            let last = button.container;
+            if (cal.container.get_parent() === right && button.container.get_parent() === right) {
                 const k = right.get_children();
-                if (k[k.indexOf(button.container) - 1] !== sys) right.set_child_below_sibling(sys, button.container);
+                if (k[k.indexOf(button.container) - 1] !== cal.container) right.set_child_below_sibling(cal.container, button.container);
+                last = cal.container;
             }
-            const kids = right.get_children(), next = sys ?? button.container;
+            // the system monitor on the bar sits between the bell and the time
+            const sys = right.get_children().find(k => k.get_first_child?.()?.has_style_class_name?.('stage-sys-button'));
+            if (sys && last.get_parent() === right) {
+                const k = right.get_children();
+                if (k[k.indexOf(last) - 1] !== sys) right.set_child_below_sibling(sys, last);
+            }
+            const kids = right.get_children(), next = sys ?? last;
             const i = kids.indexOf(next);
             if (i > 0 && kids[i - 1] !== bell.container && bell.container.get_parent() === right)
                 right.set_child_below_sibling(bell.container, next);
@@ -579,6 +599,7 @@ export class Now {
                 captured = true;
                 this._keepOrder(box);
                 box.get_children().forEach(take);
+                this._mirror(qs, button);
                 this._battery(qs, button);
             };
             if (ready()) capture();
@@ -627,10 +648,10 @@ export class Now {
         u.patch(panel, 'toggleQuickSettings', () => toggle, 'Super+S');
         u.patch(panel, 'closeCalendar', () => () => {button.menu.close();bell.menu.close();}, 'close calendar');
         u.patch(panel, 'closeQuickSettings', () => () => button.menu.close(), 'close quick settings');
-        // anything else that opens GNOME's two menus (another extension, GNOME itself) opens Now: their insides
-        // are here now
-        for (const m of [qs?.menu, dm?.menu].filter(Boolean))
-            u.patch(m, 'open', () => () => this.open(), 'menu opens Now');
+        // anything else that opens GNOME's two menus (another extension, GNOME itself) opens ours: quick settings
+        // opens Now, the date menu the calendar
+        if (qs?.menu) u.patch(qs.menu, 'open', () => () => this.open(), 'menu opens Now');
+        if (dm?.menu) u.patch(dm.menu, 'open', () => () => this.openCalendar(), 'menu opens the calendar');
         if (this._settings.settings_schema.has_key('now-key')) {
             Main.wm.addKeybinding('now-key', this._settings, Meta.KeyBindingFlags.NONE,
                 Shell.ActionMode.NORMAL | Shell.ActionMode.OVERVIEW | Shell.ActionMode.POPUP, toggle);
@@ -643,11 +664,39 @@ export class Now {
             qs?.menu?._activeMenu?.close(PopupAnimation.NONE);   // (its close(false) still slides)
             button.menu.close(false);
             bell.menu.close(false);
+            this.calendar?.menu.close(false);
         }, 'close Now');
         return button;
     }
 
-    // The battery in the pill, only when low; read from GNOME's own power toggle (its UPower proxy), never set.
+    // Wi-Fi (or cable), sound and battery on Now's button: GNOME's own status icons, bound so they change as GNOME's
+    // do (the icon and whether it shows). GNOME's stay where they are, hidden with its quick settings button.
+    _mirror(qs, button) {
+        const flags = GObject.BindingFlags.SYNC_CREATE;
+        for (const [key, name] of [['_network', '_primaryIndicator'], ['_volumeOutput', '_indicator'], ['_system', '_indicator']]) {
+            const src = qs[key]?.[name];
+            if (!(src instanceof St.Icon)) continue;
+            const icon = new St.Icon({style_class: 'system-status-icon'});
+            for (const prop of ['gicon', 'fallback-icon-name', 'visible']) src.bind_property(prop, icon, prop, flags);
+            icon._stageKey = key;
+            button.status.add_child(icon);
+        }
+    }
+
+    openCalendar() {
+        const m = this.calendar?.menu;
+        if (!m || m.isOpen || Main.sessionMode.isLocked || !this.calendar.visible) return;
+        m.open();
+        this.calendar.panel.focusPicked();
+    }
+
+    toggleCalendar() {
+        if (this.calendar?.menu.isOpen) this.calendar.menu.close();
+        else this.openCalendar();
+    }
+
+    // The battery percentage on Now's button, only when low; read from GNOME's own power toggle (its UPower
+    // proxy), never set. Red below 10 %.
     _battery(qs, button) {
         const power = qs._system?._systemItem?.powerToggle;
         if (!power) return;
@@ -657,8 +706,9 @@ export class Now {
                 : batteryPill({present: pr?.IsPresent, percentage: pr?.Percentage, state: pr?.State});
             button.battery.visible = !!text;
             button.batteryLabel.text = text ?? '';
-            if (power.gicon) button.batteryIcon.gicon = power.gicon;
-            else button.batteryIcon.icon_name = 'battery-low-symbolic';
+            const pct = parseFloat(text ?? '');
+            if (pct < 10) button.battery.add_style_class_name('critical');
+            else button.battery.remove_style_class_name('critical');
         };
         // GNOME's toggle re-reads UPower on every change and updates its title (the percentage) and icon
         power.connectObject('notify::title', guard('now/now', sync), 'notify::gicon', guard('now/now', sync), 'notify::visible', guard('now/now', sync), this);
