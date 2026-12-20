@@ -13,8 +13,8 @@ import {guard} from '../lib/guard.js';
 const INVOXITY=Gio.File.new_for_uri(import.meta.url).get_parent().get_parent().get_child('icons/invoxity.svg');
 
 export class DisplayChrome {
-    constructor({world,settings,now,onSuper,onAsk,onMic,onClip,onLaunch,onApplications,enabled=()=>true}) {
-        this.world=world;this.settings=settings;this.now=now;this.enabled=enabled;this.actions={onSuper,onAsk,onMic,onClip,onLaunch,onApplications};
+    constructor({world,settings,now,onSuper,onAsk,onMic,onClip,onLaunch,onApplications,onRunning,enabled=()=>true}) {
+        this.world=world;this.settings=settings;this.now=now;this.enabled=enabled;this.actions={onSuper,onAsk,onMic,onClip,onLaunch,onApplications,onRunning};
         this.surfaces=new Map();this.spaces=new Map();this._queued=0;
         world.connectObject('displays-changed',guard('takeover/displays', ()=>this.rebuild()),this);
         settings.connectObject('changed::app-dock-side',guard('takeover/displays', ()=>{for(const s of this.surfaces.values())s.apps.sync();this.layout();}),
@@ -34,13 +34,19 @@ export class DisplayChrome {
                 this.spaces.set(m.index,{side:primary?reserve():null,bottom:primary?null:reserve()});
             }
             if(m.index===Main.layoutManager.primaryIndex)continue;
-            // one bar at the bottom centre (17 Dec): the Invoxity mark (Applications) first, then this display's open apps
+            // one bar at the bottom centre (17 Dec): the Invoxity mark (its open apps, else Applications) first, then this display's open apps
             const dock=new St.BoxLayout({name:'panel',style_class:'stage-bar stage-e stage-split stage-app-strip stage-display-dock',reactive:true});
             dock.stageOwnInput=true;Main.layoutManager.addChrome(dock,{affectsStruts:false,trackFullscreen:true});
-            const launch=new St.Button({style_class:'stage-bar-app stage-display-launch',reactive:true,can_focus:true,accessible_name:'Applications',
+            const launch=new St.Button({style_class:'stage-bar-app stage-display-launch',reactive:true,can_focus:true,accessible_name:'Open apps on this display, or Applications',
                 y_align:Clutter.ActorAlign.CENTER});
             launch.set_child(new St.Icon({gicon:new Gio.FileIcon({file:INVOXITY}),style_class:'stage-display-launch-icon'}));
-            launch.connect('clicked',guard('takeover/displays', ()=>this._select(m.index,this.actions.onApplications)));dock.add_child(launch);
+            // its open apps first (the user, 19 Dec: "it goes to running apps; if no running app, then to apps"); pressed again
+            // on them, Applications
+            launch.connect('clicked',guard('takeover/displays', ()=>{
+                const lens=this.world.forMonitor(m.index),onRunning=lens?.isOpen&&lens._place==='running-apps';
+                const running=this.surfaces.get(m.index)?.apps.get_n_children()>0;
+                this._select(m.index,running&&!onRunning&&this.actions.onRunning?()=>this.actions.onRunning(m.index):this.actions.onApplications);
+            }));dock.add_child(launch);
             const sep=new St.Widget({style_class:'stage-display-dock-sep',y_align:Clutter.ActorAlign.CENTER});dock.add_child(sep);
             const apps=new BarApps({runningOnly:true,monitor:()=>m.index,icons:()=>iconSizes(this.settings.get_string('app-icon-size')),side:()=>'bottom',inWorld:()=>this.world.forMonitor(m.index).isOpen,
                 onWindow:w=>this.world.focusWindow(w),onLaunch:app=>this._select(m.index,()=>this.actions.onLaunch?.(app))});
@@ -58,7 +64,9 @@ export class DisplayChrome {
         for(const [index,s] of this.spaces) {
             const m=Main.layoutManager.monitors[index];if(!m)continue;
             // the strip (6 + 50) and a 6 px gap: windows sit 6 px from it, as every part sits from the edges (11 Dec)
-            s.side?.set({x:side==='right'?m.x+m.width-inset:m.x,y:m.y+1,width:inset,height:m.height-2});
+            // apps in the bar: no strip, so no edge kept for it
+            if(side==='bar')s.side?.set({x:m.x,y:m.y+1,width:0,height:0});
+            else s.side?.set({x:side==='right'?m.x+m.width-inset:m.x,y:m.y+1,width:inset,height:m.height-2});
         }
         for(const [index,s] of this.surfaces) {
             const m=Main.layoutManager.monitors[index];if(!m)continue;

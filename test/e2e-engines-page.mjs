@@ -66,7 +66,7 @@ try {
             const left = await sh(`return walk(P._body, a => a.has_style_class_name?.('stage-dropdown-item')).length`);
             assert(head === 'Provider: DeepSeek' && left === 0, `${head}, ${left} items left`);
         });
-        await check(`${size}, Mantiq 0.9.9's AI engines in two tabs: the main engine's Provider and Answers through as lists; the second tab has its switch, in view`, async () => {
+        await check(`${size}, Mantiq 0.9.9's AI engines in two tabs: the main engine's Provider as a list, Answers through as tabs across the card (Subscription, API); the second tab has its switch, in view`, async () => {
             const sch = JSON.parse(readFileSync(new URL('./fixtures/contract-v1/settings-schema.engines-099.json', import.meta.url), 'utf8'));
             fake.json['/api/settings/schema'] = sch;
             fake.event('settings', {rev: sch.rev});
@@ -76,8 +76,11 @@ try {
             S.screenshot(`engines-099-${size}`);
             const tabs = JSON.parse(await sh(`return JSON.stringify({tabs: walk(P._body, a => a.has_style_class_name?.('stage-settings-tabs'))[0]?.get_children().map(b => b.label + (b.has_style_pseudo_class('checked') ? '*' : '')),
                 sw: walk(P._body, a => a.accessible_name === 'Second engine' && a.has_style_class_name?.('stage-switch')).length,
-                heads: walk(P._body, a => a.has_style_class_name?.('stage-dropdown-head')).map(a => a.accessible_name)});`));
+                heads: walk(P._body, a => a.has_style_class_name?.('stage-dropdown-head')).map(a => a.accessible_name),
+                modes: walk(P._body, a => a.has_style_class_name?.('stage-settings-segtabs'))[0]?.get_children().map(b => b.label + (b.has_style_pseudo_class('checked') ? '*' : '')),
+                modeW: (() => {const t = walk(P._body, a => a.has_style_class_name?.('stage-settings-segtabs'))[0], c = box(P._body); return t ? Math.round(box(t).w / c.w * 100) : 0;})()});`));
             assert(tabs.tabs?.join() === 'Main engine*,Second engine · off' && !tabs.sw && tabs.heads.some(h => h.startsWith('Provider: Anthropic')), JSON.stringify(tabs));
+            assert(tabs.modes?.join() === 'Subscription,API*' && tabs.modeW > 80, `Answers through: ${JSON.stringify(tabs.modes)}, ${tabs.modeW}% wide`);
             const heads = tabs.heads;
             await sh(`walk(P._body, a => a.accessible_name === 'Show the second engine')[0].emit('clicked', 1); return 1`);
             await S.sleep(400);
@@ -87,7 +90,7 @@ try {
                 const sw = walk(P._body, a => a.accessible_name?.startsWith?.('Second engine') && a.mapped)[0];
                 const b = sw ? box(sw) : null;
                 return JSON.stringify({heads, sw: b, inView: !!b && b.y >= sc.y && b.y + b.h <= sc.y + sc.h, sc, grids: walk(P._body, a => a.has_style_class_name?.('stage-engine-flow')).length});`));
-            assert(heads.some(h => h.startsWith('Answers through: ')) && !r.heads.length, JSON.stringify({heads, second: r.heads}));
+            assert(!heads.some(h => h.startsWith('Answers through: ')) && !r.heads.length, JSON.stringify({heads, second: r.heads}));
             assert(!r.grids, `${r.grids} button grids left`);
             assert(r.inView, `Second engine switch: ${JSON.stringify(r.sw)} page ${JSON.stringify(r.sc)}`);
             delete fake.json['/api/settings/schema'];

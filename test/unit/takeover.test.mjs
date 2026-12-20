@@ -187,3 +187,30 @@ test('icon size: three steps, medium as before; the strip widens and windows kee
         assert.equal(splitBarRects(m, {stripW: z.stripW}).apps.w, z.stripW);
     }
 });
+
+// 19 Dec (the user): apps in the bar, Ask in the exact centre, the bar growing evenly for many apps
+test('apps in the bar: Ask centred in the bar whatever the two sides hold; nothing overlaps', async () => {
+    const {appsBarRects, APPS_BAR} = await import('../../extension/lib/bar.js');
+    for (const width of [1024, 1366, 1920, 3840]) for (const appsWidth of [0, 76, 228, 600, 2000]) for (const layout of ['centred', 'wide']) {
+        const m = {x: 0, y: 0, width, height: 1080};
+        const r = appsBarRects(m, {statusWidth: 300, appsWidth, layout});
+        const mid = r.one.x + r.one.w / 2;
+        assert.ok(Math.abs(r.ask.x + r.ask.w / 2 - mid) <= 1, `centred ${width} ${appsWidth} ${layout}`);
+        assert.ok(r.one.x >= 6 && r.one.x + r.one.w <= width - 6, 'on the screen');
+        assert.ok(r.apps.x + r.apps.w <= r.ask.x - APPS_BAR.gap + 0.5, 'apps clear of Ask');
+        assert.ok(r.status.x >= r.ask.x + r.ask.w + APPS_BAR.gap - 0.5, 'status clear of Ask');
+        assert.ok(r.ask.w >= Math.min(APPS_BAR.askMin, r.one.w - 12), 'Ask keeps its least width');
+        if (layout === 'wide') assert.ok(Math.abs(r.ask.x + r.ask.w / 2 - width / 2) <= 1, 'wide: the screen\'s middle');
+        assert.equal(r.hasApps, appsWidth > 0);
+    }
+    // centred: at least the usual 940; wider for many apps, both sides at once
+    const m = {x: 0, y: 0, width: 1920, height: 1080};
+    const few = appsBarRects(m, {statusWidth: 260, appsWidth: 76});
+    assert.ok(few.one.w >= 940 && few.ask.w === APPS_BAR.askMax, JSON.stringify(few));
+    const many = appsBarRects(m, {statusWidth: 260, appsWidth: 500});
+    assert.ok(many.one.w > few.one.w && many.apps.w === 500 && many.ask.w === APPS_BAR.askMax, JSON.stringify(many));
+    // too many for the screen: Ask at its least width, the apps held to the rest
+    const lots = appsBarRects({x: 0, y: 0, width: 1366, height: 768}, {statusWidth: 260, appsWidth: 2000});
+    assert.equal(lots.ask.w, APPS_BAR.askMin);
+    assert.ok(lots.apps.w < 2000 && lots.apps.w > 0);
+});

@@ -71,15 +71,61 @@ try {
   assert(s.h<s.screen-100&&s.h>=s.screen-200&&s.range>500,JSON.stringify(s));
   await sh('__extra.destroy();return 1');await S.sleep(300);
  });
+ // 19 Dec (the user): Settings › Bar and apps › Apps: In the bar: the apps after the mark, Ask in the bar's centre
+ await check('apps in the bar: after the mark, Ask in the exact centre, the status at the end; no strip and no edge kept',async()=>{
+  S.launch('gnome-clocks');
+  await S.waitFor(()=>sh(`return global.get_window_actors().some(a=>a.meta_window.get_title()==='Clocks')`),{timeout:20000,what:'Clocks'});
+  await sh('E._settings.set_string("app-dock-side","bar");return 1');await S.sleep(800);
+  const s=await sh(`const kids=B.apps.get_children().filter(c=>c.visible);
+   return {mode:B.appsMode(),one:rect(B.one),sup:rect(B.parts.super),apps:rect(B.inBar),hair:rect(B.hair),ask:rect(B.parts.ask),status:rect(B.parts.status),
+    n:kids.length,ys:[...new Set(kids.map(c=>Math.round(rect(c).y)))],h:kids.map(c=>Math.round(rect(c).h)),
+    inBar:B.inBar.visible&&B.inBar.mapped,strip:Main.layoutManager.uiGroup.contains(B.dock)&&B.dock.mapped,vp:W.vp,m:Main.layoutManager.primaryMonitor}`);
+  assert(s.mode==='bar'&&s.inBar&&!s.strip&&s.n>0,JSON.stringify(s));
+  assert(s.apps.x>s.sup.x+s.sup.w&&s.hair.x>s.sup.x+s.sup.w&&s.hair.x<s.apps.x&&s.apps.x+s.apps.w<s.ask.x,`left: ${JSON.stringify(s)}`);
+  assert(Math.abs(s.ask.cx-s.one.cx)<2,`Ask centred: ${JSON.stringify(s)}`);
+  assert(s.status.x>s.ask.x+s.ask.w&&Math.abs(s.status.x+s.status.w-(s.one.x+s.one.w-6))<2,`status: ${JSON.stringify(s)}`);
+  assert(s.ys.length===1&&s.h.every(h=>h<=40),`one row, fits the bar: ${JSON.stringify(s)}`);
+  assert(s.vp.x<40,`no edge kept for a strip: ${JSON.stringify(s.vp)}`);
+  S.screenshot('apps-in-bar');
+ });
+ await check('apps in the bar, many open: the bar grows evenly to the screen, Ask stays centred, the apps scroll',async()=>{
+  await sh(`globalThis.__row=new imports.gi.St.BoxLayout({style_class:'stage-test-row'});for(let i=0;i<30;i++)__row.add_child(new imports.gi.St.Button({label:'A'+i,width:36,height:36}));
+   Main.panel._centerBox.add_child(__row);return 1`);await S.sleep(800);
+  const s=await sh(`const a=B.inScroll.get_hadjustment?.()??B.inScroll.hadjustment;
+   return {one:rect(B.one),ask:rect(B.parts.ask),apps:rect(B.inBar),m:Main.layoutManager.primaryMonitor,range:a.upper-a.page_size,
+    bar:B.inScroll.get_children().some(c=>c instanceof imports.gi.St.ScrollBar&&c.visible)}`);
+  assert(s.one.w===s.m.width-12&&Math.abs(s.ask.cx-s.one.cx)<2&&s.ask.w>=240,JSON.stringify(s));
+  assert(s.range>300&&!s.bar&&s.apps.x+s.apps.w<s.ask.x,`scrolls, no bar drawn: ${JSON.stringify(s)}`);
+  S.screenshot('apps-in-bar-many');
+  await sh('__row.destroy();return 1');await S.sleep(500);
+  const back=await sh('return {one:rect(B.one),ask:rect(B.parts.ask)}');
+  assert(back.one.w<s.one.w&&Math.abs(back.ask.cx-back.one.cx)<2,JSON.stringify(back));
+ });
+ await check('apps in the bar: the overview opening and closing brings no empty strip back',async()=>{
+  await sh('Main.overview.show();return 1');await S.sleep(1200);await sh('Main.overview.hide();return 1');await S.sleep(1200);
+  assert(await sh('return !(Main.layoutManager.uiGroup.contains(B.dock)&&B.dock.visible)&&B.inBar.visible'),'the strip came back');
+ });
+ await check('back to the left edge: the strip again, the apps upright, nothing left in the bar',async()=>{
+  await sh('E._settings.set_string("app-dock-side","left");return 1');await S.sleep(800);
+  const s=await sh(`const kids=B.apps.get_children().filter(c=>c.visible);
+   return {mode:B.appsMode(),strip:B.dock.mapped,r:rect(B.dock),inBar:B.inBar.visible,xs:[...new Set(kids.map(c=>Math.round(rect(c).x)))],one:rect(B.one),vp:W.vp}`);
+  assert(s.mode==='strip'&&s.strip&&s.r.x===6&&!s.inBar&&s.xs.length===1&&s.one.w===940&&s.vp.x>40,JSON.stringify(s));
+ });
  await check('light theme covers the bar and the strip',async()=>{
   await sh('E._settings.set_string("theme","light");return 1');await S.sleep(300);S.screenshot('split-bar-light');
   const s=await sh('return [B.one,B.parts.apps].map(a=>a.get_theme_node().get_background_color().red)');
   assert(s.every(v=>v>200),JSON.stringify(s));
  });
+ await check('apps in the bar, light look: drawn on the bar, no box of their own',async()=>{
+  await sh('E._settings.set_string("app-dock-side","bar");return 1');await S.sleep(800);S.screenshot('apps-in-bar-light');
+  assert(await sh('return B.inBar.visible&&B.inBar.get_theme_node().get_background_color().alpha===0'),'the apps part has its own box');
+ });
  await check('off removes all four surfaces and releases the native panel',async()=>{
   await sh('globalThis.__parts=Object.values(B.parts); Main.extensionManager.disableExtension("stage-world@invoxity.com");return 1');
   await S.waitFor(()=>S.shell('return Main.extensionManager.lookup("stage-world@invoxity.com").state===2'),{what:'off'});
   assert(await S.shell('return Main.panel.visible&&[Main.panel._leftBox,Main.panel._centerBox,Main.panel._rightBox].every(a=>a.get_parent()===Main.panel)&&!Main.uiGroup.get_children().some(a=>a.has_style_class_name?.("stage-app-strip"))'),'floating actors survived off');
+  // switched off with the apps in the bar (the check above): GNOME's own panel holds its boxes again, upright no more
+  assert(await S.shell('const c=Main.panel._centerBox;return ("orientation" in c?c.orientation===imports.gi.Clutter.Orientation.HORIZONTAL:!c.vertical)'),'the centre box stayed upright');
  });
  await check('no extension errors',async()=>{const errors=S.log().split('\n').filter(l=>/JS ERROR|Gjs-CRITICAL/.test(l));assert(!errors.length,errors.slice(0,6).join('\n'));});
 }finally{console.log(`\n${passed} passed, ${failed} failed`);S.stop();}

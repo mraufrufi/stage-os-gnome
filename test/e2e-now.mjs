@@ -74,7 +74,7 @@ async function main() {
     await S.waitFor(() => sh(`const m = now.button.menu; m.open(); await sleep(1500); const ok = m.isOpen; m.close(); await sleep(300);
         return ok`), {timeout: 30000, what: 'menus staying open'});
 
-    await check('Now\'s button sits at the bar\'s right end after the time: the bell, what is not usual, then the time', async () => {
+    await check('Now\'s button sits at the bar\'s right end after the time: the bell, then the time; one icon on it', async () => {
         const r = await sh(`const b = now.button;
             const k0 = P._rightBox.get_children();
             return {last: k0[k0.length - 1] === b.container && k0[k0.length - 2] === now.calendar.container && now.calendar.contains(E.takeover.bar.clock),
@@ -82,13 +82,14 @@ async function main() {
                 gnome: [qs.container.visible, dm.container.visible],
                 usual: ['_network', '_volumeOutput', '_system', '_bluetooth', '_powerProfiles', '_brightness']
                     .filter(k => qs[k] && b.lights.contains(qs[k])),
-                unsafe: b.lights.contains(qs._unsafeMode) && qs._unsafeMode.visible,
+                unsafe: b.lights.contains(qs._unsafeMode), oneIcon: !b.lights.visible && !b.unseen.visible && b.icon.visible,
                 bell: (k => k.indexOf(now.bell.container) === k.indexOf(now.calendar.container) - 1 - (k[k.indexOf(now.calendar.container) - 1]?.get_first_child?.()?.has_style_class_name?.('stage-sys-button') ? 1 : 0))(P._rightBox.get_children()), pill: rect(b.pill), bar: rect(Main.layoutManager.panelBox)}`);
         assert(r.last && r.clock, `the time, then Now's button, are not at the right end: ${JSON.stringify(r)}`);
         assert(!r.gnome[0] && !r.gnome[1], `GNOME's own buttons still show: ${r.gnome}`);
         assert(!r.usual.length, `usual icons in the pill: ${r.usual}`);
-        // the test driver turns on GNOME's unsafe mode: a "not usual" state, so its icon is in the pill
-        assert(r.unsafe, 'the unsafe-mode icon (not usual) is not in the pill');
+        // the test driver turns on GNOME's unsafe mode: a "not usual" state, taken from GNOME's panel; the button shows
+        // only its one icon (19 Dec)
+        assert(r.unsafe && r.oneIcon, `unsafe mode taken, the button one icon: ${JSON.stringify({unsafe: r.unsafe, oneIcon: r.oneIcon})}`);
         assert(r.bell, 'the bell (Notifications) is not just before the clock (or the system monitor beside it)');
         assert(r.pill.x + r.pill.w <= r.bar.x + r.bar.w && r.pill.y >= r.bar.y, `pill ${JSON.stringify(r.pill)}`);
     });
@@ -229,6 +230,19 @@ async function main() {
         await S.waitFor(() => sh(`return now.bell.panel.items().length === 0 && now.bell.panel.emptyState.visible`),
             {timeout: 5000, what: 'the panel empty after Clear all'});
         await sh(`now.bell.menu.close(false); return 1`);
+    });
+
+    await check('Now\'s round buttons have Stage OS Settings beside GNOME\'s: a click closes Now and opens Stage OS Settings', async () => {
+        await sh(`now.button.menu.open(); return 1`);
+        await waitOpen(true, 'Now open');
+        await S.sleep(400);
+        const r = await sh(`const b = now.stageSettingsButton; return {there: !!b && b.mapped, inGroup: b?.get_parent()?.has_style_class_name('stage-now-actions'), at: b?.get_parent()?.get_children().indexOf(b), n: b?.get_parent()?.get_n_children(), b: b ? rect(b) : null}`);
+        assert(r.there && r.inGroup && r.n >= 4, JSON.stringify(r));
+        await S.input.click(r.b.cx, r.b.cy);
+        await waitOpen(false, 'Now closed');
+        await S.waitFor(() => sh(`return !!E.world._top?.settingsPanel?.visible`), {timeout: 5000, what: 'Stage OS Settings open'});
+        await sh(`E.world._top.settingsPanel.close(); return 1`);
+        await S.sleep(300);
     });
 
     await check('the battery shows in the pill only when low and not charging (read from GNOME, never set)', async () => {

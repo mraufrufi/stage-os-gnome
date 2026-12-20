@@ -45,6 +45,20 @@ try {
   const r=await sh(`const s=ext._displayChrome.forMonitor(1);return{n:D.count,distinct:W0!==W1,a:W0._monitor(),b:W1._monitor(),parts:s&&Object.keys(s.parts)};`);
   assert(r.n===2&&r.distinct&&r.parts.join()==='dock'&&r.a.x!==r.b.x,JSON.stringify(r));
  });
+ // the user, 19 Dec: the Invoxity button on a second display opens its running apps; with none, Applications
+ await check('the second display\'s Invoxity button: its running apps, pressed again Applications; with no apps, Applications',async()=>{
+  const press=`ext._displayChrome.forMonitor(1).launch.emit('clicked',1);return 1`;
+  const at=`return {state:W1.state,place:W1._place,apps:!!W1.atApps?.()}`;
+  await sh(press);
+  await S.waitFor(()=>sh(`return W1.state==='open'&&W1._place==='running-apps'&&!W1._anim`),{what:'running apps on display 2'});
+  await sh(press);
+  await S.waitFor(()=>sh(`return W1.state==='open'&&!!W1.atApps?.()&&!W1._anim`),{what:'Applications on pressing again'});
+  await sh(`W1.closeNow?.()??W1.close();await sleep(300);for(const t of ['B','D'])D.moveWindow(find(t),0);return 1`);
+  await S.waitFor(()=>sh(`return ext._displayChrome.forMonitor(1).apps.get_n_children()===0`),{what:'no apps on display 2'});
+  await sh(press);
+  await S.waitFor(()=>sh(`return W1.state==='open'&&!!W1.atApps?.()&&!W1._anim`),{what:'Applications with no apps: '+JSON.stringify(await sh(at))});
+  await sh(`W1.closeNow?.()??W1.close();await sleep(300);for(const t of ['B','D'])D.moveWindow(find(t),1);return 1`);await S.sleep(600);
+ });
  await check('app isolation changes only windows on the target display',async()=>{
   await sh(`D.focusWindow(find('B'));return 1`);
   await S.waitFor(()=>sh(`return W1.state==='closed'&&global.display.focus_window===find('B')&&!find('B').minimized&&find('D').minimized`),{what:'initial right app place'});
@@ -141,10 +155,13 @@ try {
   await sh('ext.takeover.now.button.menu.close(false);return 1');
  });
  await check('Ask opens only on the primary display and closes cleanly',async()=>{
-  await sh(`D.activate(1);ext.composer.open('calc','bar');return 1`);await S.sleep(220);
-  const r=await sh('return {actor:box(ext.composer.actor),m:W0._monitor()};');
-  assert(Math.abs(r.actor.x-r.m.x)<1&&Math.abs(r.actor.y-r.m.y)<1&&Math.abs(r.actor.w-r.m.width)<1,JSON.stringify(r));S.screenshot('primary-ask');
-  await sh('ext.composer.close(true);return 1');
+  await sh(`D.activate(1);ext.composer.open('calc','bar');return 1`);
+  try{
+   // its slide in (6 px, MOTION.enter) is done, not a fixed wait that a slow start outran
+   await S.waitFor(()=>sh('const a=ext.composer.actor;return a.visible&&a.translation_y===0&&a.opacity===255'),{what:'Ask shown'});
+   const r=await sh('return {actor:box(ext.composer.actor),m:W0._monitor()};');
+   assert(Math.abs(r.actor.x-r.m.x)<1&&Math.abs(r.actor.y-r.m.y)<1&&Math.abs(r.actor.w-r.m.width)<1,JSON.stringify(r));S.screenshot('primary-ask');
+  }finally{await sh('ext.composer.close(true);return 1');}
  });
  await check('only local running apps appear; the move menu transfers a chosen app to another display',async()=>{
   await canvas(0);await sh(`await W0.flyToRegion('running-apps',0);return 1`);

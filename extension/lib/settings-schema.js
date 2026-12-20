@@ -52,6 +52,10 @@ function cleanField(f) {
         c.options = (Array.isArray(f.options) ? f.options : []).slice(0, CAP.options)
             .filter(o => Array.isArray(o) && plain(o[0])).map(o => [o[0], text(o[1] ?? o[0], CAP.label)]);
         if (!c.options.length) return null;
+        // contract 1.5: drawn as tabs across the card; a draft one is only picked here (the rows under it follow
+        // through `when`) and is saved by the section's own Use button, not on the pick
+        c.look = f.look === 'tabs' ? 'tabs' : null;
+        c.draft = f.draft === true;
     }
     if (f.type === 'number') for (const k of ['min', 'max', 'step']) c[k] = finite(f[k]);
     if (f.type === 'number') c.unit = text(f.unit, 12) || null;
@@ -146,6 +150,19 @@ export function opensTarget(s) {
 }
 
 // a field shows when its `when` holds against the values as they are now (a Map path -> value)
+// AI engines' "Answers through" (19 Dec, the user: "put the answer through also tabbed so three tabs subscription,
+// api, custom api"): a choice drawn as tabs, with short names, as [[value, name]]; null when it is drawn otherwise.
+// Mantiq up to 0.9.11 marks nothing, so its engine modes are known by path
+const MODE_TABS = [['subscription', 'Subscription'], ['apikey', 'API'], ['custom', 'Custom API'], ['local', 'This computer']];
+export function tabsOf(f) {
+    if (f?.type !== 'choice' || f.options.length > 4) return null;
+    if (/^engines\.(main|second)\.mode$/.test(f.path)) {
+        const known = MODE_TABS.filter(([v]) => f.options.some(o => o[0] === v));
+        return [...known, ...f.options.filter(o => !MODE_TABS.some(([v]) => v === o[0]))];
+    }
+    return f.look === 'tabs' ? f.options : null;
+}
+
 export function fieldShown(f, values) {
     return !f.when || values.get(f.when.path) === f.when.equals;
 }

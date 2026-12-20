@@ -34,10 +34,14 @@
       <default>'e'</default>
       <summary>The bar: four floating parts (Super, Ask, date and Now, app icons), or the classic full-width bar</summary>
     </key>
+    <key name="pinned-indicators" type="as">
+      <default>[]</default>
+      <summary>Other extensions' icons that sit in the bar itself (their panel roles, at most 3); the rest wait behind the Extensions button</summary>
+    </key>
     <key name="app-dock-side" type="s">
-      <choices><choice value="left"/><choice value="right"/></choices>
+      <choices><choice value="left"/><choice value="right"/><choice value="bar"/></choices>
       <default>'left'</default>
-      <summary>Screen edge for the floating app icon strip</summary>
+      <summary>Where the open apps show: a floating strip at the left or right screen edge, or in the bar after the mark</summary>
     </key>
     <key name="app-icon-size" type="s">
       <choices><choice value="small"/><choice value="medium"/><choice value="large"/></choices>

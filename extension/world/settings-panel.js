@@ -23,7 +23,7 @@ import {PLACES, ADDONS, toggled} from '../lib/settings.js';
 import {ACTIONS, DIRECTIONS} from '../lib/gestures.js';
 import {Stars} from './stars.js';
 import {buildVersion} from '../lib/version.js';
-import {cleanSchema, fieldShown, formBody, opensTarget, readNumber, showNumber, TIME_RE} from '../lib/settings-schema.js';
+import {cleanSchema, fieldShown, formBody, opensTarget, readNumber, showNumber, tabsOf, TIME_RE} from '../lib/settings-schema.js';
 import {GET_MANTIQ} from '../lib/licence.js';
 import {guard} from '../lib/guard.js';
 
@@ -136,6 +136,7 @@ class StageSettingsPanel extends St.BoxLayout {
         this._schema = null;
         this._vals = new Map();
         this._msgs = new Map();
+        this._picks = new Map();   // draft tabs picked here and not yet saved (contract 1.5)
         this.version = RUNNING_VERSION;
         this._syncMantiqNav();
         // who makes it, the version, and where to get help (18 Dec): the maker's mark and name, the whole version line
@@ -198,8 +199,8 @@ class StageSettingsPanel extends St.BoxLayout {
 
         const s = opts.settings;
         const repaint = () => {if (this.visible) this._paint();};
-        for (const key of ['swipes', ...DIRECTIONS.map(d => d.key), 'places-off', 'theme', 'panels', 'ground', 'ground-drift', 'smooth-motion', 'bar-layout', 'strip-shows', 'app-dock-side', 'app-icon-size', 'app-switch',
-            'super-opens', 'addons-off', 'clipboard-history', 'send-error-reports', 'check-stage-updates'])
+        for (const key of ['swipes', ...DIRECTIONS.map(d => d.key), 'places-off', 'theme', 'panels', 'ground', 'ground-drift', 'smooth-motion', 'bar-layout', 'strip-shows', 'app-dock-side', 'pinned-indicators', 'app-icon-size', 'app-switch',
+            'super-opens', 'addons-off', 'clipboard-history', 'send-error-reports', 'check-stage-updates', 'system-monitor', 'accent'])
             s.connectObject(`changed::${key}`, guard('world/settings-panel', repaint), this);
         Main.layoutManager.connectObject('monitors-changed', guard('world/settings-panel', repaint), this);
         this.connect('destroy', guard('world/settings-panel', () => {
@@ -316,6 +317,8 @@ class StageSettingsPanel extends St.BoxLayout {
             this._vals = new Map();
             for (const sec of sch?.sections ?? [])
                 for (const f of sec.fields) if ('value' in f) this._vals.set(f.path, f.value);
+            // a draft pick Mantiq now holds itself is no longer a draft
+            for (const [k, x] of this._picks) if (this._vals.get(k) === x) this._picks.delete(k);
         }).catch(e => {
             if (/HTTP 404/.test(e.message)) this._schema = null;   // an older Mantiq; otherwise keep what was read
         }).finally(() => {
@@ -607,8 +610,10 @@ class StageSettingsPanel extends St.BoxLayout {
         }
         this._card();
         let shown = 0;
+        // what is shown follows a draft tab picked here (contract 1.5) before Mantiq's own value
+        const seen = this._picks.size ? new Map([...this._vals, ...this._picks]) : this._vals;
         for (const f of fields) {
-            if (!fieldShown(f, this._vals)) continue;
+            if (!fieldShown(f, seen)) continue;
             // a switch after other rows starts its own card (AI engines' Second engine, Voice's Check in)
             if (f.type === 'toggle' && shown) this._card();
             this._schemaField(f);
@@ -625,7 +630,27 @@ class StageSettingsPanel extends St.BoxLayout {
             break;
         case 'choice': {
             const pick = x => {if (x !== v) this._saveField(f, x);};
-            if (f.options.length <= 3 && f.options.reduce((n, o) => n + o[1].length, 0) <= 28) {
+            const tabs = tabsOf(f);
+            if (tabs) {
+                // tabs across the card; a draft pick stays here until the section's Use saves it
+                const now = f.draft && this._picks.has(f.path) ? this._picks.get(f.path) : v;
+                this._row(f.label, f.line, null);
+                const box = new St.BoxLayout({style_class: 'stage-settings-choices stage-settings-segtabs', x_expand: true});
+                box.layout_manager.homogeneous = true;
+                for (const [value, name] of tabs) {
+                    const b = new St.Button({style_class: 'stage-settings-choice', label: name, can_focus: true, reactive: true,
+                        x_expand: true, accessible_name: `${f.label}: ${name}`});
+                    if (value === now) b.add_style_pseudo_class('checked');
+                    b.connect('clicked', guard('world/settings-panel', () => {
+                        if (!f.draft) {pick(value); return;}
+                        this._picks.set(f.path, value);
+                        this._dropOpen = null;
+                        this._paint();
+                    }));
+                    box.add_child(b);
+                }
+                this._add(box);
+            } else if (f.options.length <= 3 && f.options.reduce((n, o) => n + o[1].length, 0) <= 28) {
                 this._row(f.label, f.line, this._choices(f.options, v, pick));
             } else {
                 // a long choice (a provider among many, or long names): a list that opens, so the page stays short
@@ -857,8 +882,11 @@ class StageSettingsPanel extends St.BoxLayout {
         }
         this._msgs.set(f.path, {text: 'Working…'});
         this._paint();
-        this._opts.stage?.post('/api/settings/run', {id: f.run}).then(r => {
+        // the draft tabs picked here go with it (contract 1.5: Use saves the engine chosen under them)
+        const picks = this._picks.size ? Object.fromEntries(this._picks) : null;
+        this._opts.stage?.post('/api/settings/run', picks ? {id: f.run, picks} : {id: f.run}).then(r => {
             const m = {text: r?.line ?? (r?.ok === false ? 'Did not work.' : 'Done.'), bad: r?.ok === false};
+            if (picks && r?.ok !== false) for (const k of Object.keys(picks)) this._picks.delete(k);
             // contract 1.2: an answer may carry a page to open (the engine's sign-in page), https only
             const page = r?.ok !== false ? opensTarget(r?.opens)?.uri : null;
             if (page) this._opts.openUri?.(page);
@@ -1042,12 +1070,12 @@ class StageSettingsPanel extends St.BoxLayout {
             this._choices([['centred', 'Centred'], ['wide', 'Edge to edge']], s.get_string('bar-layout'), v => s.set_string('bar-layout', v)));
         this._row('System monitor', 'CPU, memory, disk and network: on the bar beside the battery (a click shows the rest), or as a live card in This laptop.',
             this._choices([['off', 'Off'], ['bar', 'On the bar'], ['card', 'A card']], s.get_string('system-monitor'), v => s.set_string('system-monitor', v)));
-        this._card('App strip');
+        this._card('Apps');
         this._row('Shows', 'Pinned apps stay even when closed; a mark shows which are open.',
             this._choices([['pinned', 'Pinned and running'], ['running', 'Running only']], s.get_string('strip-shows'), v => s.set_string('strip-shows', v)));
-        this._row('Side', 'Where the strip of apps sits.',
-            this._choices([['left', 'Left'], ['right', 'Right']], s.get_string('app-dock-side'), v => s.set_string('app-dock-side', v)));
-        this._row('Icon size', 'In the strip and in Applications.',
+        this._row('Where', 'A strip at the left or right edge of the screen, or in the bar after the mark, with Ask in its middle.',
+            this._choices([['left', 'Left edge'], ['right', 'Right edge'], ['bar', 'In the bar']], s.get_string('app-dock-side'), v => s.set_string('app-dock-side', v)));
+        this._row('Icon size', 'In the strip and in Applications (in the bar, at most medium).',
             this._choices([['small', 'Small'], ['medium', 'Medium'], ['large', 'Large']], s.get_string('app-icon-size'), v => s.set_string('app-icon-size', v)));
         this._card('Super key');
         this._row('Home while apps are open', 'Where Super goes, and where the world comes back after anything closes. A second Super goes to the other.',

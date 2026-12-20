@@ -40,6 +40,11 @@ import {guard} from '../lib/guard.js';
 // pill: Now shows only what is not usual (Stage OS design, "battery only when low"). Everything else GNOME or
 // another extension puts there (camera, microphone, screen sharing, location, Do Not Disturb, airplane mode,
 // unsafe mode, other extensions' icons) moves into the pill as it is.
+
+// the one icon on Now's button (two sliders)
+const NOW_ICON = Gio.File.new_for_uri(import.meta.url).get_parent().get_parent().get_child('icons/now-symbolic.svg');
+const INVOXITY_MARK = Gio.File.new_for_uri(import.meta.url).get_parent().get_parent().get_child('icons/invoxity.svg');
+
 // Shown elsewhere in the bar while Stage OS is on: the privacy lights (camera, microphone, location, screen) and
 // the focus chip (Do Not Disturb). They stay out of the pill too.
 const ELSEWHERE = ['_camera', '_volumeInput', '_location', '_remoteAccess', '_doNotDisturb'];
@@ -68,10 +73,18 @@ class StageNowButton extends PanelMenu.Button {
         // the percentage, only when the battery is low (its icon is with Wi-Fi and sound)
         this.batteryLabel = new St.Label({y_align: Clutter.ActorAlign.CENTER});
         this.battery.add_child(this.batteryLabel);
-        // Wi-Fi (or cable), sound and battery: GNOME's own icons, shown as they are (19 Dec 2026, the user's design:
-        // this button opens Now; the time beside it opens the calendar)
+        // one icon for Now (19 Dec 2026, the user's compact bar: Wi-Fi, sound and battery are inside Now, not three
+        // icons on the bar); the time beside it opens the calendar
         this.status = new St.BoxLayout({style_class: 'stage-pill-status', y_align: Clutter.ActorAlign.CENTER});
+        this.icon = new St.Icon({gicon: new Gio.FileIcon({file: NOW_ICON}), style_class: 'system-status-icon stage-now-icon'});
+        this.status.add_child(this.icon);
         for (const a of [this.lights, this.unseen, this.status, this.battery]) this.pill.add_child(a);
+        // only the one icon shows (19 Dec, the user: "this is taking more width, the icon should be in the centre"):
+        // GNOME's other status lights and the unseen mark kept their places and gaps, empty or not; the bell shows
+        // what is unseen
+        this.lights.visible = false;
+        this.unseen.visible = false;
+        for (const a of [this.lights, this.unseen]) a.connect('notify::visible', () => {if (a.visible) a.visible = false;});
 
         this.menu.box.add_style_class_name('stage-now');
         this.panel = new NowPanel(this);
@@ -289,9 +302,21 @@ export class Now {
             box.remove_child(b);
             group.add_child(b);
         }
+        // Stage OS's own Settings, beside GNOME's (19 Dec, the user: "add that setting here so the user can open the
+        // Stage OS settings window from here"): the Invoxity mark, so the two gears are not mistaken for each other
+        const stage = this.stageSettingsButton = new St.Button({style_class: 'icon-button stage-now-stage-settings', can_focus: true,
+            reactive: true, track_hover: true, accessible_name: 'Stage OS Settings',
+            child: new St.Icon({gicon: new Gio.FileIcon({file: INVOXITY_MARK}), icon_size: 16})});
+        stage.connect('clicked', guard('now/now', () => {
+            this.button?.menu?.close();
+            this.onStageSettings?.();
+        }));
+        group.insert_child_at_index(stage, Math.min(2, group.get_n_children()));
         u.push(() => {
             const back = places.filter(([b]) => b.get_parent() === group);
             for (const [b] of back) group.remove_child(b);
+            stage.destroy();
+            this.stageSettingsButton = null;
             group.destroy();
             for (const [b, at] of back) box.insert_child_at_index(b, Math.min(at, box.get_n_children()));
         }, 'screenshot, settings, lock and power back in their row');
@@ -599,7 +624,6 @@ export class Now {
                 captured = true;
                 this._keepOrder(box);
                 box.get_children().forEach(take);
-                this._mirror(qs, button);
                 this._battery(qs, button);
             };
             if (ready()) capture();
@@ -667,20 +691,6 @@ export class Now {
             this.calendar?.menu.close(false);
         }, 'close Now');
         return button;
-    }
-
-    // Wi-Fi (or cable), sound and battery on Now's button: GNOME's own status icons, bound so they change as GNOME's
-    // do (the icon and whether it shows). GNOME's stay where they are, hidden with its quick settings button.
-    _mirror(qs, button) {
-        const flags = GObject.BindingFlags.SYNC_CREATE;
-        for (const [key, name] of [['_network', '_primaryIndicator'], ['_volumeOutput', '_indicator'], ['_system', '_indicator']]) {
-            const src = qs[key]?.[name];
-            if (!(src instanceof St.Icon)) continue;
-            const icon = new St.Icon({style_class: 'system-status-icon'});
-            for (const prop of ['gicon', 'fallback-icon-name', 'visible']) src.bind_property(prop, icon, prop, flags);
-            icon._stageKey = key;
-            button.status.add_child(icon);
-        }
     }
 
     openCalendar() {

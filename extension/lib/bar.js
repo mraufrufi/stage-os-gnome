@@ -116,6 +116,30 @@ export function clockLines(t, format = '24h') {
 // Bottom geometry is local to panelBox (0 = the monitor's left edge); the app strip uses monitor coordinates.
 export const ONE_BAR = {h: 52, edge: 6, inner: 40, pad: 6, gap: 6, centredMax: 940, fieldMax: 620};
 
+// Apps in the bar (the user, 19 Dec: Settings › Bar and apps › Apps: In the bar). The mark, a hairline and the open apps on
+// the left; Ask in the exact centre; the status at the right end. Both sides take the room of the wider one, so Ask
+// stays centred: the bar grows past its usual width for many apps, up to the screen; past that the field narrows to
+// askMin, and then the apps are held to what is left (they scroll). Wide: edge to edge, Ask in the screen's middle.
+export const APPS_BAR = {askMax: 440, askMin: 240, gap: 10, hair: 6};
+export function appsBarRects(monitor, {statusWidth = 240, appsWidth = 0, layout = 'centred'} = {}) {
+    const {h, edge, inner, pad} = ONE_BAR, {askMin, gap, hair} = APPS_BAR;
+    const wide = layout === 'wide', askMax = wide ? ONE_BAR.fieldMax : APPS_BAR.askMax;
+    const maxW = monitor.width - 2 * edge, top = (h - inner) / 2;
+    const leftW = inner + (appsWidth > 0 ? hair + 1 + hair + appsWidth : 0);
+    const side = Math.max(leftW, statusWidth);
+    const W = wide ? maxW : Math.min(maxW, Math.max(ONE_BAR.centredMax, askMax + 2 * side + 2 * gap + 2 * pad));
+    const x = wide ? edge : Math.round((monitor.width - W) / 2);
+    const askW = Math.max(Math.min(askMin, W - 2 * pad), Math.min(askMax, W - 2 * pad - 2 * gap - 2 * side));
+    const ask = {x: Math.round(x + (W - askW) / 2), y: top, w: Math.round(askW), h: inner};
+    const superR = {x: x + pad, y: top, w: inner, h: inner};
+    const divider = {x: superR.x + inner + hair, y: (h - 24) / 2, w: 1, h: 24};
+    const appsX = divider.x + 1 + hair;
+    const apps = {x: appsX, y: top, w: Math.max(0, Math.min(appsWidth, ask.x - gap - appsX)), h: inner};
+    const right = x + W - pad, statusW = Math.max(0, Math.min(statusWidth, right - (ask.x + ask.w + gap)));
+    const status = {x: right - statusW, y: top, w: statusW, h: inner};
+    return {one: {x, y: 0, w: W, h}, super: superR, divider, apps, ask, status, hasApps: appsWidth > 0};
+}
+
 export function oneBarRects(monitor, {statusWidth = 240, appsHeight = 300, side = 'left', layout = 'centred', stripW = 50} = {}) {
     const {h, edge, inner, pad, gap} = ONE_BAR;
     const wide = layout === 'wide';

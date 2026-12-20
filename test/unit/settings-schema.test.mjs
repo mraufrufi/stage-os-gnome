@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {cleanSchema, fieldShown, formBody, opensTarget, readNumber, showNumber, SECRET_ROUTES} from '../../extension/lib/settings-schema.js';
+import {cleanSchema, fieldShown, formBody, opensTarget, readNumber, showNumber, SECRET_ROUTES, tabsOf} from '../../extension/lib/settings-schema.js';
 
 const here = new URL('../fixtures/contract-v1/', import.meta.url);
 const read = name => JSON.parse(readFileSync(new URL(name, here), 'utf8'));
@@ -152,4 +152,24 @@ test('Mantiq 0.9.10: Mail and calendar without "Open Mantiq\'s browser": the for
     assert.equal(s.fields.length, mail.fields.length);
     assert.equal(s.fields.find(f => f.path === 'mail.add').submit.save, '/secrets/mailbox');
     assert.equal(s.fields.some(f => f.type === 'action' && (f.opens || /browser/.test(f.run ?? ''))), false);
+});
+
+test('engine modes are tabs with short names, in a fixed order; look: tabs and draft come through (contract 1.5)', () => {
+    const s = cleanSchema({sections: [{id: 'engines', fields: [
+        {path: 'engines.main.mode', type: 'choice', label: 'Answers through', value: 'apikey',
+            options: [['subscription', 'A plan you pay for (Claude or ChatGPT)'], ['apikey', 'An API key']]},
+        {path: 'engines.second.mode', type: 'choice', label: 'x', value: 'local',
+            options: [['local', 'A model on this computer'], ['subscription', 'A plan'], ['apikey', 'A key'], ['custom', 'Custom']]},
+        {path: 'engines.main.custom.wire', type: 'choice', label: 'Standard', look: 'tabs', draft: true, value: 'openai',
+            options: [['openai', 'OpenAI'], ['anthropic', 'Anthropic']]},
+        {path: 'voice.lang', type: 'choice', label: 'I speak', value: 'en', options: [['en', 'English'], ['ur', 'Urdu']]},
+    ]}]});
+    const [main, second, wire, lang] = s.sections[0].fields;
+    assert.deepEqual(tabsOf(main), [['subscription', 'Subscription'], ['apikey', 'API']]);
+    assert.deepEqual(tabsOf(second).map(t => t[1]), ['Subscription', 'API', 'Custom API', 'This computer']);
+    assert.equal(wire.look, 'tabs');
+    assert.equal(wire.draft, true);
+    assert.deepEqual(tabsOf(wire), [['openai', 'OpenAI'], ['anthropic', 'Anthropic']]);
+    assert.equal(tabsOf(lang), null);
+    assert.equal(main.draft, false);
 });

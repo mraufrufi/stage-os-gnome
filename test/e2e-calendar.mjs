@@ -39,15 +39,16 @@ try {
     await sh(`${FAKE} return 1`);
     await S.sleep(500);
 
-    await check('the bar\'s right end: the time, then Now\'s own button with Wi-Fi, sound and battery, last', async () => {
+    await check('the bar\'s right end: the time, then Now\'s own button with its one icon, last', async () => {
         const r = await sh(`const k = P._rightBox.get_children(), b = now.button;
             return {last: k[k.length - 1] === b.container, before: k[k.length - 2] === cal.container,
                 clockInCal: cal.contains(E.takeover.bar.clock), clockInNow: b.contains(E.takeover.bar.clock),
-                icons: b.status.get_children().map(i => i._stageKey), shown: b.status.get_children().filter(i => i.visible).length,
+                icons: b.status.get_children().filter(i => i.visible).map(i => i.get_style_class_name()), nowIcon: b.status.contains(b.icon) && b.icon.visible,
                 gnome: [P.statusArea.dateMenu.container.visible, P.statusArea.quickSettings.container.visible],
                 inBar: E.takeover.bar.status.contains(cal), cal: rect(cal), now: rect(b), bar: rect(E.takeover.bar.status)}`);
         assert(r.last && r.before && r.clockInCal && !r.clockInNow && r.inBar, JSON.stringify(r));
-        assert(r.icons.includes('_volumeOutput') && r.shown >= 1, `GNOME's icons on Now's button: ${JSON.stringify(r.icons)} (${r.shown} shown)`);
+        // 19 Dec, the compact bar: one icon in place of Wi-Fi, sound and battery
+        assert(r.nowIcon && r.icons.length === 1, `Now's button: ${JSON.stringify(r.icons)}`);
         assert(!r.gnome[0] && !r.gnome[1], 'GNOME\'s own date and quick settings buttons show');
         assert(r.cal.x + r.cal.w <= r.now.x + 1 && r.now.x + r.now.w <= r.bar.x + r.bar.w + 1, JSON.stringify(r));
     });

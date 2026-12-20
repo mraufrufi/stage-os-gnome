@@ -238,14 +238,21 @@ class StageSystemButton extends PanelMenu.Button {
     _init() {
         super._init(0.5, 'System monitor', false);
         this.add_style_class_name('stage-sys-button');
-        const box = new St.BoxLayout({style_class: 'stage-sys-pill', y_align: Clutter.ActorAlign.CENTER});
+        // compact (the user, 19 Dec): CPU over RAM, two short lines; the history graph is in the details
+        const box = new St.BoxLayout({style_class: 'stage-sys-pill stage-sys-lines', ...VERTICAL, y_align: Clutter.ActorAlign.CENTER});
         const tag = text => new St.Label({text, style_class: 'stage-sys-tag', y_align: Clutter.ActorAlign.CENTER});
-        this._spark = new Spark({bars: 6, style_class: 'stage-sys-mini'});
         this._cpu = new St.Label({style_class: 'stage-sys-num', y_align: Clutter.ActorAlign.CENTER});
         this._ram = new St.Label({style_class: 'stage-sys-num', y_align: Clutter.ActorAlign.CENTER});
-        for (const a of [tag('CPU'), this._spark, this._cpu, tag('RAM'), this._ram]) {
-            if (a instanceof St.Label) a.clutter_text.ellipsize = Pango.EllipsizeMode.NONE;   // never "C…"
-            box.add_child(a);
+        for (const [name, num] of [['CPU', this._cpu], ['RAM', this._ram]]) {
+            const line = new St.BoxLayout({style_class: 'stage-sys-line'});
+            const t = tag(name);
+            for (const a of [t, num]) {
+                a.clutter_text.ellipsize = Pango.EllipsizeMode.NONE;   // never "C…"
+                line.add_child(a);
+            }
+            num.x_expand = true;
+            num.x_align = Clutter.ActorAlign.END;
+            box.add_child(line);
         }
         this.add_child(box);
         this.menu.box.add_style_class_name('stage-sys-menu');
@@ -265,7 +272,6 @@ class StageSystemButton extends PanelMenu.Button {
         this._ram.text = v.memPct !== null ? `${v.memPct}%` : '—';
         if (v.memLow) this._ram.add_style_class_name('low');
         else this._ram.remove_style_class_name('low');
-        this._spark.set(sampler.cpuHistory, 100);
         this.accessible_name = `System: CPU ${v.cpu}%, memory ${v.memPct ?? '—'}%. Open for details`;
     }
 });

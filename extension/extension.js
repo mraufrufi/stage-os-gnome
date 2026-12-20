@@ -175,7 +175,8 @@ export default class StageWorldExtension extends Extension {
             // the default home: with apps open, the world comes back to Running apps, after Super and
             // after anything closes; Settings › Bar and apps can make it Stage home
             homePlace: () => this._settings.get_string('super-opens') === 'home' ? 'home' : 'running-apps',
-            sideInsets: () => this._takeover?.applied && this._takeover.barStyle === 'e'
+            // the strip's edge stays free for it; apps in the bar need no edge
+            sideInsets: () => this._takeover?.applied && this._takeover.barStyle === 'e' && this._settings.get_string('app-dock-side') !== 'bar'
                 ? {[this._settings.get_string('app-dock-side')]:stripInset(this._settings.get_string('app-icon-size'))} : {},
             beforeOpen: index => this._applicationPlaces?.canvas(index),
             presentWindow: w => this._applicationPlaces?.enter(w),
@@ -320,6 +321,7 @@ export default class StageWorldExtension extends Extension {
                 this._attachFocus();this._syncSysmon();this._world._syncGeometry();
                 if(this._takeover?.now)this._takeover.now.displayContext=()=>({index:Main.layoutManager.primaryIndex,
                     source:this._takeover.bar.status??this._takeover.now.button});
+                if(this._takeover?.now)this._takeover.now.onStageSettings=()=>{this.openSettingsAt('').catch(e=>console.warn(`stage-world: Settings: ${e.message}`));};
                 this._magnetic?.refreshGeometry();
                 if(this._world.isOpen)this._world.relayout(0);
             },
@@ -356,7 +358,8 @@ export default class StageWorldExtension extends Extension {
         });
         this._composer.enable();
         this._displayChrome=new DisplayChrome({world:this._world,settings:this._settings,enabled:()=>!!this._takeover?.applied,now:()=>this._takeover?.now,
-            onApplications:()=>this._apps.showing?this._world.activeLens?.flyToRegion('running-apps'):this._apps.open(),onSuper:()=>this._superPressed(true),onAsk:()=>this._composer.open('','bar'),onMic:()=>this.toggleMic(),onClip:()=>this._composer.pickFile(),
+            onApplications:()=>this._apps.showing?this._world.activeLens?.flyToRegion('running-apps'):this._apps.open(),
+            onRunning:index=>{const lens=this._world.forMonitor(index);return lens.isOpen?lens.flyToRegion('running-apps'):lens.open('running-apps');},onSuper:()=>this._superPressed(true),onAsk:()=>this._composer.open('','bar'),onMic:()=>this.toggleMic(),onClip:()=>this._composer.pickFile(),
             onLaunch:app=>{this._applicationPlaces.prepare(app.get_id());this._world.closeNow('apps');}});
 
         // windows: the switcher (Alt+`), snap layouts and groups, named views

@@ -42,7 +42,9 @@ export class Takeover {
         onAppWindow = null, onAppLaunch = null, onSuper = null, onReverted = null}) {
         this._appActions = {onWindow:onAppWindow,onLaunch:onAppLaunch,inWorld:()=>world.forMonitor(Main.layoutManager.primaryIndex).isOpen,
             monitor:()=>Main.layoutManager.primaryIndex,side:()=>settings.get_string('app-dock-side'),
-            icons:()=>iconSizes(settings.get_string('app-icon-size')),
+            // in the bar the icons fit its 40 px (Settings' icon size, at most medium)
+            icons:()=>{const z=iconSizes(settings.get_string('app-icon-size'));
+                return settings.get_string('app-dock-side')==='bar'?{...z,strip:Math.min(z.strip,22),button:Math.min(z.button,36)}:z;},
             // Settings › Bar and apps: pinned and running, or running only
             get runningOnly(){return settings.get_string('strip-shows')==='running';}};
         this._onMark = onMark;
@@ -85,7 +87,7 @@ export class Takeover {
             return;
         }
         this._settings.connectObject(
-            'changed::app-dock-side', guard('takeover/takeover', () => {this._world._syncGeometry();if(this._world.isOpen)this._world.relayout(0);this.bar?.apps?.sync?.();}),
+            'changed::app-dock-side', guard('takeover/takeover', () => {this._world._syncGeometry();if(this._world.isOpen)this._world.relayout(0);this.bar?.apps?.resize?.();}),
             'changed::strip-shows', guard('takeover/takeover', () => this.bar?.apps?.sync?.()),
             'changed::bar-position', guard('takeover/takeover', () => this.reapply()),
             'changed::bar-style', guard('takeover/takeover', () => this.reapply()),

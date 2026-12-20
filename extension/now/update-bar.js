@@ -34,6 +34,7 @@ export class UpdateBar {
 
         // the strip
         this.actor = new St.BoxLayout({style_class: 'stage-upbar', reactive: true, visible: false, accessible_name: 'Stage OS update'});
+        this.actor.connect('destroy', () => {this._destroyed = true;});   // the Shell quitting, without disable
         this.icon = new St.Icon({icon_name: 'software-update-available-symbolic', icon_size: 14, style_class: 'stage-upbar-icon',
             y_align: Clutter.ActorAlign.CENTER});
         this.title = new St.Label({style_class: 'stage-upbar-title', y_align: Clutter.ActorAlign.CENTER});
@@ -242,7 +243,7 @@ export class UpdateBar {
         if (this._destroyed) return;
         this._placeId = GLib.idle_add(GLib.PRIORITY_DEFAULT, guard(G, () => {
             this._placeId = 0;
-            this._place();
+            if (!this._destroyed) this._place();
             return GLib.SOURCE_REMOVE;
         }));
     }

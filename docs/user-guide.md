@@ -73,8 +73,13 @@ what's new, scrolling (point at it to stop it).
 - **The bar** at the bottom has:
   - the Stage mark (it opens Applications);
   - the search field (apps, files, settings and a calculator);
-  - your pinned and running apps;
-  - the bell, CPU and RAM, privacy lights, the time, and Now's button (Wi-Fi, sound and battery) at the right end.
+  - your pinned and running apps: in a strip at the left or right edge of the screen, or in the bar itself, after the
+    mark, with the search field in the bar's middle (Settings › Bar and apps › Apps › Where);
+  - the bell, CPU over RAM, privacy lights, the time over the date, and Now's button at the right end.
+- **Other extensions' icons** wait behind one button with a puzzle piece and how many there are, before the bell. Click
+  it: a list opens above the bar, each with its icon, its name and a pin. The icon or the name opens its own menu;
+  the pin puts it in the bar itself, up to 3. Pinned ones stay at the end of the list, where their pin takes them out.
+- **On a second display**, the Invoxity button opens that display's running apps; with none open there, Applications.
 - **A new notification** comes up out of the bell, just above the bar, and goes back into it after a few seconds
   (the pointer on it keeps it there). Click it to open the app, or ✕ to close it. Everything stays in the bell's
   list. Urgent ones, and Mantiq's needs-you in amber, stay until you close them. With Do Not Disturb on, only those
@@ -83,10 +88,10 @@ what's new, scrolling (point at it to stop it).
 - **The calendar** (click the time): the month, today in white, a dot under days with events. Below it, the day you
   pick, with Tomorrow under today. The events are your calendars in GNOME (Online Accounts: Google, Microsoft,
   Nextcloud). Click an event, or Open Calendar, to open your calendar app.
-- **Now** (the Wi-Fi, sound and battery icons at the bar's right end, Super+S or Alt+V) holds:
+- **Now** (the button with two sliders at the bar's right end, Super+S or Alt+V) holds:
   - Wi-Fi, Bluetooth, sound and brightness;
   - modes (Work, Meeting, Focus, Presenting, Travel, Night);
-  - screenshot, settings, lock and power.
+  - screenshot, GNOME Settings, **Stage OS Settings** (the Invoxity mark), lock and power.
   The battery's percentage shows on the button below 20 %, in red below 10 %. Notifications are in the bell.
 - **Settings** is at the top right of the world. Choose places, the look (dark or light, accent colour, solid or
   transparent panels, backgrounds), the bar and apps, touchpad swipes, displays and add-ons. With Mantiq, its own
@@ -151,6 +156,9 @@ With Mantiq, Stage OS Settings is the only Settings window. Below Stage OS's own
 Mantiq's: AI engines, Voice, Mail and accounts, Routines, Cards, Health and Licence. A change is saved at once. If
 Mantiq can't take it, its reason shows under the setting and the old value comes back. A button marked ↗ opens a
 web page, such as a mail sign-in or your account.
+
+In AI engines, **Answers through** is a row of tabs: **Subscription** (the Claude or ChatGPT plan you pay for) or
+**API** (a provider and its key). The second engine also has **This computer**, a model that runs on this laptop.
 
 Mantiq needs a licence key on each computer. Stage OS itself is free and needs none.
 
