@@ -2554,6 +2554,7 @@
 .stage-light .stage-install-fill.bad { background-color: #B3392F; }
 /* a line under a field: Mantiq's answer, or why a change was not saved (the old value is back) */
 .stage-settings-msg { font-size: 12px; color: #B8B8B8; padding: 0 16px 8px; }
+.stage-settings-copyrow { spacing: 8px; padding-right: 16px; }
 .stage-settings-msg.bad { color: #E8857C; }
 .stage-light .stage-settings-msg { color: #555555; }
 .stage-light .stage-settings-msg.bad { color: #B3392F; }
@@ -3223,12 +3224,19 @@
 .stage-light .stage-sys-num.low, .stage-light .stage-sys-row.low .stage-sys-key, .stage-light .stage-sys-row.low .stage-sys-value { color: #D7263D; }
 .stage-light .stage-sys-tag { color: #6f6f7d; }
 /* compact (19 Dec): CPU over RAM, no box of its own (the button's hover shows it is one) */
-.stage-sys-pill.stage-sys-lines, .stage-sys-button:hover .stage-sys-pill.stage-sys-lines, .stage-sys-button:checked .stage-sys-pill.stage-sys-lines,
-.stage-light .stage-sys-pill.stage-sys-lines, .stage-light .stage-sys-button:hover .stage-sys-pill.stage-sys-lines,
-.stage-light .stage-sys-button:checked .stage-sys-pill.stage-sys-lines { background-color: transparent; height: auto; padding: 0 6px; spacing: 1px; }
-.stage-sys-line { spacing: 6px; }
-.stage-sys-lines .stage-sys-tag { font-family: IBM Plex Mono, monospace; font-size: 9.5px; font-weight: 500; letter-spacing: 0.3px; }
-.stage-sys-lines .stage-sys-num { font-family: IBM Plex Mono, monospace; font-size: 10.5px; font-weight: 600; margin-right: 0; min-width: 26px; text-align: right; }
+.stage-sys-pill.stage-sys-rings, .stage-sys-button:hover .stage-sys-pill.stage-sys-rings, .stage-sys-button:checked .stage-sys-pill.stage-sys-rings,
+.stage-light .stage-sys-pill.stage-sys-rings, .stage-light .stage-sys-button:hover .stage-sys-pill.stage-sys-rings,
+.stage-light .stage-sys-button:checked .stage-sys-pill.stage-sys-rings { background-color: transparent; height: auto; padding: 0 4px; spacing: 6px; }
+/* CPU and RAM as two rings, the number inside (19 Dec): the bar's ink on a faint track; red when memory is low */
+.stage-sys-ring { width: 26px; height: 26px; }
+#panel.stage-bar .panel-button .stage-sys-ring-arc, .stage-sys-ring-arc { color: #EDEDF0; }
+#panel.stage-bar .panel-button .stage-sys-ring-num, .stage-sys-ring-num {
+  font-family: IBM Plex Mono, monospace; font-size: 9px; font-weight: 600; color: #EDEDF0; }
+#panel.stage-bar .panel-button .stage-sys-ring.low .stage-sys-ring-arc, #panel.stage-bar .panel-button .stage-sys-ring.low .stage-sys-ring-num { color: #E5484D; }
+.stage-light #panel.stage-bar .panel-button .stage-sys-ring-arc, .stage-light .stage-sys-ring-arc,
+.stage-light #panel.stage-bar .panel-button .stage-sys-ring-num, .stage-light .stage-sys-ring-num { color: #14141B; }
+.stage-light #panel.stage-bar .panel-button .stage-sys-ring.low .stage-sys-ring-arc,
+.stage-light #panel.stage-bar .panel-button .stage-sys-ring.low .stage-sys-ring-num { color: #D7263D; }
 .stage-light .stage-sys-mini, .stage-light .stage-sys-spark { color: #5f5f6d; }
 .stage-light .stage-sys-key { color: #5f5f6d; }
 .stage-light .stage-sys-value { color: #14141b; }

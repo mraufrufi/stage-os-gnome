@@ -17,7 +17,7 @@ try {
    const i=a=>k.indexOf(a);const sys=E._sysmon.container,now=(B.calendar??B.now).container,bell=E._takeover.now.bell?.container;
    return {order:[i(bell),i(sys),i(now)],cpu:E._sysmon._cpu.text,ram:E._sysmon._ram.text,sys:rect(sys),status:rect(B.parts.status),
     clock:rect(B.clock),place:E._settings.get_string('system-monitor')};`);
-  assert(s.place==='bar'&&/^\d+%$/.test(s.cpu)&&/^\d+%$/.test(s.ram),JSON.stringify(s));
+  assert(s.place==='bar'&&/^\d+$/.test(s.cpu)&&/^\d+$/.test(s.ram),JSON.stringify(s));
   assert(s.order[1]>=0&&s.order[1]===s.order[2]-1&&(s.order[0]<0||s.order[0]===s.order[1]-1),JSON.stringify(s));
   assert(s.sys.x>=s.status.x&&s.clock.x+s.clock.w<=s.status.x+s.status.w+1,'the time is not cut off: '+JSON.stringify(s));
   S.screenshot('sysmon-bar');

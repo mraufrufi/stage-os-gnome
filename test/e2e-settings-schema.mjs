@@ -148,6 +148,29 @@ try {
         assert(r.section === 'm:mail' && !r.opened.some(o => o.startsWith('stage:')), JSON.stringify(r));
     });
 
+    await check('an answer with a code to copy (Mantiq 0.9.14, the ChatGPT sign-in): the line selectable, Copy puts the code on the clipboard', async () => {
+        const was = fake.answers['/api/settings/run'];
+        fake.answers['/api/settings/run'] = body => (body.id === 'health'
+            ? {ok: true, line: 'Type the code BOPC-NMYRM on the page that opened.', copy: 'BOPC-NMYRM'} : was(body));
+        try {
+            await click('Health');
+            await S.sleep(300);
+            await click('Run a health check');
+            await S.waitFor(async () => (await sh(`return texts(P._body)`)).includes('Type the code BOPC-NMYRM on the page that opened.'), {what: 'the line'});
+            const r = await sh(`const b = walk(P._body, a => a.accessible_name === 'Copy BOPC-NMYRM')[0];
+                const l = walk(P._body, a => a.text === 'Type the code BOPC-NMYRM on the page that opened.')[0];
+                return {b: !!b && b.mapped, selectable: !!l?.clutter_text.selectable}`);
+            assert(r.b && r.selectable, JSON.stringify(r));
+            await click('Copy BOPC-NMYRM');
+            const got = await sh(`return await new Promise(res => imports.gi.St.Clipboard.get_default().get_text(imports.gi.St.ClipboardType.CLIPBOARD, (c, t) => res(t)))`);
+            assert(got === 'BOPC-NMYRM', `clipboard: ${got}`);
+        } finally {
+            fake.answers['/api/settings/run'] = was;
+            await click('Mail and accounts');   // where the next check expects Settings to be
+            await S.sleep(300);
+        }
+    });
+
     await check('a change elsewhere (the settings event with a new rev): read again and drawn', async () => {
         const reads = () => fake.requests.filter(r => r.startsWith('GET /api/settings/schema')).length;
         const n0 = reads();

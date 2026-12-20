@@ -16,6 +16,8 @@ import {withArrows} from './scroll-arrows.js';
 import {GROUNDS} from '../lib/grounds.js';
 
 // the maker, shown under the version (18 Dec)
+// a text an action's answer offers to copy (Mantiq 0.9.14: the ChatGPT sign-in code): plain, short, one line
+const copyable = r => (r?.ok !== false && typeof r?.copy === 'string' && /^[\x21-\x7e][\x20-\x7e]{0,63}$/.test(r.copy) ? r.copy : null);
 const INVOXITY_MARK = Gio.File.new_for_uri(import.meta.url).get_parent().get_parent().get_child('icons/invoxity.svg');
 const SUPPORT_EMAIL = 'support@invoxity.com';
 const WEBSITE = 'https://invoxity.com';
@@ -764,9 +766,23 @@ class StageSettingsPanel extends St.BoxLayout {
         }
         const m = (f.type === 'info' && !f.actions?.length) ? null : this._msgs.get(f.path);
         if (m && !(this._shownLines?.has(m.text) && !m.bad)) {
-            const l = label(m.text, `stage-settings-msg${m.bad ? ' bad' : ''}`);
+            const l = label(m.text, `stage-settings-msg${m.bad ? ' bad' : ''}`, {x_expand: true});
             l.clutter_text.line_wrap = true;
-            this._add(l);
+            if (!m.copy) {this._add(l); return;}
+            // a code to type elsewhere (the ChatGPT sign-in, 19 Dec, the user: "there should be option to copy that
+            // code"): the line can be selected, and Copy puts the code on the clipboard
+            l.reactive = true;
+            l.clutter_text.reactive = true;
+            l.clutter_text.selectable = true;
+            const row = new St.BoxLayout({style_class: 'stage-settings-copyrow', x_expand: true});
+            row.add_child(l);
+            const b = this._small('Copy', () => {
+                St.Clipboard.get_default().set_text(St.ClipboardType.CLIPBOARD, m.copy);
+                b.label = 'Copied';
+            }, `Copy ${m.copy}`);
+            b.y_align = Clutter.ActorAlign.CENTER;
+            row.add_child(b);
+            this._add(row);
         }
     }
 
@@ -775,7 +791,7 @@ class StageSettingsPanel extends St.BoxLayout {
         this._msgs.set(f.path, {text: 'Working…'});
         this._paint();
         this._opts.stage?.post('/api/settings/run', {id: a.id, args: a.args}).then(r => {
-            this._msgs.set(f.path, {text: r?.line ?? r?.error ?? (r?.ok === false ? 'Did not work.' : 'Done.'), bad: r?.ok === false});
+            this._msgs.set(f.path, {text: r?.line ?? r?.error ?? (r?.ok === false ? 'Did not work.' : 'Done.'), bad: r?.ok === false, copy: copyable(r)});
         }).catch(e => {
             this._msgs.set(f.path, {text: e.reason ?? `Did not work: ${e.message}`, bad: true});
         }).finally(() => this._repaintMantiq());
@@ -885,7 +901,7 @@ class StageSettingsPanel extends St.BoxLayout {
         // the draft tabs picked here go with it (contract 1.5: Use saves the engine chosen under them)
         const picks = this._picks.size ? Object.fromEntries(this._picks) : null;
         this._opts.stage?.post('/api/settings/run', picks ? {id: f.run, picks} : {id: f.run}).then(r => {
-            const m = {text: r?.line ?? (r?.ok === false ? 'Did not work.' : 'Done.'), bad: r?.ok === false};
+            const m = {text: r?.line ?? (r?.ok === false ? 'Did not work.' : 'Done.'), bad: r?.ok === false, copy: copyable(r)};
             if (picks && r?.ok !== false) for (const k of Object.keys(picks)) this._picks.delete(k);
             // contract 1.2: an answer may carry a page to open (the engine's sign-in page), https only
             const page = r?.ok !== false ? opensTarget(r?.opens)?.uri : null;

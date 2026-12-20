@@ -75,7 +75,7 @@ what's new, scrolling (point at it to stop it).
   - the search field (apps, files, settings and a calculator);
   - your pinned and running apps: in a strip at the left or right edge of the screen, or in the bar itself, after the
     mark, with the search field in the bar's middle (Settings › Bar and apps › Apps › Where);
-  - the bell, CPU over RAM, privacy lights, the time over the date, and Now's button at the right end.
+  - the bell, CPU and RAM as two small rings (the number inside), privacy lights, the time over the date, and Now's button at the right end.
 - **Other extensions' icons** wait behind one button with a puzzle piece and how many there are, before the bell. Click
   it: a list opens above the bar, each with its icon, its name and a pin. The icon or the name opens its own menu;
   the pin puts it in the bar itself, up to 3. Pinned ones stay at the end of the list, where their pin takes them out.

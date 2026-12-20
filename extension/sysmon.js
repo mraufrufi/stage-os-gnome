@@ -151,6 +151,47 @@ class StageSysSpark extends St.DrawingArea {
     }
 });
 
+// a small ring filled to a share, the number inside (19 Dec, the user's choice for the bar: CPU and RAM as two rings)
+const Ring = GObject.registerClass(
+class StageSysRing extends St.Widget {
+    _init(name) {
+        super._init({style_class: 'stage-sys-ring', layout_manager: new Clutter.BinLayout(), y_align: Clutter.ActorAlign.CENTER,
+            accessible_name: name});
+        this.value = 0;
+        this._arc = new St.DrawingArea({style_class: 'stage-sys-ring-arc', x_expand: true, y_expand: true});
+        this._arc.connect('repaint', guard('sysmon', () => {
+            const cr = this._arc.get_context();
+            const [w, h] = this._arc.get_surface_size();
+            const fg = this._arc.get_theme_node().get_foreground_color();
+            const scale = St.ThemeContext.get_for_stage(global.stage).scale_factor;
+            const lw = 2.4 * scale, r = Math.min(w, h) / 2 - lw / 2, cx = w / 2, cy = h / 2;
+            cr.setLineWidth(lw);
+            cr.setSourceRGBA(fg.red / 255, fg.green / 255, fg.blue / 255, 0.18);
+            cr.arc(cx, cy, r, 0, 2 * Math.PI);
+            cr.stroke();
+            const share = Math.max(0, Math.min(1, this.value / 100));
+            if (share > 0) {
+                cr.setLineCap(1);   // round
+                cr.setSourceRGBA(fg.red / 255, fg.green / 255, fg.blue / 255, 1);
+                cr.arc(cx, cy, r, -Math.PI / 2, -Math.PI / 2 + share * 2 * Math.PI);
+                cr.stroke();
+            }
+            cr.$dispose();
+        }));
+        this.label = new St.Label({style_class: 'stage-sys-ring-num', x_align: Clutter.ActorAlign.CENTER, y_align: Clutter.ActorAlign.CENTER});
+        this.label.clutter_text.ellipsize = Pango.EllipsizeMode.NONE;
+        this.add_child(this._arc);
+        this.add_child(this.label);
+    }
+
+    set(value, low = false) {
+        this.value = Number.isFinite(value) ? value : 0;
+        this.label.text = Number.isFinite(value) ? String(Math.round(value)) : '—';
+        if (low) this.add_style_class_name('low'); else this.remove_style_class_name('low');
+        this._arc.queue_repaint();
+    }
+});
+
 // a thin bar filled to a share
 const Meter = GObject.registerClass(
 class StageSysMeter extends St.Widget {
@@ -238,22 +279,15 @@ class StageSystemButton extends PanelMenu.Button {
     _init() {
         super._init(0.5, 'System monitor', false);
         this.add_style_class_name('stage-sys-button');
-        // compact (the user, 19 Dec): CPU over RAM, two short lines; the history graph is in the details
-        const box = new St.BoxLayout({style_class: 'stage-sys-pill stage-sys-lines', ...VERTICAL, y_align: Clutter.ActorAlign.CENTER});
-        const tag = text => new St.Label({text, style_class: 'stage-sys-tag', y_align: Clutter.ActorAlign.CENTER});
-        this._cpu = new St.Label({style_class: 'stage-sys-num', y_align: Clutter.ActorAlign.CENTER});
-        this._ram = new St.Label({style_class: 'stage-sys-num', y_align: Clutter.ActorAlign.CENTER});
-        for (const [name, num] of [['CPU', this._cpu], ['RAM', this._ram]]) {
-            const line = new St.BoxLayout({style_class: 'stage-sys-line'});
-            const t = tag(name);
-            for (const a of [t, num]) {
-                a.clutter_text.ellipsize = Pango.EllipsizeMode.NONE;   // never "C…"
-                line.add_child(a);
-            }
-            num.x_expand = true;
-            num.x_align = Clutter.ActorAlign.END;
-            box.add_child(line);
-        }
+        // compact (the user, 19 Dec): CPU and RAM as two small rings, the number inside; the history graph is in the
+        // details. _cpu and _ram are the numbers shown in them
+        const box = new St.BoxLayout({style_class: 'stage-sys-pill stage-sys-rings', y_align: Clutter.ActorAlign.CENTER});
+        this._cpuRing = new Ring('CPU');
+        this._ramRing = new Ring('RAM');
+        this._cpu = this._cpuRing.label;
+        this._ram = this._ramRing.label;
+        box.add_child(this._cpuRing);
+        box.add_child(this._ramRing);
         this.add_child(box);
         this.menu.box.add_style_class_name('stage-sys-menu');
         const item = new PopupMenu.PopupBaseMenuItem({reactive: false, can_focus: false, style_class: 'stage-sys-menu-item'});
@@ -268,10 +302,8 @@ class StageSystemButton extends PanelMenu.Button {
     }
 
     show(v) {
-        this._cpu.text = `${v.cpu}%`;
-        this._ram.text = v.memPct !== null ? `${v.memPct}%` : '—';
-        if (v.memLow) this._ram.add_style_class_name('low');
-        else this._ram.remove_style_class_name('low');
+        this._cpuRing.set(v.cpu);
+        this._ramRing.set(v.memPct ?? NaN, !!v.memLow);
         this.accessible_name = `System: CPU ${v.cpu}%, memory ${v.memPct ?? '—'}%. Open for details`;
     }
 });
