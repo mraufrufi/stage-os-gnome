@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // The window switcher in the Stage look: hold Alt and press ` to step through recent windows and snap groups; let go
 // of Alt to go there. Shift+` steps back, the arrows move too, Esc cancels, a click picks. GNOME's own switcher
 // machinery (the grab, letting go of Alt, the mouse) does the work; this gives it the Stage's list.

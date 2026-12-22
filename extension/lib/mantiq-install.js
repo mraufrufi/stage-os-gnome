@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Installing Mantiq from Stage OS (the user's words: "download will be gnome extension. then when user enters mantiq
 // key there should be an automatic system to download mantiq and install"). The rules, pure and tested in test/unit;
 // stage/installer.js does the work. Contract with the shop (account.invoxity.com), kept by Mantiq's session:

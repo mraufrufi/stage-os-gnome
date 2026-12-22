@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // The Stage world: shown instead of GNOME's window overview. Every open window is a live tile on one big canvas;
 // a camera (scale and position of the canvas) zooms and pans; clicking a tile flies into its window.
 import {placeOf} from '../lib/sysmon.js';

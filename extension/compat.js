@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // St.BoxLayout gained orientation in GNOME 48. Keep the GNOME 46 development VM and the GNOME 50 desktop
 // on their native property without patching GNOME's classes.
 import Clutter from 'gi://Clutter';

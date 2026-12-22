@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Notifications: a panel of their own, opened from the bell beside the clock on the date
 // pill, or GNOME's Super+V. Out of Now, which keeps controls, modes and time.
 //

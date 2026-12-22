@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // The frequently used Memory surface is native; the full map remains the Stage's own v4 viewer.
 import Clutter from 'gi://Clutter';
 import GObject from 'gi://GObject';

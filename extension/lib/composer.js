@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // The composer's thinking, without GNOME: fuzzy matching, the calculator, unit conversion, the quick actions and how
 // results are grouped and ranked. As in the template (js/shell/search.js): matching is fuzzy from the first letter
 // ("frfx" finds Firefox), the clearly strongest match leads as "Top hit", a sentence goes to Mantiq, and nothing

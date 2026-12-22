@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // The system monitor's arithmetic (the user, 16 Dec: "add system monitor widget", on the bar in his B style or as a card
 // in the world): what /proc and /sys say, turned into the figures shown. No GNOME imports, so the unit tests run it.
 

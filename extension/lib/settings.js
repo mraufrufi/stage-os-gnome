@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // What Stage OS Settings lists (world/settings-panel.js): the places on the Stage and the add-ons. Pure: tested.
 
 // Needs you, Running apps and Applications always show: Mantiq asks there, and your windows and Super land there.

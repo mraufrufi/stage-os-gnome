@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Camera maths for the world. Pure functions, no GNOME imports, so Node can test them (test/unit).
 //
 // A camera is {x, y, k}: the world point shown at the centre of the free area (the monitor below the top bar),

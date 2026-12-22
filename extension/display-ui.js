@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 import St from 'gi://St';
 // GNOME 46's physical layout can use one session-wide theme scale. Logical
 // layouts already use CSS coordinates; never enlarge them a second time.

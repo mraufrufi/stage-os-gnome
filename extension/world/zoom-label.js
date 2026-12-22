@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Canvas text drawn at the size it has on screen, while its geometry stays in world units.
 // The world layer is scaled by the camera (about 0.68 at Home on a 1920 display, up to 4 zoomed in). A plain label
 // rasterises its glyphs at the world size, so the GPU then shrinks or stretches them: below 1 thin strokes drop out

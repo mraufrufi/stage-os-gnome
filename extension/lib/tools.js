@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Everyday tools, without GNOME: clipboard history, the emoji picker's list and search, the keys sheet. Pure: no
 // GNOME imports, tested in test/unit.
 

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Installs Mantiq when the user enters a Mantiq key in Stage OS (lib/mantiq-install.js has the rules and the shop's
 // contract). The only time Stage OS talks to anything outside this computer: the key goes to the shop over https,
 // and the package comes back from it. The key is never logged, shown or written down: it goes to the shop and, as

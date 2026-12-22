@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Small, interruptible actor transitions. Native system menus retain GNOME's popup motion.
 import Clutter from 'gi://Clutter';
 import St from 'gi://St';

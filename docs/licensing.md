@@ -15,4 +15,6 @@ flowchart LR
   M[Mantiq] -.->|local API, separate product| G
 ```
 
-New source files may carry `SPDX-License-Identifier: GPL-2.0-or-later` in their first lines.
+Every source file in `extension/` carries `SPDX-License-Identifier: GPL-2.0-or-later` and `Copyright (C) 2026 Invoxity
+Inc.` in its first lines; a new file starts with the same two. `extension/lib/decide.js` is the exception: Mantiq's
+shared rule file under the MIT licence, kept byte for byte.

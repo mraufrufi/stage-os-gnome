@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // The update bar (19 Dec 2026, the design "Stage OS update bar"): when a newer Stage OS is ready, a thin blue strip
 // rises from behind the top of the ask bar, as wide as the bar: "Stage OS 1.2.23 is ready", what's new scrolling
 // slowly (the pointer on it stops it), What's new, Download and an arrow that folds it. Folded, a thin blue line stays

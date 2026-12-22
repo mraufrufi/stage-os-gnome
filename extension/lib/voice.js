@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Asking and hearing Mantiq, without GNOME (the Stage's page: index.html say() and the mic). Pure: tested in test/unit.
 
 // The page's sentences for its voice (index.html:2231): up to . ! ? and Urdu's ۔ ؟

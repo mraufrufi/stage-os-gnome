@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // A picker in the Stage glass: a search field, and a list or a grid under it. Typing narrows it; the arrows move
 // the choice, Enter or a click picks, Esc or a click outside closes. Clipboard history, emoji and the keys sheet
 // are pickers.

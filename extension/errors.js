@@ -1,4 +1,6 @@
 // controxity-sdk
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Error reports to Controxity (Invoxity's error service), only while Settings › Privacy › Send error reports is on
 // (send-error-reports, off by default). What goes: lib/error-report.js. Queued, sent every 60 s or at 50; a failed
 // send is dropped. The key below can only post errors. Once per version it also says "this copy is up on version X"

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Opens the Stage's own viewer in a borderless Stage OS window (viewer/app.js, WebKitGTK), one at a time: a new
 // target closes the one before. Nothing is rebuilt: it is the Stage's page in its viewer-only mode.
 // Videos play in a window of their own, the player ("Now playing", 11 Dec): 16:9, in the world as a place, the lens

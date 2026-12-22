@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Windows, without GNOME: what the switcher lists, snap layouts and their zones, and named views. Pure: no GNOME
 // imports, tested in test/unit.
 

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // A newer Stage OS? (lib/stage-update.js has the rules.) About two minutes after log-in and then once a day, while
 // "Check for Stage OS updates" is on (Settings › Privacy), Stage OS asks the shop GET /api/v1/latest/stage-os: no key,
 // no name, nothing about the user. With Beta testing on (update-channel 'staging'), it asks ?channel=staging: the build

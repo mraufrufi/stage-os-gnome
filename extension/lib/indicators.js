@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Other extensions' icons on the bar (19 Dec 2026, the user: "how to show other extensions if there?"): pure rules, tested
 // in test/unit. GNOME's own panel items are never "other"; up to PIN_MAX of the others sit in the bar itself, the rest
 // behind the Extensions button.

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // From a full-screen app, the world comes back with Super (GNOME's overlay key, as always) and with the top-left
 // screen corner: GNOME's own hot corner does nothing over a full-screen window, so this one is there only then
 // (setting fullscreen-corner).

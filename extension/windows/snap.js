@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Snap layouts, snap assist and snap groups. Super+Z on a window opens the layouts (halves, thirds, quarters...);
 // pick a zone and the window goes there; then snap assist asks which window takes each other zone (Esc leaves it
 // empty). Two or more windows arranged this way are a snap group, which the switcher brings back in one step.

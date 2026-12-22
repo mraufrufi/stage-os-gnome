@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Three-finger swipes do Stage OS's actions (Settings › Touchpad). GNOME's own two three-finger trackers (workspaces
 // left and right, the overview up and down) are quieted while this is on, by allowing them no mode; off, and when
 // Stage OS goes off, they get their modes back exactly. The swipe is read on the stage, before any app sees it.

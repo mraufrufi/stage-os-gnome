@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Stage v4: calm home, directional places, and evidence-backed relationship hubs. No GNOME imports.
 import {awayCard} from './away.js';
 import {appLink} from './cardtools.js';

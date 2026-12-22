@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // "Happening now" in Now: what apps are using right now (the screen being recorded
 // or shared, the microphone, the camera, location), each as an amber card with Stop where GNOME can stop it. The
 // same reading and stopping as the privacy lights beside the pill (focus/privacy.js): GNOME's own sources.

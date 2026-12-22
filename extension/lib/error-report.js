@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // What one error report holds (Controxity's signals API, POST /api/v1/signals): the kind of error and where in Stage
 // OS's own code it happened. Never the message, a file outside Stage OS beyond its last two path parts, or a name.
 export const PENDING = 'pub_PENDING';

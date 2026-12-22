@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Per-app volume, without GNOME: which of the sound server's playback streams are apps to set, their names, and
 // levels. Pure: no GNOME imports, tested in test/unit.
 

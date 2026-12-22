@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // What the installed copy says about itself (its VERSION file, written by tools/package.sh or tools/release.sh)
 // A release:      "Stage OS 1.0.0 · commit ab06be7 (17 Dec 2026 13:00)"
 // A test build:   "Build 24 · commit ab06be7 (13 Dec 2026 01:00) · what is new"

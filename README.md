@@ -7,7 +7,7 @@ once.
 
 ![A notification comes up out of the bell, above the bar](docs/shots/banner.png)
 
-Made by [Invoxity Inc.](https://invoxity.com) · open source under GPL-2.0-or-later · current release **1.2.22**
+Made by [Invoxity Inc.](https://invoxity.com) · open source under GPL-2.0-or-later · current release **1.2.28**
 
 ## What it does
 
@@ -45,7 +45,7 @@ flowchart LR
 
 1. Download the package: [stage-os.deb](https://account.invoxity.com/download/stage-os.deb)
    (or the [zip](https://account.invoxity.com/download/stage-os), which installs for your user only with `./install.sh`).
-2. Install it: `sudo apt install ./stage-os_1.2.22_all.deb`
+2. Install it: `sudo apt install ./stage-os_*_all.deb`
 3. Log out and back in.
 
 To switch it off, use the Extensions app (or `gnome-extensions disable stage-world@invoxity.com`). To remove it:
@@ -91,4 +91,6 @@ Email [support@invoxity.com](mailto:support@invoxity.com) or open an issue here.
 ## Licence
 
 GPL-2.0-or-later ([LICENSE](LICENSE)), © Invoxity Inc. The bundled IBM Plex fonts are under the SIL Open Font License
-1.1. See [docs/licensing.md](docs/licensing.md).
+1.1. Each source file in `extension/` starts with its notice (`SPDX-License-Identifier: GPL-2.0-or-later` and
+`Copyright (C) 2026 Invoxity Inc.`). `extension/lib/decide.js` is Mantiq's shared rule file under the MIT licence, kept
+unchanged. See [docs/licensing.md](docs/licensing.md).

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Mantiq's Stage cards in the Stage OS world, by the Stage's own rules (Assistant/stage/public/lens.js layout and
 // regionOf, aging.js, index.html's tiles). Pure: no GNOME imports, tested in test/unit.
 //

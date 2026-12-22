@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // The composer: one search in the world. Typing in the world, a click on the bar's field, or typing in GNOME's app
 // grid opens it over the bar: a field where the bar's field is and the results above it, in the template's groups
 // (Top hit, Apps, Windows, Files, Settings, Actions, the other apps' providers, Calculator, Web, Mantiq).

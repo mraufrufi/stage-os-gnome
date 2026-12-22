@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Keeps what the places need while the extension is on: when each window was last used, which windows the user
 // grew back from dots, and which group he dragged a window to (remembered in the extension's settings).
 import GLib from 'gi://GLib';

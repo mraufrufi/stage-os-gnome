@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // The week-of-use log: what the user does in the world, kept only on this laptop. Pure: tested in test/unit.
 // Only these events and fields are ever written; window titles never are (apps are named by their app id).
 

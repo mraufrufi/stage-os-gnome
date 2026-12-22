@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Secondary displays contain application controls only; the complete Stage stays on the primary.
 import Clutter from 'gi://Clutter';
 import Gio from 'gi://Gio';

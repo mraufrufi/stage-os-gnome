@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Mantiq's licence for Stage OS (lib/licence.js has the rules): reads GET /api/licence when the Stage is there, keeps
 // the last answer for a day (mantiq-licence-cache), and says when what Stage OS shows of Mantiq changes. Behind the
 // switch mantiq-licence: off, nothing is read and everything is as before.

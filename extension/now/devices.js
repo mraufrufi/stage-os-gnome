@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Balanced's device presentation. System controls and their actions remain GNOME's;
 // submenu actors temporarily occupy the device column rather than a clipped overlay.
 import Clutter from 'gi://Clutter';

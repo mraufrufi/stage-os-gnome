@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // A list that scrolls with no bar drawn over it (Settings' and History's side lists): small arrows say it goes on,
 // one at the top while rows are above, one at the bottom while rows are below, each on a soft fade into the panel;
 // a click scrolls a few rows. Wheel, touchpad and keyboard scroll as before; the arrows take no keyboard focus, and

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // The Stage's ground, as Mantiq's Stage draws it (Assistant/stage/public/index.html, drawStars): a flat ground with
 // three layers of 70 faint stars that drift with the camera (the far ones least). Pure: tested in test/unit.
 

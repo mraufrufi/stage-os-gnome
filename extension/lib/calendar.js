@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // The calendar that opens from the time on the bar (19 Dec 2026, the user's design): the month, and the picked
 // day's events from GNOME's calendar server. Plain logic, no GNOME imports, so the unit tests can run it.
 

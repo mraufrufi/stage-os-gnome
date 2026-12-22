@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // The system monitor (the user, 16 Dec: "add system monitor widget", "add option in setting to put on bar or as card",
 // "bar B style"): CPU, memory, disk and network from /proc and /sys, read every 2 s only while something shows them.
 // On the bar: CPU with a tiny graph and RAM beside the battery; a click opens the details above. As a card: the

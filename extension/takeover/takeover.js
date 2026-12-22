@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // The takeover: with the extension on, Stage OS is the desktop. GNOME's top bar becomes the Stage's glass bar (at
 // the bottom, as in the template), the wallpaper becomes the Stage's ground, and home is the world: it is there
 // at login and when the last window closes.

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Library presentation; catalog ownership, learning and launching remain unchanged.
 import {allGroups} from './apps.js';
 const ORDER=['Work','Internet','Trading','Media','Games','Education','Utilities','System','Other'];

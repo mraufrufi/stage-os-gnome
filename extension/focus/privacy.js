@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Privacy lights: whenever an app has the microphone, the camera, location or the screen, a light shows in the bar
 // beside Now's pill; a click lists who has what, with Stop where GNOME can stop it. Never optional, as in the
 // template. Everything is read from what GNOME already tracks (its own privacy indicators' sources): the sound

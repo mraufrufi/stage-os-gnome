@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Applications, without GNOME: kinds, the usage rows (For now, Most used this week, Quiet, New today), A-Z with its
 // letter index, the Launcher's search, recent files, where an app came from and how it is removed, and which drives
 // get a device chip. Pure: tested in test/unit/apps.test.mjs.

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Where regions, tiles and dots sit in the world. Pure: no GNOME imports, tested in test/unit.
 //
 // World units are screen pixels at zoom 1. A tile shows its window at scale s (about a third of its size), so

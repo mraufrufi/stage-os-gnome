@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Stage OS as one screen of Mantiq's Stage (127.0.0.1:8796), like the browser and the phone: one long read of its
 // event stream (/events?screen=stage-os) keeps the whole Stage here (cards, decisions, Mantiq's line, answers), and
 // what the user does in Stage OS (a card's button, Approve, his words) goes to the Stage as the Stage's own page sends

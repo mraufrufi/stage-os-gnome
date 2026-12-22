@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Pictures for Mantiq, without GNOME: the Stage page's names and wording (stage/public/js/app.js addFiles and
 // submit). Pure: tested in test/unit.
 

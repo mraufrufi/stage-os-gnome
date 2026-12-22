@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Native Stage v4 card: title and status, content, progress and actions, then source/age in a quiet footer.
 // Importance colours the border; amber marks requests. Expanded cards retain the complete content.
 // Old cards are dots (CardDot) that grow back when tapped.

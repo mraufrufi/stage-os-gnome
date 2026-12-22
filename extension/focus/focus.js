@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Focus modes: Do Not Disturb with a purpose. A mode turns on GNOME's own Do Not Disturb (show-banners), so GNOME
 // holds the banners back and its switch in Now shows it; Work lets the apps on its list through. What was held back
 // is counted on the bar's focus chip, and when the mode ends one notification says what came. GNOME's switch and

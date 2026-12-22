@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Everyday tools: clipboard history (Super+Shift+V), emoji (Super+Shift+E) and the keys sheet (Super+/), each a
 // picker in the Stage glass. What they pick goes into the app that had the keyboard: through the input method, as
 // the on-screen keyboard types, or (an app without one) from the clipboard with the paste keys. Every change to GNOME

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Stage OS Settings: a panel from the top row's Settings
 // button, as the mock (output/settings-design). Places on the Stage, the look and its background, the bar and the
 // app strip, the displays and the add-ons. Everything is Stage OS's own setting (gsettings stage-world); GNOME's

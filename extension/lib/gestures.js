@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Three fingers on the touchpad (11 Dec, the user: "left to right or right to left change apps, bottom to up show
 // stage"): which way a swipe went, from the fingers' motion. Pure: tested in test/unit.
 

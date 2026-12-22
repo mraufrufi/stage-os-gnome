@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // A window nobody used for hours: a small round dot at its place's edge with the app's name. Click grows it back.
 import Clutter from 'gi://Clutter';
 import GObject from 'gi://GObject';

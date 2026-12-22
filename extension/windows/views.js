@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Named views: "save this as morning" keeps where every window is (its app, title, place, size, workspace, and
 // whether it was maximised or minimised); "morning" brings it back: open windows go to their places, and the apps
 // that are not open are started and their new windows placed as they appear. Kept in our own settings only.

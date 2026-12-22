@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Mantiq's licence in Stage OS. Mantiq becomes a
 // product: its parts show in Stage OS only with a licence. Enforcement is Mantiq's own (an answer on this computer is
 // easy to fake); this only decides what Stage OS shows. Behind the switch mantiq-licence, on since Mantiq's

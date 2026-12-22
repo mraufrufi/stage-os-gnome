@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // A window in the world: its live picture (a clone, so it keeps updating) on glass, and its app and title under it.
 import Clutter from 'gi://Clutter';
 import GObject from 'gi://GObject';

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // The Stage's top row in Stage OS, as Mantiq's Stage v4 draws it (public/js/app.js, clean.js, mind.js; read only):
 // the three numbers (needs you · in motion · done today), the NOW / NEXT strip, the Mantiq chip and History.
 // Pure: no GNOME imports, unit-tested by Node.

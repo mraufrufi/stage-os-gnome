@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // "While you were away" on Stage OS (Stage contract v1, section 3): what happened since the user last said "Got it" on
 // any screen. The Stage keeps one marker for every screen (awaySeen): GET /away without since reads after it, and
 // "Got it" here (POST /away/seen) clears it on the page too; a `seen` event from another screen clears it here.

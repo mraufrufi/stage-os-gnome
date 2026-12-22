@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // The bottom bar, borrowing GNOME's panel contents and restoring them on disable. Since 12 Dec it is one bar (the user:
 // "combine these together"): Mantiq's mark (Super), the ask field and the status sit on one surface, centred (A) or
 // edge to edge (B, Settings › Bar and apps). The app strip floats on its own at the side.

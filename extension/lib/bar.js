@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // The bar's plain logic (no GNOME imports, so the unit tests can run it): where the bar goes, the clock text, and
 // which apps the bar shows.
 

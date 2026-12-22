@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // One motion rhythm, in milliseconds. Pure so distance/reduced-motion policy is testable.
 import {clamp} from './camera.js';
 export const MOTION=Object.freeze({feedback:100,content:140,enter:180,exit:120,reflow:240,step:140,flight:500});

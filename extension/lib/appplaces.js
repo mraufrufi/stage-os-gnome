@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-2.0-or-later
+// Copyright (C) 2026 Invoxity Inc.
 // Applications own their places; windows and dialogs never change application identity when focus/age changes.
 export const applicationRegion = id => `app:${encodeURIComponent(String(id))}`;
 export const isApplicationRegion = id => typeof id === 'string' && id.startsWith('app:');
