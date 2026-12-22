@@ -7,7 +7,7 @@ once.
 
 ![A notification comes up out of the bell, above the bar](docs/shots/banner.png)
 
-Made by [Invoxity Inc.](https://invoxity.com) · open source under GPL-2.0-or-later · current release **1.2.28**
+Made by [Invoxity Inc.](https://invoxity.com) · open source under GPL-3.0-or-later · current release **1.2.29**
 
 ## What it does
 
@@ -90,7 +90,8 @@ Email [support@invoxity.com](mailto:support@invoxity.com) or open an issue here.
 
 ## Licence
 
-GPL-2.0-or-later ([LICENSE](LICENSE)), © Invoxity Inc. The bundled IBM Plex fonts are under the SIL Open Font License
-1.1. Each source file in `extension/` starts with its notice (`SPDX-License-Identifier: GPL-2.0-or-later` and
+GPL-3.0-or-later ([LICENSE](LICENSE)), © Invoxity Inc. Versions before 1.2.29 were under
+GPL-2.0-or-later. The bundled IBM Plex fonts are under the SIL Open Font License
+1.1. Each source file in `extension/` starts with its notice (`SPDX-License-Identifier: GPL-3.0-or-later` and
 `Copyright (C) 2026 Invoxity Inc.`). `extension/lib/decide.js` is Mantiq's shared rule file under the MIT licence, kept
 unchanged. See [docs/licensing.md](docs/licensing.md).

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // Stage OS's notification banner, the parts without GNOME: which notifications get one, where it sits, how long it
 // stays. The banner itself is now/banner.js. Design: the canvas "Stage OS notification banner", agreed 18 Dec 2026

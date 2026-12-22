@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // Applications Library. Real launch, search and management actions use the existing controller.
 import Clutter from 'gi://Clutter';

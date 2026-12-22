@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // The Stage's own viewer in a borderless Stage OS window: documents, PDFs, pictures, galleries, videos and the
 // memory map, exactly as the Stage shows them (its viewer-only page), not rebuilt. Only a Stage on this computer.

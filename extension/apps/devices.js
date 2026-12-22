@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // The device chip: beside the ask bar's time, only while a removable
 // drive is mounted, gone when it is unplugged. Its menu: the drive and its free space, Open in Files, Eject safely.

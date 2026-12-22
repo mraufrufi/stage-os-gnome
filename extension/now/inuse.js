@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // "Happening now" in Now: what apps are using right now (the screen being recorded
 // or shared, the microphone, the camera, location), each as an amber card with Stop where GNOME can stop it. The

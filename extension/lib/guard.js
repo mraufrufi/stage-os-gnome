@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // Every callback Stage OS gives GNOME runs through guard(area, fn) (tools/guard-callbacks.mjs adds it): an error is
 // logged as before and, when Settings › Privacy › Send error reports is on, reported (errors.js sets the reporter).

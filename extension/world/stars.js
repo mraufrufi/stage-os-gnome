@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // The Stage's ground (the world's and the desktop's), drawn with Cairo: the stars as on Mantiq's Stage, or another
 // background from Settings › Look (lib/grounds.js). In the world the stars and patterns drift with the camera; the

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // Stage OS's notification banner (18 Dec 2026, the design "Stage OS notification banner": with the ask bar, at the
 // bottom in the middle, on the bell, gone after a few seconds).

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // Focus modes and privacy lights, without GNOME. Pure: no GNOME imports, tested in test/unit.
 //

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // Applications has one view: the Library place in the world. The device chip and fullscreen corner
 // continue to use the same catalog and world controller.

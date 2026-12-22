@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // Library widgets: app icons, labels, grouped search results, management menus and removal confirmation.
 import {VERTICAL} from '../compat.js';

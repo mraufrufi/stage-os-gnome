@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // History as a window like Settings (18 Dec, docs/design/history-window.html): the days in a side list (Today,
 // Yesterday, this week's weekdays, then dates), the chosen day's conversation beside it, Find in this day and Search

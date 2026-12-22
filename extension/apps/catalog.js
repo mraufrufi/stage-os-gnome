@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // What Applications knows: GNOME's own app list (Shell.AppSystem: the desktop entries of apt, snap, Flatpak and
 // the user's own, NoDisplay and Hidden respected), installs and removals as they happen, the pinned apps (GNOME's

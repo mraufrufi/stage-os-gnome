@@ -24,5 +24,5 @@ Mantiq
   Stage OS works on its own. Mantiq, the assistant, adds Ask, Stage home, decisions and Memory when it is
   installed and licensed on this computer. Stage OS only talks to Mantiq on this computer (127.0.0.1).
 
-Licence: GPL-2.0-or-later (LICENSE). Fonts: IBM Plex, SIL Open Font License (fonts/*-OFL.txt).
+Licence: GPL-3.0-or-later (LICENSE). Fonts: IBM Plex, SIL Open Font License (fonts/*-OFL.txt).
 © Invoxity Inc.

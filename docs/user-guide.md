@@ -1,6 +1,6 @@
 # Stage OS for GNOME: user guide
 
-Stage OS 1.2 · for Ubuntu 26.04 with GNOME 50 · © Invoxity Inc. · GPL-2.0-or-later
+Stage OS 1.2 · for Ubuntu 26.04 with GNOME 50 · © Invoxity Inc. · GPL-3.0-or-later
 
 Stage OS turns GNOME into one calm desktop. It adds a bar at the bottom, makes your apps places in one world you can
 zoom through, and gives you **Now**, one panel for notifications, controls and your calendar. It is a GNOME Shell
@@ -213,5 +213,5 @@ flowchart LR
 
 ## Licence
 
-Stage OS for GNOME is free software under the GNU General Public License, version 2 or (at your option) any later
-version (`LICENSE`). The IBM Plex fonts keep their SIL Open Font License (`fonts/*-OFL.txt`).
+Stage OS for GNOME is free software under the GNU General Public License, version 3 or (at your option) any later
+version (`LICENSE`). Versions before 1.2.29 were under version 2 or later. The IBM Plex fonts keep their SIL Open Font License (`fonts/*-OFL.txt`).

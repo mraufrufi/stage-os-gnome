@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // Pictures for Mantiq from Stage OS, as the Stage's page attaches them (stage/public/js/app.js addFiles and submit):
 // each one goes to the Stage's /upload (raw bytes, ?name=), and the question carries "[Attached files: <paths>]".

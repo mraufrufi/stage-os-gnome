@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // What Stage OS Settings lists (world/settings-panel.js): the places on the Stage and the add-ons. Pure: tested.
 

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // Mantiq's settings in Stage OS Settings (Stage contract 1.1, section 6b): GET /api/settings/schema lists Mantiq's
 // sections and their fields; Stage OS draws them with its own controls and sends each change back. Mantiq owns them.

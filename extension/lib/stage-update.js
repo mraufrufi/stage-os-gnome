@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // Is there a newer Stage OS? (18 Dec: "the only need is to show the user an update is available"). Pure rules, tested
 // in test/unit: the shop's answer read safely, versions compared. Stage OS never installs itself: the user downloads

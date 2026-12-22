@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // What is playing, in Now's right column: every media
 // player GNOME knows (MPRIS: Firefox, Spotify, Rhythmbox, a video in Chrome...) with its cover, title, artist, and

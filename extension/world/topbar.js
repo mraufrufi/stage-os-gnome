@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // The Stage's top row over the world, as Mantiq's Stage v4 draws it (public/v4.html #top, #nowbar, #v3chips;
 // css/next.css, stage.css; js/app.js, mind.js): on the right the three numbers (needs you · in motion · done

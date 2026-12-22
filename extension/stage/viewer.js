@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // Opens the Stage's own viewer in a borderless Stage OS window (viewer/app.js, WebKitGTK), one at a time: a new
 // target closes the one before. Nothing is rebuilt: it is the Stage's page in its viewer-only mode.

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // Now's plain logic (no GNOME imports, so the unit tests can run it): the time strip (day and week), the header
 // line, and when the battery shows in the bar's pill.

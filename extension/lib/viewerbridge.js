@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // The host bridge for Mantiq's pages in Stage OS's window (the Stage contract, section 5; Mantiq's session, 16 Dec):
 // the page calls window.stageOS.go(target), .close() or .openExternal(url) and falls back to its own behaviour when

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // Reading the Stage (Mantiq's Stage on this computer) for Stage OS: the chip and the world. Pure: no GNOME imports,
 // tested in test/unit. What the user sends goes through stage/client.js.

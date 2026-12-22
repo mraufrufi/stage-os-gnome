@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // The sizes canvas text is drawn at (world/zoom-label.js). A few fixed steps, 25% apart, not any size: every distinct
 // size of every glyph stays in the shell's glyph cache for good (Clutter never evicts it), and on 13 Dec, after

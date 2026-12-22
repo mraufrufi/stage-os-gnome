@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // Stage world: the Activities overview (Super, the hot corner, the Activities button) opens the Stage world instead
 // of GNOME's window overview. Typing searches in the composer (ours, over the bar); the app grid (Super+A) stays

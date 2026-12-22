@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // An undo stack for the takeover: every change to GNOME pushes the step that takes it back. run() takes them back in
 // reverse order; one step that fails does not stop the others (GNOME must come back even if one part broke).

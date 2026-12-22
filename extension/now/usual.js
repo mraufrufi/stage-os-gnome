@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // Now's "Not usual": only the switches that differ from what the user usually has (or from what the mode on wants), each
 // with Set back and Keep as usual. Hidden when everything is as usual. The switches are GNOME's own: Wi-Fi

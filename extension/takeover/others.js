@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // The icons other GNOME extensions put on GNOME's panel, as Stage OS's bar shows them (19 Dec 2026): found in
 // Main.panel.statusArea, never GNOME's own items nor Stage OS's. Shared by the bar (split-bar.js) and Settings.

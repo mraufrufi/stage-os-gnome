@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // One motion rhythm, in milliseconds. Pure so distance/reduced-motion policy is testable.
 import {clamp} from './camera.js';

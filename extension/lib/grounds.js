@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // The Stage's backgrounds (Settings › Look, 11 Dec): what each is called and how it is drawn, in plain numbers so
 // world/stars.js paints them with Cairo and the tests can check them. Calm greys only; amber stays for needs-you.

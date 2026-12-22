@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // Now: controls, modes and time, opened from the clock on the date pill, Alt+V, or GNOME's quick settings key
 // (Super+S). Notifications left Now on 11 Dec: they have their own panel from the bell beside the clock

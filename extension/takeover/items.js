@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // The things Stage OS puts in the bar: the Stage mark (home), the open apps, the composer field and the clock.
 import Clutter from 'gi://Clutter';

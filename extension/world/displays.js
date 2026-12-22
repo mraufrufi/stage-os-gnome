@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // One canvas per logical display. Native apps on sibling displays remain interactive.
 import Clutter from 'gi://Clutter';

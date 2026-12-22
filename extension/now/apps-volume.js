@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // Per-app volume in Now's controls: every app playing sound, with its own slider and mute, from GNOME's own mixer
 // (the sound server's playback streams). Hidden while nothing plays.

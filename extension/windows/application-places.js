@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // A focused app keeps its native window size. Other applications are temporarily minimized, so their
 // invisible windows cannot receive input. The canvas and off restore them for live previews.

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // "Only what isn't usual", without GNOME (the template's js/shell/situations.js): the usual state is what the user normally
 // has (taken once from the first state seen, then changed only by "Keep as usual"); Now shows the watched switches

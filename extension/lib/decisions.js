@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // Decisions in three steps on Stage OS (Stage contract v1, section 6): 1 Explanation, 2 Plan, 3 Decide, by Mantiq's
 // own shared rules (lib/decide.js, copied from the Stage's /shared/decide.mjs by tools/vendor-decide.sh, never edited

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // Relationship lines render in display coordinates, so zoom never magnifies a cached canvas or label.
 import GObject from 'gi://GObject';

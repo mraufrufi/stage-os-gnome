@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // Writes the week-of-use log to ~/.local/state/stage-world/usage.jsonl (XDG state folder). Local only: nothing
 // here opens a network connection. Off with the `usage-log` setting.

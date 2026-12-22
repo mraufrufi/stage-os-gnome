@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // Stage OS Settings: a panel from the top row's Settings
 // button, as the mock (output/settings-design). Places on the Stage, the look and its background, the bar and the

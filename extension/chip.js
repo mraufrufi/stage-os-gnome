@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // The Mantiq chip in the top bar: what Mantiq is doing and how many things need the user, from the Stage on this computer
 // (stage/client.js, shared with the world). A click opens the Stage. It sends nothing and touches no other app.

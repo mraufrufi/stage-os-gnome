@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // Hearing and speaking with Mantiq in Stage OS, as the Stage's page does: Mantiq's answers spoken with the Stage's
 // own voice (its /tts, Piper, sentence by sentence, at the page's rate with the pitch kept), and the user's words heard

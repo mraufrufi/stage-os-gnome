@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // What the user can do with any card in the world (the user, 12 Dec: "if I have to perform some action, how can I? No way to
 // move forward or dismiss or go into detail or go to the application; it should be for everything: Needs you, Found

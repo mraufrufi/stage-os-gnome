@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // The natural backgrounds: soft layered
 // shapes from nature, each in a dark and a light version. A scene is a list of plain shapes on a 640 × 360 canvas

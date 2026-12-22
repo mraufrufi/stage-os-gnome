@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // Windows in Stage OS: the switcher (Alt+`), snap layouts and snap groups (Super+Z), named views. Every change to
 // GNOME goes through one undo stack, so off gives GNOME's own back at once.

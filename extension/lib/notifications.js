@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // The Notifications panel.
 // Pure: GNOME's notifications come in as plain items, the panel's rows go out. No GNOME imports; unit-tested.

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // The Stage's accent: amber as before,
 // or another that reads on the dark and the light ground. The stylesheet's .stage-accent-<id> rules (tools/accent.py)

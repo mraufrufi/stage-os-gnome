@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // Library search: the apps (our fuzzy matching, as the composer),
 // files and settings from GNOME's own search providers (the very ones its overview holds: Files and Settings), and

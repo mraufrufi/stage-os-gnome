@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: GPL-2.0-or-later
+// SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // Asking and hearing Mantiq, without GNOME (the Stage's page: index.html say() and the mic). Pure: tested in test/unit.
 
