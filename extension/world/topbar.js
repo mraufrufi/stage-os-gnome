@@ -144,7 +144,12 @@ class StageTopBar extends St.Widget {
         for (const a of [this.counts, this.conn, this.fresh, this.historyButton]) a.visible = primary;
         if (main) this.settingsPanel?.setMantiq?.(primary);
         this.mindButton.visible = primary;
-        if (!primary) {this.now.hide(); this.closePanels();}
+        // Mantiq's panels go with it; Stage OS's own Settings stays open on the main display (21 Dec: the licence ending
+        // closed it, from Settings › Licence, where its key goes)
+        if (!primary) {
+            this.now.hide();
+            if (main) {this.mindPanel.hide(); this.historyPanel.hide();} else this.closePanels();
+        }
         this._placeRows();
         // Mantiq's panel: under the chips on the right
         this.mindPanel.set_position(width - 16 - 360, top + 100);

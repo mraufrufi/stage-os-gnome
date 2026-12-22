@@ -360,6 +360,10 @@
       <default>''</default>
       <summary>The newer Stage OS the user said Not now to: no notification for it (Settings still names it)</summary>
     </key>
+    <key name="update-channel" type="s">
+      <default>''</default>
+      <summary>Beta testing (Settings › Privacy): 'staging' asks the shop for the Stage OS build under test, before everyone else (the release when there is none); '' is the normal release</summary>
+    </key>
     <key name="send-error-reports" type="b">
       <default>false</default>
       <summary>Send error reports: when Stage OS fails, the kind of error and where in Stage OS's own code (Controxity). Off until the user turns it on</summary>

@@ -67,6 +67,9 @@ what's new, scrolling (point at it to stop it).
   installer; log out and back in afterwards. Stage OS never installs anything by itself.
 - The **arrow** folds the bar: a thin blue line stays along the bar's top. Click the line to open the bar again.
 - Stage OS asks for a newer version once a day. Switch it off in Settings › Privacy › Check for Stage OS updates.
+- **Beta testing** (Settings › Privacy, off at first): get new Stage OS versions before everyone else. They may have
+  bugs. Turn it off and the next update is the newest release; nothing goes back to an older version. Mantiq has its
+  own Beta testing switch in Settings › Licence.
 
 ## Finding your way
 

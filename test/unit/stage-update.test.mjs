@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {compareVersions, readLatest, updateToShow, readNotes, fileName, stripRect} from '../../extension/lib/stage-update.js';
+import {compareVersions, latestUrl, readLatest, updateToShow, readNotes, fileName, stripRect} from '../../extension/lib/stage-update.js';
 
 const SHOP = 'https://account.invoxity.com';
 const answer = {product: 'stage-os', version: '1.2.7',
@@ -64,4 +64,21 @@ test('the strip: as wide as the bar less its insets, behind its top edge; under 
     assert.deepEqual(stripRect({bar: {x: 500, y: 1000, w: 920, h: 64}, monitor}), {x: 518, y: 968, w: 884, h: 40, below: false});
     assert.deepEqual(stripRect({bar: {x: 500, y: 1000, w: 920, h: 64}, monitor, folded: true}), {x: 518, y: 992, w: 884, h: 16, below: false});
     assert.deepEqual(stripRect({bar: {x: 0, y: 0, w: 1920, h: 40}, monitor}), {x: 18, y: 32, w: 1884, h: 40, below: true});
+});
+
+test('the channel: staging asks ?channel=staging; empty or anything else, the normal release', () => {
+    assert.equal(latestUrl(SHOP), `${SHOP}/api/v1/latest/stage-os`);
+    assert.equal(latestUrl(SHOP, ''), `${SHOP}/api/v1/latest/stage-os`);
+    assert.equal(latestUrl(SHOP, 'staging'), `${SHOP}/api/v1/latest/stage-os?channel=staging`);
+    assert.equal(latestUrl(SHOP, ' staging '), `${SHOP}/api/v1/latest/stage-os?channel=staging`);
+    assert.equal(latestUrl(SHOP, 'beta'), `${SHOP}/api/v1/latest/stage-os`);
+    assert.equal(latestUrl(SHOP, null), `${SHOP}/api/v1/latest/stage-os`);
+});
+
+test('a staging answer reads like the normal one (its urls carry ?channel=staging)', () => {
+    const s = {...answer, channel: 'staging', deb: {...answer.deb, url: `${SHOP}/download/stage-os.deb?channel=staging`}};
+    const l = readLatest(s, SHOP);
+    assert.equal(l.url, `${SHOP}/download/stage-os.deb?channel=staging`);
+    assert.equal(l.version, '1.2.7');
+    assert.equal(fileName(l.url, l.version, l.kind), 'stage-os.deb');
 });

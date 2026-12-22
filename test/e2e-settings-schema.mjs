@@ -30,8 +30,12 @@ let lic = LICENSED, schema = () => licensed;
 fake.json['/api/licence'] = () => lic;
 fake.json['/api/settings/schema'] = () => schema();
 fake.json['/api/engines'] = {main: {name: 'Claude Code', state: 'ok'}, second: {name: 'Off', on: false}};
-fake.answers['/settings/save'] = body => (body.path === 'voice.rate'
-    ? {__status: 400, ok: false, path: body.path, error: 'Speed must be between 0.8 and 1.4.'} : {ok: true});
+// a save Mantiq takes is in its schema when it answers (Stage OS reads the schema again after a save)
+fake.answers['/settings/save'] = body => {
+    if (body.path === 'voice.rate') return {__status: 400, ok: false, path: body.path, error: 'Speed must be between 0.8 and 1.4.'};
+    for (const sec of licensed.sections) for (const f of sec.fields) if (f.path === body.path && 'value' in f) f.value = body.value;
+    return {ok: true};
+};
 fake.answers['/api/settings/run'] = body => body.id === 'signin'
     ? {ok: true, line: 'Sign in on the page that opened, then paste the code here.', opens: 'https://claude.ai/oauth/authorize?x=1'}
     : body.id === 'evil' ? {ok: true, line: 'x', opens: 'file:///etc/passwd'}

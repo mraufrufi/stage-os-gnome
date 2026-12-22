@@ -202,13 +202,14 @@ class StageSettingsPanel extends St.BoxLayout {
         const s = opts.settings;
         const repaint = () => {if (this.visible) this._paint();};
         for (const key of ['swipes', ...DIRECTIONS.map(d => d.key), 'places-off', 'theme', 'panels', 'ground', 'ground-drift', 'smooth-motion', 'bar-layout', 'strip-shows', 'app-dock-side', 'pinned-indicators', 'app-icon-size', 'app-switch',
-            'super-opens', 'addons-off', 'clipboard-history', 'send-error-reports', 'check-stage-updates', 'system-monitor', 'accent'])
+            'super-opens', 'addons-off', 'clipboard-history', 'send-error-reports', 'check-stage-updates', 'update-channel', 'system-monitor', 'accent'])
             s.connectObject(`changed::${key}`, guard('world/settings-panel', repaint), this);
         Main.layoutManager.connectObject('monitors-changed', guard('world/settings-panel', repaint), this);
         this.connect('destroy', guard('world/settings-panel', () => {
             s.disconnectObject(this); Main.layoutManager.disconnectObject(this);
             if (this._engTimer) GLib.source_remove(this._engTimer);
             this._engTimer = 0;
+            this._stopFocusWait();
         }));
     }
 
@@ -237,8 +238,11 @@ class StageSettingsPanel extends St.BoxLayout {
         if (this._mantiqAllowed()) this._loadSchema();
     }
 
+    // licensed counts at once: the licence back, the side list is drawn before setMantiq(true) comes, and Licence went
+    // from under the user to Places (21 Dec)
     _mantiqAllowed() {
-        return this._mantiqShown !== false || this._opts.mantiqState?.() === 'needs-key';
+        const st = this._opts.mantiqState?.();
+        return this._mantiqShown !== false || st === 'needs-key' || st === 'licensed';
     }
 
     // the side list's Mantiq part: the schema's sections; or, with an older Mantiq, "Mantiq and AI" and the ↗ row
@@ -286,8 +290,11 @@ class StageSettingsPanel extends St.BoxLayout {
         for (const a of this._fallbackParts ?? []) a.visible = !sch && !reinstall && this._mantiqShown !== false;
         if (!this._navButtons.has(this.section)) {
             // just installed: Mantiq's own first section, not back to Places
+            // Mantiq's section gone with its licence: its Licence section, where the key goes (21 Dec)
+            const wasMantiq = this.section === 'mantiq' || this.section.startsWith('m:');
             this.section = this.section === 'install' && this._navButtons.has('mantiq') ? 'mantiq'
-                : (this.section === 'mantiq' || this.section.startsWith('m:')) && this._navButtons.has('install') ? 'install' : 'places';
+                : wasMantiq && this._navButtons.has('install') ? 'install'
+                : wasMantiq && this._navButtons.has('m:licence') ? 'm:licence' : 'places';
             if (this.visible) this._paint();
         }
     }
@@ -310,10 +317,13 @@ class StageSettingsPanel extends St.BoxLayout {
     // older Mantiq (no contract 1.1): the hand-built section and the ↗ row stay
     _loadSchema(force = false) {
         if (!this._opts.stage || (!force && this._schemaAt && Date.now() - this._schemaAt < 3000)) return;
-        // a read already on its way may carry the old answer (read before the licence or the rev changed): one more after it
-        if (this._schemaLoading) {if (force) this._schemaAgain = true; return;}
-        this._schemaLoading = true;
+        // a read already on its way may carry the old answer (read before the licence or the rev changed): one more after
+        // it. One that has not answered in 15 s no longer holds the next
+        if (this._schemaLoading && Date.now() - this._schemaLoading < 15000) {if (force) this._schemaAgain = true; return;}
+        this._schemaLoading = Date.now();
+        const token = this._schemaToken = (this._schemaToken ?? 0) + 1;
         this._opts.stage.read('/api/settings/schema').then(v => {
+            if (token !== this._schemaToken) return;
             const sch = cleanSchema(v);
             this._schema = sch;
             this._vals = new Map();
@@ -322,9 +332,11 @@ class StageSettingsPanel extends St.BoxLayout {
             // a draft pick Mantiq now holds itself is no longer a draft
             for (const [k, x] of this._picks) if (this._vals.get(k) === x) this._picks.delete(k);
         }).catch(e => {
+            if (token !== this._schemaToken) return;
             if (/HTTP 404/.test(e.message)) this._schema = null;   // an older Mantiq; otherwise keep what was read
         }).finally(() => {
-            this._schemaLoading = false;
+            if (token !== this._schemaToken) return;
+            this._schemaLoading = 0;
             this._schemaAt = Date.now();
             if (this._schemaAgain) {this._schemaAgain = false; this._loadSchema(true); return;}
             this._syncMantiqNav();
@@ -332,7 +344,7 @@ class StageSettingsPanel extends St.BoxLayout {
             this._wantSection = null;
             const key = want && this.visible ? this.sectionFor(want) ?? this.firstMantiq() : null;
             if (key) this.show(key);
-            else if (this.visible && (this.section.startsWith('m:') || this.section === 'mantiq') && !this._typing()) this._paint();
+            else this._repaintMantiqSoon();
         });
     }
 
@@ -375,6 +387,13 @@ class StageSettingsPanel extends St.BoxLayout {
         if (this.visible || this._mantiqAllowed()) this._loadSchema(true);
     }
 
+    // the Stage's 'licence' event (a check, a key entered or removed, the licence ended): Mantiq's rows change with it
+    // (unlicensed: only its Licence section, with the key box), whether or not Stage OS's own state moved
+    licenceChanged() {
+        this._schemaAt = 0;
+        this._loadSchema(true);
+    }
+
     // the licence changed (a key entered or removed here or elsewhere): what Mantiq shows here changes with it
     mantiqChanged() {
         this._syncMantiqNav();
@@ -382,7 +401,7 @@ class StageSettingsPanel extends St.BoxLayout {
         this._schemaAt = 0;
         this._loadSchema(true);
         // a newer Mantiq offered or gone (contract 1.2): the row on top of Mantiq's sections follows
-        if (this.visible && (this.section === 'mantiq' || this.section.startsWith('m:')) && !this._typing()) this._paint();
+        this._repaintMantiqSoon();
     }
 
     // the install moved on (stage/installer.js): its section follows
@@ -520,8 +539,29 @@ class StageSettingsPanel extends St.BoxLayout {
         return out;
     }
 
+    // the user is typing in a field of the page (its text would go with a redraw). The side list's search box is not
+    // one: with the cursor left there, Mantiq's new rows were never drawn (21 Dec: Answers through › API lit up and the
+    // rows under it stayed; the licensed Licence page stayed after the licence ended)
     _typing() {
-        return global.stage.key_focus instanceof Clutter.Text && this.contains(global.stage.key_focus);
+        const f = global.stage.key_focus;
+        return f instanceof Clutter.Text && !!this._body?.contains(f);
+    }
+
+    // Mantiq's page drawn again from what it now says: at once, or when the user leaves the field being typed in
+    _repaintMantiqSoon() {
+        if (!this.visible || !(this.section === 'mantiq' || this.section.startsWith('m:'))) return;
+        if (!this._typing()) {this._stopFocusWait(); this._paint(); return;}
+        if (this._focusWait) return;
+        this._focusWait = global.stage.connect('notify::key-focus', guard('world/settings-panel', () => {
+            if (this._typing()) return;
+            this._stopFocusWait();
+            this._repaintMantiqSoon();
+        }));
+    }
+
+    _stopFocusWait() {
+        if (this._focusWait) global.stage.disconnect(this._focusWait);
+        this._focusWait = 0;
     }
 
     // a part of the side list scrolled into view (the section shown, or the one the keyboard is on)
@@ -551,6 +591,7 @@ class StageSettingsPanel extends St.BoxLayout {
         if (!this.visible) return;
         if (this._engTimer) {GLib.source_remove(this._engTimer); this._engTimer = 0;}
         this._draft = null; this._drafts = null; this._models = null;
+        this._stopFocusWait();
         this.hide();
         this._opts.close?.();
     }
@@ -723,13 +764,13 @@ class StageSettingsPanel extends St.BoxLayout {
             const {row, entry} = this._field(f.set ? 'Saved. Paste a new one to replace it' : 'Paste it here', '', () => {}, f.label, true);
             const send = () => {const key = entry.text.trim(); entry.text = ''; if (key) this._sendSecret(f, key);};
             entry.clutter_text.connect('activate', guard('world/settings-panel', send));
-            row.add_child(this._small('Save', send, `Save the ${f.label.toLowerCase()}`));
+            row.add_child(this._held(this._small('Save', send, `Save the ${f.label.toLowerCase()}`), `${f.path}#secret`));
             break;
         }
         case 'action': {
             const row = new St.BoxLayout({style_class: 'stage-settings-row', x_expand: true});
             const name = f.opens ? `${f.label} ↗` : f.label;
-            row.add_child(this._small(name, () => this._action(f), f.opens ? `${f.label}, opens a page` : f.label));
+            row.add_child(this._held(this._small(name, () => this._action(f), f.opens ? `${f.label}, opens a page` : f.label), `${f.path}#run`));
             if (f.line) {
                 const l = label(f.line, 'stage-settings-sub', {x_expand: true});
                 l.clutter_text.line_wrap = true;
@@ -757,9 +798,9 @@ class StageSettingsPanel extends St.BoxLayout {
                 this._add(row);
             } else {
                 for (const a of f.actions)
-                    box.add_child(this._small(a.label, () => {
+                    box.add_child(this._held(this._small(a.label, () => {
                         if (a.confirm) {this._confirm = `${f.path}#${a.id}`; this._paint();} else this._runRow(f, a);
-                    }, `${a.label}: ${f.label}`));
+                    }, `${a.label}: ${f.label}`), `${f.path}#${a.id}`));
                 this._row(f.label, f.value || f.line, box);
             }
         }
@@ -788,13 +829,37 @@ class StageSettingsPanel extends St.BoxLayout {
 
     // an info row's button: run on Mantiq; its line or error under the row
     _runRow(f, a) {
+        const key = `${f.path}#${a.id}`;
+        if (!this._hold(key)) return;
         this._msgs.set(f.path, {text: 'Working…'});
         this._paint();
-        this._opts.stage?.post('/api/settings/run', {id: a.id, args: a.args}).then(r => {
+        this._send('/api/settings/run', {id: a.id, args: a.args}).then(r => {
             this._msgs.set(f.path, {text: r?.line ?? r?.error ?? (r?.ok === false ? 'Did not work.' : 'Done.'), bad: r?.ok === false, copy: copyable(r)});
         }).catch(e => {
             this._msgs.set(f.path, {text: e.reason ?? `Did not work: ${e.message}`, bad: true});
-        }).finally(() => this._repaintMantiq());
+        }).finally(() => {this._busy.delete(key); this._repaintMantiq();});
+    }
+
+    // one request at a time for each button of Mantiq's (21 Dec: one press of Check now sent 9 licence checks in 3 s):
+    // pressed, it is off until Mantiq answers; a press meanwhile sends nothing
+    _hold(key) {
+        this._busy ??= new Set();
+        if (this._busy.has(key)) return false;
+        this._busy.add(key);
+        return true;
+    }
+
+    _held(b, key) {
+        if (!this._busy?.has(key)) return b;
+        b.reactive = false;
+        b.can_focus = false;
+        b.add_style_pseudo_class('insensitive');
+        return b;
+    }
+
+    // a POST to the Stage, as a promise even when there is no Stage
+    _send(path, body) {
+        return this._opts.stage ? this._opts.stage.post(path, body) : Promise.reject(new Error('no Stage'));
     }
 
     // a form (contract 1.4): a few inputs and one button; the answers go together to the form's route
@@ -831,6 +896,7 @@ class StageSettingsPanel extends St.BoxLayout {
         row.add_child(submit);
         this._add(row);
         sync();
+        this._held(submit, `${f.path}#form`);
     }
 
     _sendForm(f) {
@@ -842,17 +908,19 @@ class StageSettingsPanel extends St.BoxLayout {
             this._paint();
             return;
         }
+        const key = `${f.path}#form`;
+        if (!this._hold(key)) return;
         // passwords never stay here after a submit, whatever the answer
         for (const i of f.inputs) if (i.kind === 'password') delete draft[i.name];
         this._msgs.set(f.path, {text: 'Checking…'});
         this._paint();
-        this._opts.stage?.post(f.submit.save, out.body).then(r => {
+        this._send(f.submit.save, out.body).then(r => {
             if (r?.ok === false) throw Object.assign(new Error(r.error ?? r.line ?? 'refused'), {reason: r.error ?? r.line});
             this._forms.set(f.path, {});
             this._msgs.set(f.path, {text: r?.line ?? 'Saved.'});
         }).catch(e => {
             this._msgs.set(f.path, {text: e.reason ?? `Not saved: ${e.message}`, bad: true});
-        }).finally(() => this._repaintMantiq());
+        }).finally(() => {this._busy.delete(key); this._repaintMantiq();});
     }
 
     _repaintMantiq() {
@@ -867,6 +935,10 @@ class StageSettingsPanel extends St.BoxLayout {
         this._paint();
         this._opts.stage?.post('/settings/save', {path: f.path, value}).then(r => {
             if (r?.ok === false) throw Object.assign(new Error(r.error ?? 'refused'), {reason: r.error});
+            // the rows under a choice are Mantiq's (Answers through › API: the provider and key rows): its schema read
+            // again now, not only when its 'settings' event comes
+            this._schemaAt = 0;
+            this._loadSchema(true);
         }).catch(e => {
             this._vals.set(f.path, old);
             this._msgs.set(f.path, {text: `Not saved: ${e.reason ?? e.message}`, bad: true});
@@ -875,16 +947,18 @@ class StageSettingsPanel extends St.BoxLayout {
 
     // a secret (the licence key): sent once, never kept or shown here
     _sendSecret(f, key) {
-        const licence = f.save === '/licence/activate';
+        const licence = f.save === '/licence/activate', busy = `${f.path}#secret`;
+        if (!this._hold(busy)) return;
         this._msgs.set(f.path, {text: 'Checking…'});
         this._paint();
-        this._opts.stage?.post(f.save, licence ? {key} : {path: f.path, value: key}).then(r => {
+        this._send(f.save, licence ? {key} : {path: f.path, value: key}).then(r => {
             if (r?.ok === false) throw Object.assign(new Error(r.line ?? r.error ?? 'refused'), {reason: r.line ?? r.error});
             const m = {text: r?.line ?? 'Saved.'};
             this._msgs.set(f.path, m);
         }).catch(e => {
             this._msgs.set(f.path, {text: e.reason ?? `Not saved: ${e.message}`, bad: true});
         }).finally(() => {
+            this._busy.delete(busy);
             if (licence) {this._opts.onLicence?.(); this._schemaAt = 0; this._loadSchema(true);}
             this._repaintMantiq();
         });
@@ -896,11 +970,13 @@ class StageSettingsPanel extends St.BoxLayout {
             else this.show(this.sectionFor(f.opens.stage) ?? this.firstMantiq() ?? this.section);
             return;
         }
+        const key = `${f.path}#run`;
+        if (!this._hold(key)) return;
         this._msgs.set(f.path, {text: 'Working…'});
         this._paint();
         // the draft tabs picked here go with it (contract 1.5: Use saves the engine chosen under them)
         const picks = this._picks.size ? Object.fromEntries(this._picks) : null;
-        this._opts.stage?.post('/api/settings/run', picks ? {id: f.run, picks} : {id: f.run}).then(r => {
+        this._send('/api/settings/run', picks ? {id: f.run, picks} : {id: f.run}).then(r => {
             const m = {text: r?.line ?? (r?.ok === false ? 'Did not work.' : 'Done.'), bad: r?.ok === false, copy: copyable(r)};
             if (picks && r?.ok !== false) for (const k of Object.keys(picks)) this._picks.delete(k);
             // contract 1.2: an answer may carry a page to open (the engine's sign-in page), https only
@@ -910,6 +986,7 @@ class StageSettingsPanel extends St.BoxLayout {
         }).catch(e => {
             this._msgs.set(f.path, {text: e.reason ?? `Did not work: ${e.message}`, bad: true});
         }).finally(() => {
+            this._busy.delete(key);
             if (f.run.startsWith('licence')) {this._opts.onLicence?.(); this._schemaAt = 0; this._loadSchema(true);}
             this._repaintMantiq();
         });
@@ -1513,6 +1590,12 @@ class StageSettingsPanel extends St.BoxLayout {
             row.add_style_class_name('sub');
             row.add_child(this._small('Check now', () => {u.check().finally(() => this.stageUpdateChanged()); }, 'Check for a newer Stage OS now'));
         }
+        // Beta testing (21 Dec): new Stage OS versions before everyone else; off by default. Turned off, the next
+        // update is the newest release: nothing goes back to an older version
+        const beta = s.get_string('update-channel') === 'staging';
+        this._row('Beta testing',
+            'Get new Stage OS versions before everyone else. They may have bugs. Turn it off to go back to the releases with the next update.',
+            this._switch(beta, 'Beta testing', v => s.set_string('update-channel', v ? 'staging' : ''), !s.get_boolean('check-stage-updates')));
         this._card('Errors');
         this._row('Send error reports',
             'When Stage OS fails, send the kind of error and where in Stage OS\'s own code it happened, and once per version which version runs here. No files, messages or names.',

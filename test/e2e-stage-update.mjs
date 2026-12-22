@@ -9,11 +9,13 @@ const assert = (v, m) => {if (!v) throw new Error(m);};
 let passed = 0, failed = 0;
 const check = async (name, fn) => {try {await fn(); passed++; console.log(`ok   ${name}`);} catch (e) {failed++; console.log(`FAIL ${name}\n     ${e.message}`);}};
 
-let latest = null;
+let latest = null, beta = null;
 const asked = [];
 const shop = http.createServer((req, res) => {
     asked.push(`${req.method} ${req.url} ${req.headers.cookie ?? ''}${req.headers.authorization ?? ''}`);
     if (req.url === '/api/v1/latest/stage-os' && latest) {res.writeHead(200, {'content-type': 'application/json'}); return res.end(JSON.stringify(latest));}
+    // Beta testing: the build under test, its file urls marked as the shop marks them
+    if (req.url === '/api/v1/latest/stage-os?channel=staging' && beta) {res.writeHead(200, {'content-type': 'application/json'}); return res.end(JSON.stringify(beta));}
     res.writeHead(404, {'content-type': 'application/json'}); res.end('{"error":"none"}');
 });
 await new Promise(r => shop.listen(SHOP_PORT, '127.0.0.1', r));
@@ -37,8 +39,8 @@ try {
     S.start('1920x1080', `${set('mantiq-shop-url', BASE)}; ${set('check-stage-updates', 'true')}`);
     await S.waitFor(() => S.shell('return !!ext._stageUpdate && !!ext.takeover?.applied'), {timeout: 30000, what: 'on'});
     const running = await sh(`return U.running`);
-    const [a, b, c] = running.split('.').map(Number);
-    const newer = `${a}.${b}.${c + 1}`;
+    const [a, b2, c] = running.split('.').map(Number);
+    const newer = `${a}.${b2}.${c + 1}`;
     await sh(`globalThis.__dl = []; E.downloadStageUpdate = () => __dl.push(U.available?.url); await W.open(); await sleep(600); W._top.showSettings('privacy'); await sleep(400); return 1`);
 
     await check('Privacy: the switch on, and Check now with nothing newer says this is the newest; nothing shown', async () => {
@@ -95,6 +97,26 @@ try {
         await checkNow();
         const t = await sh(`return {a: U.available, side: P._updBox.visible}`);
         assert(!t.a && !t.side, JSON.stringify(t));
+    });
+
+    await check('Beta testing: off by default; on, the beta is asked for at once and offered; off, back to the release', async () => {
+        await sh(`E._settings.set_string('stage-update-skip', ''); U._latest = null; U._recompute(); W._top.showSettings('privacy'); await sleep(400); return 1`);
+        latest = answer(running);
+        const b = `${a}.${b2}.${c + 2}-beta`;
+        beta = {...answer(b), channel: 'staging', deb: {version: b, url: `${BASE}/download/stage-os.deb?channel=staging`, sha256: 'c'.repeat(64)}};
+        assert((await sh(`return E._settings.get_string('update-channel')`)) === '', 'not off by default');
+        assert((await sh(`return texts(P._body)`)).includes('Beta testing'), 'no Beta testing row');
+        await press('Beta testing');
+        await settle();
+        const on = await sh(`return {key: E._settings.get_string('update-channel'), a: U.available?.version, url: U.available?.url, side: texts(P._updBox)}`);
+        assert(on.key === 'staging' && on.a === b && on.url.endsWith('?channel=staging') && on.side.includes(`Stage OS ${b} is available`), JSON.stringify(on));
+        assert(asked.some(q => q.startsWith('GET /api/v1/latest/stage-os?channel=staging ')), 'the beta was not asked for');
+        S.screenshot('stage-update-beta');
+        await press('Beta testing');
+        await settle();
+        const off = await sh(`return {key: E._settings.get_string('update-channel'), a: U.available}`);
+        assert(off.key === '' && !off.a, `off still offers the beta: ${JSON.stringify(off)}`);
+        assert(asked.at(-1).startsWith('GET /api/v1/latest/stage-os ') , asked.at(-1));
     });
 
     await check('switched off: nothing asked, nothing shown', async () => {

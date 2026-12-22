@@ -37,6 +37,13 @@ export function readLatest(data, base) {
     return null;
 }
 
+// Where to ask (21 Dec): the update-channel key, Settings › Privacy › Beta testing. 'staging' asks for the build under
+// test before everyone else (the shop answers the release when staging is empty); anything else, the normal release.
+export function latestUrl(base, channel = '') {
+    const url = `${base}/api/v1/latest/stage-os`;
+    return String(channel ?? '').trim() === 'staging' ? `${url}?channel=staging` : url;
+}
+
 // what to tell the user: the newer one, unless it is the one the user said Not now to
 export function updateToShow(latest, running, skipped = '') {
     if (!latest || compareVersions(latest.version, running) !== 1) return null;

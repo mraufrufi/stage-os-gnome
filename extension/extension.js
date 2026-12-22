@@ -164,6 +164,9 @@ export default class StageWorldExtension extends Extension {
                 const rev = name === 'settings' ? data?.rev : data?.settingsRev;
                 if (rev) for (const p of this._settingsPanels()) p.settingsChanged(String(rev));
             }
+            // the licence checked, entered, removed or ended: Mantiq's rows in Settings follow (unlicensed, only its
+            // Licence section with the key box), also when Stage OS's own state stays the same
+            if (name === 'licence') for (const p of this._settingsPanels()) p.licenceChanged?.();
             this._world?.stageChanged();
         });
         // new things happen while the Stage stays connected: read the away list again every five minutes

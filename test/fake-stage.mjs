@@ -41,11 +41,13 @@ export function startFakeStage(port = 18796) {
                     res.end(JSON.stringify({error: 'forbidden'}));
                     return;
                 }
-                const a = typeof answers[path] === 'function' ? answers[path](body, new URLSearchParams(req.url.split('?')[1] ?? '')) : answers[path] ?? {ok: true};
-                // {__status: 409, error: '...'}: a refusal, as the real Stage answers one
-                const {__status: status = 200, ...reply} = a && typeof a === 'object' ? a : {value: a};
-                res.writeHead(status, {'content-type': 'application/json'});
-                res.end(JSON.stringify(a && typeof a === 'object' ? reply : a));
+                // an answer may be a promise: a Stage that takes its time (a licence check asks the shop)
+                Promise.resolve(typeof answers[path] === 'function' ? answers[path](body, new URLSearchParams(req.url.split('?')[1] ?? '')) : answers[path] ?? {ok: true}).then(a => {
+                    // {__status: 409, error: '...'}: a refusal, as the real Stage answers one
+                    const {__status: status = 200, ...reply} = a && typeof a === 'object' ? a : {value: a};
+                    res.writeHead(status, {'content-type': 'application/json'});
+                    res.end(JSON.stringify(a && typeof a === 'object' ? reply : a));
+                });
             });
             return;
         }

@@ -1,11 +1,12 @@
 // A newer Stage OS? (lib/stage-update.js has the rules.) About two minutes after log-in and then once a day, while
 // "Check for Stage OS updates" is on (Settings › Privacy), Stage OS asks the shop GET /api/v1/latest/stage-os: no key,
-// no name, nothing about the user. A newer one is shown, never installed: the user downloads and opens it.
+// no name, nothing about the user. With Beta testing on (update-channel 'staging'), it asks ?channel=staging: the build
+// under test, or the release when there is none. A newer one is shown, never installed: the user downloads and opens it.
 import Gio from 'gi://Gio';
 import GLib from 'gi://GLib';
 import Soup from 'gi://Soup';
 
-import {fileName, readLatest, updateToShow} from '../lib/stage-update.js';
+import {fileName, latestUrl, readLatest, updateToShow} from '../lib/stage-update.js';
 import {shopBase} from '../lib/mantiq-install.js';
 import {guard} from '../lib/guard.js';
 
@@ -29,7 +30,8 @@ export class StageUpdate {
         this.line = null;        // what the last Check now found, in words
         this._session = new Soup.Session({timeout: 20, user_agent: 'Stage OS'});
         settings.connectObject('changed::check-stage-updates', guard('stage/stage-update', () => this._schedule()),
-            'changed::stage-update-skip', guard('stage/stage-update', () => this._recompute()), this);
+            'changed::stage-update-skip', guard('stage/stage-update', () => this._recompute()),
+            'changed::update-channel', guard('stage/stage-update', () => this._channelChanged()), this);
         this._schedule();
     }
 
@@ -52,6 +54,15 @@ export class StageUpdate {
         this._timer = GLib.timeout_add_seconds(GLib.PRIORITY_LOW, FIRST_S, guard('stage/stage-update', tick));
     }
 
+    // Beta testing turned on or off: what the other channel said no longer counts (a beta newer than the release must
+    // not stay on offer once it is off); ask again at once, then on the usual timer
+    _channelChanged() {
+        this._latest = null;
+        this._recompute();
+        this._schedule();
+        this.check().catch(() => {});
+    }
+
     // asked now (the timer, or Check now in Settings): the newest version the shop names. Offline or a broken answer:
     // nothing shown, nothing changed
     async check() {
@@ -61,7 +72,7 @@ export class StageUpdate {
         this._busy = true;
         this.upToDate = false;
         try {
-            const msg = Soup.Message.new('GET', `${base}/api/v1/latest/stage-os`);
+            const msg = Soup.Message.new('GET', latestUrl(base, this._settings.get_string('update-channel')));
             const bytes = await this._session.send_and_read_async(msg, GLib.PRIORITY_LOW, null);
             if (msg.get_status() !== 200) {this.line = 'The shop did not answer. Try again later.'; return this.available;}
             let data = null;

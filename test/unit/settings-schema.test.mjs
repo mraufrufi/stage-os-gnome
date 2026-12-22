@@ -173,3 +173,16 @@ test('engine modes are tabs with short names, in a fixed order; look: tabs and d
     assert.equal(tabsOf(lang), null);
     assert.equal(main.draft, false);
 });
+
+// Beta testing (the user, 21 Dec: "beta testing is about mantiq"): Mantiq owns it as a toggle in its Licence section;
+// Stage OS draws it with its own switch and sends the change back, like any Mantiq setting. No code of its own here.
+test('Mantiq\'s Beta testing toggle (updates.beta) comes through as a plain switch', () => {
+    const s = cleanSchema({contract: '1.5', sections: [{id: 'licence', title: 'Licence', known: true, fields: [
+        {path: 'updates.beta', type: 'toggle', label: 'Beta testing', value: true,
+            line: 'Get new Mantiq versions before everyone else. They may have bugs.'}]}]});
+    const f = s.sections[0].fields[0];
+    assert.equal(f.path, 'updates.beta');
+    assert.equal(f.type, 'toggle');
+    assert.equal(f.label, 'Beta testing');
+    assert.equal(f.value, true);
+});

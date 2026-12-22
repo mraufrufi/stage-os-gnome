@@ -15,6 +15,7 @@ Gio._promisify(Soup.Session.prototype, 'send_and_read_async');
 Gio._promisify(Gio.DataInputStream.prototype, 'read_line_async');
 
 const RETRY_MIN_S = 2, RETRY_MAX_S = 60;
+const MEDIA_POSTS = new Set(['/tts']);
 export const SCREEN = 'stage-os';
 
 export class StageClient {
@@ -24,7 +25,12 @@ export class StageClient {
         this.screen = SCREEN;
         this._listeners = new Set();
         this._session = new Soup.Session({timeout: 0, idle_timeout: 0});
-        this._posts = new Soup.Session({timeout: 20});
+        // three sessions, so one kind never waits for another (21 Dec: a session allows 2 connections to a host, and
+        // the user's changes, reads and voice clips shared one: AI engines › API sent nothing while slow requests
+        // held both, and Check now's presses went out together later): the user's writes, reads, and voice
+        this._posts = new Soup.Session({timeout: 20, max_conns_per_host: 4});
+        this._reads = new Soup.Session({timeout: 20, max_conns_per_host: 4});
+        this._media = new Soup.Session({timeout: 60, max_conns_per_host: 2});
         this._cancel = null;
         this._retryS = RETRY_MIN_S;
         this._retryId = 0;
@@ -142,7 +148,9 @@ export class StageClient {
         msg.request_headers.append('Origin', url);
         msg.request_headers.append('x-stage', '1');
         msg.set_request_body_from_bytes('application/json', new GLib.Bytes(new TextEncoder().encode(JSON.stringify(body))));
-        const bytes = await this._posts.send_and_read_async(msg, GLib.PRIORITY_DEFAULT, null);
+        // a voice clip (/tts) may take long: it never holds a user's change
+        const session = MEDIA_POSTS.has(path) ? this._media : this._posts;
+        const bytes = await session.send_and_read_async(msg, GLib.PRIORITY_DEFAULT, null);
         const status = msg.get_status();
         const text = new TextDecoder().decode(bytes.get_data() ?? new Uint8Array());
         if (status < 200 || status >= 300) {
@@ -185,7 +193,7 @@ export class StageClient {
         const url = this.url;
         if (!url) throw new Error('no Stage on this computer');
         const msg = Soup.Message.new('GET', `${url}${path}`);
-        const out = await this._posts.send_and_read_async(msg, GLib.PRIORITY_DEFAULT, null);
+        const out = await (path.startsWith('/media/') ? this._media : this._reads).send_and_read_async(msg, GLib.PRIORITY_DEFAULT, null);
         if (msg.get_status() !== Soup.Status.OK) throw new Error(`${path}: HTTP ${msg.get_status()}`);
         return out.get_data() ?? new Uint8Array();
     }
@@ -199,7 +207,7 @@ export class StageClient {
         msg.request_headers.append('Origin', url);
         msg.request_headers.append('x-stage', '1');
         msg.set_request_body_from_bytes('application/octet-stream', new GLib.Bytes(bytes));
-        const out = await this._posts.send_and_read_async(msg, GLib.PRIORITY_DEFAULT, null);
+        const out = await this._media.send_and_read_async(msg, GLib.PRIORITY_DEFAULT, null);
         const status = msg.get_status();
         const text = new TextDecoder().decode(out.get_data() ?? new Uint8Array());
         if (status < 200 || status >= 300) throw new Error(`${path}: HTTP ${status} ${text.slice(0, 120)}`);
@@ -224,7 +232,9 @@ export class StageClient {
         this._retryId = 0;
         this._session?.abort();
         this._posts?.abort();
-        this._session = this._posts = null;
+        this._reads?.abort();
+        this._media?.abort();
+        this._session = this._posts = this._reads = this._media = null;
         this._listeners.clear();
     }
 }
