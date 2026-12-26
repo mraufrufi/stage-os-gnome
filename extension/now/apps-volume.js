@@ -12,6 +12,7 @@ import {Slider} from 'resource:///org/gnome/shell/ui/slider.js';
 
 import {appStreams, toVolume} from '../lib/sound.js';
 import {guard} from '../lib/guard.js';
+import {_, fmt} from '../lib/i18n.js';
 
 // A stream read out for lib/sound.js
 const readStream = (s, event) => ({id: s.get_id(), appId: s.get_application_id?.() ?? '', name: s.get_name?.() ?? '',
@@ -23,7 +24,7 @@ class StageAppVolumes extends St.BoxLayout {
     _init() {
         super._init({style_class: 'stage-now-apps', ...VERTICAL, visible: false,
             x_expand: true});
-        this.add_child(new St.Label({style_class: 'stage-now-apps-title', text: 'APPS PLAYING SOUND'}));
+        this.add_child(new St.Label({style_class: 'stage-now-apps-title', text: _('APPS PLAYING SOUND')}));
         this._list = new St.BoxLayout({...VERTICAL, style_class: 'stage-now-apps-list'});
         this.add_child(this._list);
         this.rows = [];
@@ -101,10 +102,12 @@ class StageAppVolumes extends St.BoxLayout {
         const slider = row.slider = new Slider(a.muted ? 0 : a.level);
         slider.x_expand = true;
         slider.y_align = Clutter.ActorAlign.CENTER;
-        slider.accessible_name = `${a.name} volume`;
+        // Translators: an app's own volume slider in Now, {app} its name
+        slider.accessible_name = fmt(_('{app} volume'), {app: a.name});
         row.add_child(slider);
         const mute = row.mute = new St.Button({style_class: 'stage-now-app-mute', toggle_mode: true, checked: a.muted,
-            can_focus: true, accessible_name: `Mute ${a.name}`, y_align: Clutter.ActorAlign.CENTER,
+            // Translators: an app's mute button in Now, {app} its name
+            can_focus: true, accessible_name: fmt(_('Mute {app}'), {app: a.name}), y_align: Clutter.ActorAlign.CENTER,
             child: new St.Icon({icon_name: a.muted ? 'audio-volume-muted-symbolic' : 'audio-volume-high-symbolic'})});
         row.add_child(mute);
         let quiet = false;   // changes we make ourselves do not come back into the slider

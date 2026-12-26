@@ -9,18 +9,20 @@
 //   Open …           the app or page the card is about: Gmail at that email, a GitHub run, any link it carries
 //   ×                the card leaves the Stage (POST /card/remove), with Undo for a few seconds (/card/restore)
 // plus the card's own actions (the Stage's buttons), which stay first.
+import {_, fmt} from './i18n.js';
 
 const URL_RE = /\bhttps?:\/\/[^\s<>"'`)\]]+/i;
 
 const hostLabel = host => {
     const h = host.replace(/^www\./, '');
-    if (/(^|\.)mail\.google\.com$/.test(h)) return 'Open Gmail';
-    if (/(^|\.)github\.com$/.test(h)) return 'Open GitHub';
-    if (/(^|\.)youtube\.com$|(^|\.)youtu\.be$/.test(h)) return 'Open YouTube';
-    if (/(^|\.)google\.com$/.test(h) && /calendar/.test(h)) return 'Open Calendar';
+    if (/(^|\.)mail\.google\.com$/.test(h)) return _('Open Gmail');
+    if (/(^|\.)github\.com$/.test(h)) return _('Open GitHub');
+    if (/(^|\.)youtube\.com$|(^|\.)youtu\.be$/.test(h)) return _('Open YouTube');
+    if (/(^|\.)google\.com$/.test(h) && /calendar/.test(h)) return _('Open Calendar');
     // the site's own name: example.com, but fbr.gov.pk and bbc.co.uk (a two-letter country after a short suffix)
     const parts = h.split('.'), n = parts.length >= 3 && parts.at(-1).length === 2 && parts.at(-2).length <= 3 ? 3 : 2;
-    return `Open ${parts.slice(-n).join('.')}`;
+    // Translators: a card's button that opens a web site; {site} is its address, e.g. bbc.co.uk
+    return fmt(_('Open {site}'), {site: parts.slice(-n).join('.')});
 };
 
 const asText = v => typeof v === 'string' ? v : v && typeof v === 'object' ? String(v.text ?? v.label ?? '') : '';
@@ -47,16 +49,17 @@ export function appLink(c) {
     if (url) {
         // (GNOME Shell's JavaScript has no URL parser)
         const host = /^https?:\/\/([^/?#:]+)/i.exec(url)?.[1] ?? '';
-        return {label: host ? hostLabel(host) : 'Open link', uri: url};
+        return {label: host ? hostLabel(host) : _('Open link'), uri: url};
     }
     if (isMail(c)) {
         // Gmail, or the mail check's own summary ("mail check": the checker reads Gmail); another mailbox's domain
         // ("invoxity.com mail") opens the mail app
         const gmail = /gmail|^mail check$/i.test(String(c?.source ?? '')) || !c?.source;
         const subject = String(c?.title ?? '').split(' · ').slice(1).join(' · ').trim();
-        if (gmail) return {label: 'Open Gmail', uri: subject
+        if (gmail) return {label: _('Open Gmail'), uri: subject
             ? `https://mail.google.com/mail/u/0/#search/${encodeURIComponent(subject)}` : 'https://mail.google.com/mail/u/0/#inbox'};
-        return {label: 'Open mail', app: 'mail'};
+        // Translators: a card's button that opens the mail app
+        return {label: _('Open mail'), app: 'mail'};
     }
     return null;
 }
@@ -67,12 +70,16 @@ export function appLink(c) {
 // A critical notification (id "n:…") opens or goes; a project's details (Projects) fold back or are asked about.
 export function cardTools(c, {expanded = false, app: known} = {}) {
     if (!c || c.kind === 'decision' || c.kind === 'away' || c.kind === 'hub' || c.kind === 'sysmon' || c.kind === 'stage-update' || c.member || c.appPlace) return [];
-    if (String(c.id ?? '').startsWith('n:')) return [{id: 'open', label: 'Open'}, {id: 'dismiss', label: 'Dismiss'}];
-    if (c.kind === 'product-detail') return [{id: 'less', label: 'Less'}, {id: 'ask', label: 'Ask'}];
-    const tools = [{id: expanded ? 'less' : 'details', label: expanded ? 'Less' : 'Details'}, {id: 'ask', label: 'Ask'}];
+    // Translators: a notification card's buttons: open it, or let it go
+    if (String(c.id ?? '').startsWith('n:')) return [{id: 'open', label: _('Open')}, {id: 'dismiss', label: _('Dismiss')}];
+    // Translators: a card's buttons: Less folds its details back; Ask asks Mantiq about the card
+    if (c.kind === 'product-detail') return [{id: 'less', label: _('Less')}, {id: 'ask', label: _('Ask')}];
+    // Translators: a card's buttons: Details opens its full content, Less folds it back; Ask asks Mantiq about it
+    const tools = [{id: expanded ? 'less' : 'details', label: expanded ? _('Less') : _('Details')}, {id: 'ask', label: _('Ask')}];
     const app = known !== undefined ? known : appLink(c);
     if (app) tools.push({id: 'app', ...app});
-    tools.push({id: 'remove', label: 'Remove'});
+    // Translators: a card's button: the card leaves the Stage (Undo brings it back)
+    tools.push({id: 'remove', label: _('Remove')});
     return tools;
 }
 

@@ -20,6 +20,7 @@ import {getRfkillManager} from 'resource:///org/gnome/shell/ui/status/rfkill.js'
 import {MODES, switchesOf} from '../lib/focus.js';
 import {KNOB_IDS, firstUsual, notUsual, parseUsual} from '../lib/usual.js';
 import {guard} from '../lib/guard.js';
+import {_, fmt} from '../lib/i18n.js';
 
 // GNOME's switches as plain values: read() (null: not on this computer) and write(v)
 export function gnomeKnobs() {
@@ -81,9 +82,10 @@ class StageNotUsual extends St.BoxLayout {
         super._init({style_class: 'stage-usual', ...VERTICAL, visible: false,
             x_expand: true});
         this._settings = settings;
-        this.add_child(new St.Label({style_class: 'stage-now-apps-title', text: 'NOT USUAL'}));
+        // Translators: a section caption in Now: the switches that are not as the user usually has them
+        this.add_child(new St.Label({style_class: 'stage-now-apps-title', text: _('NOT USUAL')}));
         // nothing out of the ordinary: one quiet line
-        this._calm = new St.Label({style_class: 'stage-usual-calm', text: 'Everything as usual.'});
+        this._calm = new St.Label({style_class: 'stage-usual-calm', text: _('Everything as usual.')});
         this.add_child(this._calm);
         this._list = new St.BoxLayout({...VERTICAL, style_class: 'stage-usual-list'});
         this.add_child(this._list);
@@ -117,7 +119,7 @@ class StageNotUsual extends St.BoxLayout {
     sync() {
         const now = this._now(), usual = this._usual(now), mode = this.mode();
         const rows = notUsual(now, usual, Object.fromEntries(switchesOf(mode)),
-            {modeLabel: MODES[mode]?.label, nightAuto: this.knobs.nightAuto?.() ?? false});
+            {modeLabel: _(MODES[mode]?.label), nightAuto: this.knobs.nightAuto?.() ?? false});
         this._list.destroy_all_children();
         this.rows = rows;
         for (const r of rows) {
@@ -125,14 +127,18 @@ class StageNotUsual extends St.BoxLayout {
             row.knob = r.k;
             row.add_child(new St.Label({text: r.line, style_class: 'stage-usual-line', x_expand: true,
                 y_align: Clutter.ActorAlign.CENTER}));
-            const back = new St.Button({label: 'Set back', style_class: 'stage-usual-button', can_focus: true,
-                accessible_name: `Set ${r.label} back to ${r.want}`});
+            // Translators: a button in Now's "Not usual": puts the switch back as usual
+            const back = new St.Button({label: _('Set back'), style_class: 'stage-usual-button', can_focus: true,
+                // Translators: {setting} like Wi-Fi, {state} like on
+                accessible_name: fmt(_('Set {setting} back to {state}'), {setting: r.label, state: r.want})});
             back.connect('clicked', guard('now/usual', () => this.setBack(r.k)));
             row.add_child(back);
             row.back = back;
             if (!r.byMode) {
-                const keep = new St.Button({label: 'Keep as usual', style_class: 'stage-usual-button', can_focus: true,
-                    accessible_name: `Keep ${r.label} ${r.now} as usual`});
+                // Translators: a button in Now's "Not usual": what the switch is now becomes the usual
+                const keep = new St.Button({label: _('Keep as usual'), style_class: 'stage-usual-button', can_focus: true,
+                    // Translators: {setting} like Wi-Fi, {state} like off
+                    accessible_name: fmt(_('Keep {setting} {state} as usual'), {setting: r.label, state: r.now})});
                 keep.connect('clicked', guard('now/usual', () => this.keep(r.k)));
                 row.add_child(keep);
                 row.keep = keep;

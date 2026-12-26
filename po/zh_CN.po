@@ -1,0 +1,5131 @@
+# Stage OS in zh_CN.
+# Copyright (C) 2026 Invoxity Inc.
+# This file is distributed under the same licence as Stage OS (GPL-3.0-or-later).
+msgid ""
+msgstr ""
+"Project-Id-Version: stage-world\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: extension/apps/corner.js:40
+msgid "Stage: the world"
+msgstr "Stage：世界"
+
+#: extension/apps/devices.js:52
+#, stage-format
+msgid "Eject {name} safely"
+msgstr "安全弹出 {name}"
+
+#: extension/apps/devices.js:67
+#, stage-format
+msgid "Open {name} in Files"
+msgstr "在文件中打开 {name}"
+
+#: extension/apps/devices.js:74 extension/apps/devices.js:79
+msgid "Drives"
+msgstr "驱动器"
+
+#: extension/apps/devices.js:83
+msgid "Click a drive to open it in Files"
+msgstr "点击驱动器即可在文件中打开"
+
+#: extension/apps/devices.js:158
+#, stage-format
+msgid "Drives: {names}"
+msgstr "驱动器：{names}"
+
+#: extension/apps/devices.js:179
+#, stage-format
+msgid "{size} free"
+msgstr "可用 {size}"
+
+#: extension/apps/devices.js:196
+#, stage-format
+msgid "{name} can be unplugged"
+msgstr "现在可以拔出 {name}"
+
+#: extension/apps/devices.js:200
+#, stage-format
+msgid "{name} is still in use: {reason}"
+msgstr "{name} 仍在使用中：{reason}"
+
+#: extension/apps/devices.js:201
+#, stage-format
+msgid "{name} was not ejected"
+msgstr "{name} 未弹出"
+
+#. Settings: what a three-finger swipe does: open Applications, Now (Stage OS's panel), the notifications, or nothing
+#: extension/apps/library.js:31 extension/lib/gestures.js:20 extension/lib/settings.js:17 extension/lib/tools.js:113 extension/world/world.js:319 extension/world/world.js:778
+msgid "Applications"
+msgstr "应用程序"
+
+#: extension/apps/library.js:33
+msgid "Find an app, a file or a setting"
+msgstr "查找应用、文件或设置"
+
+#. the hint at the foot of Applications; Enter is the key on the keyboard
+#: extension/apps/library.js:51
+msgid "Type to search · Enter to open"
+msgstr "输入以搜索 · Enter 打开"
+
+#: extension/apps/library.js:106
+#, stage-format
+msgid "{n} application"
+msgid_plural "{n} applications"
+msgstr[0] "{n} 个应用程序"
+
+#: extension/apps/library.js:149
+#, stage-format
+msgid "Category: {name}"
+msgstr "类别：{name}"
+
+#: extension/apps/library.js:181
+#, stage-format
+msgid "Options for {app}"
+msgstr "{app} 的选项"
+
+#: extension/apps/library.js:203
+msgid "Grid view"
+msgstr "网格视图"
+
+#: extension/apps/library.js:203
+msgid "List view"
+msgstr "列表视图"
+
+#: extension/apps/library.js:209
+msgid "No apps here yet."
+msgstr "这里还没有应用。"
+
+#. a heading in Applications: the apps that have windows open now
+#: extension/apps/library.js:231 extension/lib/app-library.js:20
+msgid "Running"
+msgstr "正在运行"
+
+#. under Running in Applications: "3 apps · 5 windows"; {apps} and {windows} are the two counts
+#: extension/apps/library.js:234
+#, stage-format
+msgid "{apps} · {windows}"
+msgstr "{apps} · {windows}"
+
+#. under Running in Applications: "3 apps · 5 windows"; {apps} and {windows} are the two counts
+#: extension/apps/library.js:234 extension/windows/magnetic.js:248 extension/windows/magnetic.js:339 extension/windows/magnetic.js:424
+#, stage-format
+msgid "{n} app"
+msgid_plural "{n} apps"
+msgstr[0] "{n} 个应用"
+
+#: extension/apps/library.js:235
+#, stage-format
+msgid "{n} window"
+msgid_plural "{n} windows"
+msgstr[0] "{n} 个窗口"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18 extension/lib/composer.js:212 extension/world/settings-panel.js:1218
+msgid "Apps"
+msgstr "应用"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18 extension/lib/composer.js:214
+msgid "Files"
+msgstr "文件"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18 extension/lib/apps.js:23 extension/lib/composer.js:214 extension/now/notifications.js:142 extension/world/settings-panel.js:134 extension/world/topbar.js:77
+msgid "Settings"
+msgstr "设置"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18
+msgid "Ask Mantiq"
+msgstr "询问 Mantiq"
+
+#. under an app found in Applications; {when} is "today 14:05", "Monday 14:05", "5 Nov"
+#: extension/apps/search.js:115
+#, stage-format
+msgid "last opened {when}"
+msgstr "上次打开：{when}"
+
+#: extension/apps/search.js:122
+msgid "opens GNOME Settings at that page"
+msgstr "在 GNOME 设置中打开该页面"
+
+#. the last search result in Applications: {words} are the words typed, sent to Mantiq
+#: extension/apps/search.js:127
+#, stage-format
+msgid "“{words}” → ask Mantiq"
+msgstr "“{words}” → 询问 Mantiq"
+
+#: extension/apps/search.js:128
+msgid "for anything that is not an app, a file or a setting"
+msgstr "用于应用、文件或设置以外的任何内容"
+
+#: extension/apps/widgets.js:118
+#, stage-format
+msgid "{group}: {name}"
+msgstr "{group}：{name}"
+
+#. keys on the keyboard, shown on the chosen search result (Tab asks Mantiq, Enter opens)
+#: extension/apps/widgets.js:140
+msgid "Tab"
+msgstr "Tab"
+
+#. keys on the keyboard, shown on the chosen search result (Tab asks Mantiq, Enter opens)
+#: extension/apps/widgets.js:140 extension/composer/composer.js:40 extension/composer/composer.js:40 extension/composer/composer.js:915
+msgid "Enter"
+msgstr "Enter"
+
+#. a menu item on an app: open it (a verb)
+#: extension/apps/widgets.js:205 extension/lib/cardtools.js:74 extension/now/update-bar.js:75 extension/world/card.js:281 extension/world/settings-panel.js:1392
+msgid "Open"
+msgstr "打开"
+
+#: extension/apps/widgets.js:206
+msgid "Open a new window"
+msgstr "打开新窗口"
+
+#. menu items on an app: take it off the bar, put it on the bar (verbs)
+#: extension/apps/widgets.js:208 extension/takeover/items.js:230
+msgid "Unpin"
+msgstr "取消固定"
+
+#. menu items on an app: take it off the bar, put it on the bar (verbs)
+#: extension/apps/widgets.js:208 extension/takeover/items.js:230
+msgid "Pin"
+msgstr "固定"
+
+#: extension/apps/widgets.js:209
+msgid "Move to another group"
+msgstr "移到其他分组"
+
+#: extension/apps/widgets.js:216
+msgid "Remove…"
+msgstr "移除…"
+
+#: extension/apps/widgets.js:230
+msgid "Stage OS never removes software itself. App Center opens on its page, where Ubuntu asks for your password."
+msgstr "Stage OS 从不自行移除软件。应用中心会打开它的页面，Ubuntu 会在那里要求您输入密码。"
+
+#: extension/apps/widgets.js:231
+msgid "Stage OS never removes software itself. Its own uninstaller opens."
+msgstr "Stage OS 从不自行移除软件。将打开它自带的卸载程序。"
+
+#: extension/apps/widgets.js:232
+msgid "Stage OS never removes software itself. It is your own entry: Files opens its folder, so you can remove it there."
+msgstr "Stage OS 从不自行移除软件。这是您自己添加的条目：文件会打开它所在的文件夹，您可以在那里移除它。"
+
+#: extension/apps/widgets.js:233
+#, stage-format
+msgid "Remove {app}?"
+msgstr "移除 {app}？"
+
+#. a decision's button: not yet (the decision waits)
+#: extension/apps/widgets.js:236 extension/lib/decisions.js:25 extension/lib/stagecards.js:225 extension/world/world.js:1192
+msgid "Not now"
+msgstr "稍后再说"
+
+#: extension/apps/widgets.js:237
+msgid "Open App Center"
+msgstr "打开应用中心"
+
+#: extension/apps/widgets.js:237
+msgid "Open its uninstaller"
+msgstr "打开其卸载程序"
+
+#: extension/apps/widgets.js:238
+msgid "Show in Files"
+msgstr "在文件中显示"
+
+#. shown on hover over the hand in the top bar: how many things wait for the user
+#: extension/chip.js:138
+#, stage-format
+msgid "{n} needs you"
+msgid_plural "{n} need you"
+msgstr[0] "{n} 项需要您处理"
+
+#. the Mantiq chip for screen readers; {name} is "Mantiq" or what Mantiq is doing, {n} how many things wait for the user (English says "need you" for one too)
+#: extension/chip.js:143
+#, stage-format
+msgid "{name}, {n} need you. Open the Stage"
+msgid_plural "{name}, {n} need you. Open the Stage"
+msgstr[0] "{name}，{n} 项需要您处理。打开 Stage"
+
+#: extension/chip.js:144
+#, stage-format
+msgid "{name}. Open the Stage"
+msgstr "{name}。打开 Stage"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "send"
+msgstr "发送"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "Shift"
+msgstr "Shift"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "new line"
+msgstr "换行"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40 extension/lib/tools.js:114
+msgid "Esc"
+msgstr "Esc"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "back out"
+msgstr "退出"
+
+#. the key hints under Mantiq's panel: drag or scroll (with the mouse) moves the panel's words
+#: extension/composer/composer.js:42
+msgid "drag"
+msgstr "拖动"
+
+#. the key hints under Mantiq's panel: drag or scroll (with the mouse) moves the panel's words
+#: extension/composer/composer.js:42
+msgid "scroll"
+msgstr "滚动"
+
+#. the key hints under Mantiq's panel: drag or scroll (with the mouse) moves the panel's words
+#: extension/composer/composer.js:42
+msgid "move"
+msgstr "移动"
+
+#: extension/composer/composer.js:189 extension/composer/composer.js:369 extension/takeover/items.js:333
+msgid "Attach a picture or file for Mantiq"
+msgstr "为 Mantiq 附加图片或文件"
+
+#: extension/composer/composer.js:190 extension/composer/composer.js:371 extension/takeover/items.js:334
+msgid "Talk to Mantiq"
+msgstr "与 Mantiq 对话"
+
+#: extension/composer/composer.js:220
+msgid "Cancel: nothing is sent"
+msgstr "取消：不会发送任何内容"
+
+#. the button that ends the recording and sends what was heard to Mantiq
+#: extension/composer/composer.js:226
+msgid "Done"
+msgstr "完成"
+
+#: extension/composer/composer.js:228
+msgid "Done: send what was heard to Mantiq"
+msgstr "完成：将听到的内容发送给 Mantiq"
+
+#: extension/composer/composer.js:239
+msgid "Listening…"
+msgstr "正在聆听…"
+
+#. the button that stops the microphone
+#: extension/composer/composer.js:353 extension/lib/focus.js:139 extension/world/settings-panel.js:479 extension/world/settings-panel.js:550
+msgid "Stop"
+msgstr "停止"
+
+#: extension/composer/composer.js:354
+msgid "Stop listening"
+msgstr "停止聆听"
+
+#. the button that sends the words to Mantiq
+#: extension/composer/composer.js:389
+msgid "Send"
+msgstr "发送"
+
+#: extension/composer/composer.js:443
+msgid "I did not hear anything. Tap the mic and try again."
+msgstr "我什么也没听到。请点按麦克风再试一次。"
+
+#. Mantiq's panel while the microphone is on
+#: extension/composer/composer.js:479
+msgid "Listening"
+msgstr "正在聆听"
+
+#: extension/composer/composer.js:480
+msgid "Mantiq is writing down what you say"
+msgstr "Mantiq 正在记下您说的话"
+
+#: extension/composer/composer.js:481
+msgid "The Stage is not reached: your words wait here"
+msgstr "无法连接 Stage：您的话会在这里等待"
+
+#: extension/composer/composer.js:482
+msgid "Enter sends it to Mantiq"
+msgstr "按 Enter 发送给 Mantiq"
+
+#: extension/composer/composer.js:482
+msgid "ready · type, or tap the mic"
+msgstr "就绪 · 输入，或点按麦克风"
+
+#. a heading over the questions asked before (shown in capitals)
+#: extension/composer/composer.js:502 extension/lib/notifications.js:14 extension/lib/topbar.js:89
+msgid "Earlier"
+msgstr "之前"
+
+#: extension/composer/composer.js:508
+#, stage-format
+msgid "Earlier: {question}"
+msgstr "之前：{question}"
+
+#: extension/composer/composer.js:686
+msgid "Type anywhere, or tap the mic"
+msgstr "随处输入，或点按麦克风"
+
+#. a result's name for screen readers: its group (Apps, Files, …) and its words
+#: extension/composer/composer.js:901
+#, stage-format
+msgid "{group}: {label}"
+msgstr "{group}：{label}"
+
+#: extension/composer/composer.js:989 extension/world/settings-panel.js:1572
+#, stage-format
+msgid "Remove {name}"
+msgstr "移除 {name}"
+
+#: extension/composer/composer.js:996
+msgid "Say something about it, or press Enter to send"
+msgstr "对它说点什么，或按 Enter 发送"
+
+#. a message on screen: {value} (a calculator's answer) is on the clipboard
+#: extension/composer/composer.js:1096
+#, stage-format
+msgid "Copied {value}"
+msgstr "已复制 {value}"
+
+#: extension/composer/composer.js:1103
+msgid "Your question is copied: paste it in the Stage"
+msgstr "您的问题已复制：请粘贴到 Stage 中"
+
+#: extension/composer/composer.js:1173 extension/takeover/items.js:326 extension/takeover/items.js:343
+msgid "Ask Mantiq, or search apps and files"
+msgstr "询问 Mantiq，或搜索应用和文件"
+
+#: extension/composer/composer.js:1173 extension/takeover/items.js:343
+msgid "Search apps and files"
+msgstr "搜索应用和文件"
+
+#. the hint in the search field; typing ? shows the help
+#: extension/composer/composer.js:1178
+msgid "Search apps, files, settings, or ask Mantiq  ( ? for help )"
+msgstr "搜索应用、文件、设置，或询问 Mantiq  ( ? 查看帮助 )"
+
+#. the hint in the search field; typing ? shows the help
+#: extension/composer/composer.js:1178
+msgid "Search apps, files and settings  ( ? for help )"
+msgstr "搜索应用、文件和设置  ( ? 查看帮助 )"
+
+#. the title of a reminder's notification when the reminder has none of its own
+#: extension/extension.js:110 extension/extension.js:688 extension/lib/stagecards.js:130
+msgid "Reminder"
+msgstr "提醒"
+
+#: extension/extension.js:210
+#, stage-format
+msgid "Updating Mantiq · {progress}%"
+msgstr "正在更新 Mantiq · {progress}%"
+
+#: extension/extension.js:210
+#, stage-format
+msgid "Installing Mantiq · {progress}%"
+msgstr "正在安装 Mantiq · {progress}%"
+
+#: extension/extension.js:584
+msgid "Mantiq did not take that answer. Try again on its page."
+msgstr "Mantiq 未接受该回答。请在它的页面上重试。"
+
+#: extension/extension.js:584 extension/extension.js:593
+msgid "Mantiq's Stage is not reached. Try again in a moment."
+msgstr "无法连接 Mantiq 的 Stage。请稍后重试。"
+
+#: extension/extension.js:593
+msgid "Mantiq did not take that. Try again on its page."
+msgstr "Mantiq 未接受。请在它的页面上重试。"
+
+#: extension/extension.js:661
+#, stage-format
+msgid "Could not open: {reason}"
+msgstr "无法打开：{reason}"
+
+#. stands for a card with no title, in "Removed “the card”"
+#: extension/extension.js:669
+msgid "the card"
+msgstr "该卡片"
+
+#: extension/extension.js:672
+#, stage-format
+msgid "Removed “{title}”"
+msgstr "已移除“{title}”"
+
+#: extension/extension.js:672
+msgid "Undo"
+msgstr "撤销"
+
+#: extension/extension.js:676 extension/extension.js:843
+msgid "The Stage did not take it. Try again in a moment."
+msgstr "Stage 未接受。请稍后重试。"
+
+#: extension/extension.js:829
+#, stage-format
+msgid "Not sent: Mantiq's Stage is not reached ({reason}). It is tried again by itself."
+msgstr "未发送：无法连接 Mantiq 的 Stage（{reason}）。将自动重试。"
+
+#: extension/extension.js:829
+msgid "no answer"
+msgstr "无回应"
+
+#: extension/extension.js:884
+msgid "Mantiq answered"
+msgstr "Mantiq 已回答"
+
+#: extension/extension.js:898
+msgid "Listening… press the mic again to send"
+msgstr "正在聆听… 再次按麦克风即可发送"
+
+#: extension/extension.js:913
+msgid "I did not hear anything."
+msgstr "我什么也没听到。"
+
+#. the focus chip's name for screen readers: {mode} is the mode, {n} the notifications held back
+#: extension/focus/focus.js:45
+#, stage-format
+msgid "{mode}: {n} held back. Click to end"
+msgid_plural "{mode}: {n} held back. Click to end"
+msgstr[0] "{mode}：已暂缓 {n} 条。点击结束"
+
+#: extension/focus/focus.js:46
+#, stage-format
+msgid "{mode}. Click to end"
+msgstr "{mode}。点击结束"
+
+#: extension/focus/focus.js:288 extension/focus/privacy.js:31 extension/lib/sound.js:19
+msgid "An app"
+msgstr "某个应用"
+
+#. the name focus modes' notifications come from
+#: extension/focus/focus.js:295
+msgid "Focus"
+msgstr "专注"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/focus/privacy.js:76 extension/world/settings-panel.js:162 extension/world/settings-panel.js:1660
+msgid "Privacy"
+msgstr "隐私"
+
+#. the privacy lights' name for screen readers: {uses} is "Microphone, Firefox; Camera, In use"
+#: extension/focus/privacy.js:96
+#, stage-format
+msgid "In use: {uses}"
+msgstr "使用中：{uses}"
+
+#: extension/focus/privacy.js:119
+msgid "In use now"
+msgstr "正在使用"
+
+#. a Stop button in Now's Happening now, read out: {action} (Stop) and {what} (Camera in use)
+#: extension/focus/privacy.js:133 extension/now/inuse.js:64
+#, stage-format
+msgid "{action}: {what}"
+msgstr "{action}：{what}"
+
+#: extension/focus/privacy.js:141
+msgid "Close the app to stop"
+msgstr "关闭该应用即可停止"
+
+#. the mode selector's name for no focus mode (banners as usual)
+#: extension/focus/row.js:16 extension/focus/row.js:29 extension/now/now.js:192
+msgid "Normal"
+msgstr "正常"
+
+#: extension/focus/row.js:40
+msgid "Choose a mode"
+msgstr "选择模式"
+
+#: extension/focus/row.js:52
+#, stage-format
+msgid "Mode: {mode}. {detail}"
+msgstr "模式：{mode}。{detail}"
+
+#: extension/focus/row.js:68
+#, stage-format
+msgid "Current mode: {mode}. Choose a mode"
+msgstr "当前模式：{mode}。选择模式"
+
+#: extension/lib/accent.js:11
+msgid "Amber"
+msgstr "琥珀色"
+
+#: extension/lib/accent.js:12
+msgid "Blue"
+msgstr "蓝色"
+
+#: extension/lib/accent.js:13
+msgid "Green"
+msgstr "绿色"
+
+#: extension/lib/accent.js:14
+msgid "Violet"
+msgstr "紫色"
+
+#: extension/lib/accent.js:15
+msgid "Pink"
+msgstr "粉色"
+
+#: extension/lib/accent.js:16
+msgid "Teal"
+msgstr "青色"
+
+#. groups of apps in Applications: apps for work (office, development), and pictures, sound and video
+#: extension/lib/app-library.js:8 extension/lib/focus.js:20 extension/now/now.js:192
+msgid "Work"
+msgstr "工作"
+
+#. groups of apps in Applications: apps for work (office, development), and pictures, sound and video
+#: extension/lib/app-library.js:8
+msgid "Media"
+msgstr "媒体"
+
+#: extension/lib/app-library.js:16 extension/lib/tools.js:138
+msgid "All apps"
+msgstr "所有应用"
+
+#. a group in Applications: the apps pinned to the bar
+#: extension/lib/app-library.js:18 extension/lib/app-library.js:41
+msgid "Pinned"
+msgstr "已固定"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "For now"
+msgstr "此时"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "Most used this week"
+msgstr "本周最常用"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "New today"
+msgstr "今日新增"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "Quiet"
+msgstr "闲置"
+
+#. in Applications, the heading over the apps that are not pinned
+#: extension/lib/app-library.js:44
+msgid "More apps"
+msgstr "更多应用"
+
+#. the name of an app's place in the world when neither the app nor its window has a name
+#: extension/lib/appplaces.js:14 extension/windows/application-places.js:35 extension/world/world.js:715
+msgid "Application"
+msgstr "应用程序"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Development"
+msgstr "开发"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Internet"
+msgstr "互联网"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Trading"
+msgstr "交易"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Office"
+msgstr "办公"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Graphics"
+msgstr "图形"
+
+#: extension/lib/apps.js:23
+msgid "Sound & Video"
+msgstr "影音"
+
+#: extension/lib/apps.js:23
+msgid "Games"
+msgstr "游戏"
+
+#: extension/lib/apps.js:23
+msgid "Education"
+msgstr "教育"
+
+#: extension/lib/apps.js:23
+msgid "Utilities"
+msgstr "工具"
+
+#. a place in the world for this computer (its system monitor card); the card's title
+#: extension/lib/apps.js:23 extension/lib/focus.js:114 extension/lib/tools.js:138 extension/lib/tools.js:139 extension/lib/tools.js:140 extension/lib/tools.js:141 extension/lib/tools.js:142 extension/lib/tools.js:143 extension/world/world.js:749
+msgid "System"
+msgstr "系统"
+
+#: extension/lib/apps.js:23
+msgid "Other"
+msgstr "其他"
+
+#: extension/lib/apps.js:202
+msgid "Opened lately"
+msgstr "最近打开"
+
+#: extension/lib/apps.js:203
+msgid "Not opened yet"
+msgstr "尚未打开"
+
+#. how the apps in Applications are sorted: by name (A to Z), by kind, by when they were last opened
+#: extension/lib/apps.js:208
+msgid "A–Z"
+msgstr "A–Z"
+
+#. how the apps in Applications are sorted: by name (A to Z), by kind, by when they were last opened
+#: extension/lib/apps.js:208
+msgid "By kind"
+msgstr "按类型"
+
+#. how the apps in Applications are sorted: by name (A to Z), by kind, by when they were last opened
+#: extension/lib/apps.js:208 extension/tools/tools.js:187
+msgid "Recent"
+msgstr "最近"
+
+#. when an app was last opened ("last opened today 14:05"); {time} is the time of day
+#: extension/lib/apps.js:235
+#, stage-format
+msgid "today {time}"
+msgstr "今天 {time}"
+
+#. when an app was last opened ("last opened yesterday 14:05"); {time} is the time of day
+#: extension/lib/apps.js:237
+#, stage-format
+msgid "yesterday {time}"
+msgstr "昨天 {time}"
+
+#. when an app was last opened ("last opened Monday 14:05"); {weekday} is a day's name
+#: extension/lib/apps.js:239
+#, stage-format
+msgid "{weekday} {time}"
+msgstr "{weekday} {time}"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat night")
+#: extension/lib/apps.js:249
+#, stage-format
+msgid "{day} night"
+msgstr "{day}深夜"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat morning")
+#: extension/lib/apps.js:251
+#, stage-format
+msgid "{day} morning"
+msgstr "{day}上午"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat afternoon")
+#: extension/lib/apps.js:253
+#, stage-format
+msgid "{day} afternoon"
+msgstr "{day}下午"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat evening")
+#: extension/lib/apps.js:255
+#, stage-format
+msgid "{day} evening"
+msgstr "{day}晚上"
+
+#. the card on Home with what happened while the user was away (the items come from Mantiq)
+#: extension/lib/away.js:30
+msgid "While you were away"
+msgstr "您离开期间"
+
+#: extension/lib/away.js:31
+#, stage-format
+msgid "{n} thing happened"
+msgid_plural "{n} things happened"
+msgstr[0] "发生了 {n} 件事"
+
+#. the button on the "While you were away" card: the user has seen it
+#: extension/lib/away.js:35
+msgid "Got it"
+msgstr "知道了"
+
+#. on a notification banner's top line: it came just now
+#: extension/lib/banner.js:58 extension/lib/stage.js:133
+msgid "now"
+msgstr "刚刚"
+
+#. on a notification banner's top line: it came {n} minutes ago (short)
+#: extension/lib/banner.js:60 extension/lib/focus.js:86 extension/lib/stage.js:135
+#, stage-format
+msgid "{n} min"
+msgid_plural "{n} min"
+msgstr[0] "{n} 分钟"
+
+#. a time on the 12-hour clock (GNOME's clock set to AM/PM), {time} is like 9:30
+#: extension/lib/bar.js:46 extension/lib/now.js:15
+#, stage-format
+msgid "{time} AM"
+msgstr "上午 {time}"
+
+#. a time on the 12-hour clock (GNOME's clock set to AM/PM), {time} is like 9:30
+#: extension/lib/bar.js:46 extension/lib/now.js:15
+#, stage-format
+msgid "{time} PM"
+msgstr "下午 {time}"
+
+#. the Notifications panel's sections
+#: extension/lib/calendar.js:58 extension/lib/notifications.js:14 extension/lib/settings.js:10 extension/lib/topbar.js:85 extension/lib/topbar.js:97 extension/world/world.js:733
+msgid "Today"
+msgstr "今天"
+
+#: extension/lib/calendar.js:59
+msgid "Tomorrow"
+msgstr "明天"
+
+#. in the calendar's list of a day's events, instead of a time
+#: extension/lib/calendar.js:76
+msgid "All day"
+msgstr "全天"
+
+#. an event that began on an earlier day and ends at {time} (a time like 10:00)
+#: extension/lib/calendar.js:78
+#, stage-format
+msgid "until {time}"
+msgstr "至 {time}"
+
+#. an event that begins at {time} (a time like 22:00) and ends on a later day
+#: extension/lib/calendar.js:80
+#, stage-format
+msgid "from {time}"
+msgstr "{time} 起"
+
+#. an event's start and end times, like 09:30 – 10:00
+#: extension/lib/calendar.js:83
+#, stage-format
+msgid "{start} – {end}"
+msgstr "{start} – {end}"
+
+#: extension/lib/calendar.js:84
+msgid "Untitled event"
+msgstr "无标题事件"
+
+#: extension/lib/cardtools.js:18 extension/lib/cardtools.js:59
+msgid "Open Gmail"
+msgstr "打开 Gmail"
+
+#: extension/lib/cardtools.js:19
+msgid "Open GitHub"
+msgstr "打开 GitHub"
+
+#: extension/lib/cardtools.js:20
+msgid "Open YouTube"
+msgstr "打开 YouTube"
+
+#: extension/lib/cardtools.js:21 extension/now/calendar.js:109
+msgid "Open Calendar"
+msgstr "打开日历"
+
+#. a card's button that opens a web site; {site} is its address, e.g. bbc.co.uk
+#: extension/lib/cardtools.js:25
+#, stage-format
+msgid "Open {site}"
+msgstr "打开 {site}"
+
+#: extension/lib/cardtools.js:52
+msgid "Open link"
+msgstr "打开链接"
+
+#. a card's button that opens the mail app
+#: extension/lib/cardtools.js:62
+msgid "Open mail"
+msgstr "打开邮件"
+
+#. a notification card's buttons: open it, or let it go
+#: extension/lib/cardtools.js:74 extension/world/world.js:1128
+msgid "Dismiss"
+msgstr "忽略"
+
+#. a card's buttons: Less folds its details back; Ask asks Mantiq about the card
+#: extension/lib/cardtools.js:76 extension/lib/cardtools.js:78 extension/now/now.js:234 extension/world/world.js:1126
+msgid "Less"
+msgstr "收起"
+
+#. a card's buttons: Less folds its details back; Ask asks Mantiq about the card
+#: extension/lib/cardtools.js:76 extension/lib/cardtools.js:78
+msgid "Ask"
+msgstr "询问"
+
+#. a card's buttons: Details opens its full content, Less folds it back; Ask asks Mantiq about it
+#: extension/lib/cardtools.js:78
+msgid "Details"
+msgstr "详情"
+
+#. a card's button: the card leaves the Stage (Undo brings it back)
+#: extension/lib/cardtools.js:82 extension/world/settings-panel.js:1515
+msgid "Remove"
+msgstr "移除"
+
+#. quick actions in the composer (Stage OS's search); short, as a menu item
+#: extension/lib/composer.js:139 extension/lib/tools.js:139
+msgid "Lock the screen"
+msgstr "锁定屏幕"
+
+#: extension/lib/composer.js:140
+msgid "Suspend"
+msgstr "挂起"
+
+#: extension/lib/composer.js:141
+msgid "Restart…"
+msgstr "重启…"
+
+#: extension/lib/composer.js:142
+msgid "Power off…"
+msgstr "关机…"
+
+#: extension/lib/composer.js:143
+msgid "Log out…"
+msgstr "注销…"
+
+#: extension/lib/composer.js:144
+msgid "Turn off dark style"
+msgstr "关闭深色风格"
+
+#: extension/lib/composer.js:144
+msgid "Turn on dark style"
+msgstr "开启深色风格"
+
+#: extension/lib/composer.js:145
+msgid "Turn off Wi-Fi"
+msgstr "关闭 Wi-Fi"
+
+#: extension/lib/composer.js:145
+msgid "Turn on Wi-Fi"
+msgstr "开启 Wi-Fi"
+
+#: extension/lib/composer.js:146
+msgid "Turn off Do Not Disturb"
+msgstr "关闭勿扰"
+
+#: extension/lib/composer.js:146
+msgid "Turn on Do Not Disturb"
+msgstr "开启勿扰"
+
+#: extension/lib/composer.js:148
+msgid "Turn off night light"
+msgstr "关闭夜灯"
+
+#: extension/lib/composer.js:148
+msgid "Turn on night light"
+msgstr "开启夜灯"
+
+#: extension/lib/composer.js:149 extension/lib/composer.js:196
+msgid "Take a screenshot"
+msgstr "截图"
+
+#. a quick action: opens Now (Stage OS's panel of notifications, calendar and controls)
+#: extension/lib/composer.js:151
+msgid "Open Now"
+msgstr "打开 Now"
+
+#. a quick action: shows the world (Stage OS's zoomable view of everything)
+#: extension/lib/composer.js:153
+msgid "Show the world"
+msgstr "显示世界"
+
+#: extension/lib/composer.js:154
+msgid "Show all apps"
+msgstr "显示所有应用"
+
+#. quick actions that turn on a focus mode
+#: extension/lib/composer.js:157
+msgid "Focus: Work"
+msgstr "专注：工作"
+
+#: extension/lib/composer.js:158
+msgid "Focus: Sleep"
+msgstr "专注：睡眠"
+
+#: extension/lib/composer.js:159
+msgid "Focus: Meeting (1 hour)"
+msgstr "专注：会议（1 小时）"
+
+#: extension/lib/composer.js:160
+msgid "Focus: Presenting"
+msgstr "专注：演示"
+
+#: extension/lib/composer.js:161
+msgid "Mode: Travel (power saver)"
+msgstr "模式：旅行（节能）"
+
+#: extension/lib/composer.js:162
+msgid "Focus: Prayer (20 min)"
+msgstr "专注：祈祷（20 分钟）"
+
+#. a quick action that ends the focus mode; {focus} is its name (Work, Sleep, …) or the word "focus"
+#: extension/lib/composer.js:164
+#, stage-format
+msgid "End {focus}"
+msgstr "结束 {focus}"
+
+#. a quick action that ends the focus mode; {focus} is its name (Work, Sleep, …) or the word "focus"
+#: extension/lib/composer.js:164
+msgid "focus"
+msgstr "专注"
+
+#: extension/lib/composer.js:166 extension/lib/settings.js:27 extension/lib/tools.js:117
+msgid "Clipboard history"
+msgstr "剪贴板历史"
+
+#: extension/lib/composer.js:167 extension/lib/tools.js:118 extension/tools/tools.js:260
+msgid "Emoji"
+msgstr "表情符号"
+
+#: extension/lib/composer.js:168
+msgid "Keys: every shortcut"
+msgstr "按键：所有快捷键"
+
+#: extension/lib/composer.js:170
+msgid "Attach the last screenshot (for Mantiq)"
+msgstr "附加最近的截图（给 Mantiq）"
+
+#. the composer's help (typing ? shows it): what each example does
+#: extension/lib/composer.js:189
+msgid "Open an app by a few of its letters"
+msgstr "输入几个字母即可打开应用"
+
+#: extension/lib/composer.js:190
+msgid "Files, settings and open windows by name"
+msgstr "按名称查找文件、设置和已打开的窗口"
+
+#: extension/lib/composer.js:191
+msgid "Light or dark style"
+msgstr "浅色或深色风格"
+
+#: extension/lib/composer.js:192
+msgid "Wi-Fi, night light, Do Not Disturb"
+msgstr "Wi-Fi、夜灯、勿扰"
+
+#: extension/lib/composer.js:193
+msgid "A calculator (Enter copies the answer)"
+msgstr "计算器（Enter 复制结果）"
+
+#: extension/lib/composer.js:194
+msgid "Unit conversion"
+msgstr "单位换算"
+
+#: extension/lib/composer.js:195
+msgid "Lock, suspend, restart, power off (restart and power off ask first)"
+msgstr "锁定、挂起、重启、关机（重启和关机会先询问）"
+
+#: extension/lib/composer.js:197
+msgid "Keep where every window is, by name; type the name to bring it back"
+msgstr "按名称保存每个窗口的位置；输入名称即可恢复"
+
+#. headings of the composer's (Stage OS's search) groups of results
+#: extension/lib/composer.js:212
+msgid "Calculator"
+msgstr "计算器"
+
+#. headings of the composer's (Stage OS's search) groups of results
+#: extension/lib/composer.js:212
+msgid "Top hit"
+msgstr "最佳匹配"
+
+#. headings of the composer's (Stage OS's search) groups of results
+#: extension/lib/composer.js:212 extension/lib/tools.js:121 extension/lib/tools.js:122 extension/lib/tools.js:123 extension/lib/tools.js:124 extension/lib/tools.js:125 extension/lib/tools.js:126 extension/lib/tools.js:128 extension/lib/tools.js:129 extension/lib/tools.js:130 extension/lib/tools.js:131 extension/lib/tools.js:132 extension/world/world.js:666
+msgid "Windows"
+msgstr "窗口"
+
+#. headings of the composer's groups of results: files, GNOME Settings, quick actions, the web, help
+#: extension/lib/composer.js:214
+msgid "Actions"
+msgstr "操作"
+
+#. headings of the composer's groups of results: files, GNOME Settings, quick actions, the web, help
+#: extension/lib/composer.js:214
+msgid "Web"
+msgstr "网页"
+
+#. headings of the composer's groups of results: files, GNOME Settings, quick actions, the web, help
+#: extension/lib/composer.js:214
+msgid "Help"
+msgstr "帮助"
+
+#. under a calculator's answer in the composer; {sum} is what was typed
+#: extension/lib/composer.js:239 extension/lib/composer.js:244
+#, stage-format
+msgid "{sum} · Enter copies it"
+msgstr "{sum} · Enter 复制"
+
+#. under an app's name in the composer's results
+#: extension/lib/composer.js:256 extension/lib/notifications.js:54 extension/now/notifications.js:186
+msgid "App"
+msgstr "应用"
+
+#. under a window's title in the composer's results; {app} is the app's name
+#: extension/lib/composer.js:259
+#, stage-format
+msgid "{app} · open window"
+msgstr "{app} · 已打开的窗口"
+
+#. under a window's title in the composer's results; {app} is the app's name
+#: extension/lib/composer.js:259
+msgid "Open window"
+msgstr "已打开的窗口"
+
+#. under a quick action in the composer's results
+#: extension/lib/composer.js:270
+msgid "Action"
+msgstr "操作"
+
+#. a composer row: keeps where every window is, under the name the user typed ({name})
+#: extension/lib/composer.js:277
+#, stage-format
+msgid "Save these windows as “{name}”"
+msgstr "将这些窗口保存为“{name}”"
+
+#: extension/lib/composer.js:278
+msgid "Named view · replaces the one kept before"
+msgstr "命名视图 · 替换之前保存的视图"
+
+#: extension/lib/composer.js:278
+msgid "Named view · where every window is now"
+msgstr "命名视图 · 每个窗口的当前位置"
+
+#: extension/lib/composer.js:281
+#, stage-format
+msgid "Forget the view “{name}”"
+msgstr "忘记视图“{name}”"
+
+#: extension/lib/composer.js:282
+msgid "Named view · the windows stay where they are"
+msgstr "命名视图 · 窗口保持原位"
+
+#: extension/lib/composer.js:284
+#, stage-format
+msgid "Bring back “{name}”"
+msgstr "恢复“{name}”"
+
+#: extension/lib/composer.js:285
+#, stage-format
+msgid "Named view · {n} window"
+msgid_plural "Named view · {n} windows"
+msgstr[0] "命名视图 · {n} 个窗口"
+
+#: extension/lib/composer.js:289
+#, stage-format
+msgid "Search the web for “{words}”"
+msgstr "在网上搜索“{words}”"
+
+#: extension/lib/composer.js:290
+msgid "Opens your browser · nothing is sent before you choose this"
+msgstr "打开浏览器 · 选择此项之前不会发送任何内容"
+
+#. the composer's row that sends the typed words ({words}) to Mantiq
+#: extension/lib/composer.js:293
+#, stage-format
+msgid "Ask Mantiq: {words}"
+msgstr "询问 Mantiq：{words}"
+
+#: extension/lib/composer.js:294
+msgid "Mantiq answers here, in the world"
+msgstr "Mantiq 会在这里（世界中）回答"
+
+#: extension/lib/decisions.js:27
+msgid "Open on the Stage"
+msgstr "在 Stage 中打开"
+
+#: extension/lib/decisions.js:33 extension/lib/stagecards.js:224
+msgid "Install"
+msgstr "安装"
+
+#: extension/lib/decisions.js:33 extension/lib/decisions.js:45 extension/lib/stagecards.js:224
+msgid "Approve"
+msgstr "批准"
+
+#: extension/lib/decisions.js:38
+msgid "I have a question"
+msgstr "我有个问题"
+
+#. a decision's button: Mantiq explains the decision before the user decides
+#: extension/lib/decisions.js:42
+msgid "Read why"
+msgstr "查看原因"
+
+#. a decision's button: Mantiq explains the decision before the user decides
+#: extension/lib/decisions.js:42
+msgid "Explain"
+msgstr "解释"
+
+#: extension/lib/decisions.js:44
+msgid "See the plan"
+msgstr "查看计划"
+
+#: extension/lib/decisions.js:47
+msgid "Explain more"
+msgstr "详细解释"
+
+#. the steps of a decision, in a row on its card: Explanation, Plan, Decide (step 1)
+#: extension/lib/decisions.js:50
+msgid "Mantiq is explaining"
+msgstr "Mantiq 正在解释"
+
+#. the steps of a decision, in a row on its card: Explanation, Plan, Decide (step 1)
+#: extension/lib/decisions.js:50
+msgid "Explanation"
+msgstr "解释"
+
+#. a decision's step 2, the plan (a noun)
+#: extension/lib/decisions.js:52
+msgid "Plan"
+msgstr "计划"
+
+#. a decision's step 3, where the user decides (a verb)
+#: extension/lib/decisions.js:54
+msgid "Decide"
+msgstr "决定"
+
+#. a focus mode: none is on (banners show as usual)
+#: extension/lib/focus.js:17 extension/world/settings-panel.js:1217 extension/world/settings-panel.js:1290 extension/world/settings-panel.js:1355
+msgid "Off"
+msgstr "关闭"
+
+#. a focus mode: none is on (banners show as usual)
+#: extension/lib/focus.js:17
+msgid "Banners show as usual"
+msgstr "横幅照常显示"
+
+#. GNOME's Do Not Disturb (its own name for it)
+#: extension/lib/focus.js:18 extension/now/notifications.js:101
+msgid "Do Not Disturb"
+msgstr "勿扰"
+
+#: extension/lib/focus.js:18
+msgid "No banners; critical ones still come through"
+msgstr "不显示横幅；紧急通知仍会显示"
+
+#. a focus mode's name: working (only the work apps' banners come through)
+#: extension/lib/focus.js:20
+msgid "Only the apps on the work list"
+msgstr "仅工作列表中的应用"
+
+#. a focus mode's name: in a meeting
+#: extension/lib/focus.js:22 extension/now/now.js:192
+msgid "Meeting"
+msgstr "会议"
+
+#. a focus mode's name: in a meeting
+#: extension/lib/focus.js:22
+msgid "No banners for an hour; microphone and sound on, sound at 50 %"
+msgstr "一小时内不显示横幅；麦克风和声音开启，音量 50%"
+
+#. a focus mode's name: showing the screen to others
+#: extension/lib/focus.js:25 extension/now/now.js:192
+msgid "Presenting"
+msgstr "演示"
+
+#. a focus mode's name: showing the screen to others
+#: extension/lib/focus.js:25
+msgid "Nothing pops up; the screen stays on, full bright, night light off"
+msgstr "不弹出任何内容；屏幕保持常亮、最高亮度，夜灯关闭"
+
+#. a focus mode's name: travelling (saves battery)
+#: extension/lib/focus.js:28 extension/now/now.js:193
+msgid "Travel"
+msgstr "旅行"
+
+#. a focus mode's name: travelling (saves battery)
+#: extension/lib/focus.js:28
+msgid "Saves battery: Power Saver, dimmer, Bluetooth off; banners as usual"
+msgstr "节省电量：节能模式、调暗屏幕、关闭蓝牙；横幅照常"
+
+#. a focus mode's name: sleeping (nothing comes through)
+#: extension/lib/focus.js:31 extension/now/now.js:193
+msgid "Sleep"
+msgstr "睡眠"
+
+#. a focus mode's name: sleeping (nothing comes through)
+#: extension/lib/focus.js:31
+msgid "Nothing until you end it; dark, warm, quiet"
+msgstr "结束前不显示任何内容；深色、暖色、安静"
+
+#. a focus mode's name: praying (20 minutes without notifications)
+#: extension/lib/focus.js:34 extension/now/now.js:193
+msgid "Prayer"
+msgstr "祈祷"
+
+#. a focus mode's name: praying (20 minutes without notifications)
+#: extension/lib/focus.js:34
+msgid "Nothing for 20 minutes, then it ends by itself"
+msgstr "20 分钟内不显示任何内容，之后自动结束"
+
+#. who sent notifications during a focus mode: {apps} are up to three app names, {n} how many more
+#: extension/lib/focus.js:100
+#, stage-format
+msgid "{apps} and {n} more"
+msgid_plural "{apps} and {n} more"
+msgstr[0] "{apps} 及另外 {n} 个"
+
+#. a notification when a focus mode ends: {mode} is the mode's name, {n} how many notifications came
+#: extension/lib/focus.js:102
+#, stage-format
+msgid "While you were in {mode}: {n}"
+msgstr "{mode} 期间：{n}"
+
+#. a notification when a focus mode ends: {mode} is the mode's name, {n} how many notifications came
+#: extension/lib/focus.js:102 extension/lib/gestures.js:20 extension/lib/settings.js:26 extension/now/notifications.js:41 extension/now/notifications.js:44 extension/now/notifications.js:73 extension/now/notifications.js:80 extension/now/notifications.js:94
+msgid "Notifications"
+msgstr "通知"
+
+#. a critical notification shown as a card in Needs you: its title when it has none, and the line above it ("Critical · Battery"); {app} is who sent it, System when nobody is named
+#: extension/lib/focus.js:113
+msgid "Critical"
+msgstr "紧急"
+
+#: extension/lib/focus.js:114
+#, stage-format
+msgid "Critical · {app}"
+msgstr "紧急 · {app}"
+
+#: extension/lib/focus.js:115
+msgid "Open the notification"
+msgstr "打开通知"
+
+#. a privacy light's list: the microphone, camera or location is in use, by an app not named
+#: extension/lib/focus.js:129 extension/now/inuse.js:58
+msgid "In use"
+msgstr "使用中"
+
+#. a privacy light's button: mute the microphone (a verb)
+#: extension/lib/focus.js:132 extension/lib/usual.js:19
+msgid "Microphone"
+msgstr "麦克风"
+
+#. a privacy light's button: mute the microphone (a verb)
+#: extension/lib/focus.js:132
+msgid "Mute"
+msgstr "静音"
+
+#: extension/lib/focus.js:133
+msgid "Camera"
+msgstr "摄像头"
+
+#. a privacy light's button: turn location services off
+#: extension/lib/focus.js:135
+msgid "Location"
+msgstr "位置"
+
+#. a privacy light's button: turn location services off
+#: extension/lib/focus.js:135
+msgid "Turn off"
+msgstr "关闭"
+
+#: extension/lib/focus.js:136 extension/lib/tools.js:141
+msgid "Screen recording"
+msgstr "屏幕录制"
+
+#: extension/lib/focus.js:136
+msgid "Screen sharing"
+msgstr "屏幕共享"
+
+#: extension/lib/focus.js:137 extension/now/inuse.js:53
+msgid "Recording the screen"
+msgstr "正在录制屏幕"
+
+#: extension/lib/focus.js:137 extension/now/inuse.js:53
+msgid "Sharing the screen"
+msgstr "正在共享屏幕"
+
+#. Settings: which way three fingers swipe on the touchpad
+#: extension/lib/gestures.js:11
+msgid "Left to right"
+msgstr "从左到右"
+
+#: extension/lib/gestures.js:12
+msgid "Right to left"
+msgstr "从右到左"
+
+#: extension/lib/gestures.js:13
+msgid "Bottom to top"
+msgstr "从下到上"
+
+#: extension/lib/gestures.js:14
+msgid "Top to bottom"
+msgstr "从上到下"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Previous app"
+msgstr "上一个应用"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Next app"
+msgstr "下一个应用"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Show the Stage"
+msgstr "显示 Stage"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Back to the app"
+msgstr "返回应用"
+
+#. Settings: what a three-finger swipe does: open Applications, Now (Stage OS's panel), the notifications, or nothing
+#: extension/lib/gestures.js:20 extension/lib/topbar.js:52 extension/lib/welcome.js:18 extension/now/now.js:67 extension/now/now.js:111 extension/now/now.js:116 extension/world/topbar.js:236
+msgid "Now"
+msgstr "Now"
+
+#. Settings: what a three-finger swipe does: open Applications, Now (Stage OS's panel), the notifications, or nothing
+#: extension/lib/gestures.js:20
+msgid "Nothing"
+msgstr "无"
+
+#: extension/lib/grounds.js:10
+msgid "Stars"
+msgstr "星空"
+
+#: extension/lib/grounds.js:10
+msgid "Today's ground; they drift a little with the lens."
+msgstr "以当前底色为背景；随镜头轻微漂移。"
+
+#: extension/lib/grounds.js:11
+msgid "Plain"
+msgstr "纯色"
+
+#: extension/lib/grounds.js:11
+msgid "Nothing but the ground colour."
+msgstr "只有底色。"
+
+#: extension/lib/grounds.js:12
+msgid "Dot grid"
+msgstr "点阵"
+
+#: extension/lib/grounds.js:12
+msgid "A quiet grid, like a cutting mat."
+msgstr "低调的网格，像切割垫一样。"
+
+#: extension/lib/grounds.js:13
+msgid "Graph paper"
+msgstr "方格纸"
+
+#: extension/lib/grounds.js:13
+msgid "Fine lines, a stronger one every fifth."
+msgstr "细线，每隔五条有一条加粗。"
+
+#: extension/lib/grounds.js:14
+msgid "Dusk"
+msgstr "黄昏"
+
+#: extension/lib/grounds.js:14
+msgid "A cool sky fading into the ground."
+msgstr "清冷的天空渐渐融入底色。"
+
+#: extension/lib/grounds.js:15
+msgid "Contours"
+msgstr "等高线"
+
+#: extension/lib/grounds.js:15
+msgid "Height lines, as on a map."
+msgstr "等高线，就像地图上那样。"
+
+#: extension/lib/grounds.js:16
+msgid "Horizon"
+msgstr "地平线"
+
+#: extension/lib/grounds.js:16
+msgid "A soft light under the bar."
+msgstr "栏下方的柔和光线。"
+
+#: extension/lib/grounds.js:17
+msgid "Your wallpaper"
+msgstr "您的壁纸"
+
+#: extension/lib/grounds.js:17
+msgid "GNOME's picture, blurred and dimmed."
+msgstr "GNOME 的背景图片，经过模糊和调暗。"
+
+#: extension/lib/grounds.js:19
+msgid "Aurora"
+msgstr "极光"
+
+#: extension/lib/grounds.js:19
+msgid "Soft glows of indigo, teal and a little warmth."
+msgstr "靛蓝与青色的柔光，带一丝暖意。"
+
+#: extension/lib/grounds.js:20
+msgid "Misty ridges"
+msgstr "雾中山脊"
+
+#: extension/lib/grounds.js:20
+msgid "Blue mountains fading into fog, a pale moon."
+msgstr "蓝色群山隐入雾中，一轮淡月。"
+
+#: extension/lib/grounds.js:21
+msgid "Northern lights"
+msgstr "北极光"
+
+#: extension/lib/grounds.js:21
+msgid "Bands of green and violet light over a dark ridge."
+msgstr "暗色山脊上方的绿色与紫色光带。"
+
+#: extension/lib/grounds.js:22
+msgid "Deep ocean"
+msgstr "深海"
+
+#: extension/lib/grounds.js:22
+msgid "Teal depth with soft rays from above."
+msgstr "青色的深处，上方洒下柔和光线。"
+
+#: extension/lib/grounds.js:23
+msgid "Night forest"
+msgstr "夜晚森林"
+
+#: extension/lib/grounds.js:23
+msgid "Rows of pines, mist between them, a moon glow."
+msgstr "成排的松树，林间薄雾，一抹月光。"
+
+#: extension/lib/grounds.js:24
+msgid "Dunes"
+msgstr "沙丘"
+
+#: extension/lib/grounds.js:24
+msgid "Sand curves in layers under the sky."
+msgstr "天空下层层叠叠的沙丘曲线。"
+
+#: extension/lib/grounds.js:25
+msgid "Moonlit lake"
+msgstr "月光湖"
+
+#: extension/lib/grounds.js:25
+msgid "Still water, a low shore, the moon's line on it."
+msgstr "平静的水面，低矮的湖岸，水上一道月光。"
+
+#: extension/lib/grounds.js:26
+msgid "Morning mist"
+msgstr "晨雾"
+
+#: extension/lib/grounds.js:26
+msgid "Pale ridges in fog and a low warm sun."
+msgstr "雾中淡淡的山脊，低垂的暖阳。"
+
+#: extension/lib/grounds.js:27
+msgid "Sand"
+msgstr "沙色"
+
+#: extension/lib/grounds.js:27
+msgid "Soft dune layers in warm beige."
+msgstr "温暖米色的柔和沙丘层次。"
+
+#: extension/lib/grounds.js:28
+msgid "Glacier"
+msgstr "冰川"
+
+#: extension/lib/grounds.js:28
+msgid "Ice blue peaks and snow."
+msgstr "冰蓝色的山峰与积雪。"
+
+#. the name shown for another extension's icon when it gives no name at all
+#: extension/lib/indicators.js:17
+msgid "Extension"
+msgstr "扩展"
+
+#: extension/lib/lens.js:14 extension/lib/stagecards.js:139
+msgid "Untitled"
+msgstr "无标题"
+
+#. a group of cards in the world (Library, Found for you), by what they are
+#: extension/lib/lens.js:19 extension/lib/lens.js:19
+msgid "Documents"
+msgstr "文档"
+
+#. a group of cards in the world (Library, Found for you), by what they are
+#: extension/lib/lens.js:19 extension/lib/lens.js:19
+msgid "Pictures"
+msgstr "图片"
+
+#. a group of cards in the world (Library, Found for you), by what they are
+#: extension/lib/lens.js:19
+msgid "Videos"
+msgstr "视频"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Notes"
+msgstr "笔记"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Tables"
+msgstr "表格"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Comparisons"
+msgstr "对比"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Connections"
+msgstr "关联"
+
+#. a group of cards in the world: what fits no other group
+#: extension/lib/lens.js:23
+msgid "Reference"
+msgstr "参考"
+
+#. a card's earlier values, oldest first: 'History: 3 → 5 → 4'
+#: extension/lib/lens.js:34
+#, stage-format
+msgid "History: {values}"
+msgstr "历史：{values}"
+
+#. a line between two linked cards on the Map, when the link has no name of its own
+#: extension/lib/lens.js:69
+msgid "linked"
+msgstr "已关联"
+
+#: extension/lib/lens.js:98
+#, stage-format
+msgid "{n} item"
+msgid_plural "{n} items"
+msgstr[0] "{n} 项"
+
+#: extension/lib/lens.js:136
+msgid "Project"
+msgstr "项目"
+
+#: extension/lib/lens.js:137
+#, stage-format
+msgid "{n} related card"
+msgid_plural "{n} related cards"
+msgstr[0] "{n} 张相关卡片"
+
+#: extension/lib/lens.js:145
+msgid "Product"
+msgstr "产品"
+
+#: extension/lib/lens.js:146
+#, stage-format
+msgid "Last commit: {when}"
+msgstr "最后提交：{when}"
+
+#: extension/lib/lens.js:153
+msgid "Completed"
+msgstr "已完成"
+
+#: extension/lib/lens.js:352 extension/lib/settings.js:16 extension/world/settings-panel.js:1229 extension/world/world.js:319
+msgid "Running apps"
+msgstr "正在运行的应用"
+
+#. the parts of Mantiq's memory, as the Memory place shows them
+#: extension/lib/lens.js:375
+msgid "Mantiq's mind"
+msgstr "Mantiq 的思维"
+
+#. the parts of Mantiq's memory, as the Memory place shows them
+#: extension/lib/lens.js:375
+msgid "Work and projects"
+msgstr "工作与项目"
+
+#. the parts of Mantiq's memory: the user's documents, the archive, conversations with Mantiq
+#: extension/lib/lens.js:377
+msgid "Your documents"
+msgstr "您的文档"
+
+#. the parts of Mantiq's memory: the user's documents, the archive, conversations with Mantiq
+#: extension/lib/lens.js:377
+msgid "Archive"
+msgstr "归档"
+
+#. the parts of Mantiq's memory: the user's documents, the archive, conversations with Mantiq
+#: extension/lib/lens.js:377
+msgid "Conversations"
+msgstr "对话"
+
+#: extension/lib/licence.js:67
+msgid "Mantiq isn't set up on this computer"
+msgstr "此计算机上尚未设置 Mantiq"
+
+#: extension/lib/licence.js:68
+msgid "Mantiq isn't set up on this computer."
+msgstr "此计算机上尚未设置 Mantiq。"
+
+#: extension/lib/licence.js:70
+msgid "Mantiq needs its licence key"
+msgstr "Mantiq 需要许可证密钥"
+
+#: extension/lib/licence.js:71
+msgid "Mantiq needs its licence key: enter it in Settings › Licence."
+msgstr "Mantiq 需要许可证密钥：请在设置 › 许可证中输入。"
+
+#: extension/lib/licence.js:73
+msgid "Mantiq is newer than this Stage OS · update needed"
+msgstr "Mantiq 比此 Stage OS 更新 · 需要更新"
+
+#: extension/lib/licence.js:74
+msgid "Mantiq is newer than this Stage OS: update Stage OS to answer here."
+msgstr "Mantiq 比此 Stage OS 更新：请更新 Stage OS，以便在这里回答。"
+
+#: extension/lib/mantiq-install.js:46
+msgid "This key is not valid for Mantiq."
+msgstr "此密钥对 Mantiq 无效。"
+
+#: extension/lib/mantiq-install.js:47
+msgid "Mantiq is not ready to download yet. Try again later."
+msgstr "Mantiq 尚不能下载。请稍后重试。"
+
+#: extension/lib/mantiq-install.js:48
+#, stage-format
+msgid "The shop did not answer as expected (HTTP {status}). Try again later."
+msgstr "商店未按预期响应（HTTP {status}）。请稍后重试。"
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113
+msgid "Low"
+msgstr "低"
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113 extension/world/settings-panel.js:1226
+msgid "Medium"
+msgstr "中"
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113
+msgid "High"
+msgstr "高"
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113
+msgid "Urgent"
+msgstr "紧急"
+
+#. the Notifications panel's sections
+#: extension/lib/notifications.js:14
+msgid "Needs attention"
+msgstr "需要关注"
+
+#. the Notifications panel's sections
+#: extension/lib/notifications.js:14 extension/lib/topbar.js:85 extension/lib/topbar.js:86 extension/lib/topbar.js:87
+msgid "This week"
+msgstr "本周"
+
+#. the first filter in the Notifications panel: every app's notifications
+#: extension/lib/notifications.js:60
+msgid "All"
+msgstr "全部"
+
+#. under a row of several notifications from one app folded into one
+#: extension/lib/notifications.js:80
+#, stage-format
+msgid "{app} · {n} more"
+msgid_plural "{app} · {n} more"
+msgstr[0] "{app} · 另外 {n} 条"
+
+#. in Now's week, instead of a time beside an event that lasts the whole day
+#: extension/lib/now.js:114
+msgid "all day"
+msgstr "全天"
+
+#. a place in the world: windows asking for the user's attention
+#: extension/lib/places.js:107 extension/lib/settings.js:9 extension/lib/stage.js:150 extension/lib/stage.js:152 extension/lib/stagecards.js:130 extension/world/world.js:719 extension/world/world.js:740
+msgid "Needs you"
+msgstr "需要您"
+
+#. a place in the world: windows used in the last hour
+#: extension/lib/places.js:109 extension/lib/settings.js:11 extension/world/world.js:732
+msgid "In motion"
+msgstr "活跃"
+
+#. a place in the world: windows not used for a while
+#: extension/lib/places.js:113
+msgid "Resting"
+msgstr "休息中"
+
+#: extension/lib/settings-schema.js:87 extension/world/settings-panel.js:809 extension/world/settings-panel.js:1514
+msgid "Save"
+msgstr "保存"
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/lib/settings-schema.js:160 extension/world/settings-panel.js:1354
+msgid "Subscription"
+msgstr "订阅"
+
+#: extension/lib/settings-schema.js:160
+msgid "API"
+msgstr "API"
+
+#: extension/lib/settings-schema.js:160
+msgid "Custom API"
+msgstr "自定义 API"
+
+#: extension/lib/settings-schema.js:160
+msgid "This computer"
+msgstr "此计算机"
+
+#: extension/lib/settings.js:9
+msgid "Mantiq asks before acting: approvals and questions."
+msgstr "Mantiq 先询问再行动：审批与问题。"
+
+#: extension/lib/settings.js:10
+msgid "What is due today and what got done."
+msgstr "今天到期的事项和已完成的事项。"
+
+#: extension/lib/settings.js:11
+msgid "What Mantiq is working on now."
+msgstr "Mantiq 当前正在处理的工作。"
+
+#: extension/lib/settings.js:12 extension/world/world.js:736
+msgid "Projects"
+msgstr "项目"
+
+#: extension/lib/settings.js:12
+msgid "One hub per project and product."
+msgstr "每个项目和产品各有一个中心。"
+
+#: extension/lib/settings.js:13 extension/world/world.js:734
+msgid "Found for you"
+msgstr "为您发现"
+
+#: extension/lib/settings.js:13
+msgid "New things from the last day."
+msgstr "过去一天的新内容。"
+
+#: extension/lib/settings.js:14 extension/world/world.js:735
+msgid "Library"
+msgstr "资料库"
+
+#: extension/lib/settings.js:14
+msgid "Everything kept, by topic."
+msgstr "所有保存的内容，按主题分类。"
+
+#. a place in the world: what Mantiq remembers
+#: extension/lib/settings.js:15 extension/sysmon.js:242 extension/world/world.js:769
+msgid "Memory"
+msgstr "记忆"
+
+#: extension/lib/settings.js:15
+msgid "The memory map and its search."
+msgstr "记忆地图及其搜索。"
+
+#: extension/lib/settings.js:16
+msgid "Your open apps, side by side."
+msgstr "您打开的应用，并排显示。"
+
+#: extension/lib/settings.js:17
+msgid "Every app, pinned first."
+msgstr "所有应用，已固定的排在前面。"
+
+#: extension/lib/settings.js:25
+msgid "Media controls"
+msgstr "媒体控制"
+
+#: extension/lib/settings.js:25
+msgid "Play, pause and skip in Now."
+msgstr "在 Now 中播放、暂停和跳过。"
+
+#: extension/lib/settings.js:26
+msgid "The bell and its panel."
+msgstr "铃铛及其面板。"
+
+#: extension/lib/settings.js:27
+msgid "Copied things kept for Super+V."
+msgstr "为 Super+V 保存的复制内容。"
+
+#: extension/lib/settings.js:28
+msgid "Magnetic tiling"
+msgstr "磁性平铺"
+
+#: extension/lib/settings.js:28
+msgid "Drop an app on another to tile them."
+msgstr "将一个应用拖放到另一个上即可平铺。"
+
+#: extension/lib/settings.js:29
+msgid "Weather"
+msgstr "天气"
+
+#: extension/lib/settings.js:29
+msgid "Today and tomorrow on Home."
+msgstr "在主页上显示今天和明天。"
+
+#: extension/lib/settings.js:30
+msgid "Agenda"
+msgstr "日程"
+
+#: extension/lib/settings.js:30
+msgid "Your calendar as a place."
+msgstr "以空间形式呈现您的日历。"
+
+#: extension/lib/settings.js:31 extension/sysmon.js:285 extension/world/settings-panel.js:1215
+msgid "System monitor"
+msgstr "系统监视器"
+
+#: extension/lib/settings.js:31
+msgid "CPU, memory and battery."
+msgstr "CPU、内存和电池。"
+
+#: extension/lib/settings.js:32
+msgid "Watchlist"
+msgstr "自选列表"
+
+#: extension/lib/settings.js:32
+msgid "Prices you follow, as a place."
+msgstr "以空间形式呈现您关注的价格。"
+
+#. the Mantiq chip in the top bar while Mantiq works
+#: extension/lib/stage.js:109
+msgid "Mantiq · working"
+msgstr "Mantiq · 工作中"
+
+#. how long ago, on a card: hours (short)
+#: extension/lib/stage.js:138
+#, stage-format
+msgid "{n} h"
+msgid_plural "{n} h"
+msgstr[0] "{n} 小时"
+
+#. how long ago, on a card: days (short)
+#: extension/lib/stage.js:140
+#, stage-format
+msgid "{n} d"
+msgid_plural "{n} d"
+msgstr[0] "{n} 天"
+
+#: extension/lib/stage.js:152
+msgid "Needs you · important"
+msgstr "需要您 · 重要"
+
+#: extension/lib/stage.js:158 extension/lib/stagecards.js:193
+msgid "A decision"
+msgstr "一项决定"
+
+#: extension/lib/stage.js:160
+msgid "Decision"
+msgstr "决定"
+
+#. a card's state, in small letters on the card (Needs you, working, waiting, done, reference)
+#: extension/lib/stagecards.js:118
+msgctxt "card state"
+msgid "needs you"
+msgstr "需要您"
+
+#: extension/lib/stagecards.js:119
+msgctxt "card state"
+msgid "working"
+msgstr "进行中"
+
+#: extension/lib/stagecards.js:120
+msgctxt "card state"
+msgid "waiting"
+msgstr "等待中"
+
+#: extension/lib/stagecards.js:121
+msgctxt "card state"
+msgid "done"
+msgstr "已完成"
+
+#: extension/lib/stagecards.js:122
+msgctxt "card state"
+msgid "reference"
+msgstr "参考"
+
+#. the small line above a card's title: a reminder that has rung, or a card that needs the user
+#: extension/lib/stagecards.js:130
+msgid "Card"
+msgstr "卡片"
+
+#. where a card comes from, on the card: the user's own files (Mantiq's memory)
+#: extension/lib/stagecards.js:137
+msgid "your files"
+msgstr "您的文件"
+
+#: extension/lib/stagecards.js:195
+msgid "Decision · needs you"
+msgstr "决定 · 需要您"
+
+#. the system monitor: the free space on the disk; {size} is a number ("20.1"), GB gigabytes
+#: extension/lib/sysmon.js:91
+#, stage-format
+msgid "{size} GB left"
+msgstr "剩余 {size} GB"
+
+#: extension/lib/tools.js:88
+msgctxt "keyboard label"
+msgid "Ctrl"
+msgstr "Ctrl"
+
+#: extension/lib/tools.js:88
+msgctxt "keyboard label"
+msgid "Super"
+msgstr "Super"
+
+#: extension/lib/tools.js:91
+msgctxt "keyboard label"
+msgid "Shift"
+msgstr "Shift"
+
+#: extension/lib/tools.js:92
+msgctxt "keyboard label"
+msgid "Alt"
+msgstr "Alt"
+
+#: extension/lib/tools.js:96
+msgctxt "keyboard label"
+msgid "Space"
+msgstr "空格"
+
+#: extension/lib/tools.js:96
+msgctxt "keyboard label"
+msgid "Enter"
+msgstr "Enter"
+
+#: extension/lib/tools.js:97
+msgctxt "keyboard label"
+msgid "Esc"
+msgstr "Esc"
+
+#: extension/lib/tools.js:97
+msgctxt "keyboard label"
+msgid "Print"
+msgstr "Print"
+
+#: extension/lib/tools.js:98
+msgctxt "keyboard label"
+msgid "Page Up"
+msgstr "Page Up"
+
+#: extension/lib/tools.js:98
+msgctxt "keyboard label"
+msgid "Page Down"
+msgstr "Page Down"
+
+#: extension/lib/tools.js:99
+msgctxt "keyboard label"
+msgid "Tab"
+msgstr "Tab"
+
+#: extension/lib/tools.js:100
+msgctxt "keyboard label"
+msgid "Backspace"
+msgstr "退格"
+
+#: extension/lib/tools.js:100
+msgctxt "keyboard label"
+msgid "Delete"
+msgstr "Delete"
+
+#: extension/lib/tools.js:101
+msgctxt "keyboard label"
+msgid "Home"
+msgstr "Home"
+
+#: extension/lib/tools.js:101
+msgctxt "keyboard label"
+msgid "End"
+msgstr "End"
+
+#. the keys sheet: what a key does, and the key (Super is the key with the logo on it)
+#: extension/lib/tools.js:111
+msgid "Return to Stage home"
+msgstr "返回 Stage 主页"
+
+#. the keys sheet: what a key does, and the key (Super is the key with the logo on it)
+#: extension/lib/tools.js:111
+msgid "Super"
+msgstr "Super"
+
+#. the keys sheet: press Super twice
+#: extension/lib/tools.js:113
+msgid "Super, Super"
+msgstr "Super、Super"
+
+#: extension/lib/tools.js:114
+msgid "Back from a card or place; home / whole canvas"
+msgstr "从卡片或空间返回；主页 / 整个画布"
+
+#: extension/lib/tools.js:115
+msgid "Now: notifications, controls, time"
+msgstr "Now：通知、控制、时间"
+
+#: extension/lib/tools.js:116
+msgid "Search: type in the world, or click the bar's field"
+msgstr "搜索：在世界中输入，或点击栏上的输入框"
+
+#: extension/lib/tools.js:116
+msgid "type anything in the world"
+msgstr "在世界中输入任何内容"
+
+#: extension/lib/tools.js:119
+msgid "This sheet"
+msgstr "本页"
+
+#. the keys sheet: a group of keys for the windows on the screen (not Microsoft Windows)
+#: extension/lib/tools.js:121
+msgid "Window switcher (hold Alt)"
+msgstr "窗口切换器（按住 Alt）"
+
+#: extension/lib/tools.js:122
+msgid "Switch apps"
+msgstr "切换应用"
+
+#: extension/lib/tools.js:123
+msgid "Snap layouts"
+msgstr "贴靠布局"
+
+#: extension/lib/tools.js:124
+msgid "Maximise"
+msgstr "最大化"
+
+#: extension/lib/tools.js:125
+msgid "Restore"
+msgstr "还原"
+
+#: extension/lib/tools.js:126
+msgid "Minimise"
+msgstr "最小化"
+
+#. the keys sheet: close the window (a verb)
+#: extension/lib/tools.js:128 extension/now/banner.js:85 extension/world/topbar.js:131
+msgid "Close"
+msgstr "关闭"
+
+#: extension/lib/tools.js:129
+msgid "Full screen"
+msgstr "全屏"
+
+#: extension/lib/tools.js:130
+msgid "Window menu"
+msgstr "窗口菜单"
+
+#: extension/lib/tools.js:131
+msgid "Left half"
+msgstr "左半边"
+
+#: extension/lib/tools.js:132
+msgid "Right half"
+msgstr "右半边"
+
+#. the keys sheet: keys used in Stage OS's zoomable world (the tiles, the cards)
+#: extension/lib/tools.js:134 extension/lib/tools.js:135 extension/lib/tools.js:137
+msgid "In the world"
+msgstr "在世界中"
+
+#. the keys sheet: keys used in Stage OS's zoomable world (the tiles, the cards)
+#: extension/lib/tools.js:134
+msgid "Step through tiles"
+msgstr "逐个切换磁贴"
+
+#. the keys sheet: keys used in Stage OS's zoomable world (the tiles, the cards)
+#: extension/lib/tools.js:134
+msgid "Tab · Shift+Tab · F6"
+msgstr "Tab · Shift+Tab · F6"
+
+#: extension/lib/tools.js:135
+msgid "Move, open"
+msgstr "移动、打开"
+
+#: extension/lib/tools.js:135
+msgid "Arrows · Enter"
+msgstr "方向键 · Enter"
+
+#. the keys sheet: + zooms in, − zooms out, 0 goes back home
+#: extension/lib/tools.js:137
+msgid "Zoom"
+msgstr "缩放"
+
+#. the keys sheet: + zooms in, − zooms out, 0 goes back home
+#: extension/lib/tools.js:137
+msgid "+ · − · 0 for home"
+msgstr "+ · − · 0 回到主页"
+
+#: extension/lib/tools.js:140
+msgid "Screenshot"
+msgstr "截图"
+
+#: extension/lib/tools.js:142
+msgid "Run a command"
+msgstr "运行命令"
+
+#: extension/lib/tools.js:143
+msgid "Next input source"
+msgstr "下一个输入源"
+
+#. the Stage's strip over the world: what Mantiq runs now, or what comes next
+#: extension/lib/topbar.js:52
+msgid "Next"
+msgstr "接下来"
+
+#. on the Mantiq chip over the world: how many promises Mantiq has open
+#: extension/lib/topbar.js:60
+#, stage-format
+msgid "{n} promise"
+msgid_plural "{n} promises"
+msgstr[0] "{n} 项承诺"
+
+#: extension/lib/topbar.js:86 extension/lib/topbar.js:97
+msgid "Yesterday"
+msgstr "昨天"
+
+#. the History window's title: the conversations with Mantiq, day by day
+#: extension/lib/topbar.js:94 extension/world/history-panel.js:54 extension/world/history-panel.js:77 extension/world/topbar.js:75
+msgid "History"
+msgstr "历史"
+
+#. under History's title: how many messages that day's conversation has
+#: extension/lib/topbar.js:99
+#, stage-format
+msgid "{n} message"
+msgid_plural "{n} messages"
+msgstr[0] "{n} 条消息"
+
+#. under History's title: how many messages that day's conversation has
+#: extension/lib/topbar.js:99
+msgid "Nothing said"
+msgstr "无对话"
+
+#. who said it, over a message in History (You · 12:00; Mantiq · 12:01)
+#: extension/lib/topbar.js:123
+#, stage-format
+msgid "You · {time}"
+msgstr "您 · {time}"
+
+#. a switch's state in Now's "Not usual" (Wi-Fi off · usually on)
+#: extension/lib/usual.js:11 extension/lib/usual.js:13
+msgctxt "switch"
+msgid "on"
+msgstr "开"
+
+#. a switch's state in Now's "Not usual" (Wi-Fi off · usually on)
+#: extension/lib/usual.js:11
+msgctxt "switch"
+msgid "off"
+msgstr "关"
+
+#. the sound's or the microphone's state in Now's "Not usual" (Sound muted · usually on)
+#: extension/lib/usual.js:13
+msgctxt "switch"
+msgid "muted"
+msgstr "静音"
+
+#: extension/lib/usual.js:15
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: extension/lib/usual.js:16
+msgid "Airplane mode"
+msgstr "飞行模式"
+
+#: extension/lib/usual.js:17
+msgid "Bluetooth"
+msgstr "蓝牙"
+
+#: extension/lib/usual.js:18
+msgid "Sound"
+msgstr "声音"
+
+#. GNOME's power modes, as GNOME's quick settings name them
+#: extension/lib/usual.js:21
+msgid "Power mode"
+msgstr "电源模式"
+
+#. GNOME's power modes, as GNOME's quick settings name them
+#: extension/lib/usual.js:21
+msgid "Power Saver"
+msgstr "节能"
+
+#. GNOME's power modes, as GNOME's quick settings name them
+#: extension/lib/usual.js:21
+msgid "Balanced"
+msgstr "平衡"
+
+#: extension/lib/usual.js:22
+msgid "Performance"
+msgstr "性能"
+
+#: extension/lib/usual.js:23
+msgid "Night Light"
+msgstr "夜灯"
+
+#: extension/lib/usual.js:24
+msgid "Dark style"
+msgstr "深色风格"
+
+#. a row in Now's "Not usual": {setting} (Night Light) is {state} (off) though the mode on, {mode} (Sleep), has it {wanted} (on)
+#: extension/lib/usual.js:66
+#, stage-format
+msgid "{setting} {state} · {mode} has it {wanted}"
+msgstr "{setting}：{state} · {mode} 设为 {wanted}"
+
+#. a row in Now's "Not usual": {setting} (Night Light) is {state} (off) though the mode on, {mode} (Sleep), has it {wanted} (on)
+#: extension/lib/usual.js:66
+msgid "the mode"
+msgstr "该模式"
+
+#. a row in Now's "Not usual": {setting} (Wi-Fi) is {state} (off), and usually {wanted} (on)
+#: extension/lib/usual.js:68
+#, stage-format
+msgid "{setting} {state} · usually {wanted}"
+msgstr "{setting}：{state} · 通常为 {wanted}"
+
+#. Settings › About: a test build of Stage OS; {n} is its number, {date} when it was built, {commit} its git commit
+#: extension/lib/version.js:15
+#, stage-format
+msgid "Build {n} · {date} · {commit}"
+msgstr "构建 {n} · {date} · {commit}"
+
+#: extension/lib/welcome.js:12 extension/takeover/welcome-card.js:44
+msgid "Welcome to Stage OS"
+msgstr "欢迎使用 Stage OS"
+
+#: extension/lib/welcome.js:13
+msgid "Your whole desktop as one world: your apps, your files and what Mantiq is working on, each in its own place. Zoom out to see everything, zoom in to work."
+msgstr "整个桌面就是一个世界：您的应用、文件以及 Mantiq 正在处理的事，各在其位。缩小可纵览一切，放大即可工作。"
+
+#: extension/lib/welcome.js:14
+msgid "One bar for everything"
+msgstr "一条栏，容纳一切"
+
+#: extension/lib/welcome.js:15
+msgid "Type to search apps, files and settings, or ask Mantiq. Your open apps sit beside it; right-click one to pin or close it. The time and Now are at its end."
+msgstr "输入即可搜索应用、文件和设置，或询问 Mantiq。已打开的应用就在旁边；右键单击其中一个可固定或关闭它。时间和 Now 位于末端。"
+
+#: extension/lib/welcome.js:16
+msgid "The world is home"
+msgstr "世界就是主页"
+
+#: extension/lib/welcome.js:17
+msgid "Press Super to fly home. Running apps, Applications, Memory and Projects each have a place around it; scroll or pinch to move between them."
+msgstr "按 Super 即可飞回主页。正在运行的应用、应用程序、记忆和项目各自分布在周围；滚动或捏合即可在它们之间移动。"
+
+#: extension/lib/welcome.js:19
+msgid "Wi-Fi, sound, brightness, focus modes and notifications in one panel. Choose Work or Do not disturb when you need quiet."
+msgstr "Wi-Fi、声音、亮度、专注模式和通知集中在一个面板中。需要安静时，选择“工作”或“勿扰”。"
+
+#: extension/lib/welcome.js:20
+msgid "Mantiq, when you want it"
+msgstr "Mantiq，随时待命"
+
+#: extension/lib/welcome.js:21
+msgid "Stage OS is free and works on its own. With a Mantiq key your assistant joins in: enter it in Settings › Mantiq."
+msgstr "Stage OS 免费且可独立运行。有了 Mantiq 密钥，您的助手就会加入：请在设置 › Mantiq 中输入。"
+
+#: extension/lib/welcome.js:22
+msgid "GNOME is one switch away"
+msgstr "一键即可回到 GNOME"
+
+#: extension/lib/welcome.js:23
+msgid "Turn Stage OS off in Extensions and GNOME comes back exactly as it was, at once. Turn it on again whenever you like."
+msgstr "在扩展中关闭 Stage OS，GNOME 会立即恢复原样。随时都可以再次开启。"
+
+#: extension/lib/welcome.js:29
+msgid "Drives, as an icon"
+msgstr "驱动器，以图标显示"
+
+#: extension/lib/welcome.js:30
+msgid "A drive now shows as one icon in the bar, without its long name. Click it for the Drives panel: open a drive in Files, or eject it safely."
+msgstr "驱动器现在在栏中显示为一个图标，不再显示冗长的名称。点击它可打开驱动器面板：在文件中打开驱动器，或安全弹出。"
+
+#: extension/lib/welcome.js:31
+msgid "Stage OS speaks your language"
+msgstr "Stage OS 说您的语言"
+
+#: extension/lib/welcome.js:32
+msgid "Stage OS follows GNOME’s language: 95 languages, with dates and day names to match. Urdu, Arabic, Persian and Hebrew turn the layout right to left."
+msgstr "Stage OS 跟随 GNOME 的语言：95 种语言，日期和星期名称也随之匹配。乌尔都语、阿拉伯语、波斯语和希伯来语会将布局改为从右到左。"
+
+#: extension/lib/welcome.js:33
+msgid "Every window, at a glance"
+msgstr "所有窗口，一目了然"
+
+#: extension/lib/welcome.js:34
+msgid "Rest the pointer on an app with several windows to see them all; click the one you want. Right-click an app to pin it, unpin it or close its windows."
+msgstr "将指针停在有多个窗口的应用上即可查看全部窗口；点击您想要的那个。右键单击应用可固定、取消固定或关闭其窗口。"
+
+#: extension/lib/welcome.js:35
+msgid "Mantiq updates, one after another"
+msgstr "Mantiq 更新，接连进行"
+
+#: extension/lib/welcome.js:36
+msgid "After a Mantiq update, Settings offers the next one straight away, without logging out."
+msgstr "Mantiq 更新后，设置会立即提供下一个更新，无需注销。"
+
+#: extension/lib/windows.js:24
+#, stage-format
+msgid "Snap group · {n} window"
+msgid_plural "Snap group · {n} windows"
+msgstr[0] "贴靠组 · {n} 个窗口"
+
+#. a snap layout (Super+Z): two windows side by side
+#: extension/lib/windows.js:51
+msgid "Halves"
+msgstr "二等分"
+
+#. a snap layout (Super+Z): two windows side by side
+#: extension/lib/windows.js:51 extension/lib/windows.js:60
+msgid "left half"
+msgstr "左半边"
+
+#. a snap layout (Super+Z): two windows side by side
+#: extension/lib/windows.js:51
+msgid "right half"
+msgstr "右半边"
+
+#. a snap layout (Super+Z): one window two thirds wide, another one third
+#: extension/lib/windows.js:53
+msgid "Two thirds and one third"
+msgstr "三分之二加三分之一"
+
+#: extension/lib/windows.js:54
+msgid "left two thirds"
+msgstr "左侧三分之二"
+
+#: extension/lib/windows.js:54 extension/lib/windows.js:57
+msgid "right third"
+msgstr "右侧三分之一"
+
+#. a snap layout (Super+Z): three windows side by side
+#: extension/lib/windows.js:56
+msgid "Thirds"
+msgstr "三等分"
+
+#: extension/lib/windows.js:57
+msgid "left third"
+msgstr "左侧三分之一"
+
+#: extension/lib/windows.js:57
+msgid "middle third"
+msgstr "中间三分之一"
+
+#. a snap layout (Super+Z): one big window on the left, two stacked on the right
+#: extension/lib/windows.js:59
+msgid "One big, two stacked"
+msgstr "一大两小"
+
+#: extension/lib/windows.js:60 extension/lib/windows.js:63
+msgid "top right"
+msgstr "右上"
+
+#: extension/lib/windows.js:60 extension/lib/windows.js:63
+msgid "bottom right"
+msgstr "右下"
+
+#. a snap layout (Super+Z): four windows, one in each corner
+#: extension/lib/windows.js:62
+msgid "Quarters"
+msgstr "四等分"
+
+#: extension/lib/windows.js:63
+msgid "top left"
+msgstr "左上"
+
+#: extension/lib/windows.js:63
+msgid "bottom left"
+msgstr "左下"
+
+#. a snap zone's name: {layout} is the layout (Halves, Thirds, …), {zone} where in it (left half, top right, …)
+#: extension/lib/windows.js:86
+#, stage-format
+msgid "{layout}: {zone}"
+msgstr "{layout}：{zone}"
+
+#: extension/now/apps-volume.js:27
+msgid "APPS PLAYING SOUND"
+msgstr "正在播放声音的应用"
+
+#. an app's own volume slider in Now, {app} its name
+#: extension/now/apps-volume.js:106
+#, stage-format
+msgid "{app} volume"
+msgstr "{app} 音量"
+
+#. an app's mute button in Now, {app} its name
+#: extension/now/apps-volume.js:110
+#, stage-format
+msgid "Mute {app}"
+msgstr "将 {app} 静音"
+
+#. the top line of Mantiq's amber banner when it needs the user (Mantiq is a name: keep it)
+#: extension/now/banner.js:62 extension/now/banner.js:258
+msgid "Notification"
+msgstr "通知"
+
+#. the top line of Mantiq's amber banner when it needs the user (Mantiq is a name: keep it)
+#: extension/now/banner.js:258
+msgid "Mantiq · needs you"
+msgstr "Mantiq · 需要您"
+
+#. on the banner: {n} more notifications from the same app are folded into it
+#: extension/now/banner.js:288 extension/now/now.js:901 extension/now/now.js:929
+#, stage-format
+msgid "+{n} more"
+msgid_plural "+{n} more"
+msgstr[0] "+{n} 条"
+
+#: extension/now/banner.js:290
+#, stage-format
+msgid "{n} more from {app}: open the list"
+msgid_plural "{n} more from {app}: open the list"
+msgstr[0] "{app} 还有 {n} 条：打开列表"
+
+#: extension/now/banner.js:291
+#, stage-format
+msgid "{n} more from this app: open the list"
+msgid_plural "{n} more from this app: open the list"
+msgstr[0] "此应用还有 {n} 条：打开列表"
+
+#. on the banner: this is the first of {total} notifications waiting their turn
+#: extension/now/banner.js:295
+#, stage-format
+msgid "1 of {total}"
+msgstr "第 1 条，共 {total} 条"
+
+#: extension/now/calendar.js:40 extension/now/calendar.js:46 extension/now/calendar.js:58
+msgid "Calendar"
+msgstr "日历"
+
+#: extension/now/calendar.js:78
+msgid "Previous month"
+msgstr "上个月"
+
+#: extension/now/calendar.js:81
+msgid "Next month"
+msgstr "下个月"
+
+#. the caption over tomorrow's events in the calendar, in capitals where the language has them
+#: extension/now/calendar.js:96
+msgid "TOMORROW"
+msgstr "明天"
+
+#: extension/now/calendar.js:102
+msgid "Add Google, Microsoft or Nextcloud in Online Accounts, and their events show here."
+msgstr "在在线账户中添加 Google、Microsoft 或 Nextcloud，其日程就会显示在这里。"
+
+#. the button that opens GNOME Settings' Online Accounts (GNOME's own name for it)
+#: extension/now/calendar.js:113
+msgid "Online Accounts"
+msgstr "在线账户"
+
+#. the month's button over the calendar (a click goes back to today); {month} is like December
+#: extension/now/calendar.js:183
+#, stage-format
+msgid "{month}: back to today"
+msgstr "{month}：回到今天"
+
+#. a day in the calendar's month, {day} like Tuesday 22 December
+#: extension/now/calendar.js:197
+#, stage-format
+msgid "{day}, has events"
+msgstr "{day}，有日程"
+
+#: extension/now/calendar.js:217
+msgid "Nothing on the calendar"
+msgstr "日历上没有日程"
+
+#. an event in the calendar's list that is happening at this moment: {time}, {event} (its title)
+#: extension/now/calendar.js:231
+#, stage-format
+msgid "{time}, {event}, now"
+msgstr "{time}，{event}，正在进行"
+
+#. beside an event in the calendar that is happening at this moment
+#: extension/now/calendar.js:240
+msgctxt "event"
+msgid "now"
+msgstr "正在进行"
+
+#: extension/now/devices.js:24
+msgid "Brightness unavailable: this display does not expose a brightness control"
+msgstr "亮度不可用：此显示器不提供亮度控制"
+
+#: extension/now/devices.js:29
+msgid "Brightness unavailable"
+msgstr "亮度不可用"
+
+#. the back button over a quick setting's menu in Now (back to Now's Device section)
+#: extension/now/devices.js:140
+msgid "Device"
+msgstr "设备"
+
+#: extension/now/devices.js:142
+msgid "Back to device controls"
+msgstr "返回设备控制"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Microphone in use"
+msgstr "麦克风使用中"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Camera in use"
+msgstr "摄像头使用中"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Location in use"
+msgstr "位置使用中"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Screen"
+msgstr "屏幕"
+
+#. a media player's buttons in Now: the previous track, play, the next track
+#: extension/now/media.js:86
+msgctxt "media"
+msgid "Previous"
+msgstr "上一首"
+
+#: extension/now/media.js:87 extension/now/media.js:122
+msgid "Play"
+msgstr "播放"
+
+#: extension/now/media.js:89
+msgctxt "media"
+msgid "Next"
+msgstr "下一首"
+
+#. a media player's line in Now when it names no track and no app
+#: extension/now/media.js:118
+msgid "Playing"
+msgstr "正在播放"
+
+#: extension/now/media.js:122
+msgid "Pause"
+msgstr "暂停"
+
+#. the bell on the bar, read out: {n} notifications not yet seen
+#: extension/now/notifications.js:73
+#, stage-format
+msgid "Notifications, {n} new"
+msgid_plural "Notifications, {n} new"
+msgstr[0] "通知，{n} 条新通知"
+
+#: extension/now/notifications.js:98 extension/now/notifications.js:108
+msgid "Search notifications"
+msgstr "搜索通知"
+
+#: extension/now/notifications.js:103
+msgid "Close notifications"
+msgstr "关闭通知"
+
+#: extension/now/notifications.js:112
+msgid "Do Not Disturb is on · banners wait here, urgent ones still come"
+msgstr "勿扰已开启 · 横幅在此等候，紧急通知仍会显示"
+
+#: extension/now/notifications.js:131
+msgid "All caught up"
+msgstr "已全部看完"
+
+#: extension/now/notifications.js:132
+msgid "New notifications will show up here."
+msgstr "新通知会显示在这里。"
+
+#: extension/now/notifications.js:137
+msgid "Mark all as read"
+msgstr "全部标为已读"
+
+#: extension/now/notifications.js:139
+msgid "Clear all"
+msgstr "全部清除"
+
+#. beside the Notifications panel's title: {n} not yet seen
+#: extension/now/notifications.js:276
+#, stage-format
+msgid "{n} new"
+msgid_plural "{n} new"
+msgstr[0] "{n} 条新通知"
+
+#. a section's heading in the Notifications panel, read out: {section} (Today), {n} notifications in it, and what a click does
+#: extension/now/notifications.js:307
+#, stage-format
+msgid "{section}, {n}, fold"
+msgstr "{section}，{n}，折叠"
+
+#. a section's heading in the Notifications panel, read out: {section} (Today), {n} notifications in it, and what a click does
+#: extension/now/notifications.js:307
+#, stage-format
+msgid "{section}, {n}, unfold"
+msgstr "{section}，{n}，展开"
+
+#. the close button on a row of {n} notifications from {app}, or on one ({name}: its title)
+#: extension/now/notifications.js:357
+#, stage-format
+msgid "Dismiss the {n} notification from {app}"
+msgid_plural "Dismiss the {n} notifications from {app}"
+msgstr[0] "忽略来自 {app} 的 {n} 条通知"
+
+#: extension/now/notifications.js:358
+#, stage-format
+msgid "Dismiss {name}"
+msgstr "忽略 {name}"
+
+#: extension/now/now.js:69
+msgid "Now: controls and modes"
+msgstr "Now：控制与模式"
+
+#: extension/now/now.js:118
+msgid "Close Now"
+msgstr "关闭 Now"
+
+#. section captions in Now, in capitals where the language has them
+#: extension/now/now.js:125
+msgid "HAPPENING NOW"
+msgstr "正在发生"
+
+#. a section caption in Now (the focus mode: Normal, Do not disturb, Work, …)
+#: extension/now/now.js:140
+msgid "MODE"
+msgstr "模式"
+
+#. a section caption in Now (sound, brightness, Wi-Fi, Bluetooth: this computer's controls)
+#: extension/now/now.js:144
+msgid "DEVICE"
+msgstr "设备"
+
+#. the focus modes, on chips in Now
+#: extension/now/now.js:192
+msgid "Do not disturb"
+msgstr "勿扰"
+
+#. a mode's chip in Now, read out: {mode} (Work) and what it does, {description}
+#: extension/now/now.js:197
+#, stage-format
+msgid "Mode: {mode}. {description}"
+msgstr "模式：{mode}。{description}"
+
+#. the chip after the modes in Now that shows them all (then Less folds them)
+#: extension/now/now.js:208 extension/now/now.js:234
+msgid "More"
+msgstr "更多"
+
+#: extension/now/now.js:209 extension/now/now.js:241
+msgid "More modes"
+msgstr "更多模式"
+
+#: extension/now/now.js:241
+msgid "Fewer modes"
+msgstr "收起模式"
+
+#: extension/now/now.js:318
+msgid "Stage OS Settings"
+msgstr "Stage OS 设置"
+
+#. over Now's day strip: today's whole-day events, {events} their titles
+#: extension/now/now.js:871
+#, stage-format
+msgid "All day: {events}"
+msgstr "全天：{events}"
+
+#. over Now's day strip: today's whole-day events, {events} their titles
+#: extension/now/now.js:871
+msgid "Nothing on the calendar today"
+msgstr "今天日历上没有日程"
+
+#. a dot on Now's day strip: {n} notifications came in the hour {hour} (like 09)
+#: extension/now/now.js:891
+#, stage-format
+msgid "{n} notification at {hour}"
+msgid_plural "{n} notifications at {hour}"
+msgstr[0] "{hour} 时有 {n} 条通知"
+
+#. a download's size in megabytes, e.g. "12.5 MB"
+#: extension/now/update-bar.js:28
+#, stage-format
+msgid "{size} MB"
+msgstr "{size} MB"
+
+#: extension/now/update-bar.js:40
+msgid "Stage OS update"
+msgstr "Stage OS 更新"
+
+#. a button on the update bar; it lists what is new in the newer Stage OS
+#: extension/now/update-bar.js:69
+msgid "What's new"
+msgstr "新功能"
+
+#. a button on the update bar; it lists what is new in the newer Stage OS
+#: extension/now/update-bar.js:69
+msgid "What's new in this Stage OS"
+msgstr "此版 Stage OS 的新功能"
+
+#. a button on the update bar; it downloads the newer Stage OS
+#: extension/now/update-bar.js:71 extension/world/settings-panel.js:1617 extension/world/settings-panel.js:1649 extension/world/settings-panel.js:1671 extension/world/world.js:1192
+msgid "Download"
+msgstr "下载"
+
+#. a button on the update bar; it downloads the newer Stage OS
+#: extension/now/update-bar.js:71
+msgid "Download the new Stage OS"
+msgstr "下载新版 Stage OS"
+
+#. a button on the update bar; it stops the download
+#: extension/now/update-bar.js:73 extension/world/settings-panel.js:840 extension/world/settings-panel.js:840 extension/world/settings-panel.js:1393
+msgid "Cancel"
+msgstr "取消"
+
+#. a button on the update bar; it stops the download
+#: extension/now/update-bar.js:73
+msgid "Cancel the download"
+msgstr "取消下载"
+
+#. a button on the update bar; it opens the downloaded file to install it
+#: extension/now/update-bar.js:75
+msgid "Open the downloaded Stage OS to install it"
+msgstr "打开下载的 Stage OS 进行安装"
+
+#: extension/now/update-bar.js:79 extension/world/settings-panel.js:480 extension/world/settings-panel.js:1583
+msgid "Try again"
+msgstr "重试"
+
+#: extension/now/update-bar.js:79
+msgid "Download the new Stage OS again"
+msgstr "重新下载新版 Stage OS"
+
+#: extension/now/update-bar.js:80
+msgid "Fold the update bar"
+msgstr "收起更新栏"
+
+#: extension/now/update-bar.js:89
+msgid "A new Stage OS is ready: open the update bar"
+msgstr "新版 Stage OS 已就绪：打开更新栏"
+
+#: extension/now/update-bar.js:140
+#, stage-format
+msgid "What's new in Stage OS {version}"
+msgstr "Stage OS {version} 的新功能"
+
+#: extension/now/update-bar.js:173
+#, stage-format
+msgid "Stage OS {version} is ready"
+msgstr "Stage OS {version} 已就绪"
+
+#: extension/now/update-bar.js:190
+#, stage-format
+msgid "Downloading… {got} of {total}"
+msgstr "正在下载… {got} / {total}"
+
+#: extension/now/update-bar.js:191
+#, stage-format
+msgid "Downloading… {got}"
+msgstr "正在下载… {got}"
+
+#: extension/now/update-bar.js:195
+msgid "Downloaded. Open it to install, then log out and back in."
+msgstr "已下载。打开即可安装，然后注销并重新登录。"
+
+#: extension/now/update-bar.js:197
+msgid "The download did not finish. Try again."
+msgstr "下载未完成。请重试。"
+
+#: extension/now/update-bar.js:200
+msgid "A newer Stage OS is ready to download."
+msgstr "有更新版本的 Stage OS 可供下载。"
+
+#. a section caption in Now: the switches that are not as the user usually has them
+#: extension/now/usual.js:86
+msgid "NOT USUAL"
+msgstr "与平常不同"
+
+#: extension/now/usual.js:88
+msgid "Everything as usual."
+msgstr "一切如常。"
+
+#. a button in Now's "Not usual": puts the switch back as usual
+#: extension/now/usual.js:131
+msgid "Set back"
+msgstr "恢复"
+
+#. {setting} like Wi-Fi, {state} like on
+#: extension/now/usual.js:133
+#, stage-format
+msgid "Set {setting} back to {state}"
+msgstr "将 {setting} 恢复为 {state}"
+
+#. a button in Now's "Not usual": what the switch is now becomes the usual
+#: extension/now/usual.js:139
+msgid "Keep as usual"
+msgstr "设为平常"
+
+#. {setting} like Wi-Fi, {state} like off
+#: extension/now/usual.js:141
+#, stage-format
+msgid "Keep {setting} {state} as usual"
+msgstr "将 {setting} {state} 设为平常状态"
+
+#. the title of the file chooser that picks a file to send to Mantiq
+#: extension/stage/attach.js:93
+msgid "Attach for Mantiq"
+msgstr "为 Mantiq 附加文件"
+
+#. Mantiq's install was stopped by the user
+#: extension/stage/installer.js:55 extension/stage/installer.js:285
+msgid "Stopped."
+msgstr "已停止。"
+
+#. Mantiq's install was stopped by the user
+#: extension/stage/installer.js:55
+msgid "The shop is not reached. Check the internet connection and try again."
+msgstr "无法连接商店。请检查网络连接后重试。"
+
+#: extension/stage/installer.js:62
+msgid "The shop's answer could not be used (no signature, or not as expected). Nothing was installed."
+msgstr "无法使用商店的响应（没有签名或不符合预期）。未安装任何内容。"
+
+#: extension/stage/installer.js:68
+msgid "The shop address in Stage OS's settings is not allowed."
+msgstr "Stage OS 设置中的商店地址不被允许。"
+
+#: extension/stage/installer.js:80
+msgid "Checking the key…"
+msgstr "正在检查密钥…"
+
+#: extension/stage/installer.js:85
+#, stage-format
+msgid "Mantiq {version} is ready to install ({mb} MB)."
+msgstr "Mantiq {version} 已可安装（{mb} MB）。"
+
+#: extension/stage/installer.js:86
+#, stage-format
+msgid "Mantiq is ready to install ({mb} MB)."
+msgstr "Mantiq 已可安装（{mb} MB）。"
+
+#: extension/stage/installer.js:90
+msgid "The key could not be checked. Try again."
+msgstr "无法检查密钥。请重试。"
+
+#: extension/stage/installer.js:120
+msgid "Asking the shop for Mantiq…"
+msgstr "正在向商店请求 Mantiq…"
+
+#: extension/stage/installer.js:123
+msgid "Mantiq is on."
+msgstr "Mantiq 已开启。"
+
+#: extension/stage/installer.js:123
+msgid "Mantiq is installed but has not answered yet. It may need a moment, or a log out and in."
+msgstr "Mantiq 已安装，但尚未响应。可能需要稍等片刻，或注销后重新登录。"
+
+#: extension/stage/installer.js:132
+msgid "Asking Mantiq for the update…"
+msgstr "正在向 Mantiq 请求更新…"
+
+#: extension/stage/installer.js:137
+msgid "Mantiq could not get the update from the shop. Try again later."
+msgstr "Mantiq 无法从商店获取更新。请稍后重试。"
+
+#: extension/stage/installer.js:140
+msgid "The update could not be used (no signature, or not as expected). Nothing was changed."
+msgstr "无法使用该更新（没有签名或不符合预期）。未做任何更改。"
+
+#: extension/stage/installer.js:143
+msgid "Mantiq is updated."
+msgstr "Mantiq 已更新。"
+
+#: extension/stage/installer.js:143
+msgid "Mantiq is updated but has not answered yet. It may need a moment."
+msgstr "Mantiq 已更新，但尚未响应。可能需要稍等片刻。"
+
+#: extension/stage/installer.js:163
+msgid "Unpacking…"
+msgstr "正在解包…"
+
+#: extension/stage/installer.js:165
+msgid "The package is not as expected: nothing was installed."
+msgstr "软件包不符合预期：未安装任何内容。"
+
+#: extension/stage/installer.js:173
+msgid "Mantiq is updated. Starting it…"
+msgstr "Mantiq 已更新。正在启动…"
+
+#: extension/stage/installer.js:173
+msgid "Mantiq is installed. Starting it…"
+msgstr "Mantiq 已安装。正在启动…"
+
+#: extension/stage/installer.js:175
+#, stage-format
+msgid "Mantiq is updated to {version}."
+msgstr "Mantiq 已更新到 {version}。"
+
+#: extension/stage/installer.js:181
+msgid "The update stopped. Try again."
+msgstr "更新已中止。请重试。"
+
+#: extension/stage/installer.js:181
+msgid "The install stopped. Nothing more was changed. Try again."
+msgstr "安装已中止。未做其他更改。请重试。"
+
+#: extension/stage/installer.js:193
+#, stage-format
+msgid "Downloading Mantiq {version}…"
+msgstr "正在下载 Mantiq {version}…"
+
+#: extension/stage/installer.js:193
+msgid "Downloading Mantiq…"
+msgstr "正在下载 Mantiq…"
+
+#: extension/stage/installer.js:199
+msgid "The download did not start. Try again."
+msgstr "下载未能开始。请重试。"
+
+#: extension/stage/installer.js:202
+msgid "The download link ran out. Try again."
+msgstr "下载链接已失效。请重试。"
+
+#: extension/stage/installer.js:202
+#, stage-format
+msgid "The download did not start (HTTP {status}). Try again."
+msgstr "下载未能开始（HTTP {status}）。请重试。"
+
+#: extension/stage/installer.js:212
+msgid "The download is bigger than the shop said: nothing was installed."
+msgstr "下载内容比商店所说的大：未安装任何内容。"
+
+#: extension/stage/installer.js:218
+#, stage-format
+msgid "Downloading Mantiq… {pct}%"
+msgstr "正在下载 Mantiq… {pct}%"
+
+#: extension/stage/installer.js:225
+msgid "Checking the download…"
+msgstr "正在检查下载内容…"
+
+#: extension/stage/installer.js:227
+msgid "The download did not match its checksum: nothing was installed. Try again."
+msgstr "下载内容与校验和不符：未安装任何内容。请重试。"
+
+#: extension/stage/installer.js:233
+msgid "Checking Mantiq's signature…"
+msgstr "正在检查 Mantiq 的签名…"
+
+#: extension/stage/installer.js:237
+msgid "Stage OS has no key to check Mantiq's signature: nothing was installed."
+msgstr "Stage OS 没有用于检查 Mantiq 签名的密钥：未安装任何内容。"
+
+#: extension/stage/installer.js:247
+msgid "Mantiq's signature did not check out: nothing was installed."
+msgstr "Mantiq 的签名校验未通过：未安装任何内容。"
+
+#: extension/stage/installer.js:252
+msgid "The package has no installer: nothing was installed."
+msgstr "软件包中没有安装程序：未安装任何内容。"
+
+#: extension/stage/installer.js:253 extension/stage/installer.js:276
+msgid "Installing Mantiq…"
+msgstr "正在安装 Mantiq…"
+
+#: extension/stage/installer.js:274
+msgid "Mantiq's installer stopped."
+msgstr "Mantiq 的安装程序已停止。"
+
+#: extension/stage/installer.js:285
+msgid "Mantiq's installer stopped before the end. Try again."
+msgstr "Mantiq 的安装程序未完成就停止了。请重试。"
+
+#: extension/stage/stage-update.js:80
+msgid "The shop did not answer. Try again later."
+msgstr "商店没有响应。请稍后重试。"
+
+#: extension/stage/stage-update.js:84
+msgid "The shop's answer could not be read. Try again later."
+msgstr "无法读取商店的响应。请稍后重试。"
+
+#: extension/stage/stage-update.js:87
+#, stage-format
+msgid "Stage OS {version} is the newest."
+msgstr "Stage OS {version} 已是最新版本。"
+
+#: extension/stage/stage-update.js:91 extension/stage/stage-update.js:166
+msgid "The shop is not reached. Check the internet connection."
+msgstr "无法连接商店。请检查网络连接。"
+
+#: extension/stage/stage-update.js:141
+msgid "The shop did not give the file. Try again later."
+msgstr "商店未提供文件。请稍后重试。"
+
+#: extension/stage/stage-update.js:158
+msgid "The download was damaged. Try again."
+msgstr "下载内容已损坏。请重试。"
+
+#. the system monitor's rows: the processor (CPU), the memory, the disk and the network
+#: extension/sysmon.js:240 extension/sysmon.js:290
+msgid "CPU"
+msgstr "CPU"
+
+#: extension/sysmon.js:244
+msgid "Disk"
+msgstr "磁盘"
+
+#. the system monitor's network row; Net is its short form on a small card
+#: extension/sysmon.js:248
+msgid "Net"
+msgstr "网络"
+
+#. the system monitor's network row; Net is its short form on a small card
+#: extension/sysmon.js:248
+msgid "Network"
+msgstr "网络"
+
+#. the system monitor's ring on the bar: the memory in use (RAM)
+#: extension/sysmon.js:292
+msgid "RAM"
+msgstr "内存"
+
+#. the system monitor on the bar, for screen readers; {cpu} and {memory} are percentages
+#: extension/sysmon.js:314
+#, stage-format
+msgid "System: CPU {cpu}%, memory {memory}%. Open for details"
+msgstr "系统：CPU {cpu}%，内存 {memory}%。打开查看详情"
+
+#: extension/takeover/displays.js:43
+msgid "Open apps on this display, or Applications"
+msgstr "此显示器上已打开的应用，或应用程序"
+
+#: extension/takeover/items.js:62
+msgid "Stage: Applications"
+msgstr "Stage：应用程序"
+
+#. on an app's menu in the bar: closes all its {n} windows here (one window says "Close window")
+#: extension/takeover/items.js:236 extension/takeover/previews.js:155 extension/world/tile.js:59
+msgid "Close window"
+msgstr "关闭窗口"
+
+#. on an app's menu in the bar: closes all its {n} windows here (one window says "Close window")
+#: extension/takeover/items.js:236
+#, stage-format
+msgid "Close {n} window"
+msgid_plural "Close {n} windows"
+msgstr[0] "关闭 {n} 个窗口"
+
+#: extension/takeover/items.js:301
+msgid "Search apps, files, settings, or ask Mantiq"
+msgstr "搜索应用、文件、设置，或询问 Mantiq"
+
+#: extension/takeover/items.js:304
+msgid "Search apps, files, settings"
+msgstr "搜索应用、文件、设置"
+
+#: extension/takeover/items.js:331 extension/takeover/items.js:344
+msgid "Ask Mantiq, or search apps, files and settings; or just start typing"
+msgstr "询问 Mantiq，或搜索应用、文件和设置；也可以直接开始输入"
+
+#: extension/takeover/items.js:344
+msgid "Search apps, files and settings"
+msgstr "搜索应用、文件和设置"
+
+#: extension/takeover/previews.js:105
+#, stage-format
+msgid "Windows of {app}"
+msgstr "{app} 的窗口"
+
+#: extension/takeover/split-bar.js:128
+msgid "Super: Stage home; double click for Applications"
+msgstr "Super：Stage 主页；双击打开应用程序"
+
+#: extension/takeover/split-bar.js:230 extension/takeover/split-bar.js:259
+msgid "Other extensions"
+msgstr "其他扩展"
+
+#: extension/takeover/split-bar.js:255
+#, stage-format
+msgid "Other extensions: {n}"
+msgstr "其他扩展：{n}"
+
+#: extension/takeover/split-bar.js:292
+#, stage-format
+msgid "Unpin {name} from the bar"
+msgstr "将 {name} 从栏上取消固定"
+
+#: extension/takeover/split-bar.js:292
+#, stage-format
+msgid "Pin {name} to the bar"
+msgstr "将 {name} 固定到栏上"
+
+#: extension/takeover/split-bar.js:339
+#, stage-format
+msgid "{n} pinned to the bar: unpin one to pin another"
+msgid_plural "{n} pinned to the bar: unpin one to pin another"
+msgstr[0] "栏上已固定 {n} 个：取消固定一个才能固定另一个"
+
+#: extension/takeover/split-bar.js:340
+#, stage-format
+msgid "Pin up to {n} to sit in the bar"
+msgid_plural "Pin up to {n} to sit in the bar"
+msgstr[0] "最多可在栏上固定 {n} 个"
+
+#: extension/takeover/welcome-card.js:44
+#, stage-format
+msgid "What’s new in Stage OS {version}"
+msgstr "Stage OS {version} 新功能"
+
+#. the welcome or what's-new card: the previous slide
+#: extension/takeover/welcome-card.js:68
+msgid "Back"
+msgstr "返回"
+
+#. over the welcome card's picture: which slide this is ("Welcome · 2 of 6"), in capitals as shown
+#: extension/takeover/welcome-card.js:112
+#, stage-format
+msgid "Welcome · {n} of {total}"
+msgstr "欢迎 · {n}/{total}"
+
+#. over the what's-new card's picture ("What's new in 1.2.30 · 2 of 4"), in capitals as shown
+#: extension/takeover/welcome-card.js:114
+#, stage-format
+msgid "What’s new in {version} · {n} of {total}"
+msgstr "{version} 新功能 · {n}/{total}"
+
+#. the welcome card's last button (after the first install, after an update): it closes the card for good
+#: extension/takeover/welcome-card.js:121
+msgid "Start using Stage OS"
+msgstr "开始使用 Stage OS"
+
+#. the welcome card's last button (after the first install, after an update): it closes the card for good
+#: extension/takeover/welcome-card.js:121
+msgid "Finish"
+msgstr "完成"
+
+#. the welcome card's button to the next slide
+#: extension/takeover/welcome-card.js:123
+msgctxt "button"
+msgid "Next"
+msgstr "下一步"
+
+#. clipboard-history is the setting's name: keep it as it is
+#: extension/tools/tools.js:118
+msgid "Clipboard history is off (the setting clipboard-history)"
+msgstr "剪贴板历史已关闭（设置项 clipboard-history）"
+
+#: extension/tools/tools.js:121
+msgid "Nothing copied has those words"
+msgstr "复制的内容中没有这些词"
+
+#: extension/tools/tools.js:121
+msgid "Nothing copied yet. Copy something and it shows here"
+msgstr "尚未复制任何内容。复制的内容会显示在这里"
+
+#: extension/tools/tools.js:175
+msgid "No emoji by that name"
+msgstr "没有该名称的表情符号"
+
+#: extension/tools/tools.js:175
+#, stage-format
+msgid "No emoji list on this computer ({file})"
+msgstr "此计算机上没有表情符号列表（{file}）"
+
+#: extension/tools/tools.js:189
+msgid "Smileys and people"
+msgstr "笑脸与人物"
+
+#: extension/tools/tools.js:230
+msgid "No keys with those words"
+msgstr "没有包含这些词的快捷键"
+
+#: extension/tools/tools.js:256
+msgid "Clipboard"
+msgstr "剪贴板"
+
+#: extension/tools/tools.js:256
+msgid "Search what you copied"
+msgstr "搜索复制过的内容"
+
+#. the clipboard history's hint: the keys and what they do (Ctrl+P pins the chosen copy)
+#: extension/tools/tools.js:258
+msgid "Enter pastes · Ctrl+P pins · Delete forgets · Esc closes"
+msgstr "Enter 粘贴 · Ctrl+P 固定 · Delete 删除 · Esc 关闭"
+
+#. the emoji picker's search field; emoji are found by their English names (Unicode's)
+#: extension/tools/tools.js:262
+msgid "Search emoji: heart, thumbs up, moon"
+msgstr "搜索表情符号：heart、thumbs up、moon"
+
+#. the keys sheet: a list of the keyboard shortcuts
+#: extension/tools/tools.js:265
+msgid "Keys"
+msgstr "快捷键"
+
+#. the keys sheet: a list of the keyboard shortcuts
+#: extension/tools/tools.js:265
+msgid "Search the keys"
+msgstr "搜索快捷键"
+
+#. Settings → Keyboard is GNOME Settings' Keyboard page: use GNOME's own words for it
+#: extension/tools/tools.js:267
+msgid "The keys as they are set now; change GNOME's in Settings → Keyboard"
+msgstr "当前设置的快捷键；GNOME 的快捷键可在设置 → 键盘中更改"
+
+#. the names of Stage OS's player window (a video) and of its viewer window (documents, pictures)
+#: extension/viewer/app.js:51 extension/viewer/app.js:54 extension/viewer/app.js:129 extension/windows/application-places.js:32
+msgid "Now playing"
+msgstr "正在播放"
+
+#. the names of Stage OS's player window (a video) and of its viewer window (documents, pictures)
+#: extension/viewer/app.js:51 extension/viewer/app.js:54
+msgid "Stage viewer"
+msgstr "Stage 查看器"
+
+#. the player window's title; {title} is the video's title
+#: extension/viewer/app.js:129
+#, stage-format
+msgid "Now playing · {title}"
+msgstr "正在播放 · {title}"
+
+#: extension/windows/magnetic.js:234
+msgid "The tiles are still arranging."
+msgstr "磁贴仍在排列中。"
+
+#: extension/windows/magnetic.js:236
+msgid "No room for more tiles."
+msgstr "没有空间放置更多磁贴。"
+
+#: extension/windows/magnetic.js:237
+msgid "One of those windows is no longer available."
+msgstr "其中一个窗口已不可用。"
+
+#: extension/windows/magnetic.js:238
+msgid "Separate this window before attaching it elsewhere."
+msgstr "请先分离此窗口，再将其附加到别处。"
+
+#: extension/windows/magnetic.js:261
+msgid "The drag was canceled."
+msgstr "拖动已取消。"
+
+#: extension/windows/magnetic.js:265
+msgid "These apps need more room to tile together."
+msgstr "这些应用需要更多空间才能平铺在一起。"
+
+#: extension/windows/magnetic.js:451
+#, stage-format
+msgid "{name} needs more room; its windows were restored"
+msgstr "{name} 需要更多空间；其窗口已还原"
+
+#: extension/windows/magnetic.js:488
+msgid "Drag tiled apps to another display"
+msgstr "将平铺的应用拖到另一个显示器"
+
+#: extension/windows/magnetic.js:511
+msgid "Resize columns between tiled apps; use arrow keys"
+msgstr "调整平铺应用之间的列宽；使用方向键"
+
+#: extension/windows/magnetic.js:511
+msgid "Resize rows between tiled apps; use arrow keys"
+msgstr "调整平铺应用之间的行高；使用方向键"
+
+#: extension/windows/magnetic.js:548
+msgid "These apps need more room"
+msgstr "这些应用需要更多空间"
+
+#. stands for a window with no name, in "Snap “this window”"
+#: extension/windows/snap.js:113
+msgid "this window"
+msgstr "此窗口"
+
+#: extension/windows/snap.js:149
+msgid "Focus a window first, then snap it"
+msgstr "请先聚焦一个窗口，再进行贴靠"
+
+#: extension/windows/snap.js:152
+#, stage-format
+msgid "Snap “{name}”"
+msgstr "贴靠“{name}”"
+
+#: extension/windows/snap.js:153
+msgid "Pick where it goes. The other places are filled next."
+msgstr "选择它的位置。其余位置接着填充。"
+
+#. snap assist's question; {zone} is where the window goes (left half, top right, …)
+#: extension/windows/snap.js:193
+#, stage-format
+msgid "Choose a window for the {zone}"
+msgstr "为{zone}选择一个窗口"
+
+#. snap assist's question; {zone} is where the window goes (left half, top right, …)
+#: extension/windows/snap.js:193
+msgid "Esc leaves it empty"
+msgstr "按 Esc 留空"
+
+#: extension/windows/views.js:83
+#, stage-format
+msgid "Saved “{name}” · {n} window"
+msgid_plural "Saved “{name}” · {n} windows"
+msgstr[0] "已保存“{name}” · {n} 个窗口"
+
+#: extension/windows/views.js:89
+#, stage-format
+msgid "Forgot “{name}”"
+msgstr "已忘记“{name}”"
+
+#. a saved window view being brought back: its name in quotation marks (use your language's own)
+#: extension/windows/views.js:122
+#, stage-format
+msgid "“{name}”"
+msgstr "“{name}”"
+
+#. a card's footer: how long it has waited for the user; {time} is a short time ("2 h")
+#: extension/world/card.js:142
+#, stage-format
+msgid "waiting {time}"
+msgstr "已等待 {time}"
+
+#. a card's state, small at its top right: it waits for the user ("needs you") or is only there to read ("reference")
+#: extension/world/card.js:146 extension/world/topbar.js:57
+msgid "needs you"
+msgstr "需要您"
+
+#. a card's state, small at its top right: it waits for the user ("needs you") or is only there to read ("reference")
+#: extension/world/card.js:146
+msgid "reference"
+msgstr "参考"
+
+#. a screen reader's name for an item a summary card lists; {item} is its words
+#: extension/world/card.js:190
+#, stage-format
+msgid "Open: {item}"
+msgstr "打开：{item}"
+
+#. a card's progress: {done} of its {n} steps are done ("6 / 8 steps")
+#: extension/world/card.js:231
+#, stage-format
+msgid "{done} / {n} steps"
+msgid_plural "{done} / {n} steps"
+msgstr[0] "{done} / {n} 步"
+
+#. a card's current step, under its progress; {step} is the step's words (from Mantiq)
+#: extension/world/card.js:236
+#, stage-format
+msgid "blocked: {step}"
+msgstr "受阻：{step}"
+
+#. a card's current step, under its progress; {step} is the step's words (from Mantiq)
+#: extension/world/card.js:236
+#, stage-format
+msgid "now: {step}"
+msgstr "当前：{step}"
+
+#. a card's button back to the summary card it was opened from; keep the ‹ arrow
+#: extension/world/card.js:264
+msgid "‹  Back"
+msgstr "‹  返回"
+
+#. a card's button once its tap has gone to Mantiq; keep the ✓ at the start
+#: extension/world/card.js:385
+msgid "✓ Sent"
+msgstr "✓ 已发送"
+
+#. a screen reader's name for an old card shown as a dot; {title} is the card's title, {age} how old it is; a click grows the dot back into its card
+#: extension/world/card.js:468
+#, stage-format
+msgid "{title}, {age}. Grow it back"
+msgstr "{title}，{age}。点击展开"
+
+#. a chip at the screen's edge that flies the view to a place; {place} is its name
+#: extension/world/compass.js:38
+#, stage-format
+msgid "Fly to {place}, {n} items"
+msgid_plural "Fly to {place}, {n} items"
+msgstr[0] "飞往 {place}，{n} 项"
+
+#: extension/world/compass.js:39
+#, stage-format
+msgid "Fly to {place}"
+msgstr "飞往 {place}"
+
+#: extension/world/displays.js:192
+msgid "Move to this display"
+msgstr "移到此显示器"
+
+#: extension/world/displays.js:192
+#, stage-format
+msgid "Move to display {n}"
+msgstr "移到显示器 {n}"
+
+#: extension/world/history-panel.js:55 extension/world/history-panel.js:56
+msgid "Search every day"
+msgstr "搜索所有日期"
+
+#: extension/world/history-panel.js:64
+msgid "More days above"
+msgstr "上方还有更多日期"
+
+#: extension/world/history-panel.js:65
+msgid "More days below"
+msgstr "下方还有更多日期"
+
+#. two lines under History's list of days
+#: extension/world/history-panel.js:68
+msgid ""
+"Kept by Mantiq on this computer\n"
+"Last 14 days"
+msgstr ""
+"由 Mantiq 保存在此计算机上\n"
+"最近 14 天"
+
+#: extension/world/history-panel.js:82 extension/world/history-panel.js:83
+msgid "Find in this day"
+msgstr "在当天中查找"
+
+#: extension/world/history-panel.js:93
+msgid "Close History"
+msgstr "关闭历史"
+
+#: extension/world/history-panel.js:104
+msgid "Carry on where you left off:"
+msgstr "从上次中断的地方继续："
+
+#: extension/world/history-panel.js:105 extension/world/history-panel.js:105
+msgid "Continue in the Ask bar"
+msgstr "在提问栏中继续"
+
+#. History's keys: the arrow keys change the day, Ctrl F finds, Esc closes; keep the key names
+#: extension/world/history-panel.js:108
+msgid "↑ ↓ days · Ctrl F find · Esc close"
+msgstr "↑ ↓ 日期 · Ctrl F 查找 · Esc 关闭"
+
+#. Search every day found nothing; {words} is what the user typed
+#: extension/world/history-panel.js:170
+msgid "Looking…"
+msgstr "正在查找…"
+
+#. Search every day found nothing; {words} is what the user typed
+#: extension/world/history-panel.js:170
+#, stage-format
+msgid "No day has “{words}”."
+msgstr "没有任何一天包含“{words}”。"
+
+#. beside a day in History's list while searching every day: how many times the words are in it
+#: extension/world/history-panel.js:181
+#, stage-format
+msgid "{n} found"
+msgid_plural "{n} found"
+msgstr[0] "找到 {n} 处"
+
+#: extension/world/history-panel.js:205
+msgid "Nothing said on this day."
+msgstr "这一天没有对话。"
+
+#: extension/world/history-panel.js:205
+msgid "Mantiq's Stage is not reached."
+msgstr "无法连接 Mantiq 的 Stage。"
+
+#: extension/world/history-panel.js:208 extension/world/history-panel.js:208
+msgid "Go to Today"
+msgstr "转到今天"
+
+#: extension/world/history-panel.js:237
+#, stage-format
+msgid "Go to the card {title}"
+msgstr "转到卡片 {title}"
+
+#. a button on a message in History: copy its words
+#: extension/world/history-panel.js:256 extension/world/history-panel.js:263 extension/world/settings-panel.js:864
+msgid "Copy"
+msgstr "复制"
+
+#. the Copy button once the code is on the clipboard
+#: extension/world/history-panel.js:258 extension/world/settings-panel.js:867
+msgid "Copied"
+msgstr "已复制"
+
+#: extension/world/history-panel.js:259
+msgid "Copy this message"
+msgstr "复制此消息"
+
+#: extension/world/history-panel.js:261
+msgid "Ask again"
+msgstr "再问一次"
+
+#: extension/world/history-panel.js:261
+msgid "Ask this again"
+msgstr "再问一次这个问题"
+
+#. the Memory place's heading, in capitals (what Mantiq remembers)
+#: extension/world/memory.js:35
+msgid "MEMORY"
+msgstr "记忆"
+
+#: extension/world/memory.js:37 extension/world/memory.js:37
+msgid "Search what I remember"
+msgstr "搜索我记得的内容"
+
+#. a button: search Mantiq's memory for the words typed
+#: extension/world/memory.js:47 extension/world/settings-panel.js:1600
+msgid "Search"
+msgstr "搜索"
+
+#: extension/world/memory.js:55
+msgid "Loading memory…"
+msgstr "正在加载记忆…"
+
+#: extension/world/memory.js:70
+#, stage-format
+msgid "{n} things remembered"
+msgid_plural "{n} things remembered"
+msgstr[0] "记得 {n} 件事"
+
+#: extension/world/memory.js:70
+msgid "Nothing remembered yet"
+msgstr "尚未记住任何内容"
+
+#: extension/world/memory.js:75
+msgid "Memory is not reachable. Reopen this place to try again."
+msgstr "无法访问记忆。重新打开此空间以重试。"
+
+#. a heading in the Memory place, in capitals: a small map of what Mantiq remembers
+#: extension/world/memory.js:84
+msgid "THE MAP"
+msgstr "地图"
+
+#. a screen reader's name for an area of the memory map; {zone} is its name
+#: extension/world/memory.js:111
+#, stage-format
+msgid "{zone}: {n} things. Open the map"
+msgid_plural "{zone}: {n} things. Open the map"
+msgstr[0] "{zone}：{n} 件事。打开地图"
+
+#. headings in the Memory place, in capitals: what Mantiq learned lately, and the people it knows
+#: extension/world/memory.js:116
+msgid "LEARNED LATELY"
+msgstr "最近学到"
+
+#. headings in the Memory place, in capitals: what Mantiq learned lately, and the people it knows
+#: extension/world/memory.js:116
+msgid "Nothing dated yet"
+msgstr "尚无带日期的内容"
+
+#: extension/world/memory.js:117
+msgid "PEOPLE"
+msgstr "人物"
+
+#: extension/world/memory.js:117
+msgid "No people yet"
+msgstr "尚无人物"
+
+#: extension/world/memory.js:131
+msgid "Searching…"
+msgstr "正在搜索…"
+
+#. a heading in capitals over what a memory search found; {words} is what the user typed
+#: extension/world/memory.js:141
+#, stage-format
+msgid "RESULTS · {words}"
+msgstr "结果 · {words}"
+
+#: extension/world/memory.js:143
+msgid "Memory search is not reachable"
+msgstr "无法使用记忆搜索"
+
+#: extension/world/memory.js:143
+msgid "No matching memories"
+msgstr "没有匹配的记忆"
+
+#. a small arrow over a list that scrolls (its name for screen readers): more rows above
+#: extension/world/scroll-arrows.js:39
+msgid "More above"
+msgstr "上方还有更多"
+
+#. a small arrow over a list that scrolls (its name for screen readers): more rows below
+#: extension/world/scroll-arrows.js:41
+msgid "More below"
+msgstr "下方还有更多"
+
+#. words Settings' search finds the Places section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:76
+msgid "needs you today in motion projects found library memory running apps applications world"
+msgstr "需要您 今天 活跃 项目 发现 资料库 记忆 运行中 应用 应用程序 世界"
+
+#. words Settings' search finds the Look section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:78
+msgid "theme dark light panels transparent solid accent colour color background wallpaper stars drift motion animation app switch fly slide"
+msgstr "主题 深色 浅色 面板 透明 不透明 强调色 颜色 色彩 背景 壁纸 星空 漂移 动态 动画 应用 切换 飞行 滑动"
+
+#. words Settings' search finds the Bar and apps section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:80
+msgid "bar layout centred edge system monitor cpu memory app strip dock pinned running side icon size super key home"
+msgstr "栏 布局 居中 边缘 系统 监视器 cpu 内存 应用 条 程序坞 固定 运行中 侧边 图标 大小 super 键 主页"
+
+#. words Settings' search finds the Touchpad section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:82
+msgid "swipe three fingers gestures"
+msgstr "轻扫 三指 手势"
+
+#. words Settings' search finds the Displays section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:84
+msgid "monitor screen main second other"
+msgstr "显示器 屏幕 主 第二 其他"
+
+#. words Settings' search finds the Add-ons section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:86
+msgid "add-ons media notifications bell clipboard magnetic tiling weather agenda watchlist"
+msgstr "附加组件 媒体 通知 铃铛 剪贴板 磁性 平铺 天气 日程 自选列表"
+
+#. words Settings' search finds the Privacy section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:88
+msgid "updates check download version error reports"
+msgstr "更新 检查 下载 版本 错误 报告"
+
+#. words Settings' search finds Mantiq's AI engines section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:90
+msgid "ai engines provider model key second engine claude chatgpt ollama"
+msgstr "ai 引擎 提供商 模型 密钥 第二 引擎 claude chatgpt ollama"
+
+#. words Settings' search finds the Get Mantiq section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:92
+msgid "mantiq key install licence get"
+msgstr "mantiq 密钥 安装 许可证 获取"
+
+#: extension/world/settings-panel.js:97 extension/world/settings-panel.js:98
+msgid "AI engines"
+msgstr "AI 引擎"
+
+#: extension/world/settings-panel.js:97 extension/world/settings-panel.js:99
+msgid "Voice"
+msgstr "语音"
+
+#: extension/world/settings-panel.js:97
+msgid "Mail and calendar"
+msgstr "邮件与日历"
+
+#: extension/world/settings-panel.js:97
+msgid "My day"
+msgstr "我的一天"
+
+#: extension/world/settings-panel.js:98
+msgid "Claude, ChatGPT, an API key or a model on this computer."
+msgstr "Claude、ChatGPT、API 密钥或此计算机上的模型。"
+
+#: extension/world/settings-panel.js:99
+msgid "Talk to it; it can speak up when something moves."
+msgstr "与它对话；有动静时它会主动开口。"
+
+#: extension/world/settings-panel.js:100
+msgid "Mail and accounts"
+msgstr "邮件与账户"
+
+#: extension/world/settings-panel.js:100
+msgid "It watches your mailboxes and tells you what matters."
+msgstr "它会关注您的邮箱，并告诉您重要的事情。"
+
+#: extension/world/settings-panel.js:101
+msgid "Routines"
+msgstr "例行事项"
+
+#: extension/world/settings-panel.js:101
+msgid "A morning brief and a weekly review."
+msgstr "晨间简报和每周回顾。"
+
+#: extension/world/settings-panel.js:102
+msgid "Places in the world"
+msgstr "世界中的空间"
+
+#: extension/world/settings-panel.js:102
+msgid "Needs you, Today, In motion, Projects, Found, Library, Memory."
+msgstr "需要您、今天、活跃、项目、发现、资料库、记忆。"
+
+#: extension/world/settings-panel.js:103
+msgid "Asks before acting"
+msgstr "先询问再行动"
+
+#: extension/world/settings-panel.js:103
+msgid "Nothing happens without your Approve."
+msgstr "未经您批准，什么都不会发生。"
+
+#. a tag on an add-on in Settings: it shows in Now (the quick panel); keep it short
+#: extension/world/settings-panel.js:107
+msgid "NOW"
+msgstr "NOW"
+
+#. a tag on an add-on in Settings: it shows on the bar; keep it short
+#: extension/world/settings-panel.js:109
+msgid "BAR"
+msgstr "栏"
+
+#. a tag on an add-on in Settings: it works with a keyboard shortcut; keep it short
+#: extension/world/settings-panel.js:111
+msgid "KEYS"
+msgstr "快捷键"
+
+#. a tag on an add-on in Settings: it works in the zoomable world; keep it short
+#: extension/world/settings-panel.js:113
+msgid "WORLD"
+msgstr "世界"
+
+#. a tag on an add-on in Settings: it is a widget on Home; keep it short
+#: extension/world/settings-panel.js:115
+msgid "WIDGET"
+msgstr "小部件"
+
+#. a tag on an add-on in Settings: it is a place in the world; keep it short
+#: extension/world/settings-panel.js:117
+msgid "PLACE"
+msgstr "空间"
+
+#: extension/world/settings-panel.js:136 extension/world/settings-panel.js:137
+msgid "Search settings"
+msgstr "搜索设置"
+
+#: extension/world/settings-panel.js:150
+msgid "More settings above"
+msgstr "上方还有更多设置"
+
+#: extension/world/settings-panel.js:151
+msgid "More settings below"
+msgstr "下方还有更多设置"
+
+#. a heading in Settings' side list, in capitals: Stage OS's own sections (Stage OS is a name)
+#: extension/world/settings-panel.js:159
+msgid "STAGE OS · THE DESKTOP"
+msgstr "STAGE OS · 桌面"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1117
+msgid "Places"
+msgstr "空间"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1138
+msgid "Look"
+msgstr "外观"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1211
+msgid "Bar and apps"
+msgstr "栏与应用"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1689
+msgid "Touchpad"
+msgstr "触摸板"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1713
+msgid "Displays"
+msgstr "显示器"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1751
+msgid "Add-ons"
+msgstr "附加组件"
+
+#: extension/world/settings-panel.js:177
+msgid "Made by Invoxity Inc."
+msgstr "由 Invoxity Inc. 制作"
+
+#: extension/world/settings-panel.js:181
+msgid "Stage OS · development copy"
+msgstr "Stage OS · 开发版"
+
+#: extension/world/settings-panel.js:192
+#, stage-format
+msgid "Write to support: {email}"
+msgstr "联系支持：{email}"
+
+#: extension/world/settings-panel.js:193
+msgid "The Invoxity website, opens a page"
+msgstr "Invoxity 网站，将打开网页"
+
+#: extension/world/settings-panel.js:221
+msgid "Close Settings"
+msgstr "关闭设置"
+
+#. a heading in Settings' side list, in capitals: Mantiq's sections (Mantiq is a name)
+#: extension/world/settings-panel.js:297
+msgid "MANTIQ · THE ASSISTANT"
+msgstr "MANTIQ · 助手"
+
+#: extension/world/settings-panel.js:309 extension/world/settings-panel.js:1277
+msgid "Mantiq and AI"
+msgstr "Mantiq 与 AI"
+
+#: extension/world/settings-panel.js:313 extension/world/settings-panel.js:488 extension/world/world.js:136 extension/world/world.js:140 extension/world/world.js:1035
+msgid "Get Mantiq"
+msgstr "获取 Mantiq"
+
+#: extension/world/settings-panel.js:454
+#, stage-format
+msgid "Mantiq {version} is ready"
+msgstr "Mantiq {version} 已就绪"
+
+#: extension/world/settings-panel.js:455
+#, stage-format
+msgid "You have {version}. Your memory, settings and licence stay."
+msgstr "您当前的版本是 {version}。您的记忆、设置和许可证都会保留。"
+
+#: extension/world/settings-panel.js:456
+msgid "Your memory, settings and licence stay."
+msgstr "您的记忆、设置和许可证都会保留。"
+
+#: extension/world/settings-panel.js:457 extension/world/settings-panel.js:457 extension/world/settings-panel.js:481 extension/world/settings-panel.js:481
+#, stage-format
+msgid "Update Mantiq to {version}"
+msgstr "将 Mantiq 更新到 {version}"
+
+#: extension/world/settings-panel.js:467
+#, stage-format
+msgid "Updating Mantiq: {pct}%"
+msgstr "正在更新 Mantiq：{pct}%"
+
+#. Mantiq's update is running (a row in Settings)
+#: extension/world/settings-panel.js:477
+msgid "Updating"
+msgstr "正在更新"
+
+#. Mantiq's update is running (a row in Settings)
+#: extension/world/settings-panel.js:477
+msgid "You can close Settings: it goes on."
+msgstr "您可以关闭设置：更新会继续进行。"
+
+#. a button: it stops the update or install
+#: extension/world/settings-panel.js:479
+msgid "Stop updating Mantiq"
+msgstr "停止更新 Mantiq"
+
+#: extension/world/settings-panel.js:489
+msgid "Mantiq isn't answering on this computer. Enter your Mantiq key to reinstall it: your memory, settings and licence stay."
+msgstr "Mantiq 在此计算机上没有响应。输入您的 Mantiq 密钥即可重新安装：您的记忆、设置和许可证都会保留。"
+
+#: extension/world/settings-panel.js:490
+msgid "Your assistant, on this computer. Stage OS is free and works without it."
+msgstr "您的助手，就在此计算机上。Stage OS 免费，没有它也能正常使用。"
+
+#: extension/world/settings-panel.js:502 extension/world/settings-panel.js:511 extension/world/settings-panel.js:511
+msgid "Reinstall Mantiq"
+msgstr "重新安装 Mantiq"
+
+#: extension/world/settings-panel.js:502
+msgid "Have a Mantiq key?"
+msgstr "有 Mantiq 密钥吗？"
+
+#: extension/world/settings-panel.js:503
+msgid "Enter it and Mantiq installs here: downloaded from account.invoxity.com, checked, and installed for you alone, without an admin password."
+msgstr "输入后 Mantiq 将安装在这里：从 account.invoxity.com 下载、经过检查，仅为您安装，无需管理员密码。"
+
+#: extension/world/settings-panel.js:510
+msgid "Downloaded from account.invoxity.com, checked, and installed for you alone, without an admin password."
+msgstr "从 account.invoxity.com 下载、经过检查，仅为您安装，无需管理员密码。"
+
+#: extension/world/settings-panel.js:511 extension/world/settings-panel.js:511
+msgid "Install Mantiq"
+msgstr "安装 Mantiq"
+
+#: extension/world/settings-panel.js:512
+msgid "Another key"
+msgstr "其他密钥"
+
+#: extension/world/settings-panel.js:512 extension/world/settings-panel.js:512
+msgid "Use another key"
+msgstr "使用其他密钥"
+
+#: extension/world/settings-panel.js:517
+msgid "Paste your Mantiq key"
+msgstr "粘贴您的 Mantiq 密钥"
+
+#: extension/world/settings-panel.js:517
+msgid "Mantiq key"
+msgstr "Mantiq 密钥"
+
+#. a button beside the Mantiq key: it checks the key with the shop
+#: extension/world/settings-panel.js:525
+msgid "Check"
+msgstr "检查"
+
+#. a button beside the Mantiq key: it checks the key with the shop
+#: extension/world/settings-panel.js:525
+msgid "Check this Mantiq key"
+msgstr "检查此 Mantiq 密钥"
+
+#: extension/world/settings-panel.js:526
+msgid "The key is checked with account.invoxity.com. It is not kept or shown here."
+msgstr "密钥将通过 account.invoxity.com 检查。这里不会保存或显示密钥。"
+
+#: extension/world/settings-panel.js:538
+#, stage-format
+msgid "Installing Mantiq: {pct}%"
+msgstr "正在安装 Mantiq：{pct}%"
+
+#. Mantiq's install is running (a row in Settings)
+#: extension/world/settings-panel.js:549
+msgid "Installing"
+msgstr "正在安装"
+
+#. Mantiq's install is running (a row in Settings)
+#: extension/world/settings-panel.js:549
+msgid "You can close Settings: it goes on, and the world shows how far it is."
+msgstr "您可以关闭设置：安装会继续进行，世界中会显示进度。"
+
+#: extension/world/settings-panel.js:550
+msgid "Stop installing Mantiq"
+msgstr "停止安装 Mantiq"
+
+#: extension/world/settings-panel.js:551
+msgid "No key yet?"
+msgstr "还没有密钥？"
+
+#: extension/world/settings-panel.js:551
+msgid "Mantiq keys come from account.invoxity.com."
+msgstr "Mantiq 密钥可从 account.invoxity.com 获取。"
+
+#: extension/world/settings-panel.js:552
+msgid "Get Mantiq ↗"
+msgstr "获取 Mantiq ↗"
+
+#: extension/world/settings-panel.js:552
+msgid "Get Mantiq, opens a page"
+msgstr "获取 Mantiq，将打开网页"
+
+#: extension/world/settings-panel.js:554
+msgid "What Mantiq adds"
+msgstr "Mantiq 带来的功能"
+
+#: extension/world/settings-panel.js:670 extension/world/settings-panel.js:1281
+msgid "Reading the Stage…"
+msgstr "正在读取 Stage…"
+
+#: extension/world/settings-panel.js:683 extension/world/settings-panel.js:1290
+msgid "Main engine"
+msgstr "主引擎"
+
+#: extension/world/settings-panel.js:683
+msgid "Show the main engine"
+msgstr "显示主引擎"
+
+#: extension/world/settings-panel.js:683
+msgid "Second engine · on"
+msgstr "第二引擎 · 开"
+
+#: extension/world/settings-panel.js:683
+msgid "Second engine · off"
+msgstr "第二引擎 · 关"
+
+#: extension/world/settings-panel.js:683
+msgid "Show the second engine"
+msgstr "显示第二引擎"
+
+#: extension/world/settings-panel.js:751
+msgid "Not saved: a number, please."
+msgstr "未保存：请输入数字。"
+
+#. the name of the − button beside a number in Settings; {setting} is the setting's name
+#: extension/world/settings-panel.js:758
+#, stage-format
+msgid "{setting}: less"
+msgstr "{setting}：减少"
+
+#. the name of the + button beside a number in Settings; {setting} is the setting's name
+#: extension/world/settings-panel.js:762
+#, stage-format
+msgid "{setting}: more"
+msgstr "{setting}：增加"
+
+#: extension/world/settings-panel.js:773 extension/world/settings-panel.js:967 extension/world/settings-panel.js:989 extension/world/settings-panel.js:1004
+#, stage-format
+msgid "Not saved: {reason}"
+msgstr "未保存：{reason}"
+
+#: extension/world/settings-panel.js:773
+msgid "Not saved: not in the right form."
+msgstr "未保存：格式不正确。"
+
+#. the hint in a time field: hours and minutes, typed as digits like 07:30
+#: extension/world/settings-panel.js:788
+msgid "HH:MM"
+msgstr "HH:MM"
+
+#: extension/world/settings-panel.js:793
+msgid "Not saved: a time as HH:MM, like 07:30."
+msgstr "未保存：请按 HH:MM 格式输入时间，例如 07:30。"
+
+#: extension/world/settings-panel.js:806
+msgid "Saved. Paste a new one to replace it"
+msgstr "已保存。粘贴新的即可替换"
+
+#: extension/world/settings-panel.js:806
+msgid "Paste it here"
+msgstr "粘贴到这里"
+
+#: extension/world/settings-panel.js:809 extension/world/settings-panel.js:1514
+#, stage-format
+msgid "Save the {name}"
+msgstr "保存{name}"
+
+#: extension/world/settings-panel.js:815
+#, stage-format
+msgid "{name}, opens a page"
+msgstr "{name}，将打开网页"
+
+#. the name of the button that confirms an action in Settings; {action} is the action's name (Remove, Pause…)
+#: extension/world/settings-panel.js:839
+#, stage-format
+msgid "{action}: yes"
+msgstr "{action}：确定"
+
+#: extension/world/settings-panel.js:868
+#, stage-format
+msgid "Copy {code}"
+msgstr "复制 {code}"
+
+#: extension/world/settings-panel.js:879 extension/world/settings-panel.js:1020
+msgid "Working…"
+msgstr "正在处理…"
+
+#: extension/world/settings-panel.js:882 extension/world/settings-panel.js:1025
+msgid "Did not work."
+msgstr "未成功。"
+
+#: extension/world/settings-panel.js:882 extension/world/settings-panel.js:1025
+msgid "Done."
+msgstr "完成。"
+
+#: extension/world/settings-panel.js:884 extension/world/settings-panel.js:1032 extension/world/settings-panel.js:1437
+#, stage-format
+msgid "Did not work: {reason}"
+msgstr "未成功：{reason}"
+
+#: extension/world/settings-panel.js:951
+#, stage-format
+msgid "{field}: a time as HH:MM, like 07:30."
+msgstr "{field}：请按 HH:MM 格式输入时间，例如 07:30。"
+
+#: extension/world/settings-panel.js:952
+#, stage-format
+msgid "{field}: not in the right form."
+msgstr "{field}：格式不正确。"
+
+#: extension/world/settings-panel.js:952
+#, stage-format
+msgid "{field}: please fill it in."
+msgstr "{field}：请填写。"
+
+#: extension/world/settings-panel.js:960 extension/world/settings-panel.js:997
+msgid "Checking…"
+msgstr "正在检查…"
+
+#: extension/world/settings-panel.js:965 extension/world/settings-panel.js:1001
+msgid "Saved."
+msgstr "已保存。"
+
+#: extension/world/settings-panel.js:1117
+msgid "What the world shows. Switch off what you don't use; nothing is deleted."
+msgstr "世界中显示的内容。关闭您不用的；不会删除任何内容。"
+
+#. tags on a place in Settings, in capitals: it needs Mantiq / it cannot be switched off
+#: extension/world/settings-panel.js:1125
+msgid "WITH MANTIQ"
+msgstr "需要 MANTIQ"
+
+#. tags on a place in Settings, in capitals: it needs Mantiq / it cannot be switched off
+#: extension/world/settings-panel.js:1125
+msgid "ALWAYS ON"
+msgstr "始终开启"
+
+#: extension/world/settings-panel.js:1126
+#, stage-format
+msgid "Show {place}"
+msgstr "显示{place}"
+
+#: extension/world/settings-panel.js:1131
+msgid "Always there"
+msgstr "始终存在"
+
+#: extension/world/settings-panel.js:1133
+msgid "From Mantiq"
+msgstr "来自 Mantiq"
+
+#: extension/world/settings-panel.js:1138
+msgid "How Stage OS looks. Dark Style in Now switches it too."
+msgstr "Stage OS 的外观。Now 中的深色风格开关也可切换。"
+
+#: extension/world/settings-panel.js:1140
+msgid "Theme"
+msgstr "主题"
+
+#. the theme's choices; Dark Style is GNOME's own switch of that name
+#: extension/world/settings-panel.js:1144
+msgid "Follow Dark Style"
+msgstr "跟随深色风格"
+
+#. the theme's choices; Dark Style is GNOME's own switch of that name
+#: extension/world/settings-panel.js:1144
+msgid "Light"
+msgstr "浅色"
+
+#. the theme's choices; Dark Style is GNOME's own switch of that name
+#: extension/world/settings-panel.js:1144
+msgid "Dark"
+msgstr "深色"
+
+#: extension/world/settings-panel.js:1145
+#, stage-format
+msgid "Theme: {name}"
+msgstr "主题：{name}"
+
+#. a card in Settings › Look: the panels' surfaces (solid or transparent)
+#: extension/world/settings-panel.js:1164
+msgid "Surfaces"
+msgstr "表面"
+
+#: extension/world/settings-panel.js:1165
+msgid "Panels"
+msgstr "面板"
+
+#: extension/world/settings-panel.js:1165
+msgid "Transparent: the bar, cards, Now and menus let the background show through."
+msgstr "透明：栏、卡片、Now 和菜单会透出背景。"
+
+#: extension/world/settings-panel.js:1166
+msgid "Solid"
+msgstr "不透明"
+
+#: extension/world/settings-panel.js:1166
+msgid "Transparent"
+msgstr "透明"
+
+#. a card in Settings › Look: the accent colour
+#: extension/world/settings-panel.js:1169
+msgid "Accent"
+msgstr "强调色"
+
+#: extension/world/settings-panel.js:1172
+#, stage-format
+msgid "Accent: {name}"
+msgstr "强调色：{name}"
+
+#: extension/world/settings-panel.js:1182
+msgid "What the accent colours"
+msgstr "强调色用于什么"
+
+#: extension/world/settings-panel.js:1182
+msgid "What needs you, Approve and the counts. Everything else stays grey."
+msgstr "需要您处理的内容、批准按钮和计数。其他一切保持灰色。"
+
+#: extension/world/settings-panel.js:1183
+msgid "Background"
+msgstr "背景"
+
+#: extension/world/settings-panel.js:1187
+#, stage-format
+msgid "Background: {name}"
+msgstr "背景：{name}"
+
+#: extension/world/settings-panel.js:1199
+msgid "Drifts with the world"
+msgstr "随世界漂移"
+
+#: extension/world/settings-panel.js:1199
+msgid "It moves a little as you pan and zoom."
+msgstr "平移和缩放时，背景会轻微移动。"
+
+#: extension/world/settings-panel.js:1200
+msgid "Background drifts"
+msgstr "背景漂移"
+
+#. a card in Settings › Look: animations
+#: extension/world/settings-panel.js:1202
+msgid "Motion"
+msgstr "动效"
+
+#: extension/world/settings-panel.js:1203 extension/world/settings-panel.js:1204
+msgid "Smooth motion"
+msgstr "平滑动效"
+
+#: extension/world/settings-panel.js:1203
+msgid "Off: the world jumps instead of flying."
+msgstr "关闭：世界将直接跳转，而不是飞行过渡。"
+
+#: extension/world/settings-panel.js:1205
+msgid "App switch"
+msgstr "应用切换"
+
+#: extension/world/settings-panel.js:1205
+msgid "How the camera goes from one app to the next: flies, glides sideways, or the app comes at once."
+msgstr "镜头如何从一个应用切换到下一个：飞行、横向滑动，或立即显示。"
+
+#. how the camera moves to the next app: it flies, it slides sideways, or it is there at once
+#: extension/world/settings-panel.js:1207
+msgid "Fly"
+msgstr "飞行"
+
+#. how the camera moves to the next app: it flies, it slides sideways, or it is there at once
+#: extension/world/settings-panel.js:1207
+msgid "Slide"
+msgstr "滑动"
+
+#. how the camera moves to the next app: it flies, it slides sideways, or it is there at once
+#: extension/world/settings-panel.js:1207
+msgid "Instant"
+msgstr "立即"
+
+#: extension/world/settings-panel.js:1211
+msgid "The bar at the bottom and the app strip."
+msgstr "底部的栏和应用条。"
+
+#: extension/world/settings-panel.js:1212
+msgid "The bar"
+msgstr "栏"
+
+#: extension/world/settings-panel.js:1213
+msgid "Layout"
+msgstr "布局"
+
+#: extension/world/settings-panel.js:1213
+msgid "Centred floats in the middle; edge to edge runs along the whole bottom, the ask field in its middle."
+msgstr "居中：悬浮在中间；通栏：铺满整个底部，提问框位于中间。"
+
+#: extension/world/settings-panel.js:1214
+msgid "Centred"
+msgstr "居中"
+
+#: extension/world/settings-panel.js:1214
+msgid "Edge to edge"
+msgstr "通栏"
+
+#: extension/world/settings-panel.js:1215
+msgid "CPU, memory, disk and network: on the bar beside the battery (a click shows the rest), or as a live card in This laptop."
+msgstr "CPU、内存、磁盘和网络：显示在栏上的电池旁（点击查看其余内容），或作为“此笔记本电脑”中的实时卡片。"
+
+#. where the system monitor shows: nowhere, on the bar, or as a card
+#: extension/world/settings-panel.js:1217
+msgid "On the bar"
+msgstr "在栏上"
+
+#. where the system monitor shows: nowhere, on the bar, or as a card
+#: extension/world/settings-panel.js:1217
+msgid "A card"
+msgstr "卡片"
+
+#. a row in Settings › Bar and apps: which apps the app strip shows
+#: extension/world/settings-panel.js:1220
+msgid "Shows"
+msgstr "显示"
+
+#. a row in Settings › Bar and apps: which apps the app strip shows
+#: extension/world/settings-panel.js:1220
+msgid "Pinned apps stay even when closed; a mark shows which are open."
+msgstr "已固定的应用即使关闭也会保留；标记会显示哪些已打开。"
+
+#: extension/world/settings-panel.js:1221
+msgid "Pinned and running"
+msgstr "已固定和正在运行"
+
+#: extension/world/settings-panel.js:1221
+msgid "Running only"
+msgstr "仅正在运行"
+
+#. a row in Settings › Bar and apps: where the app strip is
+#: extension/world/settings-panel.js:1223
+msgid "Where"
+msgstr "位置"
+
+#. a row in Settings › Bar and apps: where the app strip is
+#: extension/world/settings-panel.js:1223
+msgid "A strip at the left or right edge of the screen, or in the bar after the mark, with Ask in its middle."
+msgstr "位于屏幕左侧或右侧边缘的条，或位于栏中标志之后，提问框在其中间。"
+
+#: extension/world/settings-panel.js:1224
+msgid "Left edge"
+msgstr "左侧边缘"
+
+#: extension/world/settings-panel.js:1224
+msgid "Right edge"
+msgstr "右侧边缘"
+
+#: extension/world/settings-panel.js:1224
+msgid "In the bar"
+msgstr "在栏中"
+
+#: extension/world/settings-panel.js:1225
+msgid "Icon size"
+msgstr "图标大小"
+
+#: extension/world/settings-panel.js:1225
+msgid "In the strip and in Applications (in the bar, at most medium)."
+msgstr "在应用条和应用程序中（在栏中最大为中等）。"
+
+#: extension/world/settings-panel.js:1226
+msgid "Small"
+msgstr "小"
+
+#: extension/world/settings-panel.js:1226
+msgid "Large"
+msgstr "大"
+
+#: extension/world/settings-panel.js:1227
+msgid "Super key"
+msgstr "Super 键"
+
+#: extension/world/settings-panel.js:1228
+msgid "Home while apps are open"
+msgstr "有应用打开时的主页"
+
+#: extension/world/settings-panel.js:1228
+msgid "Where Super goes, and where the world comes back after anything closes. A second Super goes to the other."
+msgstr "按 Super 时前往的位置，以及任何内容关闭后世界返回的位置。再按一次 Super 前往另一个。"
+
+#: extension/world/settings-panel.js:1229
+msgid "Stage home"
+msgstr "Stage 主页"
+
+#: extension/world/settings-panel.js:1277
+msgid "Which engine answers you, and the one that answers when it can't."
+msgstr "由哪个引擎回答您，以及它无法回答时由哪个引擎代答。"
+
+#: extension/world/settings-panel.js:1282
+msgid "Mantiq's Stage has not loaded its engines yet: it shows them after its next restart."
+msgstr "Mantiq 的 Stage 尚未加载其引擎：下次重启后会显示。"
+
+#: extension/world/settings-panel.js:1283
+#, stage-format
+msgid "The Stage is not reached: {reason}"
+msgstr "无法连接 Stage：{reason}"
+
+#: extension/world/settings-panel.js:1290
+msgid "Second engine"
+msgstr "第二引擎"
+
+#: extension/world/settings-panel.js:1309
+msgid "Answers at once when the main engine can't: its usage limit, a sign-in that ran out, or the local model not running. It answers without tools, mail or files, and says so."
+msgstr "当主引擎无法回答时立即代答：例如达到用量上限、登录已过期或本地模型未运行。它回答时不使用工具、邮件或文件，并会说明这一点。"
+
+#: extension/world/settings-panel.js:1319
+#, stage-format
+msgid "→ Using {engine} ({model}), falling back to {second}."
+msgstr "→ 正在使用 {engine}（{model}），备用为 {second}。"
+
+#: extension/world/settings-panel.js:1319
+#, stage-format
+msgid "→ Using {engine} ({model}), with no fallback (the second engine is off)."
+msgstr "→ 正在使用 {engine}（{model}），无备用（第二引擎已关闭）。"
+
+#: extension/world/settings-panel.js:1320
+#, stage-format
+msgid "→ Using {engine}, falling back to {second}."
+msgstr "→ 正在使用 {engine}，备用为 {second}。"
+
+#: extension/world/settings-panel.js:1320
+#, stage-format
+msgid "→ Using {engine}, with no fallback (the second engine is off)."
+msgstr "→ 正在使用 {engine}，无备用（第二引擎已关闭）。"
+
+#: extension/world/settings-panel.js:1327
+#, stage-format
+msgid "Mantiq is restarting to switch to {engine}…"
+msgstr "Mantiq 正在重启以切换到 {engine}…"
+
+#: extension/world/settings-panel.js:1329
+#, stage-format
+msgid "Not switched yet: {reason}."
+msgstr "尚未切换：{reason}。"
+
+#: extension/world/settings-panel.js:1331
+#, stage-format
+msgid "{engine} is at its usage limit until {until}. The second engine is answering for now."
+msgstr "{engine} 在 {until} 之前已达用量上限。目前由第二引擎回答。"
+
+#: extension/world/settings-panel.js:1332
+#, stage-format
+msgid "{engine} is at its usage limit until {until}. Messages wait until then."
+msgstr "{engine} 在 {until} 之前已达用量上限。消息将等到那时。"
+
+#: extension/world/settings-panel.js:1335
+#, stage-format
+msgid "{engine}: its sign-in ran out. The second engine is answering for now."
+msgstr "{engine}：登录已过期。目前由第二引擎回答。"
+
+#: extension/world/settings-panel.js:1336
+#, stage-format
+msgid "{engine}: its sign-in ran out. Messages wait for a sign-in."
+msgstr "{engine}：登录已过期。消息将等待重新登录。"
+
+#: extension/world/settings-panel.js:1338
+#, stage-format
+msgid "{engine} is answering."
+msgstr "{engine} 正在回答。"
+
+#: extension/world/settings-panel.js:1346
+msgid "This Stage can't switch its main engine yet: it can after its next restart."
+msgstr "此 Stage 暂时无法切换主引擎：下次重启后即可切换。"
+
+#: extension/world/settings-panel.js:1347
+msgid "This Stage can't choose the second engine this way yet: it can after its next restart."
+msgstr "此 Stage 暂时无法用这种方式选择第二引擎：下次重启后即可选择。"
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/world/settings-panel.js:1354
+msgid "API key"
+msgstr "API 密钥"
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/world/settings-panel.js:1354
+msgid "Custom endpoint"
+msgstr "自定义端点"
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/world/settings-panel.js:1354
+msgid "Local model"
+msgstr "本地模型"
+
+#: extension/world/settings-panel.js:1363
+msgid "The second engine is off"
+msgstr "第二引擎已关闭"
+
+#: extension/world/settings-panel.js:1363
+msgid "A message waits for the main engine when it can't answer."
+msgstr "主引擎无法回答时，消息会等待主引擎。"
+
+#: extension/world/settings-panel.js:1369
+msgid "This is the main engine too: it can't stand in for itself. Choose another one."
+msgstr "这也是主引擎：它无法替代自己。请选择其他引擎。"
+
+#: extension/world/settings-panel.js:1375
+msgid "Signed in with your plan"
+msgstr "已通过您的订阅登录"
+
+#: extension/world/settings-panel.js:1375
+#, stage-format
+msgid "Signed in with {method}"
+msgstr "已通过 {method} 登录"
+
+#: extension/world/settings-panel.js:1376
+msgid "Not signed in"
+msgstr "未登录"
+
+#: extension/world/settings-panel.js:1376
+msgid "Sign-in not known"
+msgstr "登录状态未知"
+
+#. a tag, in capitals: this engine or model is the one in use
+#: extension/world/settings-panel.js:1379 extension/world/settings-panel.js:1419 extension/world/settings-panel.js:1435 extension/world/settings-panel.js:1569
+msgid "IN USE"
+msgstr "使用中"
+
+#. a button: use this engine or model
+#: extension/world/settings-panel.js:1381 extension/world/settings-panel.js:1419 extension/world/settings-panel.js:1435 extension/world/settings-panel.js:1571
+msgid "Use"
+msgstr "使用"
+
+#. a button: use this engine or model
+#: extension/world/settings-panel.js:1381 extension/world/settings-panel.js:1417 extension/world/settings-panel.js:1419 extension/world/settings-panel.js:1571
+#, stage-format
+msgid "Use {name}"
+msgstr "使用 {name}"
+
+#: extension/world/settings-panel.js:1383
+msgid "Sign in"
+msgstr "登录"
+
+#: extension/world/settings-panel.js:1384
+#, stage-format
+msgid "Sign in to {name}"
+msgstr "登录 {name}"
+
+#. a button: it opens the Codex sign-in page
+#: extension/world/settings-panel.js:1392
+msgid "Open the Codex sign-in page"
+msgstr "打开 Codex 登录页面"
+
+#. {code} is a code to type on the sign-in page at {url}
+#: extension/world/settings-panel.js:1395
+#, stage-format
+msgid "Codex sign-in: enter {code}"
+msgstr "Codex 登录：输入 {code}"
+
+#. {code} is a code to type on the sign-in page at {url}
+#: extension/world/settings-panel.js:1395
+#, stage-format
+msgid "at {url}"
+msgstr "网址：{url}"
+
+#: extension/world/settings-panel.js:1397
+#, stage-format
+msgid "Codex sign-in did not work: {reason}"
+msgstr "Codex 登录未成功：{reason}"
+
+#. a heading, in capitals: the AI model to use
+#: extension/world/settings-panel.js:1401 extension/world/settings-panel.js:1412
+msgid "MODEL"
+msgstr "模型"
+
+#. a heading, in capitals: the API providers to choose from and how many there are
+#: extension/world/settings-panel.js:1407
+#, stage-format
+msgid "PROVIDER · {n} AVAILABLE"
+msgid_plural "PROVIDER · {n} AVAILABLE"
+msgstr[0] "提供商 · {n} 个可用"
+
+#. a note beside an API provider: its API key is saved on this computer
+#: extension/world/settings-panel.js:1409
+msgid "key saved"
+msgstr "密钥已保存"
+
+#. a note beside an API provider: its API key is saved on this computer
+#: extension/world/settings-panel.js:1409
+msgid "Provider"
+msgstr "提供商"
+
+#: extension/world/settings-panel.js:1411
+#, stage-format
+msgid "{provider} API key"
+msgstr "{provider} API 密钥"
+
+#: extension/world/settings-panel.js:1416
+#, stage-format
+msgid "Mantiq answers through {provider}"
+msgstr "Mantiq 通过 {provider} 回答"
+
+#: extension/world/settings-panel.js:1417
+#, stage-format
+msgid "Use {name} · {model}"
+msgstr "使用 {name} · {model}"
+
+#: extension/world/settings-panel.js:1418
+msgid "Save the key first."
+msgstr "请先保存密钥。"
+
+#: extension/world/settings-panel.js:1418
+msgid "Choose a model first."
+msgstr "请先选择模型。"
+
+#: extension/world/settings-panel.js:1418 extension/world/settings-panel.js:1434
+msgid "Mantiq switches now; the conversation starts fresh."
+msgstr "Mantiq 立即切换；对话将重新开始。"
+
+#. a heading, in capitals: a custom AI endpoint's address
+#: extension/world/settings-panel.js:1425
+msgid "ENDPOINT"
+msgstr "端点"
+
+#. the hint in the endpoint address field; keep the two addresses as they are
+#: extension/world/settings-panel.js:1427
+msgid "https://…/v1  (or http://127.0.0.1:… on this laptop)"
+msgstr "https://…/v1  （或此笔记本电脑上的 http://127.0.0.1:…）"
+
+#. the hint in the endpoint address field; keep the two addresses as they are
+#: extension/world/settings-panel.js:1427
+msgid "Endpoint address"
+msgstr "端点地址"
+
+#. a row: which API the custom endpoint speaks (Anthropic's or OpenAI Responses)
+#: extension/world/settings-panel.js:1429
+msgid "It speaks"
+msgstr "使用的 API"
+
+#. a row: which API the custom endpoint speaks (Anthropic's or OpenAI Responses)
+#: extension/world/settings-panel.js:1429
+msgid "Claude Code runs an Anthropic-style endpoint; Codex runs an OpenAI Responses one."
+msgstr "Claude Code 使用 Anthropic 风格的端点；Codex 使用 OpenAI Responses 风格的端点。"
+
+#: extension/world/settings-panel.js:1431
+msgid "Model name, e.g. qwen3-coder"
+msgstr "模型名称，例如 qwen3-coder"
+
+#: extension/world/settings-panel.js:1431 extension/world/settings-panel.js:1522 extension/world/settings-panel.js:1522
+msgid "Model name"
+msgstr "模型名称"
+
+#: extension/world/settings-panel.js:1432
+msgid "Endpoint key (if it needs one)"
+msgstr "端点密钥（如需要）"
+
+#: extension/world/settings-panel.js:1434
+msgid "Mantiq answers through this endpoint"
+msgstr "Mantiq 通过此端点回答"
+
+#: extension/world/settings-panel.js:1434 extension/world/settings-panel.js:1435
+msgid "Use this endpoint"
+msgstr "使用此端点"
+
+#: extension/world/settings-panel.js:1508
+msgid "Saved. Paste a new key to replace it"
+msgstr "已保存。粘贴新密钥即可替换"
+
+#: extension/world/settings-panel.js:1508
+msgid "Paste the key"
+msgstr "粘贴密钥"
+
+#: extension/world/settings-panel.js:1515
+#, stage-format
+msgid "Remove the {name}"
+msgstr "移除{name}"
+
+#: extension/world/settings-panel.js:1516
+msgid "Stored on this laptop only. Billed per token by the provider."
+msgstr "仅存储在此笔记本电脑上。由提供商按 token 计费。"
+
+#: extension/world/settings-panel.js:1532
+#, stage-format
+msgid "Asking {provider} for its models…"
+msgstr "正在向 {provider} 获取模型列表…"
+
+#. a model's size in gigabytes, e.g. "4.7 GB"
+#: extension/world/settings-panel.js:1552
+#, stage-format
+msgid "{size} GB"
+msgstr "{size} GB"
+
+#: extension/world/settings-panel.js:1553
+msgid "Runs on this laptop through Ollama: nothing leaves it. A small model is slower and less sure than a plan or a provider."
+msgstr "通过 Ollama 在此笔记本电脑上运行：任何数据都不会离开本机。小模型比订阅或提供商更慢，也不那么可靠。"
+
+#: extension/world/settings-panel.js:1561
+msgid "MODELS ON THIS LAPTOP"
+msgstr "此笔记本电脑上的模型"
+
+#. keep the command (systemctl --user start ollama) as it is
+#: extension/world/settings-panel.js:1564
+msgid "Ollama is not running"
+msgstr "Ollama 未运行"
+
+#. keep the command (systemctl --user start ollama) as it is
+#: extension/world/settings-panel.js:1564
+msgid "It runs as your user: systemctl --user start ollama"
+msgstr "它以您的用户身份运行：systemctl --user start ollama"
+
+#: extension/world/settings-panel.js:1566
+msgid "No model yet"
+msgstr "尚无模型"
+
+#: extension/world/settings-panel.js:1566
+msgid "Find one below and download it."
+msgstr "请在下方查找并下载。"
+
+#: extension/world/settings-panel.js:1580
+#, stage-format
+msgid "Downloading {name}"
+msgstr "正在下载 {name}"
+
+#: extension/world/settings-panel.js:1580
+#, stage-format
+msgid "Failed: {reason}"
+msgstr "失败：{reason}"
+
+#. a model's download; {status} is Ollama's own word for the step
+#: extension/world/settings-panel.js:1582
+#, stage-format
+msgid "{status} · {pct}% of {size}"
+msgstr "{status} · {size} 的 {pct}%"
+
+#: extension/world/settings-panel.js:1593
+msgid "FIND A MODEL"
+msgstr "查找模型"
+
+#: extension/world/settings-panel.js:1595
+msgid "Search models, e.g. qwen, llama, gemma"
+msgstr "搜索模型，例如 qwen、llama、gemma"
+
+#: extension/world/settings-panel.js:1603
+msgid "Searching ollama.com…"
+msgstr "正在搜索 ollama.com…"
+
+#: extension/world/settings-panel.js:1604
+#, stage-format
+msgid "Search did not work: {reason}"
+msgstr "搜索未成功：{reason}"
+
+#: extension/world/settings-panel.js:1605
+msgid "Nothing found."
+msgstr "未找到任何内容。"
+
+#. tags on a model found on ollama.com: no size of it fits this laptop / it comes in one size only
+#: extension/world/settings-panel.js:1610
+msgid "too big for this laptop"
+msgstr "对此笔记本电脑来说太大"
+
+#. tags on a model found on ollama.com: no size of it fits this laptop / it comes in one size only
+#: extension/world/settings-panel.js:1610
+msgid "one size"
+msgstr "仅一种大小"
+
+#: extension/world/settings-panel.js:1613 extension/world/settings-panel.js:1617
+#, stage-format
+msgid "Download {name}"
+msgstr "下载 {name}"
+
+#: extension/world/settings-panel.js:1642
+msgid "Up to date."
+msgstr "已是最新。"
+
+#. a card for a newer Stage OS; {version} is its number ("1.2.31")
+#: extension/world/settings-panel.js:1646 extension/world/settings-panel.js:1668 extension/world/world.js:1188
+#, stage-format
+msgid "Stage OS {version} is available"
+msgstr "Stage OS {version} 现已推出"
+
+#: extension/world/settings-panel.js:1649 extension/world/settings-panel.js:1671
+#, stage-format
+msgid "Download Stage OS {version}"
+msgstr "下载 Stage OS {version}"
+
+#: extension/world/settings-panel.js:1652
+msgid "Open the downloaded file to install it, then log out and back in."
+msgstr "打开下载的文件进行安装，然后注销并重新登录。"
+
+#: extension/world/settings-panel.js:1660
+msgid "What Stage OS sends from this computer. Nothing, unless you turn it on here."
+msgstr "Stage OS 从此计算机发送的内容。除非您在这里开启，否则不会发送任何内容。"
+
+#: extension/world/settings-panel.js:1662
+msgid "Updates"
+msgstr "更新"
+
+#: extension/world/settings-panel.js:1663 extension/world/settings-panel.js:1665
+msgid "Check for Stage OS updates"
+msgstr "检查 Stage OS 更新"
+
+#: extension/world/settings-panel.js:1664
+msgid "Once a day, ask account.invoxity.com for the newest Stage OS version number. Nothing about you is sent. Stage OS never installs anything by itself."
+msgstr "每天一次，向 account.invoxity.com 询问 Stage OS 的最新版本号。不会发送任何关于您的信息。Stage OS 从不自行安装任何内容。"
+
+#: extension/world/settings-panel.js:1668
+msgid "Stage OS updates"
+msgstr "Stage OS 更新"
+
+#: extension/world/settings-panel.js:1669
+msgid "Download it, open the downloaded file to install it, then log out and back in."
+msgstr "下载后打开下载的文件进行安装，然后注销并重新登录。"
+
+#: extension/world/settings-panel.js:1670
+#, stage-format
+msgid "This is Stage OS {version}."
+msgstr "这是 Stage OS {version}。"
+
+#: extension/world/settings-panel.js:1670
+msgid "This is Stage OS."
+msgstr "这是 Stage OS。"
+
+#. a button in Settings › Privacy: ask now whether a newer Stage OS is out
+#: extension/world/settings-panel.js:1674
+msgid "Check now"
+msgstr "立即检查"
+
+#. a button in Settings › Privacy: ask now whether a newer Stage OS is out
+#: extension/world/settings-panel.js:1674
+msgid "Check for a newer Stage OS now"
+msgstr "立即检查是否有更新版本的 Stage OS"
+
+#: extension/world/settings-panel.js:1679 extension/world/settings-panel.js:1681
+msgid "Beta testing"
+msgstr "Beta 测试"
+
+#: extension/world/settings-panel.js:1680
+msgid "Get new Stage OS versions before everyone else. They may have bugs. Turn it off to go back to the releases with the next update."
+msgstr "抢先获取 Stage OS 新版本。新版本可能有错误。关闭后，下次更新时将回到正式版。"
+
+#: extension/world/settings-panel.js:1682
+msgid "Errors"
+msgstr "错误"
+
+#: extension/world/settings-panel.js:1683 extension/world/settings-panel.js:1685
+msgid "Send error reports"
+msgstr "发送错误报告"
+
+#: extension/world/settings-panel.js:1684
+msgid "When Stage OS fails, send the kind of error and where in Stage OS's own code it happened, and once per version which version runs here. No files, messages or names."
+msgstr "当 Stage OS 出错时，发送错误类型及其在 Stage OS 自身代码中的位置，并且每个版本发送一次这里运行的版本号。不包含文件、消息或姓名。"
+
+#: extension/world/settings-panel.js:1689
+msgid "Three fingers. Off, GNOME's own swipes come back."
+msgstr "三指手势。关闭后恢复 GNOME 自带的轻扫手势。"
+
+#: extension/world/settings-panel.js:1692 extension/world/settings-panel.js:1693
+msgid "Three-finger swipes"
+msgstr "三指轻扫"
+
+#: extension/world/settings-panel.js:1692
+msgid "Stage OS reads them, on the desktop and in the world."
+msgstr "由 Stage OS 在桌面和世界中识别。"
+
+#: extension/world/settings-panel.js:1695
+msgid "Each swipe"
+msgstr "每次轻扫"
+
+#: extension/world/settings-panel.js:1713
+msgid "The Stage lives on the main display. Others hold their own apps."
+msgstr "Stage 位于主显示器上。其他显示器放置各自的应用。"
+
+#: extension/world/settings-panel.js:1716
+msgid "Your displays"
+msgstr "您的显示器"
+
+#. a display's number on the drawing of the displays; main: the main display
+#: extension/world/settings-panel.js:1727
+#, stage-format
+msgid "{n} · main"
+msgstr "{n} · 主"
+
+#. tags under a display, in capitals: it holds the Stage and apps / only apps
+#: extension/world/settings-panel.js:1732 extension/world/settings-panel.js:1740
+msgid "STAGE + APPS"
+msgstr "STAGE + 应用"
+
+#. tags under a display, in capitals: it holds the Stage and apps / only apps
+#: extension/world/settings-panel.js:1732 extension/world/settings-panel.js:1740
+msgid "APPS"
+msgstr "应用"
+
+#: extension/world/settings-panel.js:1740
+#, stage-format
+msgid "Display {n} · main"
+msgstr "显示器 {n} · 主"
+
+#. a tag on a window shown from another screen; {n} is the screen's number
+#: extension/world/settings-panel.js:1740 extension/world/world.js:850
+#, stage-format
+msgid "Display {n}"
+msgstr "显示器 {n}"
+
+#: extension/world/settings-panel.js:1742
+msgid "Main display"
+msgstr "主显示器"
+
+#: extension/world/settings-panel.js:1742
+msgid "Choose it in GNOME Settings › Displays."
+msgstr "在 GNOME 设置 › 显示器中选择。"
+
+#: extension/world/settings-panel.js:1744
+msgid "Other displays"
+msgstr "其他显示器"
+
+#. ALWAYS is a tag, in capitals: the other displays always have this bar
+#: extension/world/settings-panel.js:1746
+msgid "Their bar"
+msgstr "它们的栏"
+
+#. ALWAYS is a tag, in capitals: the other displays always have this bar
+#: extension/world/settings-panel.js:1746
+msgid "One bar at the bottom centre: Applications, then the apps open there."
+msgstr "底部居中的一条栏：应用程序，然后是在该显示器上打开的应用。"
+
+#. ALWAYS is a tag, in capitals: the other displays always have this bar
+#: extension/world/settings-panel.js:1746
+msgid "ALWAYS"
+msgstr "始终"
+
+#: extension/world/settings-panel.js:1751
+msgid "An add-on brings a place to the world, a widget on Home, or a row in Now."
+msgstr "附加组件可以为世界添加一个空间、在主页上添加一个小部件，或在 Now 中添加一行。"
+
+#. a card in Settings › Add-ons: the add-ons that work now
+#: extension/world/settings-panel.js:1754
+msgid "Ready"
+msgstr "可用"
+
+#: extension/world/settings-panel.js:1760
+msgid "Coming later"
+msgstr "即将推出"
+
+#. a tag, in capitals: this add-on comes in a later version
+#: extension/world/settings-panel.js:1763
+msgid "LATER"
+msgstr "稍后"
+
+#. beside the Stage's three numbers over the world (3 needs you · 2 in motion · 5 done today)
+#: extension/world/topbar.js:57
+msgid "in motion"
+msgstr "进行中"
+
+#. beside the Stage's three numbers over the world (3 needs you · 2 in motion · 5 done today)
+#: extension/world/topbar.js:57
+msgid "done today"
+msgstr "今日完成"
+
+#. starts a new conversation with Mantiq (the cards stay)
+#: extension/world/topbar.js:74 extension/world/topbar.js:283 extension/world/topbar.js:289
+msgid "New conversation"
+msgstr "新对话"
+
+#. one of the Stage's three numbers over the world, read out; a click flies there
+#: extension/world/topbar.js:226
+#, stage-format
+msgid "{n} need you. Go there"
+msgid_plural "{n} need you. Go there"
+msgstr[0] "{n} 项需要您处理。前往"
+
+#: extension/world/topbar.js:227
+#, stage-format
+msgid "{n} in motion. Go there"
+msgid_plural "{n} in motion. Go there"
+msgstr[0] "{n} 项进行中。前往"
+
+#: extension/world/topbar.js:228
+#, stage-format
+msgid "{n} done today. Go there"
+msgid_plural "{n} done today. Go there"
+msgstr[0] "今日完成 {n} 项。前往"
+
+#: extension/world/topbar.js:279
+msgid "Click again to start fresh"
+msgstr "再次点击即可重新开始"
+
+#. sections of Mantiq's panel (Mantiq is a name: keep it)
+#: extension/world/topbar.js:336
+msgid "Promises"
+msgstr "承诺"
+
+#: extension/world/topbar.js:337
+msgid "Nothing promised right now."
+msgstr "目前没有承诺。"
+
+#. under a promise in Mantiq's panel that waits on the user, not on Mantiq
+#: extension/world/topbar.js:346
+msgid "waits on you"
+msgstr "等待您处理"
+
+#: extension/world/topbar.js:350
+msgid "How Mantiq is doing · measured"
+msgstr "Mantiq 的表现 · 实测"
+
+#: extension/world/topbar.js:351
+msgid "Not measured yet."
+msgstr "尚未测量。"
+
+#: extension/world/topbar.js:367
+msgid "Learned about you"
+msgstr "对您的了解"
+
+#: extension/world/topbar.js:368
+msgid "Not enough yet."
+msgstr "还不够多。"
+
+#. buttons under what Mantiq learned about the user: it is right, or correct it
+#: extension/world/topbar.js:375
+msgid "That's right"
+msgstr "没错"
+
+#: extension/world/topbar.js:380
+msgid "Correct it"
+msgstr "更正"
+
+#: extension/world/world.js:96
+msgid "Say or type anything."
+msgstr "说出或输入任何内容。"
+
+#: extension/world/world.js:103
+msgid "Stage: return Home"
+msgstr "Stage：返回主页"
+
+#. where the view is, after "Stage ›" at the top left: Stage's home view
+#: extension/world/world.js:109 extension/world/world.js:318
+msgid "Home"
+msgstr "主页"
+
+#. a chip at the top: the whole world (every place) at once
+#: extension/world/world.js:112 extension/world/world.js:251 extension/world/world.js:318
+msgid "World"
+msgstr "世界"
+
+#. a card in Needs you: an app's window asks for attention; {app} is the app's name
+#: extension/world/world.js:715
+#, stage-format
+msgid "{app} needs you"
+msgstr "{app} 需要您"
+
+#: extension/world/world.js:716
+msgid "Open its place to see the window asking for you."
+msgstr "打开它所在的空间，查看请求您注意的窗口。"
+
+#. a place in the world for this computer (its system monitor card); the card's title
+#: extension/world/world.js:749 extension/world/world.js:756
+msgid "This laptop"
+msgstr "此笔记本电脑"
+
+#. the system monitor card's state, small at its top right: its numbers are live
+#: extension/world/world.js:751
+msgid "live"
+msgstr "实时"
+
+#: extension/world/world.js:1034
+msgid "Enter licence key"
+msgstr "输入许可证密钥"
+
+#: extension/world/world.js:1035
+msgid "Enter Mantiq key"
+msgstr "输入 Mantiq 密钥"
+
+#. a line at the top of the screen; {reason} says why (from the system); Stage OS tries again by itself
+#: extension/world/world.js:1056
+#, stage-format
+msgid "Mantiq's Stage is not reached: {reason} · tried again by itself"
+msgstr "无法连接 Mantiq 的 Stage：{reason} · 将自动重试"
+
+#: extension/world/world.js:1057
+msgid "Mantiq's Stage is not reached · tried again by itself"
+msgstr "无法连接 Mantiq 的 Stage · 将自动重试"
+
+#. the user's question over Mantiq's answer, in quotation marks; use the language's own marks
+#: extension/world/world.js:1086
+#, stage-format
+msgid "“{words}”"
+msgstr "“{words}”"
+
+#: extension/world/world.js:1088
+msgid "Mantiq is thinking…"
+msgstr "Mantiq 正在思考…"
+
+#. under Mantiq's answer: what it checked for it ({what}: a list), and the time ({time}) it answered
+#: extension/world/world.js:1107
+#, stage-format
+msgid "Checked: {what} · {time}"
+msgstr "已查看：{what} · {time}"
+
+#. under Mantiq's answer: the time ({time}) it answered
+#: extension/world/world.js:1109
+#, stage-format
+msgid "Said {time}"
+msgstr "回答于 {time}"
+
+#. buttons under Mantiq's answer: keep it as a card in the world; show more or less of it
+#: extension/world/world.js:1122
+msgid "Keep on stage"
+msgstr "保留在 Stage 上"
+
+#: extension/world/world.js:1126
+msgid "Read all"
+msgstr "阅读全部"
+
+#. the state of the card for a newer Stage OS, small at its top right
+#: extension/world/world.js:1190
+msgid "update"
+msgstr "更新"
+
+#: extension/world/world.js:1191
+msgid "Open the downloaded file to install it."
+msgstr "打开下载的文件进行安装。"
+
+#: extension/world/world.js:1191
+msgid "Then log out and back in."
+msgstr "然后注销并重新登录。"
+
+#: extension/world/world.js:1477
+msgid "Loading project…"
+msgstr "正在加载项目…"
+
+#. lines in a project's card: an email ({subject}), a card ({title}) and a promise ({words}) of it
+#: extension/world/world.js:1483
+#, stage-format
+msgid "Mail: {subject}"
+msgstr "邮件：{subject}"
+
+#: extension/world/world.js:1484
+#, stage-format
+msgid "Card: {title}"
+msgstr "卡片：{title}"
+
+#: extension/world/world.js:1484
+#, stage-format
+msgid "Promise: {words}"
+msgstr "承诺：{words}"
+
+#: extension/world/world.js:1490
+msgid "Project details are not reachable right now."
+msgstr "目前无法获取项目详情。"

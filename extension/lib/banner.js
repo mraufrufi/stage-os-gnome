@@ -4,6 +4,8 @@
 // stays. The banner itself is now/banner.js. Design: the canvas "Stage OS notification banner", agreed 18 Dec 2026
 // (just above the ask bar, in the middle, its point on the bell; it comes out of the bell and goes back in).
 
+import {_, fmt, ngettext} from './i18n.js';
+
 export const URGENCY = {LOW: 0, NORMAL: 1, HIGH: 2, CRITICAL: 3};
 export const SHOW_MS = 6000;   // how long a banner stays (the pointer on it holds it)
 export const QUEUE_MAX = 5;    // waiting behind the shown one; more stay in the bell's list only
@@ -52,8 +54,10 @@ export function placeBanner({bar, bell, monitor, w, h, gap = 14, margin = 12}) {
 // "now", "2 min", "14:05": when it came, short, for the banner's top line
 export function whenLabel(at, now = Date.now()) {
     const s = Math.max(0, Math.round((now - at) / 1000));
-    if (s < 60) return 'now';
-    if (s < 3600) return `${Math.floor(s / 60)} min`;
+    // Translators: on a notification banner's top line: it came just now
+    if (s < 60) return _('now');
+    // Translators: on a notification banner's top line: it came {n} minutes ago (short)
+    if (s < 3600) return fmt(ngettext('{n} min', '{n} min', Math.floor(s / 60)), {n: Math.floor(s / 60)});
     const d = new Date(at);
     return `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`;
 }

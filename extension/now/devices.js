@@ -9,6 +9,7 @@ import {PopupAnimation} from 'resource:///org/gnome/shell/ui/boxpointer.js';
 import {Undo} from '../lib/undo.js';
 import {reveal} from '../motion.js';
 import {guard} from '../lib/guard.js';
+import {_} from '../lib/i18n.js';
 
 export class BalancedDevices {
     constructor(panel, grid) {
@@ -20,12 +21,12 @@ export class BalancedDevices {
         this.levels = [];
         this.brightness = null;
         const unavailable = this.unavailable = new St.BoxLayout({style_class:'stage-brightness-unavailable',
-            accessible_name:'Brightness unavailable: this display does not expose a brightness control'});
+            accessible_name:_('Brightness unavailable: this display does not expose a brightness control')});
         unavailable.add_child(new St.Icon({icon_name:'display-brightness-symbolic',icon_size:16,
             y_align:Clutter.ActorAlign.CENTER}));
         const slider = new Slider(0);
         slider.reactive=false;slider.can_focus=false;slider.x_expand=true;
-        slider.y_align=Clutter.ActorAlign.CENTER;slider.accessible_name='Brightness unavailable';
+        slider.y_align=Clutter.ActorAlign.CENTER;slider.accessible_name=_('Brightness unavailable');
         unavailable.add_child(slider);
         unavailable.add_child(new St.Widget({style_class:'stage-level-more-space'}));
         unavailable.add_child(new St.Label({text:'—',style_class:'stage-level-value',y_align:Clutter.ActorAlign.CENTER}));
@@ -135,9 +136,10 @@ export class BalancedDevices {
         menu.box.add_style_class_name('stage-balanced-detail-box');
         const content=new St.BoxLayout({style_class:'stage-device-back-content'});
         content.add_child(new St.Icon({icon_name:'go-previous-symbolic',icon_size:16}));
-        content.add_child(new St.Label({text:'Device'}));
+        // Translators: the back button over a quick setting's menu in Now (back to Now's Device section)
+        content.add_child(new St.Label({text:_('Device')}));
         state.back=new St.Button({style_class:'stage-device-back',child:content,can_focus:true,x_align:Clutter.ActorAlign.START,
-            accessible_name:'Back to device controls'});
+            accessible_name:_('Back to device controls')});
         state.back.connect('clicked',guard('now/devices', ()=>menu.close(PopupAnimation.NONE)));
         menu.box.insert_child_at_index(state.back,0);
         this.panel.controls.hide();this.panel.appVolumes.hide();this.panel.details.show();

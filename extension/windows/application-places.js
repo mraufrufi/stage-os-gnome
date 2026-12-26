@@ -7,6 +7,7 @@ import Shell from 'gi://Shell';
 import * as Main from 'resource:///org/gnome/shell/ui/main.js';
 import {isWorldWindow} from '../world/world.js';
 import {guard} from '../lib/guard.js';
+import {_} from '../lib/i18n.js';
 
 export function ownerWindow(w) {
     const seen = new Set();
@@ -27,10 +28,11 @@ export function applicationOf(w) {
     const owner = ownerWindow(w);
     // the Stage's video player is its own place, "Now playing" (11 Dec), whatever GNOME makes of a window-backed app
     if (owner?.get_wm_class?.() === 'stage-os-player' || owner?.get_gtk_application_id?.() === 'stage-os-player')
-        return {id: 'stage-os-player', name: 'Now playing'};
+        // Translators: the name of the video player's place in the world (a video from Mantiq's Stage plays there)
+        return {id: 'stage-os-player', name: _('Now playing')};
     const app = owner && Shell.WindowTracker.get_default().get_window_app(owner);
     return {id: app?.get_id() || owner?.get_gtk_application_id?.() || owner?.get_wm_class() ||
-        `window:${owner?.get_stable_sequence()}`, name: app?.get_name() || owner?.get_wm_class() || 'Application'};
+        `window:${owner?.get_stable_sequence()}`, name: app?.get_name() || owner?.get_wm_class() || _('Application')};
 }
 
 export class ApplicationPlaces {

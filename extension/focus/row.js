@@ -9,8 +9,11 @@ import * as Main from 'resource:///org/gnome/shell/ui/main.js';
 import * as PopupMenu from 'resource:///org/gnome/shell/ui/popupMenu.js';
 import {MODES, MODE_IDS} from '../lib/focus.js';
 import {guard} from '../lib/guard.js';
+import {_, N_, fmt} from '../lib/i18n.js';
 
-const SHORT = {off:'Normal',dnd:'Do Not Disturb',work:'Work',meeting:'Meeting',presenting:'Presenting',
+// shown with _(…)
+// Translators: the mode selector's name for no focus mode (banners as usual)
+const SHORT = {off:N_('Normal'),dnd:'Do Not Disturb',work:'Work',meeting:'Meeting',presenting:'Presenting',
     travel:'Travel',sleep:'Sleep',prayer:'Prayer'};
 const ICONS = {off:'preferences-system-notifications-symbolic',dnd:'notifications-disabled-symbolic',
     work:'emoji-objects-symbolic',meeting:'system-users-symbolic',presenting:'video-display-symbolic',
@@ -23,7 +26,7 @@ class StageFocusRow extends St.BoxLayout {
         this._focus = focus;
         const content = new St.BoxLayout({style_class:'stage-mode-current',y_align:Clutter.ActorAlign.CENTER});
         this.icon = new St.Icon({icon_name:ICONS.off,style_class:'stage-mode-current-icon'});
-        this.label = new St.Label({text:'Normal',y_align:Clutter.ActorAlign.CENTER,x_expand:true});
+        this.label = new St.Label({text:_('Normal'),y_align:Clutter.ActorAlign.CENTER,x_expand:true});
         for(const a of [this.icon,this.label,new St.Icon({icon_name:'pan-down-symbolic',icon_size:12})]) content.add_child(a);
         this.selector = new St.Button({style_class:'stage-mode-button',child:content,can_focus:true,reactive:true});
         this.add_child(this.selector);
@@ -34,7 +37,7 @@ class StageFocusRow extends St.BoxLayout {
         this.selector.connect('clicked',guard('focus/row', ()=>this.menu.toggle()));
         const item = new PopupMenu.PopupBaseMenuItem({reactive:false,can_focus:false});
         const box = new St.BoxLayout({style_class:'stage-mode-choices',...VERTICAL,x_expand:true});
-        box.add_child(new St.Label({text:'Choose a mode',style_class:'stage-mode-menu-title'}));
+        box.add_child(new St.Label({text:_('Choose a mode'),style_class:'stage-mode-menu-title'}));
         this.buttons=[];
         for(let i=0;i<MODE_IDS.length;i+=2) {
             const row = new St.BoxLayout({style_class:'stage-mode-choice-row'});
@@ -42,11 +45,11 @@ class StageFocusRow extends St.BoxLayout {
                 const inner = new St.BoxLayout({style_class:'stage-mode-choice-content'});
                 inner.add_child(new St.Icon({icon_name:ICONS[id],style_class:'stage-mode-choice-icon'}));
                 const words = new St.BoxLayout({...VERTICAL,x_expand:true,style_class:'stage-mode-choice-words'});
-                words.add_child(new St.Label({text:SHORT[id],style_class:'stage-mode-choice-title'}));
-                const detail = new St.Label({text:MODES[id].sub,style_class:'stage-mode-choice-sub'});
+                words.add_child(new St.Label({text:_(SHORT[id]),style_class:'stage-mode-choice-title'}));
+                const detail = new St.Label({text:_(MODES[id].sub),style_class:'stage-mode-choice-sub'});
                 detail.clutter_text.ellipsize=3;words.add_child(detail);inner.add_child(words);
                 const b = new St.Button({style_class:'stage-mode-choice',child:inner,can_focus:true,
-                    accessible_name:`Mode: ${MODES[id].label}. ${MODES[id].sub}`});
+                    accessible_name:fmt(_('Mode: {mode}. {detail}'),{mode:_(MODES[id].label),detail:_(MODES[id].sub)})});
                 b.focusMode=id;b.connect('clicked',guard('focus/row', ()=>{this._focus()?.set(id);this.menu.close();}));
                 row.add_child(b);this.buttons.push(b);
             }
@@ -60,8 +63,8 @@ class StageFocusRow extends St.BoxLayout {
     sync() {
         const mode = this._focus()?.mode ?? 'off';
         for(const b of this.buttons) b.checked=b.focusMode===mode;
-        this.label.text=SHORT[mode]??MODES.off.label;
+        this.label.text=_(SHORT[mode]??MODES.off.label);
         this.icon.icon_name=ICONS[mode]??ICONS.off;
-        this.selector.accessible_name=`Current mode: ${this.label.text}. Choose a mode`;
+        this.selector.accessible_name=fmt(_('Current mode: {mode}. Choose a mode'),{mode:this.label.text});
     }
 });

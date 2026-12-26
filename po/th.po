@@ -1,0 +1,5131 @@
+# Stage OS in th.
+# Copyright (C) 2026 Invoxity Inc.
+# This file is distributed under the same licence as Stage OS (GPL-3.0-or-later).
+msgid ""
+msgstr ""
+"Project-Id-Version: stage-world\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: extension/apps/corner.js:40
+msgid "Stage: the world"
+msgstr "Stage: โลก"
+
+#: extension/apps/devices.js:52
+#, stage-format
+msgid "Eject {name} safely"
+msgstr "ดัน {name} ออกอย่างปลอดภัย"
+
+#: extension/apps/devices.js:67
+#, stage-format
+msgid "Open {name} in Files"
+msgstr "เปิด {name} ใน แฟ้ม"
+
+#: extension/apps/devices.js:74 extension/apps/devices.js:79
+msgid "Drives"
+msgstr "ไดรฟ์"
+
+#: extension/apps/devices.js:83
+msgid "Click a drive to open it in Files"
+msgstr "คลิกไดรฟ์เพื่อเปิดใน แฟ้ม"
+
+#: extension/apps/devices.js:158
+#, stage-format
+msgid "Drives: {names}"
+msgstr "ไดรฟ์: {names}"
+
+#: extension/apps/devices.js:179
+#, stage-format
+msgid "{size} free"
+msgstr "ว่าง {size}"
+
+#: extension/apps/devices.js:196
+#, stage-format
+msgid "{name} can be unplugged"
+msgstr "ถอด {name} ออกได้แล้ว"
+
+#: extension/apps/devices.js:200
+#, stage-format
+msgid "{name} is still in use: {reason}"
+msgstr "{name} ยังใช้งานอยู่: {reason}"
+
+#: extension/apps/devices.js:201
+#, stage-format
+msgid "{name} was not ejected"
+msgstr "ไม่ได้ดัน {name} ออก"
+
+#. Settings: what a three-finger swipe does: open Applications, Now (Stage OS's panel), the notifications, or nothing
+#: extension/apps/library.js:31 extension/lib/gestures.js:20 extension/lib/settings.js:17 extension/lib/tools.js:113 extension/world/world.js:319 extension/world/world.js:778
+msgid "Applications"
+msgstr "แอปพลิเคชัน"
+
+#: extension/apps/library.js:33
+msgid "Find an app, a file or a setting"
+msgstr "ค้นหาแอป แฟ้ม หรือการตั้งค่า"
+
+#. the hint at the foot of Applications; Enter is the key on the keyboard
+#: extension/apps/library.js:51
+msgid "Type to search · Enter to open"
+msgstr "พิมพ์เพื่อค้นหา · Enter เพื่อเปิด"
+
+#: extension/apps/library.js:106
+#, stage-format
+msgid "{n} application"
+msgid_plural "{n} applications"
+msgstr[0] "{n} แอปพลิเคชัน"
+
+#: extension/apps/library.js:149
+#, stage-format
+msgid "Category: {name}"
+msgstr "หมวดหมู่: {name}"
+
+#: extension/apps/library.js:181
+#, stage-format
+msgid "Options for {app}"
+msgstr "ตัวเลือกสำหรับ {app}"
+
+#: extension/apps/library.js:203
+msgid "Grid view"
+msgstr "มุมมองตาราง"
+
+#: extension/apps/library.js:203
+msgid "List view"
+msgstr "มุมมองรายการ"
+
+#: extension/apps/library.js:209
+msgid "No apps here yet."
+msgstr "ยังไม่มีแอปที่นี่"
+
+#. a heading in Applications: the apps that have windows open now
+#: extension/apps/library.js:231 extension/lib/app-library.js:20
+msgid "Running"
+msgstr "กำลังทำงาน"
+
+#. under Running in Applications: "3 apps · 5 windows"; {apps} and {windows} are the two counts
+#: extension/apps/library.js:234
+#, stage-format
+msgid "{apps} · {windows}"
+msgstr "{apps} · {windows}"
+
+#. under Running in Applications: "3 apps · 5 windows"; {apps} and {windows} are the two counts
+#: extension/apps/library.js:234 extension/windows/magnetic.js:248 extension/windows/magnetic.js:339 extension/windows/magnetic.js:424
+#, stage-format
+msgid "{n} app"
+msgid_plural "{n} apps"
+msgstr[0] "{n} แอป"
+
+#: extension/apps/library.js:235
+#, stage-format
+msgid "{n} window"
+msgid_plural "{n} windows"
+msgstr[0] "{n} หน้าต่าง"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18 extension/lib/composer.js:212 extension/world/settings-panel.js:1218
+msgid "Apps"
+msgstr "แอป"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18 extension/lib/composer.js:214
+msgid "Files"
+msgstr "แฟ้ม"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18 extension/lib/apps.js:23 extension/lib/composer.js:214 extension/now/notifications.js:142 extension/world/settings-panel.js:134 extension/world/topbar.js:77
+msgid "Settings"
+msgstr "ตั้งค่า"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18
+msgid "Ask Mantiq"
+msgstr "ถาม Mantiq"
+
+#. under an app found in Applications; {when} is "today 14:05", "Monday 14:05", "5 Nov"
+#: extension/apps/search.js:115
+#, stage-format
+msgid "last opened {when}"
+msgstr "เปิดล่าสุด {when}"
+
+#: extension/apps/search.js:122
+msgid "opens GNOME Settings at that page"
+msgstr "เปิด ตั้งค่า ของ GNOME ที่หน้านั้น"
+
+#. the last search result in Applications: {words} are the words typed, sent to Mantiq
+#: extension/apps/search.js:127
+#, stage-format
+msgid "“{words}” → ask Mantiq"
+msgstr "“{words}” → ถาม Mantiq"
+
+#: extension/apps/search.js:128
+msgid "for anything that is not an app, a file or a setting"
+msgstr "สำหรับสิ่งที่ไม่ใช่แอป แฟ้ม หรือการตั้งค่า"
+
+#: extension/apps/widgets.js:118
+#, stage-format
+msgid "{group}: {name}"
+msgstr "{group}: {name}"
+
+#. keys on the keyboard, shown on the chosen search result (Tab asks Mantiq, Enter opens)
+#: extension/apps/widgets.js:140
+msgid "Tab"
+msgstr "Tab"
+
+#. keys on the keyboard, shown on the chosen search result (Tab asks Mantiq, Enter opens)
+#: extension/apps/widgets.js:140 extension/composer/composer.js:40 extension/composer/composer.js:40 extension/composer/composer.js:915
+msgid "Enter"
+msgstr "Enter"
+
+#. a menu item on an app: open it (a verb)
+#: extension/apps/widgets.js:205 extension/lib/cardtools.js:74 extension/now/update-bar.js:75 extension/world/card.js:281 extension/world/settings-panel.js:1392
+msgid "Open"
+msgstr "เปิด"
+
+#: extension/apps/widgets.js:206
+msgid "Open a new window"
+msgstr "เปิดหน้าต่างใหม่"
+
+#. menu items on an app: take it off the bar, put it on the bar (verbs)
+#: extension/apps/widgets.js:208 extension/takeover/items.js:230
+msgid "Unpin"
+msgstr "เลิกปักหมุด"
+
+#. menu items on an app: take it off the bar, put it on the bar (verbs)
+#: extension/apps/widgets.js:208 extension/takeover/items.js:230
+msgid "Pin"
+msgstr "ปักหมุด"
+
+#: extension/apps/widgets.js:209
+msgid "Move to another group"
+msgstr "ย้ายไปกลุ่มอื่น"
+
+#: extension/apps/widgets.js:216
+msgid "Remove…"
+msgstr "ถอดออก…"
+
+#: extension/apps/widgets.js:230
+msgid "Stage OS never removes software itself. App Center opens on its page, where Ubuntu asks for your password."
+msgstr "Stage OS ไม่ถอดซอฟต์แวร์ออกเอง App Center จะเปิดที่หน้าของแอป ซึ่ง Ubuntu จะถามรหัสผ่านของคุณ"
+
+#: extension/apps/widgets.js:231
+msgid "Stage OS never removes software itself. Its own uninstaller opens."
+msgstr "Stage OS ไม่ถอดซอฟต์แวร์ออกเอง ตัวถอดการติดตั้งของแอปเองจะเปิดขึ้น"
+
+#: extension/apps/widgets.js:232
+msgid "Stage OS never removes software itself. It is your own entry: Files opens its folder, so you can remove it there."
+msgstr "Stage OS ไม่ถอดซอฟต์แวร์ออกเอง นี่คือรายการที่คุณสร้างเอง: แฟ้ม จะเปิดโฟลเดอร์ของมัน เพื่อให้คุณถอดออกได้ที่นั่น"
+
+#: extension/apps/widgets.js:233
+#, stage-format
+msgid "Remove {app}?"
+msgstr "ถอด {app} ออกหรือไม่?"
+
+#. a decision's button: not yet (the decision waits)
+#: extension/apps/widgets.js:236 extension/lib/decisions.js:25 extension/lib/stagecards.js:225 extension/world/world.js:1192
+msgid "Not now"
+msgstr "ไว้ทีหลัง"
+
+#: extension/apps/widgets.js:237
+msgid "Open App Center"
+msgstr "เปิด App Center"
+
+#: extension/apps/widgets.js:237
+msgid "Open its uninstaller"
+msgstr "เปิดตัวถอดการติดตั้ง"
+
+#: extension/apps/widgets.js:238
+msgid "Show in Files"
+msgstr "แสดงใน แฟ้ม"
+
+#. shown on hover over the hand in the top bar: how many things wait for the user
+#: extension/chip.js:138
+#, stage-format
+msgid "{n} needs you"
+msgid_plural "{n} need you"
+msgstr[0] "{n} เรื่องรอคุณอยู่"
+
+#. the Mantiq chip for screen readers; {name} is "Mantiq" or what Mantiq is doing, {n} how many things wait for the user (English says "need you" for one too)
+#: extension/chip.js:143
+#, stage-format
+msgid "{name}, {n} need you. Open the Stage"
+msgid_plural "{name}, {n} need you. Open the Stage"
+msgstr[0] "{name}, {n} เรื่องรอคุณอยู่ เปิด Stage"
+
+#: extension/chip.js:144
+#, stage-format
+msgid "{name}. Open the Stage"
+msgstr "{name} เปิด Stage"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "send"
+msgstr "ส่ง"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "Shift"
+msgstr "Shift"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "new line"
+msgstr "ขึ้นบรรทัดใหม่"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40 extension/lib/tools.js:114
+msgid "Esc"
+msgstr "Esc"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "back out"
+msgstr "ถอยออก"
+
+#. the key hints under Mantiq's panel: drag or scroll (with the mouse) moves the panel's words
+#: extension/composer/composer.js:42
+msgid "drag"
+msgstr "ลาก"
+
+#. the key hints under Mantiq's panel: drag or scroll (with the mouse) moves the panel's words
+#: extension/composer/composer.js:42
+msgid "scroll"
+msgstr "เลื่อน"
+
+#. the key hints under Mantiq's panel: drag or scroll (with the mouse) moves the panel's words
+#: extension/composer/composer.js:42
+msgid "move"
+msgstr "ย้าย"
+
+#: extension/composer/composer.js:189 extension/composer/composer.js:369 extension/takeover/items.js:333
+msgid "Attach a picture or file for Mantiq"
+msgstr "แนบรูปภาพหรือแฟ้มให้ Mantiq"
+
+#: extension/composer/composer.js:190 extension/composer/composer.js:371 extension/takeover/items.js:334
+msgid "Talk to Mantiq"
+msgstr "คุยกับ Mantiq"
+
+#: extension/composer/composer.js:220
+msgid "Cancel: nothing is sent"
+msgstr "ยกเลิก: ไม่มีอะไรถูกส่ง"
+
+#. the button that ends the recording and sends what was heard to Mantiq
+#: extension/composer/composer.js:226
+msgid "Done"
+msgstr "เสร็จ"
+
+#: extension/composer/composer.js:228
+msgid "Done: send what was heard to Mantiq"
+msgstr "เสร็จ: ส่งสิ่งที่ได้ยินให้ Mantiq"
+
+#: extension/composer/composer.js:239
+msgid "Listening…"
+msgstr "กำลังฟัง…"
+
+#. the button that stops the microphone
+#: extension/composer/composer.js:353 extension/lib/focus.js:139 extension/world/settings-panel.js:479 extension/world/settings-panel.js:550
+msgid "Stop"
+msgstr "หยุด"
+
+#: extension/composer/composer.js:354
+msgid "Stop listening"
+msgstr "หยุดฟัง"
+
+#. the button that sends the words to Mantiq
+#: extension/composer/composer.js:389
+msgid "Send"
+msgstr "ส่ง"
+
+#: extension/composer/composer.js:443
+msgid "I did not hear anything. Tap the mic and try again."
+msgstr "ไม่ได้ยินอะไรเลย แตะไมค์แล้วลองอีกครั้ง"
+
+#. Mantiq's panel while the microphone is on
+#: extension/composer/composer.js:479
+msgid "Listening"
+msgstr "กำลังฟัง"
+
+#: extension/composer/composer.js:480
+msgid "Mantiq is writing down what you say"
+msgstr "Mantiq กำลังจดสิ่งที่คุณพูด"
+
+#: extension/composer/composer.js:481
+msgid "The Stage is not reached: your words wait here"
+msgstr "ติดต่อ Stage ไม่ได้: ข้อความของคุณรออยู่ที่นี่"
+
+#: extension/composer/composer.js:482
+msgid "Enter sends it to Mantiq"
+msgstr "Enter เพื่อส่งให้ Mantiq"
+
+#: extension/composer/composer.js:482
+msgid "ready · type, or tap the mic"
+msgstr "พร้อม · พิมพ์ หรือแตะไมค์"
+
+#. a heading over the questions asked before (shown in capitals)
+#: extension/composer/composer.js:502 extension/lib/notifications.js:14 extension/lib/topbar.js:89
+msgid "Earlier"
+msgstr "ก่อนหน้านี้"
+
+#: extension/composer/composer.js:508
+#, stage-format
+msgid "Earlier: {question}"
+msgstr "ก่อนหน้านี้: {question}"
+
+#: extension/composer/composer.js:686
+msgid "Type anywhere, or tap the mic"
+msgstr "พิมพ์ที่ไหนก็ได้ หรือแตะไมค์"
+
+#. a result's name for screen readers: its group (Apps, Files, …) and its words
+#: extension/composer/composer.js:901
+#, stage-format
+msgid "{group}: {label}"
+msgstr "{group}: {label}"
+
+#: extension/composer/composer.js:989 extension/world/settings-panel.js:1572
+#, stage-format
+msgid "Remove {name}"
+msgstr "ถอด {name} ออก"
+
+#: extension/composer/composer.js:996
+msgid "Say something about it, or press Enter to send"
+msgstr "พูดอะไรสักอย่างเกี่ยวกับสิ่งนี้ หรือกด Enter เพื่อส่ง"
+
+#. a message on screen: {value} (a calculator's answer) is on the clipboard
+#: extension/composer/composer.js:1096
+#, stage-format
+msgid "Copied {value}"
+msgstr "คัดลอก {value} แล้ว"
+
+#: extension/composer/composer.js:1103
+msgid "Your question is copied: paste it in the Stage"
+msgstr "คัดลอกคำถามของคุณแล้ว: วางใน Stage ได้เลย"
+
+#: extension/composer/composer.js:1173 extension/takeover/items.js:326 extension/takeover/items.js:343
+msgid "Ask Mantiq, or search apps and files"
+msgstr "ถาม Mantiq หรือค้นหาแอปและแฟ้ม"
+
+#: extension/composer/composer.js:1173 extension/takeover/items.js:343
+msgid "Search apps and files"
+msgstr "ค้นหาแอปและแฟ้ม"
+
+#. the hint in the search field; typing ? shows the help
+#: extension/composer/composer.js:1178
+msgid "Search apps, files, settings, or ask Mantiq  ( ? for help )"
+msgstr "ค้นหาแอป แฟ้ม การตั้งค่า หรือถาม Mantiq  ( ? เพื่อดูวิธีใช้ )"
+
+#. the hint in the search field; typing ? shows the help
+#: extension/composer/composer.js:1178
+msgid "Search apps, files and settings  ( ? for help )"
+msgstr "ค้นหาแอป แฟ้ม และการตั้งค่า  ( ? เพื่อดูวิธีใช้ )"
+
+#. the title of a reminder's notification when the reminder has none of its own
+#: extension/extension.js:110 extension/extension.js:688 extension/lib/stagecards.js:130
+msgid "Reminder"
+msgstr "การเตือนความจำ"
+
+#: extension/extension.js:210
+#, stage-format
+msgid "Updating Mantiq · {progress}%"
+msgstr "กำลังอัปเดต Mantiq · {progress}%"
+
+#: extension/extension.js:210
+#, stage-format
+msgid "Installing Mantiq · {progress}%"
+msgstr "กำลังติดตั้ง Mantiq · {progress}%"
+
+#: extension/extension.js:584
+msgid "Mantiq did not take that answer. Try again on its page."
+msgstr "Mantiq ไม่รับคำตอบนั้น ลองอีกครั้งที่หน้าของ Mantiq"
+
+#: extension/extension.js:584 extension/extension.js:593
+msgid "Mantiq's Stage is not reached. Try again in a moment."
+msgstr "ติดต่อ Stage ของ Mantiq ไม่ได้ ลองอีกครั้งในอีกสักครู่"
+
+#: extension/extension.js:593
+msgid "Mantiq did not take that. Try again on its page."
+msgstr "Mantiq ไม่รับสิ่งนั้น ลองอีกครั้งที่หน้าของ Mantiq"
+
+#: extension/extension.js:661
+#, stage-format
+msgid "Could not open: {reason}"
+msgstr "เปิดไม่ได้: {reason}"
+
+#. stands for a card with no title, in "Removed “the card”"
+#: extension/extension.js:669
+msgid "the card"
+msgstr "การ์ดนี้"
+
+#: extension/extension.js:672
+#, stage-format
+msgid "Removed “{title}”"
+msgstr "ถอด “{title}” ออกแล้ว"
+
+#: extension/extension.js:672
+msgid "Undo"
+msgstr "เลิกทำ"
+
+#: extension/extension.js:676 extension/extension.js:843
+msgid "The Stage did not take it. Try again in a moment."
+msgstr "Stage ไม่รับ ลองอีกครั้งในอีกสักครู่"
+
+#: extension/extension.js:829
+#, stage-format
+msgid "Not sent: Mantiq's Stage is not reached ({reason}). It is tried again by itself."
+msgstr "ยังไม่ได้ส่ง: ติดต่อ Stage ของ Mantiq ไม่ได้ ({reason}) จะลองใหม่เองโดยอัตโนมัติ"
+
+#: extension/extension.js:829
+msgid "no answer"
+msgstr "ไม่มีคำตอบ"
+
+#: extension/extension.js:884
+msgid "Mantiq answered"
+msgstr "Mantiq ตอบแล้ว"
+
+#: extension/extension.js:898
+msgid "Listening… press the mic again to send"
+msgstr "กำลังฟัง… กดไมค์อีกครั้งเพื่อส่ง"
+
+#: extension/extension.js:913
+msgid "I did not hear anything."
+msgstr "ไม่ได้ยินอะไรเลย"
+
+#. the focus chip's name for screen readers: {mode} is the mode, {n} the notifications held back
+#: extension/focus/focus.js:45
+#, stage-format
+msgid "{mode}: {n} held back. Click to end"
+msgid_plural "{mode}: {n} held back. Click to end"
+msgstr[0] "{mode}: กักไว้ {n} รายการ คลิกเพื่อจบ"
+
+#: extension/focus/focus.js:46
+#, stage-format
+msgid "{mode}. Click to end"
+msgstr "{mode} คลิกเพื่อจบ"
+
+#: extension/focus/focus.js:288 extension/focus/privacy.js:31 extension/lib/sound.js:19
+msgid "An app"
+msgstr "แอปหนึ่ง"
+
+#. the name focus modes' notifications come from
+#: extension/focus/focus.js:295
+msgid "Focus"
+msgstr "โฟกัส"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/focus/privacy.js:76 extension/world/settings-panel.js:162 extension/world/settings-panel.js:1660
+msgid "Privacy"
+msgstr "ความเป็นส่วนตัว"
+
+#. the privacy lights' name for screen readers: {uses} is "Microphone, Firefox; Camera, In use"
+#: extension/focus/privacy.js:96
+#, stage-format
+msgid "In use: {uses}"
+msgstr "กำลังใช้: {uses}"
+
+#: extension/focus/privacy.js:119
+msgid "In use now"
+msgstr "กำลังใช้อยู่ตอนนี้"
+
+#. a Stop button in Now's Happening now, read out: {action} (Stop) and {what} (Camera in use)
+#: extension/focus/privacy.js:133 extension/now/inuse.js:64
+#, stage-format
+msgid "{action}: {what}"
+msgstr "{action}: {what}"
+
+#: extension/focus/privacy.js:141
+msgid "Close the app to stop"
+msgstr "ปิดแอปเพื่อหยุด"
+
+#. the mode selector's name for no focus mode (banners as usual)
+#: extension/focus/row.js:16 extension/focus/row.js:29 extension/now/now.js:192
+msgid "Normal"
+msgstr "ปกติ"
+
+#: extension/focus/row.js:40
+msgid "Choose a mode"
+msgstr "เลือกโหมด"
+
+#: extension/focus/row.js:52
+#, stage-format
+msgid "Mode: {mode}. {detail}"
+msgstr "โหมด: {mode} {detail}"
+
+#: extension/focus/row.js:68
+#, stage-format
+msgid "Current mode: {mode}. Choose a mode"
+msgstr "โหมดปัจจุบัน: {mode} เลือกโหมด"
+
+#: extension/lib/accent.js:11
+msgid "Amber"
+msgstr "อำพัน"
+
+#: extension/lib/accent.js:12
+msgid "Blue"
+msgstr "น้ำเงิน"
+
+#: extension/lib/accent.js:13
+msgid "Green"
+msgstr "เขียว"
+
+#: extension/lib/accent.js:14
+msgid "Violet"
+msgstr "ม่วง"
+
+#: extension/lib/accent.js:15
+msgid "Pink"
+msgstr "ชมพู"
+
+#: extension/lib/accent.js:16
+msgid "Teal"
+msgstr "เขียวอมฟ้า"
+
+#. groups of apps in Applications: apps for work (office, development), and pictures, sound and video
+#: extension/lib/app-library.js:8 extension/lib/focus.js:20 extension/now/now.js:192
+msgid "Work"
+msgstr "งาน"
+
+#. groups of apps in Applications: apps for work (office, development), and pictures, sound and video
+#: extension/lib/app-library.js:8
+msgid "Media"
+msgstr "สื่อ"
+
+#: extension/lib/app-library.js:16 extension/lib/tools.js:138
+msgid "All apps"
+msgstr "แอปทั้งหมด"
+
+#. a group in Applications: the apps pinned to the bar
+#: extension/lib/app-library.js:18 extension/lib/app-library.js:41
+msgid "Pinned"
+msgstr "ปักหมุดแล้ว"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "For now"
+msgstr "สำหรับตอนนี้"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "Most used this week"
+msgstr "ใช้บ่อยที่สุดสัปดาห์นี้"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "New today"
+msgstr "ใหม่วันนี้"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "Quiet"
+msgstr "เงียบ"
+
+#. in Applications, the heading over the apps that are not pinned
+#: extension/lib/app-library.js:44
+msgid "More apps"
+msgstr "แอปอื่น ๆ"
+
+#. the name of an app's place in the world when neither the app nor its window has a name
+#: extension/lib/appplaces.js:14 extension/windows/application-places.js:35 extension/world/world.js:715
+msgid "Application"
+msgstr "แอปพลิเคชัน"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Development"
+msgstr "การพัฒนา"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Internet"
+msgstr "อินเทอร์เน็ต"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Trading"
+msgstr "การซื้อขาย"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Office"
+msgstr "สำนักงาน"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Graphics"
+msgstr "กราฟิก"
+
+#: extension/lib/apps.js:23
+msgid "Sound & Video"
+msgstr "เสียงและวิดีโอ"
+
+#: extension/lib/apps.js:23
+msgid "Games"
+msgstr "เกม"
+
+#: extension/lib/apps.js:23
+msgid "Education"
+msgstr "การศึกษา"
+
+#: extension/lib/apps.js:23
+msgid "Utilities"
+msgstr "เครื่องมือ"
+
+#. a place in the world for this computer (its system monitor card); the card's title
+#: extension/lib/apps.js:23 extension/lib/focus.js:114 extension/lib/tools.js:138 extension/lib/tools.js:139 extension/lib/tools.js:140 extension/lib/tools.js:141 extension/lib/tools.js:142 extension/lib/tools.js:143 extension/world/world.js:749
+msgid "System"
+msgstr "ระบบ"
+
+#: extension/lib/apps.js:23
+msgid "Other"
+msgstr "อื่น ๆ"
+
+#: extension/lib/apps.js:202
+msgid "Opened lately"
+msgstr "เปิดเมื่อเร็ว ๆ นี้"
+
+#: extension/lib/apps.js:203
+msgid "Not opened yet"
+msgstr "ยังไม่เคยเปิด"
+
+#. how the apps in Applications are sorted: by name (A to Z), by kind, by when they were last opened
+#: extension/lib/apps.js:208
+msgid "A–Z"
+msgstr "ก–ฮ"
+
+#. how the apps in Applications are sorted: by name (A to Z), by kind, by when they were last opened
+#: extension/lib/apps.js:208
+msgid "By kind"
+msgstr "ตามชนิด"
+
+#. how the apps in Applications are sorted: by name (A to Z), by kind, by when they were last opened
+#: extension/lib/apps.js:208 extension/tools/tools.js:187
+msgid "Recent"
+msgstr "ล่าสุด"
+
+#. when an app was last opened ("last opened today 14:05"); {time} is the time of day
+#: extension/lib/apps.js:235
+#, stage-format
+msgid "today {time}"
+msgstr "วันนี้ {time}"
+
+#. when an app was last opened ("last opened yesterday 14:05"); {time} is the time of day
+#: extension/lib/apps.js:237
+#, stage-format
+msgid "yesterday {time}"
+msgstr "เมื่อวาน {time}"
+
+#. when an app was last opened ("last opened Monday 14:05"); {weekday} is a day's name
+#: extension/lib/apps.js:239
+#, stage-format
+msgid "{weekday} {time}"
+msgstr "{weekday} {time}"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat night")
+#: extension/lib/apps.js:249
+#, stage-format
+msgid "{day} night"
+msgstr "คืน{day}"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat morning")
+#: extension/lib/apps.js:251
+#, stage-format
+msgid "{day} morning"
+msgstr "เช้า{day}"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat afternoon")
+#: extension/lib/apps.js:253
+#, stage-format
+msgid "{day} afternoon"
+msgstr "บ่าย{day}"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat evening")
+#: extension/lib/apps.js:255
+#, stage-format
+msgid "{day} evening"
+msgstr "เย็น{day}"
+
+#. the card on Home with what happened while the user was away (the items come from Mantiq)
+#: extension/lib/away.js:30
+msgid "While you were away"
+msgstr "ระหว่างที่คุณไม่อยู่"
+
+#: extension/lib/away.js:31
+#, stage-format
+msgid "{n} thing happened"
+msgid_plural "{n} things happened"
+msgstr[0] "เกิดขึ้น {n} เรื่อง"
+
+#. the button on the "While you were away" card: the user has seen it
+#: extension/lib/away.js:35
+msgid "Got it"
+msgstr "รับทราบ"
+
+#. on a notification banner's top line: it came just now
+#: extension/lib/banner.js:58 extension/lib/stage.js:133
+msgid "now"
+msgstr "ตอนนี้"
+
+#. on a notification banner's top line: it came {n} minutes ago (short)
+#: extension/lib/banner.js:60 extension/lib/focus.js:86 extension/lib/stage.js:135
+#, stage-format
+msgid "{n} min"
+msgid_plural "{n} min"
+msgstr[0] "{n} นาที"
+
+#. a time on the 12-hour clock (GNOME's clock set to AM/PM), {time} is like 9:30
+#: extension/lib/bar.js:46 extension/lib/now.js:15
+#, stage-format
+msgid "{time} AM"
+msgstr "{time} ก่อนเที่ยง"
+
+#. a time on the 12-hour clock (GNOME's clock set to AM/PM), {time} is like 9:30
+#: extension/lib/bar.js:46 extension/lib/now.js:15
+#, stage-format
+msgid "{time} PM"
+msgstr "{time} หลังเที่ยง"
+
+#. the Notifications panel's sections
+#: extension/lib/calendar.js:58 extension/lib/notifications.js:14 extension/lib/settings.js:10 extension/lib/topbar.js:85 extension/lib/topbar.js:97 extension/world/world.js:733
+msgid "Today"
+msgstr "วันนี้"
+
+#: extension/lib/calendar.js:59
+msgid "Tomorrow"
+msgstr "พรุ่งนี้"
+
+#. in the calendar's list of a day's events, instead of a time
+#: extension/lib/calendar.js:76
+msgid "All day"
+msgstr "ทั้งวัน"
+
+#. an event that began on an earlier day and ends at {time} (a time like 10:00)
+#: extension/lib/calendar.js:78
+#, stage-format
+msgid "until {time}"
+msgstr "ถึง {time}"
+
+#. an event that begins at {time} (a time like 22:00) and ends on a later day
+#: extension/lib/calendar.js:80
+#, stage-format
+msgid "from {time}"
+msgstr "ตั้งแต่ {time}"
+
+#. an event's start and end times, like 09:30 – 10:00
+#: extension/lib/calendar.js:83
+#, stage-format
+msgid "{start} – {end}"
+msgstr "{start} – {end}"
+
+#: extension/lib/calendar.js:84
+msgid "Untitled event"
+msgstr "เหตุการณ์ไม่มีชื่อ"
+
+#: extension/lib/cardtools.js:18 extension/lib/cardtools.js:59
+msgid "Open Gmail"
+msgstr "เปิด Gmail"
+
+#: extension/lib/cardtools.js:19
+msgid "Open GitHub"
+msgstr "เปิด GitHub"
+
+#: extension/lib/cardtools.js:20
+msgid "Open YouTube"
+msgstr "เปิด YouTube"
+
+#: extension/lib/cardtools.js:21 extension/now/calendar.js:109
+msgid "Open Calendar"
+msgstr "เปิดปฏิทิน"
+
+#. a card's button that opens a web site; {site} is its address, e.g. bbc.co.uk
+#: extension/lib/cardtools.js:25
+#, stage-format
+msgid "Open {site}"
+msgstr "เปิด {site}"
+
+#: extension/lib/cardtools.js:52
+msgid "Open link"
+msgstr "เปิดลิงก์"
+
+#. a card's button that opens the mail app
+#: extension/lib/cardtools.js:62
+msgid "Open mail"
+msgstr "เปิดอีเมล"
+
+#. a notification card's buttons: open it, or let it go
+#: extension/lib/cardtools.js:74 extension/world/world.js:1128
+msgid "Dismiss"
+msgstr "ปิดทิ้ง"
+
+#. a card's buttons: Less folds its details back; Ask asks Mantiq about the card
+#: extension/lib/cardtools.js:76 extension/lib/cardtools.js:78 extension/now/now.js:234 extension/world/world.js:1126
+msgid "Less"
+msgstr "ย่อ"
+
+#. a card's buttons: Less folds its details back; Ask asks Mantiq about the card
+#: extension/lib/cardtools.js:76 extension/lib/cardtools.js:78
+msgid "Ask"
+msgstr "ถาม"
+
+#. a card's buttons: Details opens its full content, Less folds it back; Ask asks Mantiq about it
+#: extension/lib/cardtools.js:78
+msgid "Details"
+msgstr "รายละเอียด"
+
+#. a card's button: the card leaves the Stage (Undo brings it back)
+#: extension/lib/cardtools.js:82 extension/world/settings-panel.js:1515
+msgid "Remove"
+msgstr "ถอดออก"
+
+#. quick actions in the composer (Stage OS's search); short, as a menu item
+#: extension/lib/composer.js:139 extension/lib/tools.js:139
+msgid "Lock the screen"
+msgstr "ล็อกหน้าจอ"
+
+#: extension/lib/composer.js:140
+msgid "Suspend"
+msgstr "พักเครื่อง"
+
+#: extension/lib/composer.js:141
+msgid "Restart…"
+msgstr "เริ่มระบบใหม่…"
+
+#: extension/lib/composer.js:142
+msgid "Power off…"
+msgstr "ปิดเครื่อง…"
+
+#: extension/lib/composer.js:143
+msgid "Log out…"
+msgstr "ออกจากระบบ…"
+
+#: extension/lib/composer.js:144
+msgid "Turn off dark style"
+msgstr "ปิดรูปแบบมืด"
+
+#: extension/lib/composer.js:144
+msgid "Turn on dark style"
+msgstr "เปิดรูปแบบมืด"
+
+#: extension/lib/composer.js:145
+msgid "Turn off Wi-Fi"
+msgstr "ปิด Wi-Fi"
+
+#: extension/lib/composer.js:145
+msgid "Turn on Wi-Fi"
+msgstr "เปิด Wi-Fi"
+
+#: extension/lib/composer.js:146
+msgid "Turn off Do Not Disturb"
+msgstr "ปิด ห้ามรบกวน"
+
+#: extension/lib/composer.js:146
+msgid "Turn on Do Not Disturb"
+msgstr "เปิด ห้ามรบกวน"
+
+#: extension/lib/composer.js:148
+msgid "Turn off night light"
+msgstr "ปิดแสงกลางคืน"
+
+#: extension/lib/composer.js:148
+msgid "Turn on night light"
+msgstr "เปิดแสงกลางคืน"
+
+#: extension/lib/composer.js:149 extension/lib/composer.js:196
+msgid "Take a screenshot"
+msgstr "จับภาพหน้าจอ"
+
+#. a quick action: opens Now (Stage OS's panel of notifications, calendar and controls)
+#: extension/lib/composer.js:151
+msgid "Open Now"
+msgstr "เปิด Now"
+
+#. a quick action: shows the world (Stage OS's zoomable view of everything)
+#: extension/lib/composer.js:153
+msgid "Show the world"
+msgstr "แสดงโลก"
+
+#: extension/lib/composer.js:154
+msgid "Show all apps"
+msgstr "แสดงแอปทั้งหมด"
+
+#. quick actions that turn on a focus mode
+#: extension/lib/composer.js:157
+msgid "Focus: Work"
+msgstr "โฟกัส: งาน"
+
+#: extension/lib/composer.js:158
+msgid "Focus: Sleep"
+msgstr "โฟกัส: นอน"
+
+#: extension/lib/composer.js:159
+msgid "Focus: Meeting (1 hour)"
+msgstr "โฟกัส: ประชุม (1 ชั่วโมง)"
+
+#: extension/lib/composer.js:160
+msgid "Focus: Presenting"
+msgstr "โฟกัส: นำเสนอ"
+
+#: extension/lib/composer.js:161
+msgid "Mode: Travel (power saver)"
+msgstr "โหมด: เดินทาง (ประหยัดพลังงาน)"
+
+#: extension/lib/composer.js:162
+msgid "Focus: Prayer (20 min)"
+msgstr "โฟกัส: ละหมาด (20 นาที)"
+
+#. a quick action that ends the focus mode; {focus} is its name (Work, Sleep, …) or the word "focus"
+#: extension/lib/composer.js:164
+#, stage-format
+msgid "End {focus}"
+msgstr "จบ {focus}"
+
+#. a quick action that ends the focus mode; {focus} is its name (Work, Sleep, …) or the word "focus"
+#: extension/lib/composer.js:164
+msgid "focus"
+msgstr "โฟกัส"
+
+#: extension/lib/composer.js:166 extension/lib/settings.js:27 extension/lib/tools.js:117
+msgid "Clipboard history"
+msgstr "ประวัติคลิปบอร์ด"
+
+#: extension/lib/composer.js:167 extension/lib/tools.js:118 extension/tools/tools.js:260
+msgid "Emoji"
+msgstr "อีโมจิ"
+
+#: extension/lib/composer.js:168
+msgid "Keys: every shortcut"
+msgstr "ปุ่ม: ปุ่มลัดทั้งหมด"
+
+#: extension/lib/composer.js:170
+msgid "Attach the last screenshot (for Mantiq)"
+msgstr "แนบภาพหน้าจอล่าสุด (สำหรับ Mantiq)"
+
+#. the composer's help (typing ? shows it): what each example does
+#: extension/lib/composer.js:189
+msgid "Open an app by a few of its letters"
+msgstr "เปิดแอปด้วยตัวอักษรไม่กี่ตัวของชื่อ"
+
+#: extension/lib/composer.js:190
+msgid "Files, settings and open windows by name"
+msgstr "แฟ้ม การตั้งค่า และหน้าต่างที่เปิดอยู่ ตามชื่อ"
+
+#: extension/lib/composer.js:191
+msgid "Light or dark style"
+msgstr "รูปแบบสว่างหรือมืด"
+
+#: extension/lib/composer.js:192
+msgid "Wi-Fi, night light, Do Not Disturb"
+msgstr "Wi-Fi, แสงกลางคืน, ห้ามรบกวน"
+
+#: extension/lib/composer.js:193
+msgid "A calculator (Enter copies the answer)"
+msgstr "เครื่องคิดเลข (Enter เพื่อคัดลอกคำตอบ)"
+
+#: extension/lib/composer.js:194
+msgid "Unit conversion"
+msgstr "แปลงหน่วย"
+
+#: extension/lib/composer.js:195
+msgid "Lock, suspend, restart, power off (restart and power off ask first)"
+msgstr "ล็อก พักเครื่อง เริ่มระบบใหม่ ปิดเครื่อง (เริ่มระบบใหม่และปิดเครื่องจะถามก่อน)"
+
+#: extension/lib/composer.js:197
+msgid "Keep where every window is, by name; type the name to bring it back"
+msgstr "จำตำแหน่งของทุกหน้าต่างไว้ด้วยชื่อ พิมพ์ชื่อนั้นเพื่อเรียกกลับมา"
+
+#. headings of the composer's (Stage OS's search) groups of results
+#: extension/lib/composer.js:212
+msgid "Calculator"
+msgstr "เครื่องคิดเลข"
+
+#. headings of the composer's (Stage OS's search) groups of results
+#: extension/lib/composer.js:212
+msgid "Top hit"
+msgstr "ผลลัพธ์ที่ดีที่สุด"
+
+#. headings of the composer's (Stage OS's search) groups of results
+#: extension/lib/composer.js:212 extension/lib/tools.js:121 extension/lib/tools.js:122 extension/lib/tools.js:123 extension/lib/tools.js:124 extension/lib/tools.js:125 extension/lib/tools.js:126 extension/lib/tools.js:128 extension/lib/tools.js:129 extension/lib/tools.js:130 extension/lib/tools.js:131 extension/lib/tools.js:132 extension/world/world.js:666
+msgid "Windows"
+msgstr "หน้าต่าง"
+
+#. headings of the composer's groups of results: files, GNOME Settings, quick actions, the web, help
+#: extension/lib/composer.js:214
+msgid "Actions"
+msgstr "การกระทำ"
+
+#. headings of the composer's groups of results: files, GNOME Settings, quick actions, the web, help
+#: extension/lib/composer.js:214
+msgid "Web"
+msgstr "เว็บ"
+
+#. headings of the composer's groups of results: files, GNOME Settings, quick actions, the web, help
+#: extension/lib/composer.js:214
+msgid "Help"
+msgstr "วิธีใช้"
+
+#. under a calculator's answer in the composer; {sum} is what was typed
+#: extension/lib/composer.js:239 extension/lib/composer.js:244
+#, stage-format
+msgid "{sum} · Enter copies it"
+msgstr "{sum} · Enter เพื่อคัดลอก"
+
+#. under an app's name in the composer's results
+#: extension/lib/composer.js:256 extension/lib/notifications.js:54 extension/now/notifications.js:186
+msgid "App"
+msgstr "แอป"
+
+#. under a window's title in the composer's results; {app} is the app's name
+#: extension/lib/composer.js:259
+#, stage-format
+msgid "{app} · open window"
+msgstr "{app} · หน้าต่างที่เปิดอยู่"
+
+#. under a window's title in the composer's results; {app} is the app's name
+#: extension/lib/composer.js:259
+msgid "Open window"
+msgstr "หน้าต่างที่เปิดอยู่"
+
+#. under a quick action in the composer's results
+#: extension/lib/composer.js:270
+msgid "Action"
+msgstr "การกระทำ"
+
+#. a composer row: keeps where every window is, under the name the user typed ({name})
+#: extension/lib/composer.js:277
+#, stage-format
+msgid "Save these windows as “{name}”"
+msgstr "บันทึกหน้าต่างเหล่านี้เป็น “{name}”"
+
+#: extension/lib/composer.js:278
+msgid "Named view · replaces the one kept before"
+msgstr "มุมมองที่ตั้งชื่อ · แทนที่อันที่บันทึกไว้ก่อน"
+
+#: extension/lib/composer.js:278
+msgid "Named view · where every window is now"
+msgstr "มุมมองที่ตั้งชื่อ · ตำแหน่งปัจจุบันของทุกหน้าต่าง"
+
+#: extension/lib/composer.js:281
+#, stage-format
+msgid "Forget the view “{name}”"
+msgstr "ลืมมุมมอง “{name}”"
+
+#: extension/lib/composer.js:282
+msgid "Named view · the windows stay where they are"
+msgstr "มุมมองที่ตั้งชื่อ · หน้าต่างยังอยู่ที่เดิม"
+
+#: extension/lib/composer.js:284
+#, stage-format
+msgid "Bring back “{name}”"
+msgstr "เรียก “{name}” กลับมา"
+
+#: extension/lib/composer.js:285
+#, stage-format
+msgid "Named view · {n} window"
+msgid_plural "Named view · {n} windows"
+msgstr[0] "มุมมองที่ตั้งชื่อ · {n} หน้าต่าง"
+
+#: extension/lib/composer.js:289
+#, stage-format
+msgid "Search the web for “{words}”"
+msgstr "ค้นหา “{words}” บนเว็บ"
+
+#: extension/lib/composer.js:290
+msgid "Opens your browser · nothing is sent before you choose this"
+msgstr "เปิดเบราว์เซอร์ของคุณ · ไม่มีอะไรถูกส่งจนกว่าคุณจะเลือกรายการนี้"
+
+#. the composer's row that sends the typed words ({words}) to Mantiq
+#: extension/lib/composer.js:293
+#, stage-format
+msgid "Ask Mantiq: {words}"
+msgstr "ถาม Mantiq: {words}"
+
+#: extension/lib/composer.js:294
+msgid "Mantiq answers here, in the world"
+msgstr "Mantiq ตอบที่นี่ ในโลก"
+
+#: extension/lib/decisions.js:27
+msgid "Open on the Stage"
+msgstr "เปิดบน Stage"
+
+#: extension/lib/decisions.js:33 extension/lib/stagecards.js:224
+msgid "Install"
+msgstr "ติดตั้ง"
+
+#: extension/lib/decisions.js:33 extension/lib/decisions.js:45 extension/lib/stagecards.js:224
+msgid "Approve"
+msgstr "อนุมัติ"
+
+#: extension/lib/decisions.js:38
+msgid "I have a question"
+msgstr "ฉันมีคำถาม"
+
+#. a decision's button: Mantiq explains the decision before the user decides
+#: extension/lib/decisions.js:42
+msgid "Read why"
+msgstr "อ่านเหตุผล"
+
+#. a decision's button: Mantiq explains the decision before the user decides
+#: extension/lib/decisions.js:42
+msgid "Explain"
+msgstr "อธิบาย"
+
+#: extension/lib/decisions.js:44
+msgid "See the plan"
+msgstr "ดูแผน"
+
+#: extension/lib/decisions.js:47
+msgid "Explain more"
+msgstr "อธิบายเพิ่ม"
+
+#. the steps of a decision, in a row on its card: Explanation, Plan, Decide (step 1)
+#: extension/lib/decisions.js:50
+msgid "Mantiq is explaining"
+msgstr "Mantiq กำลังอธิบาย"
+
+#. the steps of a decision, in a row on its card: Explanation, Plan, Decide (step 1)
+#: extension/lib/decisions.js:50
+msgid "Explanation"
+msgstr "คำอธิบาย"
+
+#. a decision's step 2, the plan (a noun)
+#: extension/lib/decisions.js:52
+msgid "Plan"
+msgstr "แผน"
+
+#. a decision's step 3, where the user decides (a verb)
+#: extension/lib/decisions.js:54
+msgid "Decide"
+msgstr "ตัดสินใจ"
+
+#. a focus mode: none is on (banners show as usual)
+#: extension/lib/focus.js:17 extension/world/settings-panel.js:1217 extension/world/settings-panel.js:1290 extension/world/settings-panel.js:1355
+msgid "Off"
+msgstr "ปิด"
+
+#. a focus mode: none is on (banners show as usual)
+#: extension/lib/focus.js:17
+msgid "Banners show as usual"
+msgstr "แบนเนอร์แสดงตามปกติ"
+
+#. GNOME's Do Not Disturb (its own name for it)
+#: extension/lib/focus.js:18 extension/now/notifications.js:101
+msgid "Do Not Disturb"
+msgstr "ห้ามรบกวน"
+
+#: extension/lib/focus.js:18
+msgid "No banners; critical ones still come through"
+msgstr "ไม่มีแบนเนอร์ ยกเว้นรายการวิกฤต"
+
+#. a focus mode's name: working (only the work apps' banners come through)
+#: extension/lib/focus.js:20
+msgid "Only the apps on the work list"
+msgstr "เฉพาะแอปในรายการงาน"
+
+#. a focus mode's name: in a meeting
+#: extension/lib/focus.js:22 extension/now/now.js:192
+msgid "Meeting"
+msgstr "ประชุม"
+
+#. a focus mode's name: in a meeting
+#: extension/lib/focus.js:22
+msgid "No banners for an hour; microphone and sound on, sound at 50 %"
+msgstr "ไม่มีแบนเนอร์หนึ่งชั่วโมง เปิดไมโครโฟนและเสียง ระดับเสียง 50 %"
+
+#. a focus mode's name: showing the screen to others
+#: extension/lib/focus.js:25 extension/now/now.js:192
+msgid "Presenting"
+msgstr "นำเสนอ"
+
+#. a focus mode's name: showing the screen to others
+#: extension/lib/focus.js:25
+msgid "Nothing pops up; the screen stays on, full bright, night light off"
+msgstr "ไม่มีอะไรเด้งขึ้น หน้าจอเปิดค้าง สว่างเต็มที่ ปิดแสงกลางคืน"
+
+#. a focus mode's name: travelling (saves battery)
+#: extension/lib/focus.js:28 extension/now/now.js:193
+msgid "Travel"
+msgstr "เดินทาง"
+
+#. a focus mode's name: travelling (saves battery)
+#: extension/lib/focus.js:28
+msgid "Saves battery: Power Saver, dimmer, Bluetooth off; banners as usual"
+msgstr "ประหยัดแบตเตอรี่: ประหยัดพลังงาน หรี่จอ ปิด Bluetooth แบนเนอร์ตามปกติ"
+
+#. a focus mode's name: sleeping (nothing comes through)
+#: extension/lib/focus.js:31 extension/now/now.js:193
+msgid "Sleep"
+msgstr "นอน"
+
+#. a focus mode's name: sleeping (nothing comes through)
+#: extension/lib/focus.js:31
+msgid "Nothing until you end it; dark, warm, quiet"
+msgstr "ไม่มีอะไรจนกว่าคุณจะจบ มืด อุ่น เงียบ"
+
+#. a focus mode's name: praying (20 minutes without notifications)
+#: extension/lib/focus.js:34 extension/now/now.js:193
+msgid "Prayer"
+msgstr "ละหมาด"
+
+#. a focus mode's name: praying (20 minutes without notifications)
+#: extension/lib/focus.js:34
+msgid "Nothing for 20 minutes, then it ends by itself"
+msgstr "ไม่มีอะไร 20 นาที แล้วจบเอง"
+
+#. who sent notifications during a focus mode: {apps} are up to three app names, {n} how many more
+#: extension/lib/focus.js:100
+#, stage-format
+msgid "{apps} and {n} more"
+msgid_plural "{apps} and {n} more"
+msgstr[0] "{apps} และอีก {n} แอป"
+
+#. a notification when a focus mode ends: {mode} is the mode's name, {n} how many notifications came
+#: extension/lib/focus.js:102
+#, stage-format
+msgid "While you were in {mode}: {n}"
+msgstr "ระหว่างที่คุณอยู่ใน {mode}: {n}"
+
+#. a notification when a focus mode ends: {mode} is the mode's name, {n} how many notifications came
+#: extension/lib/focus.js:102 extension/lib/gestures.js:20 extension/lib/settings.js:26 extension/now/notifications.js:41 extension/now/notifications.js:44 extension/now/notifications.js:73 extension/now/notifications.js:80 extension/now/notifications.js:94
+msgid "Notifications"
+msgstr "การแจ้งเตือน"
+
+#. a critical notification shown as a card in Needs you: its title when it has none, and the line above it ("Critical · Battery"); {app} is who sent it, System when nobody is named
+#: extension/lib/focus.js:113
+msgid "Critical"
+msgstr "วิกฤต"
+
+#: extension/lib/focus.js:114
+#, stage-format
+msgid "Critical · {app}"
+msgstr "วิกฤต · {app}"
+
+#: extension/lib/focus.js:115
+msgid "Open the notification"
+msgstr "เปิดการแจ้งเตือน"
+
+#. a privacy light's list: the microphone, camera or location is in use, by an app not named
+#: extension/lib/focus.js:129 extension/now/inuse.js:58
+msgid "In use"
+msgstr "กำลังใช้งาน"
+
+#. a privacy light's button: mute the microphone (a verb)
+#: extension/lib/focus.js:132 extension/lib/usual.js:19
+msgid "Microphone"
+msgstr "ไมโครโฟน"
+
+#. a privacy light's button: mute the microphone (a verb)
+#: extension/lib/focus.js:132
+msgid "Mute"
+msgstr "ปิดเสียง"
+
+#: extension/lib/focus.js:133
+msgid "Camera"
+msgstr "กล้อง"
+
+#. a privacy light's button: turn location services off
+#: extension/lib/focus.js:135
+msgid "Location"
+msgstr "ตำแหน่งที่ตั้ง"
+
+#. a privacy light's button: turn location services off
+#: extension/lib/focus.js:135
+msgid "Turn off"
+msgstr "ปิด"
+
+#: extension/lib/focus.js:136 extension/lib/tools.js:141
+msgid "Screen recording"
+msgstr "การอัดหน้าจอ"
+
+#: extension/lib/focus.js:136
+msgid "Screen sharing"
+msgstr "การแบ่งปันหน้าจอ"
+
+#: extension/lib/focus.js:137 extension/now/inuse.js:53
+msgid "Recording the screen"
+msgstr "กำลังอัดหน้าจอ"
+
+#: extension/lib/focus.js:137 extension/now/inuse.js:53
+msgid "Sharing the screen"
+msgstr "กำลังแบ่งปันหน้าจอ"
+
+#. Settings: which way three fingers swipe on the touchpad
+#: extension/lib/gestures.js:11
+msgid "Left to right"
+msgstr "ซ้ายไปขวา"
+
+#: extension/lib/gestures.js:12
+msgid "Right to left"
+msgstr "ขวาไปซ้าย"
+
+#: extension/lib/gestures.js:13
+msgid "Bottom to top"
+msgstr "ล่างขึ้นบน"
+
+#: extension/lib/gestures.js:14
+msgid "Top to bottom"
+msgstr "บนลงล่าง"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Previous app"
+msgstr "แอปก่อนหน้า"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Next app"
+msgstr "แอปถัดไป"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Show the Stage"
+msgstr "แสดง Stage"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Back to the app"
+msgstr "กลับไปที่แอป"
+
+#. Settings: what a three-finger swipe does: open Applications, Now (Stage OS's panel), the notifications, or nothing
+#: extension/lib/gestures.js:20 extension/lib/topbar.js:52 extension/lib/welcome.js:18 extension/now/now.js:67 extension/now/now.js:111 extension/now/now.js:116 extension/world/topbar.js:236
+msgid "Now"
+msgstr "Now"
+
+#. Settings: what a three-finger swipe does: open Applications, Now (Stage OS's panel), the notifications, or nothing
+#: extension/lib/gestures.js:20
+msgid "Nothing"
+msgstr "ไม่ทำอะไร"
+
+#: extension/lib/grounds.js:10
+msgid "Stars"
+msgstr "ดวงดาว"
+
+#: extension/lib/grounds.js:10
+msgid "Today's ground; they drift a little with the lens."
+msgstr "พื้นของวันนี้ ลอยไปเล็กน้อยตามเลนส์"
+
+#: extension/lib/grounds.js:11
+msgid "Plain"
+msgstr "เรียบ"
+
+#: extension/lib/grounds.js:11
+msgid "Nothing but the ground colour."
+msgstr "มีแค่สีพื้น"
+
+#: extension/lib/grounds.js:12
+msgid "Dot grid"
+msgstr "ตารางจุด"
+
+#: extension/lib/grounds.js:12
+msgid "A quiet grid, like a cutting mat."
+msgstr "ตารางเรียบ ๆ เหมือนแผ่นรองตัด"
+
+#: extension/lib/grounds.js:13
+msgid "Graph paper"
+msgstr "กระดาษกราฟ"
+
+#: extension/lib/grounds.js:13
+msgid "Fine lines, a stronger one every fifth."
+msgstr "เส้นบาง และเส้นเข้มทุก ๆ เส้นที่ห้า"
+
+#: extension/lib/grounds.js:14
+msgid "Dusk"
+msgstr "โพล้เพล้"
+
+#: extension/lib/grounds.js:14
+msgid "A cool sky fading into the ground."
+msgstr "ท้องฟ้าเย็นตาที่จางลงสู่พื้น"
+
+#: extension/lib/grounds.js:15
+msgid "Contours"
+msgstr "เส้นชั้นความสูง"
+
+#: extension/lib/grounds.js:15
+msgid "Height lines, as on a map."
+msgstr "เส้นระดับความสูง เหมือนบนแผนที่"
+
+#: extension/lib/grounds.js:16
+msgid "Horizon"
+msgstr "ขอบฟ้า"
+
+#: extension/lib/grounds.js:16
+msgid "A soft light under the bar."
+msgstr "แสงนุ่ม ๆ ใต้แถบ"
+
+#: extension/lib/grounds.js:17
+msgid "Your wallpaper"
+msgstr "ภาพพื้นหลังของคุณ"
+
+#: extension/lib/grounds.js:17
+msgid "GNOME's picture, blurred and dimmed."
+msgstr "ภาพของ GNOME ทำให้เบลอและหรี่ลง"
+
+#: extension/lib/grounds.js:19
+msgid "Aurora"
+msgstr "แสงออโรรา"
+
+#: extension/lib/grounds.js:19
+msgid "Soft glows of indigo, teal and a little warmth."
+msgstr "แสงเรืองนุ่ม ๆ สีคราม เขียวอมฟ้า และความอบอุ่นเล็กน้อย"
+
+#: extension/lib/grounds.js:20
+msgid "Misty ridges"
+msgstr "สันเขาในหมอก"
+
+#: extension/lib/grounds.js:20
+msgid "Blue mountains fading into fog, a pale moon."
+msgstr "ภูเขาสีฟ้าจางหายในหมอก กับพระจันทร์ซีด ๆ"
+
+#: extension/lib/grounds.js:21
+msgid "Northern lights"
+msgstr "แสงเหนือ"
+
+#: extension/lib/grounds.js:21
+msgid "Bands of green and violet light over a dark ridge."
+msgstr "แถบแสงสีเขียวและม่วงเหนือสันเขามืด"
+
+#: extension/lib/grounds.js:22
+msgid "Deep ocean"
+msgstr "ทะเลลึก"
+
+#: extension/lib/grounds.js:22
+msgid "Teal depth with soft rays from above."
+msgstr "ความลึกสีเขียวอมฟ้ากับลำแสงนุ่ม ๆ จากด้านบน"
+
+#: extension/lib/grounds.js:23
+msgid "Night forest"
+msgstr "ป่ายามค่ำ"
+
+#: extension/lib/grounds.js:23
+msgid "Rows of pines, mist between them, a moon glow."
+msgstr "แถวต้นสน หมอกระหว่างแถว และแสงจันทร์"
+
+#: extension/lib/grounds.js:24
+msgid "Dunes"
+msgstr "เนินทราย"
+
+#: extension/lib/grounds.js:24
+msgid "Sand curves in layers under the sky."
+msgstr "ทรายโค้งเป็นชั้น ๆ ใต้ท้องฟ้า"
+
+#: extension/lib/grounds.js:25
+msgid "Moonlit lake"
+msgstr "ทะเลสาบใต้แสงจันทร์"
+
+#: extension/lib/grounds.js:25
+msgid "Still water, a low shore, the moon's line on it."
+msgstr "น้ำนิ่ง ชายฝั่งต่ำ และเงาจันทร์บนผิวน้ำ"
+
+#: extension/lib/grounds.js:26
+msgid "Morning mist"
+msgstr "หมอกยามเช้า"
+
+#: extension/lib/grounds.js:26
+msgid "Pale ridges in fog and a low warm sun."
+msgstr "สันเขาซีด ๆ ในหมอกและดวงอาทิตย์อุ่น ๆ ต่ำ ๆ"
+
+#: extension/lib/grounds.js:27
+msgid "Sand"
+msgstr "ทราย"
+
+#: extension/lib/grounds.js:27
+msgid "Soft dune layers in warm beige."
+msgstr "ชั้นเนินทรายนุ่ม ๆ สีเบจอุ่น"
+
+#: extension/lib/grounds.js:28
+msgid "Glacier"
+msgstr "ธารน้ำแข็ง"
+
+#: extension/lib/grounds.js:28
+msgid "Ice blue peaks and snow."
+msgstr "ยอดเขาสีฟ้าน้ำแข็งและหิมะ"
+
+#. the name shown for another extension's icon when it gives no name at all
+#: extension/lib/indicators.js:17
+msgid "Extension"
+msgstr "ส่วนขยาย"
+
+#: extension/lib/lens.js:14 extension/lib/stagecards.js:139
+msgid "Untitled"
+msgstr "ไม่มีชื่อ"
+
+#. a group of cards in the world (Library, Found for you), by what they are
+#: extension/lib/lens.js:19 extension/lib/lens.js:19
+msgid "Documents"
+msgstr "เอกสาร"
+
+#. a group of cards in the world (Library, Found for you), by what they are
+#: extension/lib/lens.js:19 extension/lib/lens.js:19
+msgid "Pictures"
+msgstr "รูปภาพ"
+
+#. a group of cards in the world (Library, Found for you), by what they are
+#: extension/lib/lens.js:19
+msgid "Videos"
+msgstr "วิดีโอ"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Notes"
+msgstr "บันทึก"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Tables"
+msgstr "ตาราง"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Comparisons"
+msgstr "การเปรียบเทียบ"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Connections"
+msgstr "การเชื่อมโยง"
+
+#. a group of cards in the world: what fits no other group
+#: extension/lib/lens.js:23
+msgid "Reference"
+msgstr "อ้างอิง"
+
+#. a card's earlier values, oldest first: 'History: 3 → 5 → 4'
+#: extension/lib/lens.js:34
+#, stage-format
+msgid "History: {values}"
+msgstr "ประวัติ: {values}"
+
+#. a line between two linked cards on the Map, when the link has no name of its own
+#: extension/lib/lens.js:69
+msgid "linked"
+msgstr "เชื่อมโยงแล้ว"
+
+#: extension/lib/lens.js:98
+#, stage-format
+msgid "{n} item"
+msgid_plural "{n} items"
+msgstr[0] "{n} รายการ"
+
+#: extension/lib/lens.js:136
+msgid "Project"
+msgstr "โครงการ"
+
+#: extension/lib/lens.js:137
+#, stage-format
+msgid "{n} related card"
+msgid_plural "{n} related cards"
+msgstr[0] "{n} การ์ดที่เกี่ยวข้อง"
+
+#: extension/lib/lens.js:145
+msgid "Product"
+msgstr "ผลิตภัณฑ์"
+
+#: extension/lib/lens.js:146
+#, stage-format
+msgid "Last commit: {when}"
+msgstr "คอมมิตล่าสุด: {when}"
+
+#: extension/lib/lens.js:153
+msgid "Completed"
+msgstr "เสร็จสมบูรณ์"
+
+#: extension/lib/lens.js:352 extension/lib/settings.js:16 extension/world/settings-panel.js:1229 extension/world/world.js:319
+msgid "Running apps"
+msgstr "แอปที่กำลังทำงาน"
+
+#. the parts of Mantiq's memory, as the Memory place shows them
+#: extension/lib/lens.js:375
+msgid "Mantiq's mind"
+msgstr "ความคิดของ Mantiq"
+
+#. the parts of Mantiq's memory, as the Memory place shows them
+#: extension/lib/lens.js:375
+msgid "Work and projects"
+msgstr "งานและโครงการ"
+
+#. the parts of Mantiq's memory: the user's documents, the archive, conversations with Mantiq
+#: extension/lib/lens.js:377
+msgid "Your documents"
+msgstr "เอกสารของคุณ"
+
+#. the parts of Mantiq's memory: the user's documents, the archive, conversations with Mantiq
+#: extension/lib/lens.js:377
+msgid "Archive"
+msgstr "คลังเก็บ"
+
+#. the parts of Mantiq's memory: the user's documents, the archive, conversations with Mantiq
+#: extension/lib/lens.js:377
+msgid "Conversations"
+msgstr "บทสนทนา"
+
+#: extension/lib/licence.js:67
+msgid "Mantiq isn't set up on this computer"
+msgstr "ยังไม่ได้ตั้งค่า Mantiq บนคอมพิวเตอร์เครื่องนี้"
+
+#: extension/lib/licence.js:68
+msgid "Mantiq isn't set up on this computer."
+msgstr "ยังไม่ได้ตั้งค่า Mantiq บนคอมพิวเตอร์เครื่องนี้"
+
+#: extension/lib/licence.js:70
+msgid "Mantiq needs its licence key"
+msgstr "Mantiq ต้องการคีย์สัญญาอนุญาต"
+
+#: extension/lib/licence.js:71
+msgid "Mantiq needs its licence key: enter it in Settings › Licence."
+msgstr "Mantiq ต้องการคีย์สัญญาอนุญาต: ใส่ได้ที่ ตั้งค่า › สัญญาอนุญาต"
+
+#: extension/lib/licence.js:73
+msgid "Mantiq is newer than this Stage OS · update needed"
+msgstr "Mantiq ใหม่กว่า Stage OS นี้ · ต้องอัปเดต"
+
+#: extension/lib/licence.js:74
+msgid "Mantiq is newer than this Stage OS: update Stage OS to answer here."
+msgstr "Mantiq ใหม่กว่า Stage OS นี้: อัปเดต Stage OS เพื่อตอบที่นี่"
+
+#: extension/lib/mantiq-install.js:46
+msgid "This key is not valid for Mantiq."
+msgstr "คีย์นี้ใช้กับ Mantiq ไม่ได้"
+
+#: extension/lib/mantiq-install.js:47
+msgid "Mantiq is not ready to download yet. Try again later."
+msgstr "Mantiq ยังไม่พร้อมให้ดาวน์โหลด ลองอีกครั้งภายหลัง"
+
+#: extension/lib/mantiq-install.js:48
+#, stage-format
+msgid "The shop did not answer as expected (HTTP {status}). Try again later."
+msgstr "ร้านค้าไม่ได้ตอบตามที่คาดไว้ (HTTP {status}) ลองอีกครั้งภายหลัง"
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113
+msgid "Low"
+msgstr "ต่ำ"
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113 extension/world/settings-panel.js:1226
+msgid "Medium"
+msgstr "ปานกลาง"
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113
+msgid "High"
+msgstr "สูง"
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113
+msgid "Urgent"
+msgstr "ด่วน"
+
+#. the Notifications panel's sections
+#: extension/lib/notifications.js:14
+msgid "Needs attention"
+msgstr "ต้องการความสนใจ"
+
+#. the Notifications panel's sections
+#: extension/lib/notifications.js:14 extension/lib/topbar.js:85 extension/lib/topbar.js:86 extension/lib/topbar.js:87
+msgid "This week"
+msgstr "สัปดาห์นี้"
+
+#. the first filter in the Notifications panel: every app's notifications
+#: extension/lib/notifications.js:60
+msgid "All"
+msgstr "ทั้งหมด"
+
+#. under a row of several notifications from one app folded into one
+#: extension/lib/notifications.js:80
+#, stage-format
+msgid "{app} · {n} more"
+msgid_plural "{app} · {n} more"
+msgstr[0] "{app} · อีก {n}"
+
+#. in Now's week, instead of a time beside an event that lasts the whole day
+#: extension/lib/now.js:114
+msgid "all day"
+msgstr "ทั้งวัน"
+
+#. a place in the world: windows asking for the user's attention
+#: extension/lib/places.js:107 extension/lib/settings.js:9 extension/lib/stage.js:150 extension/lib/stage.js:152 extension/lib/stagecards.js:130 extension/world/world.js:719 extension/world/world.js:740
+msgid "Needs you"
+msgstr "รอคุณอยู่"
+
+#. a place in the world: windows used in the last hour
+#: extension/lib/places.js:109 extension/lib/settings.js:11 extension/world/world.js:732
+msgid "In motion"
+msgstr "กำลังเคลื่อนไหว"
+
+#. a place in the world: windows not used for a while
+#: extension/lib/places.js:113
+msgid "Resting"
+msgstr "กำลังพัก"
+
+#: extension/lib/settings-schema.js:87 extension/world/settings-panel.js:809 extension/world/settings-panel.js:1514
+msgid "Save"
+msgstr "บันทึก"
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/lib/settings-schema.js:160 extension/world/settings-panel.js:1354
+msgid "Subscription"
+msgstr "การสมัครสมาชิก"
+
+#: extension/lib/settings-schema.js:160
+msgid "API"
+msgstr "API"
+
+#: extension/lib/settings-schema.js:160
+msgid "Custom API"
+msgstr "API กำหนดเอง"
+
+#: extension/lib/settings-schema.js:160
+msgid "This computer"
+msgstr "คอมพิวเตอร์เครื่องนี้"
+
+#: extension/lib/settings.js:9
+msgid "Mantiq asks before acting: approvals and questions."
+msgstr "Mantiq ถามก่อนลงมือ: การอนุมัติและคำถาม"
+
+#: extension/lib/settings.js:10
+msgid "What is due today and what got done."
+msgstr "สิ่งที่ถึงกำหนดวันนี้และสิ่งที่ทำเสร็จแล้ว"
+
+#: extension/lib/settings.js:11
+msgid "What Mantiq is working on now."
+msgstr "สิ่งที่ Mantiq กำลังทำอยู่ตอนนี้"
+
+#: extension/lib/settings.js:12 extension/world/world.js:736
+msgid "Projects"
+msgstr "โครงการ"
+
+#: extension/lib/settings.js:12
+msgid "One hub per project and product."
+msgstr "ศูนย์กลางหนึ่งแห่งต่อแต่ละโครงการและผลิตภัณฑ์"
+
+#: extension/lib/settings.js:13 extension/world/world.js:734
+msgid "Found for you"
+msgstr "พบให้คุณ"
+
+#: extension/lib/settings.js:13
+msgid "New things from the last day."
+msgstr "สิ่งใหม่จากวันที่ผ่านมา"
+
+#: extension/lib/settings.js:14 extension/world/world.js:735
+msgid "Library"
+msgstr "คลัง"
+
+#: extension/lib/settings.js:14
+msgid "Everything kept, by topic."
+msgstr "ทุกอย่างที่เก็บไว้ แยกตามหัวข้อ"
+
+#. a place in the world: what Mantiq remembers
+#: extension/lib/settings.js:15 extension/sysmon.js:242 extension/world/world.js:769
+msgid "Memory"
+msgstr "ความทรงจำ"
+
+#: extension/lib/settings.js:15
+msgid "The memory map and its search."
+msgstr "แผนที่ความทรงจำและการค้นหา"
+
+#: extension/lib/settings.js:16
+msgid "Your open apps, side by side."
+msgstr "แอปที่เปิดอยู่ของคุณ เรียงเคียงกัน"
+
+#: extension/lib/settings.js:17
+msgid "Every app, pinned first."
+msgstr "ทุกแอป ที่ปักหมุดไว้ก่อน"
+
+#: extension/lib/settings.js:25
+msgid "Media controls"
+msgstr "ตัวควบคุมสื่อ"
+
+#: extension/lib/settings.js:25
+msgid "Play, pause and skip in Now."
+msgstr "เล่น หยุดชั่วคราว และข้ามใน Now"
+
+#: extension/lib/settings.js:26
+msgid "The bell and its panel."
+msgstr "กระดิ่งและแผงของมัน"
+
+#: extension/lib/settings.js:27
+msgid "Copied things kept for Super+V."
+msgstr "สิ่งที่คัดลอกไว้ เก็บไว้สำหรับ Super+V"
+
+#: extension/lib/settings.js:28
+msgid "Magnetic tiling"
+msgstr "การจัดเรียงแบบแม่เหล็ก"
+
+#: extension/lib/settings.js:28
+msgid "Drop an app on another to tile them."
+msgstr "วางแอปหนึ่งลงบนอีกแอปเพื่อจัดเรียงเคียงกัน"
+
+#: extension/lib/settings.js:29
+msgid "Weather"
+msgstr "สภาพอากาศ"
+
+#: extension/lib/settings.js:29
+msgid "Today and tomorrow on Home."
+msgstr "วันนี้และพรุ่งนี้บนหน้าหลัก"
+
+#: extension/lib/settings.js:30
+msgid "Agenda"
+msgstr "กำหนดการ"
+
+#: extension/lib/settings.js:30
+msgid "Your calendar as a place."
+msgstr "ปฏิทินของคุณในรูปแบบสถานที่"
+
+#: extension/lib/settings.js:31 extension/sysmon.js:285 extension/world/settings-panel.js:1215
+msgid "System monitor"
+msgstr "ตัวเฝ้าดูระบบ"
+
+#: extension/lib/settings.js:31
+msgid "CPU, memory and battery."
+msgstr "CPU หน่วยความจำ และแบตเตอรี่"
+
+#: extension/lib/settings.js:32
+msgid "Watchlist"
+msgstr "รายการเฝ้าดู"
+
+#: extension/lib/settings.js:32
+msgid "Prices you follow, as a place."
+msgstr "ราคาที่คุณติดตาม ในรูปแบบสถานที่"
+
+#. the Mantiq chip in the top bar while Mantiq works
+#: extension/lib/stage.js:109
+msgid "Mantiq · working"
+msgstr "Mantiq · กำลังทำงาน"
+
+#. how long ago, on a card: hours (short)
+#: extension/lib/stage.js:138
+#, stage-format
+msgid "{n} h"
+msgid_plural "{n} h"
+msgstr[0] "{n} ชม."
+
+#. how long ago, on a card: days (short)
+#: extension/lib/stage.js:140
+#, stage-format
+msgid "{n} d"
+msgid_plural "{n} d"
+msgstr[0] "{n} วัน"
+
+#: extension/lib/stage.js:152
+msgid "Needs you · important"
+msgstr "รอคุณอยู่ · สำคัญ"
+
+#: extension/lib/stage.js:158 extension/lib/stagecards.js:193
+msgid "A decision"
+msgstr "การตัดสินใจหนึ่งเรื่อง"
+
+#: extension/lib/stage.js:160
+msgid "Decision"
+msgstr "การตัดสินใจ"
+
+#. a card's state, in small letters on the card (Needs you, working, waiting, done, reference)
+#: extension/lib/stagecards.js:118
+msgctxt "card state"
+msgid "needs you"
+msgstr "รอคุณ"
+
+#: extension/lib/stagecards.js:119
+msgctxt "card state"
+msgid "working"
+msgstr "กำลังทำ"
+
+#: extension/lib/stagecards.js:120
+msgctxt "card state"
+msgid "waiting"
+msgstr "กำลังรอ"
+
+#: extension/lib/stagecards.js:121
+msgctxt "card state"
+msgid "done"
+msgstr "เสร็จแล้ว"
+
+#: extension/lib/stagecards.js:122
+msgctxt "card state"
+msgid "reference"
+msgstr "อ้างอิง"
+
+#. the small line above a card's title: a reminder that has rung, or a card that needs the user
+#: extension/lib/stagecards.js:130
+msgid "Card"
+msgstr "การ์ด"
+
+#. where a card comes from, on the card: the user's own files (Mantiq's memory)
+#: extension/lib/stagecards.js:137
+msgid "your files"
+msgstr "แฟ้มของคุณ"
+
+#: extension/lib/stagecards.js:195
+msgid "Decision · needs you"
+msgstr "การตัดสินใจ · รอคุณ"
+
+#. the system monitor: the free space on the disk; {size} is a number ("20.1"), GB gigabytes
+#: extension/lib/sysmon.js:91
+#, stage-format
+msgid "{size} GB left"
+msgstr "เหลือ {size} GB"
+
+#: extension/lib/tools.js:88
+msgctxt "keyboard label"
+msgid "Ctrl"
+msgstr "Ctrl"
+
+#: extension/lib/tools.js:88
+msgctxt "keyboard label"
+msgid "Super"
+msgstr "Super"
+
+#: extension/lib/tools.js:91
+msgctxt "keyboard label"
+msgid "Shift"
+msgstr "Shift"
+
+#: extension/lib/tools.js:92
+msgctxt "keyboard label"
+msgid "Alt"
+msgstr "Alt"
+
+#: extension/lib/tools.js:96
+msgctxt "keyboard label"
+msgid "Space"
+msgstr "Space"
+
+#: extension/lib/tools.js:96
+msgctxt "keyboard label"
+msgid "Enter"
+msgstr "Enter"
+
+#: extension/lib/tools.js:97
+msgctxt "keyboard label"
+msgid "Esc"
+msgstr "Esc"
+
+#: extension/lib/tools.js:97
+msgctxt "keyboard label"
+msgid "Print"
+msgstr "Print"
+
+#: extension/lib/tools.js:98
+msgctxt "keyboard label"
+msgid "Page Up"
+msgstr "Page Up"
+
+#: extension/lib/tools.js:98
+msgctxt "keyboard label"
+msgid "Page Down"
+msgstr "Page Down"
+
+#: extension/lib/tools.js:99
+msgctxt "keyboard label"
+msgid "Tab"
+msgstr "Tab"
+
+#: extension/lib/tools.js:100
+msgctxt "keyboard label"
+msgid "Backspace"
+msgstr "Backspace"
+
+#: extension/lib/tools.js:100
+msgctxt "keyboard label"
+msgid "Delete"
+msgstr "Delete"
+
+#: extension/lib/tools.js:101
+msgctxt "keyboard label"
+msgid "Home"
+msgstr "Home"
+
+#: extension/lib/tools.js:101
+msgctxt "keyboard label"
+msgid "End"
+msgstr "End"
+
+#. the keys sheet: what a key does, and the key (Super is the key with the logo on it)
+#: extension/lib/tools.js:111
+msgid "Return to Stage home"
+msgstr "กลับไปหน้าหลักของ Stage"
+
+#. the keys sheet: what a key does, and the key (Super is the key with the logo on it)
+#: extension/lib/tools.js:111
+msgid "Super"
+msgstr "Super"
+
+#. the keys sheet: press Super twice
+#: extension/lib/tools.js:113
+msgid "Super, Super"
+msgstr "Super, Super"
+
+#: extension/lib/tools.js:114
+msgid "Back from a card or place; home / whole canvas"
+msgstr "ย้อนกลับจากการ์ดหรือสถานที่ · หน้าหลัก / ทั้งผืน"
+
+#: extension/lib/tools.js:115
+msgid "Now: notifications, controls, time"
+msgstr "Now: การแจ้งเตือน ตัวควบคุม เวลา"
+
+#: extension/lib/tools.js:116
+msgid "Search: type in the world, or click the bar's field"
+msgstr "ค้นหา: พิมพ์ในโลก หรือคลิกช่องบนแถบ"
+
+#: extension/lib/tools.js:116
+msgid "type anything in the world"
+msgstr "พิมพ์อะไรก็ได้ในโลก"
+
+#: extension/lib/tools.js:119
+msgid "This sheet"
+msgstr "แผ่นนี้"
+
+#. the keys sheet: a group of keys for the windows on the screen (not Microsoft Windows)
+#: extension/lib/tools.js:121
+msgid "Window switcher (hold Alt)"
+msgstr "สลับหน้าต่าง (กด Alt ค้างไว้)"
+
+#: extension/lib/tools.js:122
+msgid "Switch apps"
+msgstr "สลับแอป"
+
+#: extension/lib/tools.js:123
+msgid "Snap layouts"
+msgstr "เลย์เอาต์จัดเรียง"
+
+#: extension/lib/tools.js:124
+msgid "Maximise"
+msgstr "ขยายใหญ่สุด"
+
+#: extension/lib/tools.js:125
+msgid "Restore"
+msgstr "คืนขนาด"
+
+#: extension/lib/tools.js:126
+msgid "Minimise"
+msgstr "ย่อเล็กสุด"
+
+#. the keys sheet: close the window (a verb)
+#: extension/lib/tools.js:128 extension/now/banner.js:85 extension/world/topbar.js:131
+msgid "Close"
+msgstr "ปิด"
+
+#: extension/lib/tools.js:129
+msgid "Full screen"
+msgstr "เต็มจอ"
+
+#: extension/lib/tools.js:130
+msgid "Window menu"
+msgstr "เมนูหน้าต่าง"
+
+#: extension/lib/tools.js:131
+msgid "Left half"
+msgstr "ครึ่งซ้าย"
+
+#: extension/lib/tools.js:132
+msgid "Right half"
+msgstr "ครึ่งขวา"
+
+#. the keys sheet: keys used in Stage OS's zoomable world (the tiles, the cards)
+#: extension/lib/tools.js:134 extension/lib/tools.js:135 extension/lib/tools.js:137
+msgid "In the world"
+msgstr "ในโลก"
+
+#. the keys sheet: keys used in Stage OS's zoomable world (the tiles, the cards)
+#: extension/lib/tools.js:134
+msgid "Step through tiles"
+msgstr "ไล่ไปทีละช่อง"
+
+#. the keys sheet: keys used in Stage OS's zoomable world (the tiles, the cards)
+#: extension/lib/tools.js:134
+msgid "Tab · Shift+Tab · F6"
+msgstr "Tab · Shift+Tab · F6"
+
+#: extension/lib/tools.js:135
+msgid "Move, open"
+msgstr "ย้าย เปิด"
+
+#: extension/lib/tools.js:135
+msgid "Arrows · Enter"
+msgstr "ลูกศร · Enter"
+
+#. the keys sheet: + zooms in, − zooms out, 0 goes back home
+#: extension/lib/tools.js:137
+msgid "Zoom"
+msgstr "ซูม"
+
+#. the keys sheet: + zooms in, − zooms out, 0 goes back home
+#: extension/lib/tools.js:137
+msgid "+ · − · 0 for home"
+msgstr "+ · − · 0 เพื่อกลับหน้าหลัก"
+
+#: extension/lib/tools.js:140
+msgid "Screenshot"
+msgstr "ภาพหน้าจอ"
+
+#: extension/lib/tools.js:142
+msgid "Run a command"
+msgstr "เรียกใช้คำสั่ง"
+
+#: extension/lib/tools.js:143
+msgid "Next input source"
+msgstr "แหล่งป้อนข้อมูลถัดไป"
+
+#. the Stage's strip over the world: what Mantiq runs now, or what comes next
+#: extension/lib/topbar.js:52
+msgid "Next"
+msgstr "ถัดไป"
+
+#. on the Mantiq chip over the world: how many promises Mantiq has open
+#: extension/lib/topbar.js:60
+#, stage-format
+msgid "{n} promise"
+msgid_plural "{n} promises"
+msgstr[0] "{n} คำสัญญา"
+
+#: extension/lib/topbar.js:86 extension/lib/topbar.js:97
+msgid "Yesterday"
+msgstr "เมื่อวาน"
+
+#. the History window's title: the conversations with Mantiq, day by day
+#: extension/lib/topbar.js:94 extension/world/history-panel.js:54 extension/world/history-panel.js:77 extension/world/topbar.js:75
+msgid "History"
+msgstr "ประวัติ"
+
+#. under History's title: how many messages that day's conversation has
+#: extension/lib/topbar.js:99
+#, stage-format
+msgid "{n} message"
+msgid_plural "{n} messages"
+msgstr[0] "{n} ข้อความ"
+
+#. under History's title: how many messages that day's conversation has
+#: extension/lib/topbar.js:99
+msgid "Nothing said"
+msgstr "ไม่มีการพูดคุย"
+
+#. who said it, over a message in History (You · 12:00; Mantiq · 12:01)
+#: extension/lib/topbar.js:123
+#, stage-format
+msgid "You · {time}"
+msgstr "คุณ · {time}"
+
+#. a switch's state in Now's "Not usual" (Wi-Fi off · usually on)
+#: extension/lib/usual.js:11 extension/lib/usual.js:13
+msgctxt "switch"
+msgid "on"
+msgstr "เปิด"
+
+#. a switch's state in Now's "Not usual" (Wi-Fi off · usually on)
+#: extension/lib/usual.js:11
+msgctxt "switch"
+msgid "off"
+msgstr "ปิด"
+
+#. the sound's or the microphone's state in Now's "Not usual" (Sound muted · usually on)
+#: extension/lib/usual.js:13
+msgctxt "switch"
+msgid "muted"
+msgstr "ปิดเสียง"
+
+#: extension/lib/usual.js:15
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: extension/lib/usual.js:16
+msgid "Airplane mode"
+msgstr "โหมดเครื่องบิน"
+
+#: extension/lib/usual.js:17
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+#: extension/lib/usual.js:18
+msgid "Sound"
+msgstr "เสียง"
+
+#. GNOME's power modes, as GNOME's quick settings name them
+#: extension/lib/usual.js:21
+msgid "Power mode"
+msgstr "โหมดพลังงาน"
+
+#. GNOME's power modes, as GNOME's quick settings name them
+#: extension/lib/usual.js:21
+msgid "Power Saver"
+msgstr "ประหยัดพลังงาน"
+
+#. GNOME's power modes, as GNOME's quick settings name them
+#: extension/lib/usual.js:21
+msgid "Balanced"
+msgstr "สมดุล"
+
+#: extension/lib/usual.js:22
+msgid "Performance"
+msgstr "ประสิทธิภาพ"
+
+#: extension/lib/usual.js:23
+msgid "Night Light"
+msgstr "แสงกลางคืน"
+
+#: extension/lib/usual.js:24
+msgid "Dark style"
+msgstr "รูปแบบมืด"
+
+#. a row in Now's "Not usual": {setting} (Night Light) is {state} (off) though the mode on, {mode} (Sleep), has it {wanted} (on)
+#: extension/lib/usual.js:66
+#, stage-format
+msgid "{setting} {state} · {mode} has it {wanted}"
+msgstr "{setting} {state} · {mode} ตั้งไว้เป็น {wanted}"
+
+#. a row in Now's "Not usual": {setting} (Night Light) is {state} (off) though the mode on, {mode} (Sleep), has it {wanted} (on)
+#: extension/lib/usual.js:66
+msgid "the mode"
+msgstr "โหมดนี้"
+
+#. a row in Now's "Not usual": {setting} (Wi-Fi) is {state} (off), and usually {wanted} (on)
+#: extension/lib/usual.js:68
+#, stage-format
+msgid "{setting} {state} · usually {wanted}"
+msgstr "{setting} {state} · ปกติ {wanted}"
+
+#. Settings › About: a test build of Stage OS; {n} is its number, {date} when it was built, {commit} its git commit
+#: extension/lib/version.js:15
+#, stage-format
+msgid "Build {n} · {date} · {commit}"
+msgstr "บิลด์ {n} · {date} · {commit}"
+
+#: extension/lib/welcome.js:12 extension/takeover/welcome-card.js:44
+msgid "Welcome to Stage OS"
+msgstr "ยินดีต้อนรับสู่ Stage OS"
+
+#: extension/lib/welcome.js:13
+msgid "Your whole desktop as one world: your apps, your files and what Mantiq is working on, each in its own place. Zoom out to see everything, zoom in to work."
+msgstr "เดสก์ท็อปทั้งหมดของคุณเป็นโลกเดียว: แอป แฟ้ม และสิ่งที่ Mantiq กำลังทำ แต่ละอย่างอยู่ในที่ของมัน ซูมออกเพื่อดูทุกอย่าง ซูมเข้าเพื่อทำงาน"
+
+#: extension/lib/welcome.js:14
+msgid "One bar for everything"
+msgstr "แถบเดียวสำหรับทุกอย่าง"
+
+#: extension/lib/welcome.js:15
+msgid "Type to search apps, files and settings, or ask Mantiq. Your open apps sit beside it; right-click one to pin or close it. The time and Now are at its end."
+msgstr "พิมพ์เพื่อค้นหาแอป แฟ้ม และการตั้งค่า หรือถาม Mantiq แอปที่เปิดอยู่จะอยู่ข้าง ๆ คลิกขวาที่แอปเพื่อปักหมุดหรือปิด เวลาและ Now อยู่ที่ปลายแถบ"
+
+#: extension/lib/welcome.js:16
+msgid "The world is home"
+msgstr "โลกคือบ้าน"
+
+#: extension/lib/welcome.js:17
+msgid "Press Super to fly home. Running apps, Applications, Memory and Projects each have a place around it; scroll or pinch to move between them."
+msgstr "กด Super เพื่อบินกลับบ้าน แอปที่กำลังทำงาน แอปพลิเคชัน ความทรงจำ และโครงการ ต่างมีที่ของตัวเองรอบ ๆ เลื่อนหรือบีบนิ้วเพื่อไปมาระหว่างกัน"
+
+#: extension/lib/welcome.js:19
+msgid "Wi-Fi, sound, brightness, focus modes and notifications in one panel. Choose Work or Do not disturb when you need quiet."
+msgstr "Wi-Fi เสียง ความสว่าง โหมดโฟกัส และการแจ้งเตือนในแผงเดียว เลือก งาน หรือ ห้ามรบกวน เมื่อต้องการความเงียบ"
+
+#: extension/lib/welcome.js:20
+msgid "Mantiq, when you want it"
+msgstr "Mantiq เมื่อคุณต้องการ"
+
+#: extension/lib/welcome.js:21
+msgid "Stage OS is free and works on its own. With a Mantiq key your assistant joins in: enter it in Settings › Mantiq."
+msgstr "Stage OS ใช้ฟรีและทำงานได้ด้วยตัวเอง เมื่อมีคีย์ Mantiq ผู้ช่วยของคุณจะเข้าร่วมด้วย: ใส่ได้ที่ ตั้งค่า › Mantiq"
+
+#: extension/lib/welcome.js:22
+msgid "GNOME is one switch away"
+msgstr "GNOME อยู่ห่างแค่สวิตช์เดียว"
+
+#: extension/lib/welcome.js:23
+msgid "Turn Stage OS off in Extensions and GNOME comes back exactly as it was, at once. Turn it on again whenever you like."
+msgstr "ปิด Stage OS ใน ส่วนขยาย แล้ว GNOME จะกลับมาทันทีเหมือนเดิมทุกอย่าง เปิดใหม่ได้ทุกเมื่อ"
+
+#: extension/lib/welcome.js:29
+msgid "Drives, as an icon"
+msgstr "ไดรฟ์ เป็นไอคอน"
+
+#: extension/lib/welcome.js:30
+msgid "A drive now shows as one icon in the bar, without its long name. Click it for the Drives panel: open a drive in Files, or eject it safely."
+msgstr "ตอนนี้ไดรฟ์แสดงเป็นไอคอนเดียวบนแถบ โดยไม่มีชื่อยาว คลิกเพื่อเปิดแผง ไดรฟ์: เปิดไดรฟ์ใน แฟ้ม หรือดันออกอย่างปลอดภัย"
+
+#: extension/lib/welcome.js:31
+msgid "Stage OS speaks your language"
+msgstr "Stage OS พูดภาษาของคุณ"
+
+#: extension/lib/welcome.js:32
+msgid "Stage OS follows GNOME’s language: 95 languages, with dates and day names to match. Urdu, Arabic, Persian and Hebrew turn the layout right to left."
+msgstr "Stage OS ใช้ภาษาตาม GNOME: 95 ภาษา พร้อมวันที่และชื่อวันที่ตรงกัน ภาษาอูรดู อาหรับ เปอร์เซีย และฮีบรู จะกลับเค้าโครงเป็นขวาไปซ้าย"
+
+#: extension/lib/welcome.js:33
+msgid "Every window, at a glance"
+msgstr "ทุกหน้าต่างในพริบตา"
+
+#: extension/lib/welcome.js:34
+msgid "Rest the pointer on an app with several windows to see them all; click the one you want. Right-click an app to pin it, unpin it or close its windows."
+msgstr "วางตัวชี้ไว้บนแอปที่มีหลายหน้าต่างเพื่อดูทั้งหมด แล้วคลิกหน้าต่างที่ต้องการ คลิกขวาที่แอปเพื่อปักหมุด เลิกปักหมุด หรือปิดหน้าต่างของแอป"
+
+#: extension/lib/welcome.js:35
+msgid "Mantiq updates, one after another"
+msgstr "อัปเดต Mantiq ต่อเนื่องกัน"
+
+#: extension/lib/welcome.js:36
+msgid "After a Mantiq update, Settings offers the next one straight away, without logging out."
+msgstr "หลังอัปเดต Mantiq การตั้งค่าจะเสนออัปเดตถัดไปทันทีโดยไม่ต้องออกจากระบบ"
+
+#: extension/lib/windows.js:24
+#, stage-format
+msgid "Snap group · {n} window"
+msgid_plural "Snap group · {n} windows"
+msgstr[0] "กลุ่มจัดเรียง · {n} หน้าต่าง"
+
+#. a snap layout (Super+Z): two windows side by side
+#: extension/lib/windows.js:51
+msgid "Halves"
+msgstr "ครึ่งต่อครึ่ง"
+
+#. a snap layout (Super+Z): two windows side by side
+#: extension/lib/windows.js:51 extension/lib/windows.js:60
+msgid "left half"
+msgstr "ครึ่งซ้าย"
+
+#. a snap layout (Super+Z): two windows side by side
+#: extension/lib/windows.js:51
+msgid "right half"
+msgstr "ครึ่งขวา"
+
+#. a snap layout (Super+Z): one window two thirds wide, another one third
+#: extension/lib/windows.js:53
+msgid "Two thirds and one third"
+msgstr "สองในสามกับหนึ่งในสาม"
+
+#: extension/lib/windows.js:54
+msgid "left two thirds"
+msgstr "สองในสามทางซ้าย"
+
+#: extension/lib/windows.js:54 extension/lib/windows.js:57
+msgid "right third"
+msgstr "หนึ่งในสามทางขวา"
+
+#. a snap layout (Super+Z): three windows side by side
+#: extension/lib/windows.js:56
+msgid "Thirds"
+msgstr "สามส่วน"
+
+#: extension/lib/windows.js:57
+msgid "left third"
+msgstr "หนึ่งในสามทางซ้าย"
+
+#: extension/lib/windows.js:57
+msgid "middle third"
+msgstr "หนึ่งในสามตรงกลาง"
+
+#. a snap layout (Super+Z): one big window on the left, two stacked on the right
+#: extension/lib/windows.js:59
+msgid "One big, two stacked"
+msgstr "หนึ่งใหญ่ สองซ้อนกัน"
+
+#: extension/lib/windows.js:60 extension/lib/windows.js:63
+msgid "top right"
+msgstr "บนขวา"
+
+#: extension/lib/windows.js:60 extension/lib/windows.js:63
+msgid "bottom right"
+msgstr "ล่างขวา"
+
+#. a snap layout (Super+Z): four windows, one in each corner
+#: extension/lib/windows.js:62
+msgid "Quarters"
+msgstr "สี่ส่วน"
+
+#: extension/lib/windows.js:63
+msgid "top left"
+msgstr "บนซ้าย"
+
+#: extension/lib/windows.js:63
+msgid "bottom left"
+msgstr "ล่างซ้าย"
+
+#. a snap zone's name: {layout} is the layout (Halves, Thirds, …), {zone} where in it (left half, top right, …)
+#: extension/lib/windows.js:86
+#, stage-format
+msgid "{layout}: {zone}"
+msgstr "{layout}: {zone}"
+
+#: extension/now/apps-volume.js:27
+msgid "APPS PLAYING SOUND"
+msgstr "แอปที่กำลังเล่นเสียง"
+
+#. an app's own volume slider in Now, {app} its name
+#: extension/now/apps-volume.js:106
+#, stage-format
+msgid "{app} volume"
+msgstr "ระดับเสียง {app}"
+
+#. an app's mute button in Now, {app} its name
+#: extension/now/apps-volume.js:110
+#, stage-format
+msgid "Mute {app}"
+msgstr "ปิดเสียง {app}"
+
+#. the top line of Mantiq's amber banner when it needs the user (Mantiq is a name: keep it)
+#: extension/now/banner.js:62 extension/now/banner.js:258
+msgid "Notification"
+msgstr "การแจ้งเตือน"
+
+#. the top line of Mantiq's amber banner when it needs the user (Mantiq is a name: keep it)
+#: extension/now/banner.js:258
+msgid "Mantiq · needs you"
+msgstr "Mantiq · รอคุณอยู่"
+
+#. on the banner: {n} more notifications from the same app are folded into it
+#: extension/now/banner.js:288 extension/now/now.js:901 extension/now/now.js:929
+#, stage-format
+msgid "+{n} more"
+msgid_plural "+{n} more"
+msgstr[0] "+อีก {n}"
+
+#: extension/now/banner.js:290
+#, stage-format
+msgid "{n} more from {app}: open the list"
+msgid_plural "{n} more from {app}: open the list"
+msgstr[0] "อีก {n} รายการจาก {app}: เปิดรายการ"
+
+#: extension/now/banner.js:291
+#, stage-format
+msgid "{n} more from this app: open the list"
+msgid_plural "{n} more from this app: open the list"
+msgstr[0] "อีก {n} รายการจากแอปนี้: เปิดรายการ"
+
+#. on the banner: this is the first of {total} notifications waiting their turn
+#: extension/now/banner.js:295
+#, stage-format
+msgid "1 of {total}"
+msgstr "1 จาก {total}"
+
+#: extension/now/calendar.js:40 extension/now/calendar.js:46 extension/now/calendar.js:58
+msgid "Calendar"
+msgstr "ปฏิทิน"
+
+#: extension/now/calendar.js:78
+msgid "Previous month"
+msgstr "เดือนก่อนหน้า"
+
+#: extension/now/calendar.js:81
+msgid "Next month"
+msgstr "เดือนถัดไป"
+
+#. the caption over tomorrow's events in the calendar, in capitals where the language has them
+#: extension/now/calendar.js:96
+msgid "TOMORROW"
+msgstr "พรุ่งนี้"
+
+#: extension/now/calendar.js:102
+msgid "Add Google, Microsoft or Nextcloud in Online Accounts, and their events show here."
+msgstr "เพิ่ม Google, Microsoft หรือ Nextcloud ใน บัญชีออนไลน์ แล้วเหตุการณ์จะแสดงที่นี่"
+
+#. the button that opens GNOME Settings' Online Accounts (GNOME's own name for it)
+#: extension/now/calendar.js:113
+msgid "Online Accounts"
+msgstr "บัญชีออนไลน์"
+
+#. the month's button over the calendar (a click goes back to today); {month} is like December
+#: extension/now/calendar.js:183
+#, stage-format
+msgid "{month}: back to today"
+msgstr "{month}: กลับไปวันนี้"
+
+#. a day in the calendar's month, {day} like Tuesday 22 December
+#: extension/now/calendar.js:197
+#, stage-format
+msgid "{day}, has events"
+msgstr "{day}, มีเหตุการณ์"
+
+#: extension/now/calendar.js:217
+msgid "Nothing on the calendar"
+msgstr "ไม่มีอะไรในปฏิทิน"
+
+#. an event in the calendar's list that is happening at this moment: {time}, {event} (its title)
+#: extension/now/calendar.js:231
+#, stage-format
+msgid "{time}, {event}, now"
+msgstr "{time}, {event}, ตอนนี้"
+
+#. beside an event in the calendar that is happening at this moment
+#: extension/now/calendar.js:240
+msgctxt "event"
+msgid "now"
+msgstr "ตอนนี้"
+
+#: extension/now/devices.js:24
+msgid "Brightness unavailable: this display does not expose a brightness control"
+msgstr "ปรับความสว่างไม่ได้: จอแสดงผลนี้ไม่มีตัวควบคุมความสว่าง"
+
+#: extension/now/devices.js:29
+msgid "Brightness unavailable"
+msgstr "ปรับความสว่างไม่ได้"
+
+#. the back button over a quick setting's menu in Now (back to Now's Device section)
+#: extension/now/devices.js:140
+msgid "Device"
+msgstr "อุปกรณ์"
+
+#: extension/now/devices.js:142
+msgid "Back to device controls"
+msgstr "กลับไปที่ตัวควบคุมอุปกรณ์"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Microphone in use"
+msgstr "ไมโครโฟนกำลังใช้งาน"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Camera in use"
+msgstr "กล้องกำลังใช้งาน"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Location in use"
+msgstr "ตำแหน่งที่ตั้งกำลังใช้งาน"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Screen"
+msgstr "หน้าจอ"
+
+#. a media player's buttons in Now: the previous track, play, the next track
+#: extension/now/media.js:86
+msgctxt "media"
+msgid "Previous"
+msgstr "ก่อนหน้า"
+
+#: extension/now/media.js:87 extension/now/media.js:122
+msgid "Play"
+msgstr "เล่น"
+
+#: extension/now/media.js:89
+msgctxt "media"
+msgid "Next"
+msgstr "ถัดไป"
+
+#. a media player's line in Now when it names no track and no app
+#: extension/now/media.js:118
+msgid "Playing"
+msgstr "กำลังเล่น"
+
+#: extension/now/media.js:122
+msgid "Pause"
+msgstr "หยุดชั่วคราว"
+
+#. the bell on the bar, read out: {n} notifications not yet seen
+#: extension/now/notifications.js:73
+#, stage-format
+msgid "Notifications, {n} new"
+msgid_plural "Notifications, {n} new"
+msgstr[0] "การแจ้งเตือน, {n} รายการใหม่"
+
+#: extension/now/notifications.js:98 extension/now/notifications.js:108
+msgid "Search notifications"
+msgstr "ค้นหาการแจ้งเตือน"
+
+#: extension/now/notifications.js:103
+msgid "Close notifications"
+msgstr "ปิดการแจ้งเตือน"
+
+#: extension/now/notifications.js:112
+msgid "Do Not Disturb is on · banners wait here, urgent ones still come"
+msgstr "ห้ามรบกวน เปิดอยู่ · แบนเนอร์รออยู่ที่นี่ รายการด่วนยังแสดง"
+
+#: extension/now/notifications.js:131
+msgid "All caught up"
+msgstr "ดูครบหมดแล้ว"
+
+#: extension/now/notifications.js:132
+msgid "New notifications will show up here."
+msgstr "การแจ้งเตือนใหม่จะแสดงที่นี่"
+
+#: extension/now/notifications.js:137
+msgid "Mark all as read"
+msgstr "ทำเครื่องหมายว่าอ่านแล้วทั้งหมด"
+
+#: extension/now/notifications.js:139
+msgid "Clear all"
+msgstr "ล้างทั้งหมด"
+
+#. beside the Notifications panel's title: {n} not yet seen
+#: extension/now/notifications.js:276
+#, stage-format
+msgid "{n} new"
+msgid_plural "{n} new"
+msgstr[0] "ใหม่ {n}"
+
+#. a section's heading in the Notifications panel, read out: {section} (Today), {n} notifications in it, and what a click does
+#: extension/now/notifications.js:307
+#, stage-format
+msgid "{section}, {n}, fold"
+msgstr "{section}, {n}, ยุบ"
+
+#. a section's heading in the Notifications panel, read out: {section} (Today), {n} notifications in it, and what a click does
+#: extension/now/notifications.js:307
+#, stage-format
+msgid "{section}, {n}, unfold"
+msgstr "{section}, {n}, ขยาย"
+
+#. the close button on a row of {n} notifications from {app}, or on one ({name}: its title)
+#: extension/now/notifications.js:357
+#, stage-format
+msgid "Dismiss the {n} notification from {app}"
+msgid_plural "Dismiss the {n} notifications from {app}"
+msgstr[0] "ปิดทิ้งการแจ้งเตือน {n} รายการจาก {app}"
+
+#: extension/now/notifications.js:358
+#, stage-format
+msgid "Dismiss {name}"
+msgstr "ปิดทิ้ง {name}"
+
+#: extension/now/now.js:69
+msgid "Now: controls and modes"
+msgstr "Now: ตัวควบคุมและโหมด"
+
+#: extension/now/now.js:118
+msgid "Close Now"
+msgstr "ปิด Now"
+
+#. section captions in Now, in capitals where the language has them
+#: extension/now/now.js:125
+msgid "HAPPENING NOW"
+msgstr "กำลังเกิดขึ้น"
+
+#. a section caption in Now (the focus mode: Normal, Do not disturb, Work, …)
+#: extension/now/now.js:140
+msgid "MODE"
+msgstr "โหมด"
+
+#. a section caption in Now (sound, brightness, Wi-Fi, Bluetooth: this computer's controls)
+#: extension/now/now.js:144
+msgid "DEVICE"
+msgstr "อุปกรณ์"
+
+#. the focus modes, on chips in Now
+#: extension/now/now.js:192
+msgid "Do not disturb"
+msgstr "ห้ามรบกวน"
+
+#. a mode's chip in Now, read out: {mode} (Work) and what it does, {description}
+#: extension/now/now.js:197
+#, stage-format
+msgid "Mode: {mode}. {description}"
+msgstr "โหมด: {mode} {description}"
+
+#. the chip after the modes in Now that shows them all (then Less folds them)
+#: extension/now/now.js:208 extension/now/now.js:234
+msgid "More"
+msgstr "เพิ่มเติม"
+
+#: extension/now/now.js:209 extension/now/now.js:241
+msgid "More modes"
+msgstr "โหมดเพิ่มเติม"
+
+#: extension/now/now.js:241
+msgid "Fewer modes"
+msgstr "โหมดน้อยลง"
+
+#: extension/now/now.js:318
+msgid "Stage OS Settings"
+msgstr "การตั้งค่า Stage OS"
+
+#. over Now's day strip: today's whole-day events, {events} their titles
+#: extension/now/now.js:871
+#, stage-format
+msgid "All day: {events}"
+msgstr "ทั้งวัน: {events}"
+
+#. over Now's day strip: today's whole-day events, {events} their titles
+#: extension/now/now.js:871
+msgid "Nothing on the calendar today"
+msgstr "วันนี้ไม่มีอะไรในปฏิทิน"
+
+#. a dot on Now's day strip: {n} notifications came in the hour {hour} (like 09)
+#: extension/now/now.js:891
+#, stage-format
+msgid "{n} notification at {hour}"
+msgid_plural "{n} notifications at {hour}"
+msgstr[0] "การแจ้งเตือน {n} รายการเมื่อ {hour} น."
+
+#. a download's size in megabytes, e.g. "12.5 MB"
+#: extension/now/update-bar.js:28
+#, stage-format
+msgid "{size} MB"
+msgstr "{size} MB"
+
+#: extension/now/update-bar.js:40
+msgid "Stage OS update"
+msgstr "อัปเดต Stage OS"
+
+#. a button on the update bar; it lists what is new in the newer Stage OS
+#: extension/now/update-bar.js:69
+msgid "What's new"
+msgstr "มีอะไรใหม่"
+
+#. a button on the update bar; it lists what is new in the newer Stage OS
+#: extension/now/update-bar.js:69
+msgid "What's new in this Stage OS"
+msgstr "มีอะไรใหม่ใน Stage OS นี้"
+
+#. a button on the update bar; it downloads the newer Stage OS
+#: extension/now/update-bar.js:71 extension/world/settings-panel.js:1617 extension/world/settings-panel.js:1649 extension/world/settings-panel.js:1671 extension/world/world.js:1192
+msgid "Download"
+msgstr "ดาวน์โหลด"
+
+#. a button on the update bar; it downloads the newer Stage OS
+#: extension/now/update-bar.js:71
+msgid "Download the new Stage OS"
+msgstr "ดาวน์โหลด Stage OS ใหม่"
+
+#. a button on the update bar; it stops the download
+#: extension/now/update-bar.js:73 extension/world/settings-panel.js:840 extension/world/settings-panel.js:840 extension/world/settings-panel.js:1393
+msgid "Cancel"
+msgstr "ยกเลิก"
+
+#. a button on the update bar; it stops the download
+#: extension/now/update-bar.js:73
+msgid "Cancel the download"
+msgstr "ยกเลิกการดาวน์โหลด"
+
+#. a button on the update bar; it opens the downloaded file to install it
+#: extension/now/update-bar.js:75
+msgid "Open the downloaded Stage OS to install it"
+msgstr "เปิด Stage OS ที่ดาวน์โหลดมาเพื่อติดตั้ง"
+
+#: extension/now/update-bar.js:79 extension/world/settings-panel.js:480 extension/world/settings-panel.js:1583
+msgid "Try again"
+msgstr "ลองอีกครั้ง"
+
+#: extension/now/update-bar.js:79
+msgid "Download the new Stage OS again"
+msgstr "ดาวน์โหลด Stage OS ใหม่อีกครั้ง"
+
+#: extension/now/update-bar.js:80
+msgid "Fold the update bar"
+msgstr "ยุบแถบอัปเดต"
+
+#: extension/now/update-bar.js:89
+msgid "A new Stage OS is ready: open the update bar"
+msgstr "Stage OS ใหม่พร้อมแล้ว: เปิดแถบอัปเดต"
+
+#: extension/now/update-bar.js:140
+#, stage-format
+msgid "What's new in Stage OS {version}"
+msgstr "มีอะไรใหม่ใน Stage OS {version}"
+
+#: extension/now/update-bar.js:173
+#, stage-format
+msgid "Stage OS {version} is ready"
+msgstr "Stage OS {version} พร้อมแล้ว"
+
+#: extension/now/update-bar.js:190
+#, stage-format
+msgid "Downloading… {got} of {total}"
+msgstr "กำลังดาวน์โหลด… {got} จาก {total}"
+
+#: extension/now/update-bar.js:191
+#, stage-format
+msgid "Downloading… {got}"
+msgstr "กำลังดาวน์โหลด… {got}"
+
+#: extension/now/update-bar.js:195
+msgid "Downloaded. Open it to install, then log out and back in."
+msgstr "ดาวน์โหลดแล้ว เปิดเพื่อติดตั้ง จากนั้นออกจากระบบแล้วเข้าใหม่"
+
+#: extension/now/update-bar.js:197
+msgid "The download did not finish. Try again."
+msgstr "ดาวน์โหลดไม่เสร็จ ลองอีกครั้ง"
+
+#: extension/now/update-bar.js:200
+msgid "A newer Stage OS is ready to download."
+msgstr "มี Stage OS ที่ใหม่กว่าพร้อมให้ดาวน์โหลด"
+
+#. a section caption in Now: the switches that are not as the user usually has them
+#: extension/now/usual.js:86
+msgid "NOT USUAL"
+msgstr "ไม่ปกติ"
+
+#: extension/now/usual.js:88
+msgid "Everything as usual."
+msgstr "ทุกอย่างปกติ"
+
+#. a button in Now's "Not usual": puts the switch back as usual
+#: extension/now/usual.js:131
+msgid "Set back"
+msgstr "ตั้งกลับ"
+
+#. {setting} like Wi-Fi, {state} like on
+#: extension/now/usual.js:133
+#, stage-format
+msgid "Set {setting} back to {state}"
+msgstr "ตั้ง {setting} กลับเป็น {state}"
+
+#. a button in Now's "Not usual": what the switch is now becomes the usual
+#: extension/now/usual.js:139
+msgid "Keep as usual"
+msgstr "ใช้เป็นค่าปกติ"
+
+#. {setting} like Wi-Fi, {state} like off
+#: extension/now/usual.js:141
+#, stage-format
+msgid "Keep {setting} {state} as usual"
+msgstr "ใช้ {setting} {state} เป็นค่าปกติ"
+
+#. the title of the file chooser that picks a file to send to Mantiq
+#: extension/stage/attach.js:93
+msgid "Attach for Mantiq"
+msgstr "แนบให้ Mantiq"
+
+#. Mantiq's install was stopped by the user
+#: extension/stage/installer.js:55 extension/stage/installer.js:285
+msgid "Stopped."
+msgstr "หยุดแล้ว"
+
+#. Mantiq's install was stopped by the user
+#: extension/stage/installer.js:55
+msgid "The shop is not reached. Check the internet connection and try again."
+msgstr "ติดต่อร้านค้าไม่ได้ ตรวจสอบการเชื่อมต่ออินเทอร์เน็ตแล้วลองอีกครั้ง"
+
+#: extension/stage/installer.js:62
+msgid "The shop's answer could not be used (no signature, or not as expected). Nothing was installed."
+msgstr "ใช้คำตอบของร้านค้าไม่ได้ (ไม่มีลายเซ็น หรือไม่เป็นไปตามที่คาด) ยังไม่ได้ติดตั้งอะไร"
+
+#: extension/stage/installer.js:68
+msgid "The shop address in Stage OS's settings is not allowed."
+msgstr "ที่อยู่ร้านค้าในการตั้งค่าของ Stage OS ไม่ได้รับอนุญาต"
+
+#: extension/stage/installer.js:80
+msgid "Checking the key…"
+msgstr "กำลังตรวจสอบคีย์…"
+
+#: extension/stage/installer.js:85
+#, stage-format
+msgid "Mantiq {version} is ready to install ({mb} MB)."
+msgstr "Mantiq {version} พร้อมติดตั้งแล้ว ({mb} MB)"
+
+#: extension/stage/installer.js:86
+#, stage-format
+msgid "Mantiq is ready to install ({mb} MB)."
+msgstr "Mantiq พร้อมติดตั้งแล้ว ({mb} MB)"
+
+#: extension/stage/installer.js:90
+msgid "The key could not be checked. Try again."
+msgstr "ตรวจสอบคีย์ไม่ได้ ลองอีกครั้ง"
+
+#: extension/stage/installer.js:120
+msgid "Asking the shop for Mantiq…"
+msgstr "กำลังขอ Mantiq จากร้านค้า…"
+
+#: extension/stage/installer.js:123
+msgid "Mantiq is on."
+msgstr "Mantiq เปิดอยู่"
+
+#: extension/stage/installer.js:123
+msgid "Mantiq is installed but has not answered yet. It may need a moment, or a log out and in."
+msgstr "ติดตั้ง Mantiq แล้วแต่ยังไม่ตอบ อาจต้องรอสักครู่ หรือออกจากระบบแล้วเข้าใหม่"
+
+#: extension/stage/installer.js:132
+msgid "Asking Mantiq for the update…"
+msgstr "กำลังขออัปเดตจาก Mantiq…"
+
+#: extension/stage/installer.js:137
+msgid "Mantiq could not get the update from the shop. Try again later."
+msgstr "Mantiq รับอัปเดตจากร้านค้าไม่ได้ ลองอีกครั้งภายหลัง"
+
+#: extension/stage/installer.js:140
+msgid "The update could not be used (no signature, or not as expected). Nothing was changed."
+msgstr "ใช้อัปเดตไม่ได้ (ไม่มีลายเซ็น หรือไม่เป็นไปตามที่คาด) ยังไม่มีอะไรเปลี่ยน"
+
+#: extension/stage/installer.js:143
+msgid "Mantiq is updated."
+msgstr "อัปเดต Mantiq แล้ว"
+
+#: extension/stage/installer.js:143
+msgid "Mantiq is updated but has not answered yet. It may need a moment."
+msgstr "อัปเดต Mantiq แล้วแต่ยังไม่ตอบ อาจต้องรอสักครู่"
+
+#: extension/stage/installer.js:163
+msgid "Unpacking…"
+msgstr "กำลังแตกแพ็กเกจ…"
+
+#: extension/stage/installer.js:165
+msgid "The package is not as expected: nothing was installed."
+msgstr "แพ็กเกจไม่เป็นไปตามที่คาด: ยังไม่ได้ติดตั้งอะไร"
+
+#: extension/stage/installer.js:173
+msgid "Mantiq is updated. Starting it…"
+msgstr "อัปเดต Mantiq แล้ว กำลังเริ่ม…"
+
+#: extension/stage/installer.js:173
+msgid "Mantiq is installed. Starting it…"
+msgstr "ติดตั้ง Mantiq แล้ว กำลังเริ่ม…"
+
+#: extension/stage/installer.js:175
+#, stage-format
+msgid "Mantiq is updated to {version}."
+msgstr "อัปเดต Mantiq เป็น {version} แล้ว"
+
+#: extension/stage/installer.js:181
+msgid "The update stopped. Try again."
+msgstr "การอัปเดตหยุดลง ลองอีกครั้ง"
+
+#: extension/stage/installer.js:181
+msgid "The install stopped. Nothing more was changed. Try again."
+msgstr "การติดตั้งหยุดลง ไม่มีอะไรเปลี่ยนเพิ่ม ลองอีกครั้ง"
+
+#: extension/stage/installer.js:193
+#, stage-format
+msgid "Downloading Mantiq {version}…"
+msgstr "กำลังดาวน์โหลด Mantiq {version}…"
+
+#: extension/stage/installer.js:193
+msgid "Downloading Mantiq…"
+msgstr "กำลังดาวน์โหลด Mantiq…"
+
+#: extension/stage/installer.js:199
+msgid "The download did not start. Try again."
+msgstr "การดาวน์โหลดไม่เริ่ม ลองอีกครั้ง"
+
+#: extension/stage/installer.js:202
+msgid "The download link ran out. Try again."
+msgstr "ลิงก์ดาวน์โหลดหมดอายุ ลองอีกครั้ง"
+
+#: extension/stage/installer.js:202
+#, stage-format
+msgid "The download did not start (HTTP {status}). Try again."
+msgstr "การดาวน์โหลดไม่เริ่ม (HTTP {status}) ลองอีกครั้ง"
+
+#: extension/stage/installer.js:212
+msgid "The download is bigger than the shop said: nothing was installed."
+msgstr "ไฟล์ที่ดาวน์โหลดใหญ่กว่าที่ร้านค้าแจ้ง: ยังไม่ได้ติดตั้งอะไร"
+
+#: extension/stage/installer.js:218
+#, stage-format
+msgid "Downloading Mantiq… {pct}%"
+msgstr "กำลังดาวน์โหลด Mantiq… {pct}%"
+
+#: extension/stage/installer.js:225
+msgid "Checking the download…"
+msgstr "กำลังตรวจสอบไฟล์ที่ดาวน์โหลด…"
+
+#: extension/stage/installer.js:227
+msgid "The download did not match its checksum: nothing was installed. Try again."
+msgstr "ไฟล์ที่ดาวน์โหลดไม่ตรงกับค่าตรวจสอบ: ยังไม่ได้ติดตั้งอะไร ลองอีกครั้ง"
+
+#: extension/stage/installer.js:233
+msgid "Checking Mantiq's signature…"
+msgstr "กำลังตรวจสอบลายเซ็นของ Mantiq…"
+
+#: extension/stage/installer.js:237
+msgid "Stage OS has no key to check Mantiq's signature: nothing was installed."
+msgstr "Stage OS ไม่มีคีย์สำหรับตรวจลายเซ็นของ Mantiq: ยังไม่ได้ติดตั้งอะไร"
+
+#: extension/stage/installer.js:247
+msgid "Mantiq's signature did not check out: nothing was installed."
+msgstr "ลายเซ็นของ Mantiq ตรวจสอบไม่ผ่าน: ยังไม่ได้ติดตั้งอะไร"
+
+#: extension/stage/installer.js:252
+msgid "The package has no installer: nothing was installed."
+msgstr "แพ็กเกจไม่มีตัวติดตั้ง: ยังไม่ได้ติดตั้งอะไร"
+
+#: extension/stage/installer.js:253 extension/stage/installer.js:276
+msgid "Installing Mantiq…"
+msgstr "กำลังติดตั้ง Mantiq…"
+
+#: extension/stage/installer.js:274
+msgid "Mantiq's installer stopped."
+msgstr "ตัวติดตั้งของ Mantiq หยุดลง"
+
+#: extension/stage/installer.js:285
+msgid "Mantiq's installer stopped before the end. Try again."
+msgstr "ตัวติดตั้งของ Mantiq หยุดก่อนเสร็จ ลองอีกครั้ง"
+
+#: extension/stage/stage-update.js:80
+msgid "The shop did not answer. Try again later."
+msgstr "ร้านค้าไม่ตอบ ลองอีกครั้งภายหลัง"
+
+#: extension/stage/stage-update.js:84
+msgid "The shop's answer could not be read. Try again later."
+msgstr "อ่านคำตอบของร้านค้าไม่ได้ ลองอีกครั้งภายหลัง"
+
+#: extension/stage/stage-update.js:87
+#, stage-format
+msgid "Stage OS {version} is the newest."
+msgstr "Stage OS {version} เป็นรุ่นใหม่ล่าสุดแล้ว"
+
+#: extension/stage/stage-update.js:91 extension/stage/stage-update.js:166
+msgid "The shop is not reached. Check the internet connection."
+msgstr "ติดต่อร้านค้าไม่ได้ ตรวจสอบการเชื่อมต่ออินเทอร์เน็ต"
+
+#: extension/stage/stage-update.js:141
+msgid "The shop did not give the file. Try again later."
+msgstr "ร้านค้าไม่ได้ให้ไฟล์มา ลองอีกครั้งภายหลัง"
+
+#: extension/stage/stage-update.js:158
+msgid "The download was damaged. Try again."
+msgstr "ไฟล์ที่ดาวน์โหลดเสียหาย ลองอีกครั้ง"
+
+#. the system monitor's rows: the processor (CPU), the memory, the disk and the network
+#: extension/sysmon.js:240 extension/sysmon.js:290
+msgid "CPU"
+msgstr "CPU"
+
+#: extension/sysmon.js:244
+msgid "Disk"
+msgstr "ดิสก์"
+
+#. the system monitor's network row; Net is its short form on a small card
+#: extension/sysmon.js:248
+msgid "Net"
+msgstr "เน็ต"
+
+#. the system monitor's network row; Net is its short form on a small card
+#: extension/sysmon.js:248
+msgid "Network"
+msgstr "เครือข่าย"
+
+#. the system monitor's ring on the bar: the memory in use (RAM)
+#: extension/sysmon.js:292
+msgid "RAM"
+msgstr "RAM"
+
+#. the system monitor on the bar, for screen readers; {cpu} and {memory} are percentages
+#: extension/sysmon.js:314
+#, stage-format
+msgid "System: CPU {cpu}%, memory {memory}%. Open for details"
+msgstr "ระบบ: CPU {cpu}%, หน่วยความจำ {memory}% เปิดเพื่อดูรายละเอียด"
+
+#: extension/takeover/displays.js:43
+msgid "Open apps on this display, or Applications"
+msgstr "แอปที่เปิดอยู่บนจอนี้ หรือ แอปพลิเคชัน"
+
+#: extension/takeover/items.js:62
+msgid "Stage: Applications"
+msgstr "Stage: แอปพลิเคชัน"
+
+#. on an app's menu in the bar: closes all its {n} windows here (one window says "Close window")
+#: extension/takeover/items.js:236 extension/takeover/previews.js:155 extension/world/tile.js:59
+msgid "Close window"
+msgstr "ปิดหน้าต่าง"
+
+#. on an app's menu in the bar: closes all its {n} windows here (one window says "Close window")
+#: extension/takeover/items.js:236
+#, stage-format
+msgid "Close {n} window"
+msgid_plural "Close {n} windows"
+msgstr[0] "ปิด {n} หน้าต่าง"
+
+#: extension/takeover/items.js:301
+msgid "Search apps, files, settings, or ask Mantiq"
+msgstr "ค้นหาแอป แฟ้ม การตั้งค่า หรือถาม Mantiq"
+
+#: extension/takeover/items.js:304
+msgid "Search apps, files, settings"
+msgstr "ค้นหาแอป แฟ้ม การตั้งค่า"
+
+#: extension/takeover/items.js:331 extension/takeover/items.js:344
+msgid "Ask Mantiq, or search apps, files and settings; or just start typing"
+msgstr "ถาม Mantiq หรือค้นหาแอป แฟ้ม และการตั้งค่า หรือเริ่มพิมพ์ได้เลย"
+
+#: extension/takeover/items.js:344
+msgid "Search apps, files and settings"
+msgstr "ค้นหาแอป แฟ้ม และการตั้งค่า"
+
+#: extension/takeover/previews.js:105
+#, stage-format
+msgid "Windows of {app}"
+msgstr "หน้าต่างของ {app}"
+
+#: extension/takeover/split-bar.js:128
+msgid "Super: Stage home; double click for Applications"
+msgstr "Super: หน้าหลักของ Stage · ดับเบิลคลิกเพื่อเปิด แอปพลิเคชัน"
+
+#: extension/takeover/split-bar.js:230 extension/takeover/split-bar.js:259
+msgid "Other extensions"
+msgstr "ส่วนขยายอื่น"
+
+#: extension/takeover/split-bar.js:255
+#, stage-format
+msgid "Other extensions: {n}"
+msgstr "ส่วนขยายอื่น: {n}"
+
+#: extension/takeover/split-bar.js:292
+#, stage-format
+msgid "Unpin {name} from the bar"
+msgstr "เลิกปักหมุด {name} จากแถบ"
+
+#: extension/takeover/split-bar.js:292
+#, stage-format
+msgid "Pin {name} to the bar"
+msgstr "ปักหมุด {name} ไว้ที่แถบ"
+
+#: extension/takeover/split-bar.js:339
+#, stage-format
+msgid "{n} pinned to the bar: unpin one to pin another"
+msgid_plural "{n} pinned to the bar: unpin one to pin another"
+msgstr[0] "ปักหมุดไว้ที่แถบ {n} รายการแล้ว: เลิกปักหมุดอันหนึ่งเพื่อปักหมุดอันอื่น"
+
+#: extension/takeover/split-bar.js:340
+#, stage-format
+msgid "Pin up to {n} to sit in the bar"
+msgid_plural "Pin up to {n} to sit in the bar"
+msgstr[0] "ปักหมุดได้สูงสุด {n} รายการไว้บนแถบ"
+
+#: extension/takeover/welcome-card.js:44
+#, stage-format
+msgid "What’s new in Stage OS {version}"
+msgstr "มีอะไรใหม่ใน Stage OS {version}"
+
+#. the welcome or what's-new card: the previous slide
+#: extension/takeover/welcome-card.js:68
+msgid "Back"
+msgstr "ย้อนกลับ"
+
+#. over the welcome card's picture: which slide this is ("Welcome · 2 of 6"), in capitals as shown
+#: extension/takeover/welcome-card.js:112
+#, stage-format
+msgid "Welcome · {n} of {total}"
+msgstr "ยินดีต้อนรับ · {n} จาก {total}"
+
+#. over the what's-new card's picture ("What's new in 1.2.30 · 2 of 4"), in capitals as shown
+#: extension/takeover/welcome-card.js:114
+#, stage-format
+msgid "What’s new in {version} · {n} of {total}"
+msgstr "ใหม่ใน {version} · {n} จาก {total}"
+
+#. the welcome card's last button (after the first install, after an update): it closes the card for good
+#: extension/takeover/welcome-card.js:121
+msgid "Start using Stage OS"
+msgstr "เริ่มใช้ Stage OS"
+
+#. the welcome card's last button (after the first install, after an update): it closes the card for good
+#: extension/takeover/welcome-card.js:121
+msgid "Finish"
+msgstr "เสร็จสิ้น"
+
+#. the welcome card's button to the next slide
+#: extension/takeover/welcome-card.js:123
+msgctxt "button"
+msgid "Next"
+msgstr "ถัดไป"
+
+#. clipboard-history is the setting's name: keep it as it is
+#: extension/tools/tools.js:118
+msgid "Clipboard history is off (the setting clipboard-history)"
+msgstr "ประวัติคลิปบอร์ดปิดอยู่ (ค่าตั้ง clipboard-history)"
+
+#: extension/tools/tools.js:121
+msgid "Nothing copied has those words"
+msgstr "ไม่มีสิ่งที่คัดลอกไว้ที่มีคำเหล่านั้น"
+
+#: extension/tools/tools.js:121
+msgid "Nothing copied yet. Copy something and it shows here"
+msgstr "ยังไม่ได้คัดลอกอะไร คัดลอกบางอย่างแล้วจะแสดงที่นี่"
+
+#: extension/tools/tools.js:175
+msgid "No emoji by that name"
+msgstr "ไม่มีอีโมจิชื่อนั้น"
+
+#: extension/tools/tools.js:175
+#, stage-format
+msgid "No emoji list on this computer ({file})"
+msgstr "ไม่มีรายการอีโมจิบนคอมพิวเตอร์เครื่องนี้ ({file})"
+
+#: extension/tools/tools.js:189
+msgid "Smileys and people"
+msgstr "หน้ายิ้มและผู้คน"
+
+#: extension/tools/tools.js:230
+msgid "No keys with those words"
+msgstr "ไม่มีปุ่มที่มีคำเหล่านั้น"
+
+#: extension/tools/tools.js:256
+msgid "Clipboard"
+msgstr "คลิปบอร์ด"
+
+#: extension/tools/tools.js:256
+msgid "Search what you copied"
+msgstr "ค้นหาสิ่งที่คุณคัดลอก"
+
+#. the clipboard history's hint: the keys and what they do (Ctrl+P pins the chosen copy)
+#: extension/tools/tools.js:258
+msgid "Enter pastes · Ctrl+P pins · Delete forgets · Esc closes"
+msgstr "Enter วาง · Ctrl+P ปักหมุด · Delete ลืม · Esc ปิด"
+
+#. the emoji picker's search field; emoji are found by their English names (Unicode's)
+#: extension/tools/tools.js:262
+msgid "Search emoji: heart, thumbs up, moon"
+msgstr "ค้นหาอีโมจิ: heart, thumbs up, moon"
+
+#. the keys sheet: a list of the keyboard shortcuts
+#: extension/tools/tools.js:265
+msgid "Keys"
+msgstr "ปุ่ม"
+
+#. the keys sheet: a list of the keyboard shortcuts
+#: extension/tools/tools.js:265
+msgid "Search the keys"
+msgstr "ค้นหาปุ่ม"
+
+#. Settings → Keyboard is GNOME Settings' Keyboard page: use GNOME's own words for it
+#: extension/tools/tools.js:267
+msgid "The keys as they are set now; change GNOME's in Settings → Keyboard"
+msgstr "ปุ่มตามที่ตั้งไว้ตอนนี้ · เปลี่ยนปุ่มของ GNOME ได้ใน ตั้งค่า → แป้นพิมพ์"
+
+#. the names of Stage OS's player window (a video) and of its viewer window (documents, pictures)
+#: extension/viewer/app.js:51 extension/viewer/app.js:54 extension/viewer/app.js:129 extension/windows/application-places.js:32
+msgid "Now playing"
+msgstr "กำลังเล่น"
+
+#. the names of Stage OS's player window (a video) and of its viewer window (documents, pictures)
+#: extension/viewer/app.js:51 extension/viewer/app.js:54
+msgid "Stage viewer"
+msgstr "ตัวแสดง Stage"
+
+#. the player window's title; {title} is the video's title
+#: extension/viewer/app.js:129
+#, stage-format
+msgid "Now playing · {title}"
+msgstr "กำลังเล่น · {title}"
+
+#: extension/windows/magnetic.js:234
+msgid "The tiles are still arranging."
+msgstr "ช่องยังจัดเรียงอยู่"
+
+#: extension/windows/magnetic.js:236
+msgid "No room for more tiles."
+msgstr "ไม่มีที่สำหรับช่องเพิ่มแล้ว"
+
+#: extension/windows/magnetic.js:237
+msgid "One of those windows is no longer available."
+msgstr "หน้าต่างหนึ่งในนั้นไม่มีอยู่แล้ว"
+
+#: extension/windows/magnetic.js:238
+msgid "Separate this window before attaching it elsewhere."
+msgstr "แยกหน้าต่างนี้ออกก่อนจะไปติดที่อื่น"
+
+#: extension/windows/magnetic.js:261
+msgid "The drag was canceled."
+msgstr "ยกเลิกการลากแล้ว"
+
+#: extension/windows/magnetic.js:265
+msgid "These apps need more room to tile together."
+msgstr "แอปเหล่านี้ต้องการพื้นที่มากขึ้นเพื่อจัดเรียงด้วยกัน"
+
+#: extension/windows/magnetic.js:451
+#, stage-format
+msgid "{name} needs more room; its windows were restored"
+msgstr "{name} ต้องการพื้นที่มากขึ้น · คืนขนาดหน้าต่างของมันแล้ว"
+
+#: extension/windows/magnetic.js:488
+msgid "Drag tiled apps to another display"
+msgstr "ลากแอปที่จัดเรียงไปยังจออื่น"
+
+#: extension/windows/magnetic.js:511
+msgid "Resize columns between tiled apps; use arrow keys"
+msgstr "ปรับขนาดคอลัมน์ระหว่างแอปที่จัดเรียง · ใช้ปุ่มลูกศร"
+
+#: extension/windows/magnetic.js:511
+msgid "Resize rows between tiled apps; use arrow keys"
+msgstr "ปรับขนาดแถวระหว่างแอปที่จัดเรียง · ใช้ปุ่มลูกศร"
+
+#: extension/windows/magnetic.js:548
+msgid "These apps need more room"
+msgstr "แอปเหล่านี้ต้องการพื้นที่มากขึ้น"
+
+#. stands for a window with no name, in "Snap “this window”"
+#: extension/windows/snap.js:113
+msgid "this window"
+msgstr "หน้าต่างนี้"
+
+#: extension/windows/snap.js:149
+msgid "Focus a window first, then snap it"
+msgstr "เลือกหน้าต่างก่อน แล้วจึงจัดเรียง"
+
+#: extension/windows/snap.js:152
+#, stage-format
+msgid "Snap “{name}”"
+msgstr "จัดเรียง “{name}”"
+
+#: extension/windows/snap.js:153
+msgid "Pick where it goes. The other places are filled next."
+msgstr "เลือกตำแหน่งที่จะวาง ตำแหน่งอื่นจะถูกเติมต่อไป"
+
+#. snap assist's question; {zone} is where the window goes (left half, top right, …)
+#: extension/windows/snap.js:193
+#, stage-format
+msgid "Choose a window for the {zone}"
+msgstr "เลือกหน้าต่างสำหรับ{zone}"
+
+#. snap assist's question; {zone} is where the window goes (left half, top right, …)
+#: extension/windows/snap.js:193
+msgid "Esc leaves it empty"
+msgstr "Esc เพื่อเว้นว่างไว้"
+
+#: extension/windows/views.js:83
+#, stage-format
+msgid "Saved “{name}” · {n} window"
+msgid_plural "Saved “{name}” · {n} windows"
+msgstr[0] "บันทึก “{name}” แล้ว · {n} หน้าต่าง"
+
+#: extension/windows/views.js:89
+#, stage-format
+msgid "Forgot “{name}”"
+msgstr "ลืม “{name}” แล้ว"
+
+#. a saved window view being brought back: its name in quotation marks (use your language's own)
+#: extension/windows/views.js:122
+#, stage-format
+msgid "“{name}”"
+msgstr "“{name}”"
+
+#. a card's footer: how long it has waited for the user; {time} is a short time ("2 h")
+#: extension/world/card.js:142
+#, stage-format
+msgid "waiting {time}"
+msgstr "รอมา {time}"
+
+#. a card's state, small at its top right: it waits for the user ("needs you") or is only there to read ("reference")
+#: extension/world/card.js:146 extension/world/topbar.js:57
+msgid "needs you"
+msgstr "รอคุณ"
+
+#. a card's state, small at its top right: it waits for the user ("needs you") or is only there to read ("reference")
+#: extension/world/card.js:146
+msgid "reference"
+msgstr "อ้างอิง"
+
+#. a screen reader's name for an item a summary card lists; {item} is its words
+#: extension/world/card.js:190
+#, stage-format
+msgid "Open: {item}"
+msgstr "เปิด: {item}"
+
+#. a card's progress: {done} of its {n} steps are done ("6 / 8 steps")
+#: extension/world/card.js:231
+#, stage-format
+msgid "{done} / {n} steps"
+msgid_plural "{done} / {n} steps"
+msgstr[0] "{done} / {n} ขั้น"
+
+#. a card's current step, under its progress; {step} is the step's words (from Mantiq)
+#: extension/world/card.js:236
+#, stage-format
+msgid "blocked: {step}"
+msgstr "ติดขัด: {step}"
+
+#. a card's current step, under its progress; {step} is the step's words (from Mantiq)
+#: extension/world/card.js:236
+#, stage-format
+msgid "now: {step}"
+msgstr "ตอนนี้: {step}"
+
+#. a card's button back to the summary card it was opened from; keep the ‹ arrow
+#: extension/world/card.js:264
+msgid "‹  Back"
+msgstr "‹  กลับ"
+
+#. a card's button once its tap has gone to Mantiq; keep the ✓ at the start
+#: extension/world/card.js:385
+msgid "✓ Sent"
+msgstr "✓ ส่งแล้ว"
+
+#. a screen reader's name for an old card shown as a dot; {title} is the card's title, {age} how old it is; a click grows the dot back into its card
+#: extension/world/card.js:468
+#, stage-format
+msgid "{title}, {age}. Grow it back"
+msgstr "{title}, {age} ขยายกลับ"
+
+#. a chip at the screen's edge that flies the view to a place; {place} is its name
+#: extension/world/compass.js:38
+#, stage-format
+msgid "Fly to {place}, {n} items"
+msgid_plural "Fly to {place}, {n} items"
+msgstr[0] "บินไป {place}, {n} รายการ"
+
+#: extension/world/compass.js:39
+#, stage-format
+msgid "Fly to {place}"
+msgstr "บินไป {place}"
+
+#: extension/world/displays.js:192
+msgid "Move to this display"
+msgstr "ย้ายมาจอนี้"
+
+#: extension/world/displays.js:192
+#, stage-format
+msgid "Move to display {n}"
+msgstr "ย้ายไปจอ {n}"
+
+#: extension/world/history-panel.js:55 extension/world/history-panel.js:56
+msgid "Search every day"
+msgstr "ค้นหาทุกวัน"
+
+#: extension/world/history-panel.js:64
+msgid "More days above"
+msgstr "วันอื่น ๆ ด้านบน"
+
+#: extension/world/history-panel.js:65
+msgid "More days below"
+msgstr "วันอื่น ๆ ด้านล่าง"
+
+#. two lines under History's list of days
+#: extension/world/history-panel.js:68
+msgid ""
+"Kept by Mantiq on this computer\n"
+"Last 14 days"
+msgstr ""
+"Mantiq เก็บไว้บนคอมพิวเตอร์เครื่องนี้\n"
+"14 วันล่าสุด"
+
+#: extension/world/history-panel.js:82 extension/world/history-panel.js:83
+msgid "Find in this day"
+msgstr "ค้นหาในวันนี้"
+
+#: extension/world/history-panel.js:93
+msgid "Close History"
+msgstr "ปิดประวัติ"
+
+#: extension/world/history-panel.js:104
+msgid "Carry on where you left off:"
+msgstr "ทำต่อจากที่ค้างไว้:"
+
+#: extension/world/history-panel.js:105 extension/world/history-panel.js:105
+msgid "Continue in the Ask bar"
+msgstr "ทำต่อในแถบถาม"
+
+#. History's keys: the arrow keys change the day, Ctrl F finds, Esc closes; keep the key names
+#: extension/world/history-panel.js:108
+msgid "↑ ↓ days · Ctrl F find · Esc close"
+msgstr "↑ ↓ วัน · Ctrl F ค้นหา · Esc ปิด"
+
+#. Search every day found nothing; {words} is what the user typed
+#: extension/world/history-panel.js:170
+msgid "Looking…"
+msgstr "กำลังหา…"
+
+#. Search every day found nothing; {words} is what the user typed
+#: extension/world/history-panel.js:170
+#, stage-format
+msgid "No day has “{words}”."
+msgstr "ไม่มีวันไหนที่มี “{words}”"
+
+#. beside a day in History's list while searching every day: how many times the words are in it
+#: extension/world/history-panel.js:181
+#, stage-format
+msgid "{n} found"
+msgid_plural "{n} found"
+msgstr[0] "พบ {n}"
+
+#: extension/world/history-panel.js:205
+msgid "Nothing said on this day."
+msgstr "ไม่มีการพูดคุยในวันนี้"
+
+#: extension/world/history-panel.js:205
+msgid "Mantiq's Stage is not reached."
+msgstr "ติดต่อ Stage ของ Mantiq ไม่ได้"
+
+#: extension/world/history-panel.js:208 extension/world/history-panel.js:208
+msgid "Go to Today"
+msgstr "ไปที่วันนี้"
+
+#: extension/world/history-panel.js:237
+#, stage-format
+msgid "Go to the card {title}"
+msgstr "ไปที่การ์ด {title}"
+
+#. a button on a message in History: copy its words
+#: extension/world/history-panel.js:256 extension/world/history-panel.js:263 extension/world/settings-panel.js:864
+msgid "Copy"
+msgstr "คัดลอก"
+
+#. the Copy button once the code is on the clipboard
+#: extension/world/history-panel.js:258 extension/world/settings-panel.js:867
+msgid "Copied"
+msgstr "คัดลอกแล้ว"
+
+#: extension/world/history-panel.js:259
+msgid "Copy this message"
+msgstr "คัดลอกข้อความนี้"
+
+#: extension/world/history-panel.js:261
+msgid "Ask again"
+msgstr "ถามอีกครั้ง"
+
+#: extension/world/history-panel.js:261
+msgid "Ask this again"
+msgstr "ถามเรื่องนี้อีกครั้ง"
+
+#. the Memory place's heading, in capitals (what Mantiq remembers)
+#: extension/world/memory.js:35
+msgid "MEMORY"
+msgstr "ความทรงจำ"
+
+#: extension/world/memory.js:37 extension/world/memory.js:37
+msgid "Search what I remember"
+msgstr "ค้นหาสิ่งที่ฉันจำได้"
+
+#. a button: search Mantiq's memory for the words typed
+#: extension/world/memory.js:47 extension/world/settings-panel.js:1600
+msgid "Search"
+msgstr "ค้นหา"
+
+#: extension/world/memory.js:55
+msgid "Loading memory…"
+msgstr "กำลังโหลดความทรงจำ…"
+
+#: extension/world/memory.js:70
+#, stage-format
+msgid "{n} things remembered"
+msgid_plural "{n} things remembered"
+msgstr[0] "จำไว้ {n} เรื่อง"
+
+#: extension/world/memory.js:70
+msgid "Nothing remembered yet"
+msgstr "ยังไม่ได้จำอะไร"
+
+#: extension/world/memory.js:75
+msgid "Memory is not reachable. Reopen this place to try again."
+msgstr "เข้าถึงความทรงจำไม่ได้ เปิดสถานที่นี้ใหม่เพื่อลองอีกครั้ง"
+
+#. a heading in the Memory place, in capitals: a small map of what Mantiq remembers
+#: extension/world/memory.js:84
+msgid "THE MAP"
+msgstr "แผนที่"
+
+#. a screen reader's name for an area of the memory map; {zone} is its name
+#: extension/world/memory.js:111
+#, stage-format
+msgid "{zone}: {n} things. Open the map"
+msgid_plural "{zone}: {n} things. Open the map"
+msgstr[0] "{zone}: {n} เรื่อง เปิดแผนที่"
+
+#. headings in the Memory place, in capitals: what Mantiq learned lately, and the people it knows
+#: extension/world/memory.js:116
+msgid "LEARNED LATELY"
+msgstr "เรียนรู้เมื่อเร็ว ๆ นี้"
+
+#. headings in the Memory place, in capitals: what Mantiq learned lately, and the people it knows
+#: extension/world/memory.js:116
+msgid "Nothing dated yet"
+msgstr "ยังไม่มีอะไรที่ระบุวันที่"
+
+#: extension/world/memory.js:117
+msgid "PEOPLE"
+msgstr "ผู้คน"
+
+#: extension/world/memory.js:117
+msgid "No people yet"
+msgstr "ยังไม่มีใคร"
+
+#: extension/world/memory.js:131
+msgid "Searching…"
+msgstr "กำลังค้นหา…"
+
+#. a heading in capitals over what a memory search found; {words} is what the user typed
+#: extension/world/memory.js:141
+#, stage-format
+msgid "RESULTS · {words}"
+msgstr "ผลลัพธ์ · {words}"
+
+#: extension/world/memory.js:143
+msgid "Memory search is not reachable"
+msgstr "เข้าถึงการค้นหาความทรงจำไม่ได้"
+
+#: extension/world/memory.js:143
+msgid "No matching memories"
+msgstr "ไม่มีความทรงจำที่ตรงกัน"
+
+#. a small arrow over a list that scrolls (its name for screen readers): more rows above
+#: extension/world/scroll-arrows.js:39
+msgid "More above"
+msgstr "มีเพิ่มเติมด้านบน"
+
+#. a small arrow over a list that scrolls (its name for screen readers): more rows below
+#: extension/world/scroll-arrows.js:41
+msgid "More below"
+msgstr "มีเพิ่มเติมด้านล่าง"
+
+#. words Settings' search finds the Places section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:76
+msgid "needs you today in motion projects found library memory running apps applications world"
+msgstr "รอคุณ วันนี้ เคลื่อนไหว โครงการ พบ คลัง ความทรงจำ กำลังทำงาน แอป แอปพลิเคชัน โลก"
+
+#. words Settings' search finds the Look section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:78
+msgid "theme dark light panels transparent solid accent colour color background wallpaper stars drift motion animation app switch fly slide"
+msgstr "ธีม มืด สว่าง แผง โปร่งใส ทึบ สีเน้น สี สี พื้นหลัง ภาพพื้นหลัง ดาว ลอย การเคลื่อนไหว แอนิเมชัน แอป สลับ บิน เลื่อน"
+
+#. words Settings' search finds the Bar and apps section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:80
+msgid "bar layout centred edge system monitor cpu memory app strip dock pinned running side icon size super key home"
+msgstr "แถบ เลย์เอาต์ กึ่งกลาง ขอบ ระบบ ตัวเฝ้าดู cpu หน่วยความจำ แอป แถบแอป ด็อก ปักหมุด กำลังทำงาน ด้านข้าง ไอคอน ขนาด ปุ่ม super หน้าหลัก"
+
+#. words Settings' search finds the Touchpad section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:82
+msgid "swipe three fingers gestures"
+msgstr "ปัด สามนิ้ว ท่าทาง"
+
+#. words Settings' search finds the Displays section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:84
+msgid "monitor screen main second other"
+msgstr "จอภาพ หน้าจอ หลัก ที่สอง อื่น"
+
+#. words Settings' search finds the Add-ons section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:86
+msgid "add-ons media notifications bell clipboard magnetic tiling weather agenda watchlist"
+msgstr "ส่วนเสริม สื่อ การแจ้งเตือน กระดิ่ง คลิปบอร์ด แม่เหล็ก จัดเรียง สภาพอากาศ กำหนดการ รายการเฝ้าดู"
+
+#. words Settings' search finds the Privacy section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:88
+msgid "updates check download version error reports"
+msgstr "อัปเดต ตรวจสอบ ดาวน์โหลด รุ่น ข้อผิดพลาด รายงาน"
+
+#. words Settings' search finds Mantiq's AI engines section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:90
+msgid "ai engines provider model key second engine claude chatgpt ollama"
+msgstr "ai เอนจิน ผู้ให้บริการ โมเดล คีย์ ที่สอง เอนจิน claude chatgpt ollama"
+
+#. words Settings' search finds the Get Mantiq section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:92
+msgid "mantiq key install licence get"
+msgstr "mantiq คีย์ ติดตั้ง สัญญาอนุญาต รับ"
+
+#: extension/world/settings-panel.js:97 extension/world/settings-panel.js:98
+msgid "AI engines"
+msgstr "เอนจิน AI"
+
+#: extension/world/settings-panel.js:97 extension/world/settings-panel.js:99
+msgid "Voice"
+msgstr "เสียงพูด"
+
+#: extension/world/settings-panel.js:97
+msgid "Mail and calendar"
+msgstr "อีเมลและปฏิทิน"
+
+#: extension/world/settings-panel.js:97
+msgid "My day"
+msgstr "วันของฉัน"
+
+#: extension/world/settings-panel.js:98
+msgid "Claude, ChatGPT, an API key or a model on this computer."
+msgstr "Claude, ChatGPT, คีย์ API หรือโมเดลบนคอมพิวเตอร์เครื่องนี้"
+
+#: extension/world/settings-panel.js:99
+msgid "Talk to it; it can speak up when something moves."
+msgstr "คุยกับมันได้ · มันจะพูดขึ้นเมื่อมีอะไรเปลี่ยนแปลง"
+
+#: extension/world/settings-panel.js:100
+msgid "Mail and accounts"
+msgstr "อีเมลและบัญชี"
+
+#: extension/world/settings-panel.js:100
+msgid "It watches your mailboxes and tells you what matters."
+msgstr "มันเฝ้าดูกล่องจดหมายของคุณและบอกสิ่งที่สำคัญ"
+
+#: extension/world/settings-panel.js:101
+msgid "Routines"
+msgstr "กิจวัตร"
+
+#: extension/world/settings-panel.js:101
+msgid "A morning brief and a weekly review."
+msgstr "สรุปตอนเช้าและทบทวนประจำสัปดาห์"
+
+#: extension/world/settings-panel.js:102
+msgid "Places in the world"
+msgstr "สถานที่ในโลก"
+
+#: extension/world/settings-panel.js:102
+msgid "Needs you, Today, In motion, Projects, Found, Library, Memory."
+msgstr "รอคุณ, วันนี้, กำลังเคลื่อนไหว, โครงการ, พบ, คลัง, ความทรงจำ"
+
+#: extension/world/settings-panel.js:103
+msgid "Asks before acting"
+msgstr "ถามก่อนลงมือ"
+
+#: extension/world/settings-panel.js:103
+msgid "Nothing happens without your Approve."
+msgstr "ไม่มีอะไรเกิดขึ้นหากคุณไม่อนุมัติ"
+
+#. a tag on an add-on in Settings: it shows in Now (the quick panel); keep it short
+#: extension/world/settings-panel.js:107
+msgid "NOW"
+msgstr "NOW"
+
+#. a tag on an add-on in Settings: it shows on the bar; keep it short
+#: extension/world/settings-panel.js:109
+msgid "BAR"
+msgstr "แถบ"
+
+#. a tag on an add-on in Settings: it works with a keyboard shortcut; keep it short
+#: extension/world/settings-panel.js:111
+msgid "KEYS"
+msgstr "ปุ่ม"
+
+#. a tag on an add-on in Settings: it works in the zoomable world; keep it short
+#: extension/world/settings-panel.js:113
+msgid "WORLD"
+msgstr "โลก"
+
+#. a tag on an add-on in Settings: it is a widget on Home; keep it short
+#: extension/world/settings-panel.js:115
+msgid "WIDGET"
+msgstr "วิดเจ็ต"
+
+#. a tag on an add-on in Settings: it is a place in the world; keep it short
+#: extension/world/settings-panel.js:117
+msgid "PLACE"
+msgstr "สถานที่"
+
+#: extension/world/settings-panel.js:136 extension/world/settings-panel.js:137
+msgid "Search settings"
+msgstr "ค้นหาการตั้งค่า"
+
+#: extension/world/settings-panel.js:150
+msgid "More settings above"
+msgstr "การตั้งค่าเพิ่มเติมด้านบน"
+
+#: extension/world/settings-panel.js:151
+msgid "More settings below"
+msgstr "การตั้งค่าเพิ่มเติมด้านล่าง"
+
+#. a heading in Settings' side list, in capitals: Stage OS's own sections (Stage OS is a name)
+#: extension/world/settings-panel.js:159
+msgid "STAGE OS · THE DESKTOP"
+msgstr "STAGE OS · เดสก์ท็อป"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1117
+msgid "Places"
+msgstr "สถานที่"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1138
+msgid "Look"
+msgstr "รูปลักษณ์"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1211
+msgid "Bar and apps"
+msgstr "แถบและแอป"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1689
+msgid "Touchpad"
+msgstr "ทัชแพด"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1713
+msgid "Displays"
+msgstr "จอแสดงผล"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1751
+msgid "Add-ons"
+msgstr "ส่วนเสริม"
+
+#: extension/world/settings-panel.js:177
+msgid "Made by Invoxity Inc."
+msgstr "สร้างโดย Invoxity Inc."
+
+#: extension/world/settings-panel.js:181
+msgid "Stage OS · development copy"
+msgstr "Stage OS · สำเนาสำหรับพัฒนา"
+
+#: extension/world/settings-panel.js:192
+#, stage-format
+msgid "Write to support: {email}"
+msgstr "เขียนถึงฝ่ายสนับสนุน: {email}"
+
+#: extension/world/settings-panel.js:193
+msgid "The Invoxity website, opens a page"
+msgstr "เว็บไซต์ Invoxity เปิดหน้าเว็บ"
+
+#: extension/world/settings-panel.js:221
+msgid "Close Settings"
+msgstr "ปิดการตั้งค่า"
+
+#. a heading in Settings' side list, in capitals: Mantiq's sections (Mantiq is a name)
+#: extension/world/settings-panel.js:297
+msgid "MANTIQ · THE ASSISTANT"
+msgstr "MANTIQ · ผู้ช่วย"
+
+#: extension/world/settings-panel.js:309 extension/world/settings-panel.js:1277
+msgid "Mantiq and AI"
+msgstr "Mantiq และ AI"
+
+#: extension/world/settings-panel.js:313 extension/world/settings-panel.js:488 extension/world/world.js:136 extension/world/world.js:140 extension/world/world.js:1035
+msgid "Get Mantiq"
+msgstr "รับ Mantiq"
+
+#: extension/world/settings-panel.js:454
+#, stage-format
+msgid "Mantiq {version} is ready"
+msgstr "Mantiq {version} พร้อมแล้ว"
+
+#: extension/world/settings-panel.js:455
+#, stage-format
+msgid "You have {version}. Your memory, settings and licence stay."
+msgstr "คุณมี {version} ความทรงจำ การตั้งค่า และสัญญาอนุญาตของคุณยังอยู่"
+
+#: extension/world/settings-panel.js:456
+msgid "Your memory, settings and licence stay."
+msgstr "ความทรงจำ การตั้งค่า และสัญญาอนุญาตของคุณยังอยู่"
+
+#: extension/world/settings-panel.js:457 extension/world/settings-panel.js:457 extension/world/settings-panel.js:481 extension/world/settings-panel.js:481
+#, stage-format
+msgid "Update Mantiq to {version}"
+msgstr "อัปเดต Mantiq เป็น {version}"
+
+#: extension/world/settings-panel.js:467
+#, stage-format
+msgid "Updating Mantiq: {pct}%"
+msgstr "กำลังอัปเดต Mantiq: {pct}%"
+
+#. Mantiq's update is running (a row in Settings)
+#: extension/world/settings-panel.js:477
+msgid "Updating"
+msgstr "กำลังอัปเดต"
+
+#. Mantiq's update is running (a row in Settings)
+#: extension/world/settings-panel.js:477
+msgid "You can close Settings: it goes on."
+msgstr "คุณปิดการตั้งค่าได้: การอัปเดตจะดำเนินต่อไป"
+
+#. a button: it stops the update or install
+#: extension/world/settings-panel.js:479
+msgid "Stop updating Mantiq"
+msgstr "หยุดอัปเดต Mantiq"
+
+#: extension/world/settings-panel.js:489
+msgid "Mantiq isn't answering on this computer. Enter your Mantiq key to reinstall it: your memory, settings and licence stay."
+msgstr "Mantiq ไม่ตอบบนคอมพิวเตอร์เครื่องนี้ ใส่คีย์ Mantiq ของคุณเพื่อติดตั้งใหม่: ความทรงจำ การตั้งค่า และสัญญาอนุญาตของคุณยังอยู่"
+
+#: extension/world/settings-panel.js:490
+msgid "Your assistant, on this computer. Stage OS is free and works without it."
+msgstr "ผู้ช่วยของคุณ บนคอมพิวเตอร์เครื่องนี้ Stage OS ใช้ฟรีและทำงานได้โดยไม่ต้องมีมัน"
+
+#: extension/world/settings-panel.js:502 extension/world/settings-panel.js:511 extension/world/settings-panel.js:511
+msgid "Reinstall Mantiq"
+msgstr "ติดตั้ง Mantiq ใหม่"
+
+#: extension/world/settings-panel.js:502
+msgid "Have a Mantiq key?"
+msgstr "มีคีย์ Mantiq ไหม?"
+
+#: extension/world/settings-panel.js:503
+msgid "Enter it and Mantiq installs here: downloaded from account.invoxity.com, checked, and installed for you alone, without an admin password."
+msgstr "ใส่คีย์แล้ว Mantiq จะติดตั้งที่นี่: ดาวน์โหลดจาก account.invoxity.com ตรวจสอบ และติดตั้งสำหรับคุณคนเดียว โดยไม่ต้องใช้รหัสผ่านผู้ดูแล"
+
+#: extension/world/settings-panel.js:510
+msgid "Downloaded from account.invoxity.com, checked, and installed for you alone, without an admin password."
+msgstr "ดาวน์โหลดจาก account.invoxity.com ตรวจสอบ และติดตั้งสำหรับคุณคนเดียว โดยไม่ต้องใช้รหัสผ่านผู้ดูแล"
+
+#: extension/world/settings-panel.js:511 extension/world/settings-panel.js:511
+msgid "Install Mantiq"
+msgstr "ติดตั้ง Mantiq"
+
+#: extension/world/settings-panel.js:512
+msgid "Another key"
+msgstr "คีย์อื่น"
+
+#: extension/world/settings-panel.js:512 extension/world/settings-panel.js:512
+msgid "Use another key"
+msgstr "ใช้คีย์อื่น"
+
+#: extension/world/settings-panel.js:517
+msgid "Paste your Mantiq key"
+msgstr "วางคีย์ Mantiq ของคุณ"
+
+#: extension/world/settings-panel.js:517
+msgid "Mantiq key"
+msgstr "คีย์ Mantiq"
+
+#. a button beside the Mantiq key: it checks the key with the shop
+#: extension/world/settings-panel.js:525
+msgid "Check"
+msgstr "ตรวจสอบ"
+
+#. a button beside the Mantiq key: it checks the key with the shop
+#: extension/world/settings-panel.js:525
+msgid "Check this Mantiq key"
+msgstr "ตรวจสอบคีย์ Mantiq นี้"
+
+#: extension/world/settings-panel.js:526
+msgid "The key is checked with account.invoxity.com. It is not kept or shown here."
+msgstr "คีย์จะถูกตรวจสอบกับ account.invoxity.com และไม่ถูกเก็บหรือแสดงที่นี่"
+
+#: extension/world/settings-panel.js:538
+#, stage-format
+msgid "Installing Mantiq: {pct}%"
+msgstr "กำลังติดตั้ง Mantiq: {pct}%"
+
+#. Mantiq's install is running (a row in Settings)
+#: extension/world/settings-panel.js:549
+msgid "Installing"
+msgstr "กำลังติดตั้ง"
+
+#. Mantiq's install is running (a row in Settings)
+#: extension/world/settings-panel.js:549
+msgid "You can close Settings: it goes on, and the world shows how far it is."
+msgstr "คุณปิดการตั้งค่าได้: การติดตั้งจะดำเนินต่อไป และโลกจะแสดงความคืบหน้า"
+
+#: extension/world/settings-panel.js:550
+msgid "Stop installing Mantiq"
+msgstr "หยุดติดตั้ง Mantiq"
+
+#: extension/world/settings-panel.js:551
+msgid "No key yet?"
+msgstr "ยังไม่มีคีย์?"
+
+#: extension/world/settings-panel.js:551
+msgid "Mantiq keys come from account.invoxity.com."
+msgstr "คีย์ Mantiq ได้มาจาก account.invoxity.com"
+
+#: extension/world/settings-panel.js:552
+msgid "Get Mantiq ↗"
+msgstr "รับ Mantiq ↗"
+
+#: extension/world/settings-panel.js:552
+msgid "Get Mantiq, opens a page"
+msgstr "รับ Mantiq เปิดหน้าเว็บ"
+
+#: extension/world/settings-panel.js:554
+msgid "What Mantiq adds"
+msgstr "Mantiq เพิ่มอะไรให้"
+
+#: extension/world/settings-panel.js:670 extension/world/settings-panel.js:1281
+msgid "Reading the Stage…"
+msgstr "กำลังอ่าน Stage…"
+
+#: extension/world/settings-panel.js:683 extension/world/settings-panel.js:1290
+msgid "Main engine"
+msgstr "เอนจินหลัก"
+
+#: extension/world/settings-panel.js:683
+msgid "Show the main engine"
+msgstr "แสดงเอนจินหลัก"
+
+#: extension/world/settings-panel.js:683
+msgid "Second engine · on"
+msgstr "เอนจินที่สอง · เปิด"
+
+#: extension/world/settings-panel.js:683
+msgid "Second engine · off"
+msgstr "เอนจินที่สอง · ปิด"
+
+#: extension/world/settings-panel.js:683
+msgid "Show the second engine"
+msgstr "แสดงเอนจินที่สอง"
+
+#: extension/world/settings-panel.js:751
+msgid "Not saved: a number, please."
+msgstr "ไม่ได้บันทึก: โปรดใส่ตัวเลข"
+
+#. the name of the − button beside a number in Settings; {setting} is the setting's name
+#: extension/world/settings-panel.js:758
+#, stage-format
+msgid "{setting}: less"
+msgstr "{setting}: น้อยลง"
+
+#. the name of the + button beside a number in Settings; {setting} is the setting's name
+#: extension/world/settings-panel.js:762
+#, stage-format
+msgid "{setting}: more"
+msgstr "{setting}: มากขึ้น"
+
+#: extension/world/settings-panel.js:773 extension/world/settings-panel.js:967 extension/world/settings-panel.js:989 extension/world/settings-panel.js:1004
+#, stage-format
+msgid "Not saved: {reason}"
+msgstr "ไม่ได้บันทึก: {reason}"
+
+#: extension/world/settings-panel.js:773
+msgid "Not saved: not in the right form."
+msgstr "ไม่ได้บันทึก: รูปแบบไม่ถูกต้อง"
+
+#. the hint in a time field: hours and minutes, typed as digits like 07:30
+#: extension/world/settings-panel.js:788
+msgid "HH:MM"
+msgstr "HH:MM"
+
+#: extension/world/settings-panel.js:793
+msgid "Not saved: a time as HH:MM, like 07:30."
+msgstr "ไม่ได้บันทึก: ใส่เวลาเป็น HH:MM เช่น 07:30"
+
+#: extension/world/settings-panel.js:806
+msgid "Saved. Paste a new one to replace it"
+msgstr "บันทึกแล้ว วางอันใหม่เพื่อแทนที่"
+
+#: extension/world/settings-panel.js:806
+msgid "Paste it here"
+msgstr "วางที่นี่"
+
+#: extension/world/settings-panel.js:809 extension/world/settings-panel.js:1514
+#, stage-format
+msgid "Save the {name}"
+msgstr "บันทึก {name}"
+
+#: extension/world/settings-panel.js:815
+#, stage-format
+msgid "{name}, opens a page"
+msgstr "{name} เปิดหน้าเว็บ"
+
+#. the name of the button that confirms an action in Settings; {action} is the action's name (Remove, Pause…)
+#: extension/world/settings-panel.js:839
+#, stage-format
+msgid "{action}: yes"
+msgstr "{action}: ใช่"
+
+#: extension/world/settings-panel.js:868
+#, stage-format
+msgid "Copy {code}"
+msgstr "คัดลอก {code}"
+
+#: extension/world/settings-panel.js:879 extension/world/settings-panel.js:1020
+msgid "Working…"
+msgstr "กำลังทำงาน…"
+
+#: extension/world/settings-panel.js:882 extension/world/settings-panel.js:1025
+msgid "Did not work."
+msgstr "ไม่สำเร็จ"
+
+#: extension/world/settings-panel.js:882 extension/world/settings-panel.js:1025
+msgid "Done."
+msgstr "เสร็จแล้ว"
+
+#: extension/world/settings-panel.js:884 extension/world/settings-panel.js:1032 extension/world/settings-panel.js:1437
+#, stage-format
+msgid "Did not work: {reason}"
+msgstr "ไม่สำเร็จ: {reason}"
+
+#: extension/world/settings-panel.js:951
+#, stage-format
+msgid "{field}: a time as HH:MM, like 07:30."
+msgstr "{field}: ใส่เวลาเป็น HH:MM เช่น 07:30"
+
+#: extension/world/settings-panel.js:952
+#, stage-format
+msgid "{field}: not in the right form."
+msgstr "{field}: รูปแบบไม่ถูกต้อง"
+
+#: extension/world/settings-panel.js:952
+#, stage-format
+msgid "{field}: please fill it in."
+msgstr "{field}: โปรดกรอก"
+
+#: extension/world/settings-panel.js:960 extension/world/settings-panel.js:997
+msgid "Checking…"
+msgstr "กำลังตรวจสอบ…"
+
+#: extension/world/settings-panel.js:965 extension/world/settings-panel.js:1001
+msgid "Saved."
+msgstr "บันทึกแล้ว"
+
+#: extension/world/settings-panel.js:1117
+msgid "What the world shows. Switch off what you don't use; nothing is deleted."
+msgstr "สิ่งที่โลกแสดง ปิดสิ่งที่คุณไม่ใช้ได้ ไม่มีอะไรถูกลบ"
+
+#. tags on a place in Settings, in capitals: it needs Mantiq / it cannot be switched off
+#: extension/world/settings-panel.js:1125
+msgid "WITH MANTIQ"
+msgstr "ใช้กับ MANTIQ"
+
+#. tags on a place in Settings, in capitals: it needs Mantiq / it cannot be switched off
+#: extension/world/settings-panel.js:1125
+msgid "ALWAYS ON"
+msgstr "เปิดเสมอ"
+
+#: extension/world/settings-panel.js:1126
+#, stage-format
+msgid "Show {place}"
+msgstr "แสดง {place}"
+
+#: extension/world/settings-panel.js:1131
+msgid "Always there"
+msgstr "มีอยู่เสมอ"
+
+#: extension/world/settings-panel.js:1133
+msgid "From Mantiq"
+msgstr "จาก Mantiq"
+
+#: extension/world/settings-panel.js:1138
+msgid "How Stage OS looks. Dark Style in Now switches it too."
+msgstr "รูปลักษณ์ของ Stage OS สวิตช์รูปแบบมืดใน Now ก็เปลี่ยนได้เช่นกัน"
+
+#: extension/world/settings-panel.js:1140
+msgid "Theme"
+msgstr "ธีม"
+
+#. the theme's choices; Dark Style is GNOME's own switch of that name
+#: extension/world/settings-panel.js:1144
+msgid "Follow Dark Style"
+msgstr "ตามรูปแบบมืด"
+
+#. the theme's choices; Dark Style is GNOME's own switch of that name
+#: extension/world/settings-panel.js:1144
+msgid "Light"
+msgstr "สว่าง"
+
+#. the theme's choices; Dark Style is GNOME's own switch of that name
+#: extension/world/settings-panel.js:1144
+msgid "Dark"
+msgstr "มืด"
+
+#: extension/world/settings-panel.js:1145
+#, stage-format
+msgid "Theme: {name}"
+msgstr "ธีม: {name}"
+
+#. a card in Settings › Look: the panels' surfaces (solid or transparent)
+#: extension/world/settings-panel.js:1164
+msgid "Surfaces"
+msgstr "พื้นผิว"
+
+#: extension/world/settings-panel.js:1165
+msgid "Panels"
+msgstr "แผง"
+
+#: extension/world/settings-panel.js:1165
+msgid "Transparent: the bar, cards, Now and menus let the background show through."
+msgstr "โปร่งใส: แถบ การ์ด Now และเมนู จะเห็นพื้นหลังทะลุผ่าน"
+
+#: extension/world/settings-panel.js:1166
+msgid "Solid"
+msgstr "ทึบ"
+
+#: extension/world/settings-panel.js:1166
+msgid "Transparent"
+msgstr "โปร่งใส"
+
+#. a card in Settings › Look: the accent colour
+#: extension/world/settings-panel.js:1169
+msgid "Accent"
+msgstr "สีเน้น"
+
+#: extension/world/settings-panel.js:1172
+#, stage-format
+msgid "Accent: {name}"
+msgstr "สีเน้น: {name}"
+
+#: extension/world/settings-panel.js:1182
+msgid "What the accent colours"
+msgstr "สีเน้นใช้กับอะไร"
+
+#: extension/world/settings-panel.js:1182
+msgid "What needs you, Approve and the counts. Everything else stays grey."
+msgstr "สิ่งที่รอคุณ อนุมัติ และตัวเลขต่าง ๆ ส่วนอื่นยังเป็นสีเทา"
+
+#: extension/world/settings-panel.js:1183
+msgid "Background"
+msgstr "พื้นหลัง"
+
+#: extension/world/settings-panel.js:1187
+#, stage-format
+msgid "Background: {name}"
+msgstr "พื้นหลัง: {name}"
+
+#: extension/world/settings-panel.js:1199
+msgid "Drifts with the world"
+msgstr "ลอยไปตามโลก"
+
+#: extension/world/settings-panel.js:1199
+msgid "It moves a little as you pan and zoom."
+msgstr "ขยับเล็กน้อยเมื่อคุณเลื่อนและซูม"
+
+#: extension/world/settings-panel.js:1200
+msgid "Background drifts"
+msgstr "พื้นหลังลอย"
+
+#. a card in Settings › Look: animations
+#: extension/world/settings-panel.js:1202
+msgid "Motion"
+msgstr "การเคลื่อนไหว"
+
+#: extension/world/settings-panel.js:1203 extension/world/settings-panel.js:1204
+msgid "Smooth motion"
+msgstr "การเคลื่อนไหวนุ่มนวล"
+
+#: extension/world/settings-panel.js:1203
+msgid "Off: the world jumps instead of flying."
+msgstr "ปิด: โลกจะกระโดดแทนการบิน"
+
+#: extension/world/settings-panel.js:1205
+msgid "App switch"
+msgstr "สลับแอป"
+
+#: extension/world/settings-panel.js:1205
+msgid "How the camera goes from one app to the next: flies, glides sideways, or the app comes at once."
+msgstr "วิธีที่กล้องไปจากแอปหนึ่งสู่แอปถัดไป: บิน เลื่อนด้านข้าง หรือแอปมาทันที"
+
+#. how the camera moves to the next app: it flies, it slides sideways, or it is there at once
+#: extension/world/settings-panel.js:1207
+msgid "Fly"
+msgstr "บิน"
+
+#. how the camera moves to the next app: it flies, it slides sideways, or it is there at once
+#: extension/world/settings-panel.js:1207
+msgid "Slide"
+msgstr "เลื่อน"
+
+#. how the camera moves to the next app: it flies, it slides sideways, or it is there at once
+#: extension/world/settings-panel.js:1207
+msgid "Instant"
+msgstr "ทันที"
+
+#: extension/world/settings-panel.js:1211
+msgid "The bar at the bottom and the app strip."
+msgstr "แถบด้านล่างและแถบแอป"
+
+#: extension/world/settings-panel.js:1212
+msgid "The bar"
+msgstr "แถบ"
+
+#: extension/world/settings-panel.js:1213
+msgid "Layout"
+msgstr "เลย์เอาต์"
+
+#: extension/world/settings-panel.js:1213
+msgid "Centred floats in the middle; edge to edge runs along the whole bottom, the ask field in its middle."
+msgstr "กึ่งกลาง ลอยอยู่ตรงกลาง · ขอบจรดขอบ ยาวตลอดด้านล่าง โดยมีช่องถามอยู่ตรงกลาง"
+
+#: extension/world/settings-panel.js:1214
+msgid "Centred"
+msgstr "กึ่งกลาง"
+
+#: extension/world/settings-panel.js:1214
+msgid "Edge to edge"
+msgstr "ขอบจรดขอบ"
+
+#: extension/world/settings-panel.js:1215
+msgid "CPU, memory, disk and network: on the bar beside the battery (a click shows the rest), or as a live card in This laptop."
+msgstr "CPU หน่วยความจำ ดิสก์ และเครือข่าย: บนแถบข้างแบตเตอรี่ (คลิกเพื่อดูที่เหลือ) หรือเป็นการ์ดสดใน แล็ปท็อปนี้"
+
+#. where the system monitor shows: nowhere, on the bar, or as a card
+#: extension/world/settings-panel.js:1217
+msgid "On the bar"
+msgstr "บนแถบ"
+
+#. where the system monitor shows: nowhere, on the bar, or as a card
+#: extension/world/settings-panel.js:1217
+msgid "A card"
+msgstr "การ์ด"
+
+#. a row in Settings › Bar and apps: which apps the app strip shows
+#: extension/world/settings-panel.js:1220
+msgid "Shows"
+msgstr "แสดง"
+
+#. a row in Settings › Bar and apps: which apps the app strip shows
+#: extension/world/settings-panel.js:1220
+msgid "Pinned apps stay even when closed; a mark shows which are open."
+msgstr "แอปที่ปักหมุดจะอยู่แม้ปิดแล้ว มีเครื่องหมายบอกว่าแอปไหนเปิดอยู่"
+
+#: extension/world/settings-panel.js:1221
+msgid "Pinned and running"
+msgstr "ปักหมุดและกำลังทำงาน"
+
+#: extension/world/settings-panel.js:1221
+msgid "Running only"
+msgstr "เฉพาะที่กำลังทำงาน"
+
+#. a row in Settings › Bar and apps: where the app strip is
+#: extension/world/settings-panel.js:1223
+msgid "Where"
+msgstr "ตำแหน่ง"
+
+#. a row in Settings › Bar and apps: where the app strip is
+#: extension/world/settings-panel.js:1223
+msgid "A strip at the left or right edge of the screen, or in the bar after the mark, with Ask in its middle."
+msgstr "แถบที่ขอบซ้ายหรือขวาของหน้าจอ หรือในแถบหลังเครื่องหมาย โดยมีช่องถามอยู่ตรงกลาง"
+
+#: extension/world/settings-panel.js:1224
+msgid "Left edge"
+msgstr "ขอบซ้าย"
+
+#: extension/world/settings-panel.js:1224
+msgid "Right edge"
+msgstr "ขอบขวา"
+
+#: extension/world/settings-panel.js:1224
+msgid "In the bar"
+msgstr "ในแถบ"
+
+#: extension/world/settings-panel.js:1225
+msgid "Icon size"
+msgstr "ขนาดไอคอน"
+
+#: extension/world/settings-panel.js:1225
+msgid "In the strip and in Applications (in the bar, at most medium)."
+msgstr "ในแถบแอปและใน แอปพลิเคชัน (ในแถบ ใหญ่สุดคือขนาดกลาง)"
+
+#: extension/world/settings-panel.js:1226
+msgid "Small"
+msgstr "เล็ก"
+
+#: extension/world/settings-panel.js:1226
+msgid "Large"
+msgstr "ใหญ่"
+
+#: extension/world/settings-panel.js:1227
+msgid "Super key"
+msgstr "ปุ่ม Super"
+
+#: extension/world/settings-panel.js:1228
+msgid "Home while apps are open"
+msgstr "หน้าหลักขณะมีแอปเปิดอยู่"
+
+#: extension/world/settings-panel.js:1228
+msgid "Where Super goes, and where the world comes back after anything closes. A second Super goes to the other."
+msgstr "ที่ที่ Super พาไป และที่ที่โลกกลับมาหลังปิดอะไรก็ตาม กด Super อีกครั้งเพื่อไปอีกที่หนึ่ง"
+
+#: extension/world/settings-panel.js:1229
+msgid "Stage home"
+msgstr "หน้าหลักของ Stage"
+
+#: extension/world/settings-panel.js:1277
+msgid "Which engine answers you, and the one that answers when it can't."
+msgstr "เอนจินไหนตอบคุณ และเอนจินที่ตอบแทนเมื่อตัวหลักตอบไม่ได้"
+
+#: extension/world/settings-panel.js:1282
+msgid "Mantiq's Stage has not loaded its engines yet: it shows them after its next restart."
+msgstr "Stage ของ Mantiq ยังไม่ได้โหลดเอนจิน: จะแสดงหลังเริ่มใหม่ครั้งถัดไป"
+
+#: extension/world/settings-panel.js:1283
+#, stage-format
+msgid "The Stage is not reached: {reason}"
+msgstr "ติดต่อ Stage ไม่ได้: {reason}"
+
+#: extension/world/settings-panel.js:1290
+msgid "Second engine"
+msgstr "เอนจินที่สอง"
+
+#: extension/world/settings-panel.js:1309
+msgid "Answers at once when the main engine can't: its usage limit, a sign-in that ran out, or the local model not running. It answers without tools, mail or files, and says so."
+msgstr "ตอบทันทีเมื่อเอนจินหลักตอบไม่ได้: ใช้ครบโควตา การลงชื่อเข้าหมดอายุ หรือโมเดลในเครื่องไม่ได้ทำงาน มันจะตอบโดยไม่มีเครื่องมือ อีเมล หรือแฟ้ม และจะบอกไว้ด้วย"
+
+#: extension/world/settings-panel.js:1319
+#, stage-format
+msgid "→ Using {engine} ({model}), falling back to {second}."
+msgstr "→ ใช้ {engine} ({model}) สำรองด้วย {second}"
+
+#: extension/world/settings-panel.js:1319
+#, stage-format
+msgid "→ Using {engine} ({model}), with no fallback (the second engine is off)."
+msgstr "→ ใช้ {engine} ({model}) ไม่มีสำรอง (เอนจินที่สองปิดอยู่)"
+
+#: extension/world/settings-panel.js:1320
+#, stage-format
+msgid "→ Using {engine}, falling back to {second}."
+msgstr "→ ใช้ {engine} สำรองด้วย {second}"
+
+#: extension/world/settings-panel.js:1320
+#, stage-format
+msgid "→ Using {engine}, with no fallback (the second engine is off)."
+msgstr "→ ใช้ {engine} ไม่มีสำรอง (เอนจินที่สองปิดอยู่)"
+
+#: extension/world/settings-panel.js:1327
+#, stage-format
+msgid "Mantiq is restarting to switch to {engine}…"
+msgstr "Mantiq กำลังเริ่มใหม่เพื่อสลับไปใช้ {engine}…"
+
+#: extension/world/settings-panel.js:1329
+#, stage-format
+msgid "Not switched yet: {reason}."
+msgstr "ยังไม่ได้สลับ: {reason}"
+
+#: extension/world/settings-panel.js:1331
+#, stage-format
+msgid "{engine} is at its usage limit until {until}. The second engine is answering for now."
+msgstr "{engine} ใช้ครบโควตาจนถึง {until} ตอนนี้เอนจินที่สองตอบแทนไปก่อน"
+
+#: extension/world/settings-panel.js:1332
+#, stage-format
+msgid "{engine} is at its usage limit until {until}. Messages wait until then."
+msgstr "{engine} ใช้ครบโควตาจนถึง {until} ข้อความจะรอจนถึงตอนนั้น"
+
+#: extension/world/settings-panel.js:1335
+#, stage-format
+msgid "{engine}: its sign-in ran out. The second engine is answering for now."
+msgstr "{engine}: การลงชื่อเข้าหมดอายุ ตอนนี้เอนจินที่สองตอบแทนไปก่อน"
+
+#: extension/world/settings-panel.js:1336
+#, stage-format
+msgid "{engine}: its sign-in ran out. Messages wait for a sign-in."
+msgstr "{engine}: การลงชื่อเข้าหมดอายุ ข้อความจะรอการลงชื่อเข้า"
+
+#: extension/world/settings-panel.js:1338
+#, stage-format
+msgid "{engine} is answering."
+msgstr "{engine} กำลังตอบ"
+
+#: extension/world/settings-panel.js:1346
+msgid "This Stage can't switch its main engine yet: it can after its next restart."
+msgstr "Stage นี้ยังสลับเอนจินหลักไม่ได้: จะทำได้หลังเริ่มใหม่ครั้งถัดไป"
+
+#: extension/world/settings-panel.js:1347
+msgid "This Stage can't choose the second engine this way yet: it can after its next restart."
+msgstr "Stage นี้ยังเลือกเอนจินที่สองด้วยวิธีนี้ไม่ได้: จะทำได้หลังเริ่มใหม่ครั้งถัดไป"
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/world/settings-panel.js:1354
+msgid "API key"
+msgstr "คีย์ API"
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/world/settings-panel.js:1354
+msgid "Custom endpoint"
+msgstr "ปลายทางกำหนดเอง"
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/world/settings-panel.js:1354
+msgid "Local model"
+msgstr "โมเดลในเครื่อง"
+
+#: extension/world/settings-panel.js:1363
+msgid "The second engine is off"
+msgstr "เอนจินที่สองปิดอยู่"
+
+#: extension/world/settings-panel.js:1363
+msgid "A message waits for the main engine when it can't answer."
+msgstr "ข้อความจะรอเอนจินหลักเมื่อมันตอบไม่ได้"
+
+#: extension/world/settings-panel.js:1369
+msgid "This is the main engine too: it can't stand in for itself. Choose another one."
+msgstr "นี่คือเอนจินหลักด้วย: มันแทนตัวเองไม่ได้ เลือกอันอื่น"
+
+#: extension/world/settings-panel.js:1375
+msgid "Signed in with your plan"
+msgstr "ลงชื่อเข้าด้วยแผนของคุณแล้ว"
+
+#: extension/world/settings-panel.js:1375
+#, stage-format
+msgid "Signed in with {method}"
+msgstr "ลงชื่อเข้าด้วย {method} แล้ว"
+
+#: extension/world/settings-panel.js:1376
+msgid "Not signed in"
+msgstr "ยังไม่ได้ลงชื่อเข้า"
+
+#: extension/world/settings-panel.js:1376
+msgid "Sign-in not known"
+msgstr "ไม่ทราบสถานะการลงชื่อเข้า"
+
+#. a tag, in capitals: this engine or model is the one in use
+#: extension/world/settings-panel.js:1379 extension/world/settings-panel.js:1419 extension/world/settings-panel.js:1435 extension/world/settings-panel.js:1569
+msgid "IN USE"
+msgstr "กำลังใช้"
+
+#. a button: use this engine or model
+#: extension/world/settings-panel.js:1381 extension/world/settings-panel.js:1419 extension/world/settings-panel.js:1435 extension/world/settings-panel.js:1571
+msgid "Use"
+msgstr "ใช้"
+
+#. a button: use this engine or model
+#: extension/world/settings-panel.js:1381 extension/world/settings-panel.js:1417 extension/world/settings-panel.js:1419 extension/world/settings-panel.js:1571
+#, stage-format
+msgid "Use {name}"
+msgstr "ใช้ {name}"
+
+#: extension/world/settings-panel.js:1383
+msgid "Sign in"
+msgstr "ลงชื่อเข้า"
+
+#: extension/world/settings-panel.js:1384
+#, stage-format
+msgid "Sign in to {name}"
+msgstr "ลงชื่อเข้า {name}"
+
+#. a button: it opens the Codex sign-in page
+#: extension/world/settings-panel.js:1392
+msgid "Open the Codex sign-in page"
+msgstr "เปิดหน้าลงชื่อเข้า Codex"
+
+#. {code} is a code to type on the sign-in page at {url}
+#: extension/world/settings-panel.js:1395
+#, stage-format
+msgid "Codex sign-in: enter {code}"
+msgstr "ลงชื่อเข้า Codex: ใส่ {code}"
+
+#. {code} is a code to type on the sign-in page at {url}
+#: extension/world/settings-panel.js:1395
+#, stage-format
+msgid "at {url}"
+msgstr "ที่ {url}"
+
+#: extension/world/settings-panel.js:1397
+#, stage-format
+msgid "Codex sign-in did not work: {reason}"
+msgstr "ลงชื่อเข้า Codex ไม่สำเร็จ: {reason}"
+
+#. a heading, in capitals: the AI model to use
+#: extension/world/settings-panel.js:1401 extension/world/settings-panel.js:1412
+msgid "MODEL"
+msgstr "โมเดล"
+
+#. a heading, in capitals: the API providers to choose from and how many there are
+#: extension/world/settings-panel.js:1407
+#, stage-format
+msgid "PROVIDER · {n} AVAILABLE"
+msgid_plural "PROVIDER · {n} AVAILABLE"
+msgstr[0] "ผู้ให้บริการ · มี {n} ราย"
+
+#. a note beside an API provider: its API key is saved on this computer
+#: extension/world/settings-panel.js:1409
+msgid "key saved"
+msgstr "บันทึกคีย์แล้ว"
+
+#. a note beside an API provider: its API key is saved on this computer
+#: extension/world/settings-panel.js:1409
+msgid "Provider"
+msgstr "ผู้ให้บริการ"
+
+#: extension/world/settings-panel.js:1411
+#, stage-format
+msgid "{provider} API key"
+msgstr "คีย์ API ของ {provider}"
+
+#: extension/world/settings-panel.js:1416
+#, stage-format
+msgid "Mantiq answers through {provider}"
+msgstr "Mantiq ตอบผ่าน {provider}"
+
+#: extension/world/settings-panel.js:1417
+#, stage-format
+msgid "Use {name} · {model}"
+msgstr "ใช้ {name} · {model}"
+
+#: extension/world/settings-panel.js:1418
+msgid "Save the key first."
+msgstr "บันทึกคีย์ก่อน"
+
+#: extension/world/settings-panel.js:1418
+msgid "Choose a model first."
+msgstr "เลือกโมเดลก่อน"
+
+#: extension/world/settings-panel.js:1418 extension/world/settings-panel.js:1434
+msgid "Mantiq switches now; the conversation starts fresh."
+msgstr "Mantiq สลับทันที บทสนทนาจะเริ่มใหม่"
+
+#. a heading, in capitals: a custom AI endpoint's address
+#: extension/world/settings-panel.js:1425
+msgid "ENDPOINT"
+msgstr "ปลายทาง"
+
+#. the hint in the endpoint address field; keep the two addresses as they are
+#: extension/world/settings-panel.js:1427
+msgid "https://…/v1  (or http://127.0.0.1:… on this laptop)"
+msgstr "https://…/v1  (หรือ http://127.0.0.1:… บนแล็ปท็อปนี้)"
+
+#. the hint in the endpoint address field; keep the two addresses as they are
+#: extension/world/settings-panel.js:1427
+msgid "Endpoint address"
+msgstr "ที่อยู่ปลายทาง"
+
+#. a row: which API the custom endpoint speaks (Anthropic's or OpenAI Responses)
+#: extension/world/settings-panel.js:1429
+msgid "It speaks"
+msgstr "ใช้โปรโตคอล"
+
+#. a row: which API the custom endpoint speaks (Anthropic's or OpenAI Responses)
+#: extension/world/settings-panel.js:1429
+msgid "Claude Code runs an Anthropic-style endpoint; Codex runs an OpenAI Responses one."
+msgstr "Claude Code ใช้ปลายทางแบบ Anthropic ส่วน Codex ใช้แบบ OpenAI Responses"
+
+#: extension/world/settings-panel.js:1431
+msgid "Model name, e.g. qwen3-coder"
+msgstr "ชื่อโมเดล เช่น qwen3-coder"
+
+#: extension/world/settings-panel.js:1431 extension/world/settings-panel.js:1522 extension/world/settings-panel.js:1522
+msgid "Model name"
+msgstr "ชื่อโมเดล"
+
+#: extension/world/settings-panel.js:1432
+msgid "Endpoint key (if it needs one)"
+msgstr "คีย์ปลายทาง (ถ้าต้องใช้)"
+
+#: extension/world/settings-panel.js:1434
+msgid "Mantiq answers through this endpoint"
+msgstr "Mantiq ตอบผ่านปลายทางนี้"
+
+#: extension/world/settings-panel.js:1434 extension/world/settings-panel.js:1435
+msgid "Use this endpoint"
+msgstr "ใช้ปลายทางนี้"
+
+#: extension/world/settings-panel.js:1508
+msgid "Saved. Paste a new key to replace it"
+msgstr "บันทึกแล้ว วางคีย์ใหม่เพื่อแทนที่"
+
+#: extension/world/settings-panel.js:1508
+msgid "Paste the key"
+msgstr "วางคีย์"
+
+#: extension/world/settings-panel.js:1515
+#, stage-format
+msgid "Remove the {name}"
+msgstr "ถอด {name} ออก"
+
+#: extension/world/settings-panel.js:1516
+msgid "Stored on this laptop only. Billed per token by the provider."
+msgstr "เก็บไว้บนแล็ปท็อปนี้เท่านั้น ผู้ให้บริการคิดค่าบริการตามโทเค็น"
+
+#: extension/world/settings-panel.js:1532
+#, stage-format
+msgid "Asking {provider} for its models…"
+msgstr "กำลังขอรายชื่อโมเดลจาก {provider}…"
+
+#. a model's size in gigabytes, e.g. "4.7 GB"
+#: extension/world/settings-panel.js:1552
+#, stage-format
+msgid "{size} GB"
+msgstr "{size} GB"
+
+#: extension/world/settings-panel.js:1553
+msgid "Runs on this laptop through Ollama: nothing leaves it. A small model is slower and less sure than a plan or a provider."
+msgstr "ทำงานบนแล็ปท็อปนี้ผ่าน Ollama: ไม่มีอะไรออกไปจากเครื่อง โมเดลเล็กจะช้ากว่าและแม่นยำน้อยกว่าแผนหรือผู้ให้บริการ"
+
+#: extension/world/settings-panel.js:1561
+msgid "MODELS ON THIS LAPTOP"
+msgstr "โมเดลบนแล็ปท็อปนี้"
+
+#. keep the command (systemctl --user start ollama) as it is
+#: extension/world/settings-panel.js:1564
+msgid "Ollama is not running"
+msgstr "Ollama ไม่ได้ทำงาน"
+
+#. keep the command (systemctl --user start ollama) as it is
+#: extension/world/settings-panel.js:1564
+msgid "It runs as your user: systemctl --user start ollama"
+msgstr "มันทำงานในนามผู้ใช้ของคุณ: systemctl --user start ollama"
+
+#: extension/world/settings-panel.js:1566
+msgid "No model yet"
+msgstr "ยังไม่มีโมเดล"
+
+#: extension/world/settings-panel.js:1566
+msgid "Find one below and download it."
+msgstr "ค้นหาด้านล่างแล้วดาวน์โหลด"
+
+#: extension/world/settings-panel.js:1580
+#, stage-format
+msgid "Downloading {name}"
+msgstr "กำลังดาวน์โหลด {name}"
+
+#: extension/world/settings-panel.js:1580
+#, stage-format
+msgid "Failed: {reason}"
+msgstr "ล้มเหลว: {reason}"
+
+#. a model's download; {status} is Ollama's own word for the step
+#: extension/world/settings-panel.js:1582
+#, stage-format
+msgid "{status} · {pct}% of {size}"
+msgstr "{status} · {pct}% จาก {size}"
+
+#: extension/world/settings-panel.js:1593
+msgid "FIND A MODEL"
+msgstr "ค้นหาโมเดล"
+
+#: extension/world/settings-panel.js:1595
+msgid "Search models, e.g. qwen, llama, gemma"
+msgstr "ค้นหาโมเดล เช่น qwen, llama, gemma"
+
+#: extension/world/settings-panel.js:1603
+msgid "Searching ollama.com…"
+msgstr "กำลังค้นหาใน ollama.com…"
+
+#: extension/world/settings-panel.js:1604
+#, stage-format
+msgid "Search did not work: {reason}"
+msgstr "การค้นหาไม่สำเร็จ: {reason}"
+
+#: extension/world/settings-panel.js:1605
+msgid "Nothing found."
+msgstr "ไม่พบอะไร"
+
+#. tags on a model found on ollama.com: no size of it fits this laptop / it comes in one size only
+#: extension/world/settings-panel.js:1610
+msgid "too big for this laptop"
+msgstr "ใหญ่เกินไปสำหรับแล็ปท็อปนี้"
+
+#. tags on a model found on ollama.com: no size of it fits this laptop / it comes in one size only
+#: extension/world/settings-panel.js:1610
+msgid "one size"
+msgstr "ขนาดเดียว"
+
+#: extension/world/settings-panel.js:1613 extension/world/settings-panel.js:1617
+#, stage-format
+msgid "Download {name}"
+msgstr "ดาวน์โหลด {name}"
+
+#: extension/world/settings-panel.js:1642
+msgid "Up to date."
+msgstr "เป็นรุ่นล่าสุดแล้ว"
+
+#. a card for a newer Stage OS; {version} is its number ("1.2.31")
+#: extension/world/settings-panel.js:1646 extension/world/settings-panel.js:1668 extension/world/world.js:1188
+#, stage-format
+msgid "Stage OS {version} is available"
+msgstr "มี Stage OS {version} แล้ว"
+
+#: extension/world/settings-panel.js:1649 extension/world/settings-panel.js:1671
+#, stage-format
+msgid "Download Stage OS {version}"
+msgstr "ดาวน์โหลด Stage OS {version}"
+
+#: extension/world/settings-panel.js:1652
+msgid "Open the downloaded file to install it, then log out and back in."
+msgstr "เปิดไฟล์ที่ดาวน์โหลดเพื่อติดตั้ง จากนั้นออกจากระบบแล้วเข้าใหม่"
+
+#: extension/world/settings-panel.js:1660
+msgid "What Stage OS sends from this computer. Nothing, unless you turn it on here."
+msgstr "สิ่งที่ Stage OS ส่งออกจากคอมพิวเตอร์เครื่องนี้ ไม่มีอะไรเลย เว้นแต่คุณจะเปิดที่นี่"
+
+#: extension/world/settings-panel.js:1662
+msgid "Updates"
+msgstr "อัปเดต"
+
+#: extension/world/settings-panel.js:1663 extension/world/settings-panel.js:1665
+msgid "Check for Stage OS updates"
+msgstr "ตรวจหาอัปเดต Stage OS"
+
+#: extension/world/settings-panel.js:1664
+msgid "Once a day, ask account.invoxity.com for the newest Stage OS version number. Nothing about you is sent. Stage OS never installs anything by itself."
+msgstr "วันละครั้ง ถาม account.invoxity.com ถึงหมายเลขรุ่นใหม่ล่าสุดของ Stage OS ไม่มีข้อมูลเกี่ยวกับคุณถูกส่งไป Stage OS ไม่ติดตั้งอะไรเองเลย"
+
+#: extension/world/settings-panel.js:1668
+msgid "Stage OS updates"
+msgstr "อัปเดต Stage OS"
+
+#: extension/world/settings-panel.js:1669
+msgid "Download it, open the downloaded file to install it, then log out and back in."
+msgstr "ดาวน์โหลด เปิดไฟล์ที่ดาวน์โหลดเพื่อติดตั้ง จากนั้นออกจากระบบแล้วเข้าใหม่"
+
+#: extension/world/settings-panel.js:1670
+#, stage-format
+msgid "This is Stage OS {version}."
+msgstr "นี่คือ Stage OS {version}"
+
+#: extension/world/settings-panel.js:1670
+msgid "This is Stage OS."
+msgstr "นี่คือ Stage OS"
+
+#. a button in Settings › Privacy: ask now whether a newer Stage OS is out
+#: extension/world/settings-panel.js:1674
+msgid "Check now"
+msgstr "ตรวจสอบเดี๋ยวนี้"
+
+#. a button in Settings › Privacy: ask now whether a newer Stage OS is out
+#: extension/world/settings-panel.js:1674
+msgid "Check for a newer Stage OS now"
+msgstr "ตรวจหา Stage OS ที่ใหม่กว่าเดี๋ยวนี้"
+
+#: extension/world/settings-panel.js:1679 extension/world/settings-panel.js:1681
+msgid "Beta testing"
+msgstr "ทดสอบเบต้า"
+
+#: extension/world/settings-panel.js:1680
+msgid "Get new Stage OS versions before everyone else. They may have bugs. Turn it off to go back to the releases with the next update."
+msgstr "รับ Stage OS รุ่นใหม่ก่อนใคร อาจมีบั๊ก ปิดเพื่อกลับไปใช้รุ่นเผยแพร่เมื่ออัปเดตครั้งถัดไป"
+
+#: extension/world/settings-panel.js:1682
+msgid "Errors"
+msgstr "ข้อผิดพลาด"
+
+#: extension/world/settings-panel.js:1683 extension/world/settings-panel.js:1685
+msgid "Send error reports"
+msgstr "ส่งรายงานข้อผิดพลาด"
+
+#: extension/world/settings-panel.js:1684
+msgid "When Stage OS fails, send the kind of error and where in Stage OS's own code it happened, and once per version which version runs here. No files, messages or names."
+msgstr "เมื่อ Stage OS ผิดพลาด ส่งชนิดของข้อผิดพลาดและตำแหน่งในโค้ดของ Stage OS เอง และส่งรุ่นที่ใช้งานอยู่ครั้งเดียวต่อรุ่น ไม่มีแฟ้ม ข้อความ หรือชื่อ"
+
+#: extension/world/settings-panel.js:1689
+msgid "Three fingers. Off, GNOME's own swipes come back."
+msgstr "สามนิ้ว เมื่อปิด การปัดของ GNOME เองจะกลับมา"
+
+#: extension/world/settings-panel.js:1692 extension/world/settings-panel.js:1693
+msgid "Three-finger swipes"
+msgstr "การปัดสามนิ้ว"
+
+#: extension/world/settings-panel.js:1692
+msgid "Stage OS reads them, on the desktop and in the world."
+msgstr "Stage OS อ่านการปัด ทั้งบนเดสก์ท็อปและในโลก"
+
+#: extension/world/settings-panel.js:1695
+msgid "Each swipe"
+msgstr "การปัดแต่ละแบบ"
+
+#: extension/world/settings-panel.js:1713
+msgid "The Stage lives on the main display. Others hold their own apps."
+msgstr "Stage อยู่บนจอหลัก จออื่นมีแอปของตัวเอง"
+
+#: extension/world/settings-panel.js:1716
+msgid "Your displays"
+msgstr "จอแสดงผลของคุณ"
+
+#. a display's number on the drawing of the displays; main: the main display
+#: extension/world/settings-panel.js:1727
+#, stage-format
+msgid "{n} · main"
+msgstr "{n} · หลัก"
+
+#. tags under a display, in capitals: it holds the Stage and apps / only apps
+#: extension/world/settings-panel.js:1732 extension/world/settings-panel.js:1740
+msgid "STAGE + APPS"
+msgstr "STAGE + แอป"
+
+#. tags under a display, in capitals: it holds the Stage and apps / only apps
+#: extension/world/settings-panel.js:1732 extension/world/settings-panel.js:1740
+msgid "APPS"
+msgstr "แอป"
+
+#: extension/world/settings-panel.js:1740
+#, stage-format
+msgid "Display {n} · main"
+msgstr "จอ {n} · หลัก"
+
+#. a tag on a window shown from another screen; {n} is the screen's number
+#: extension/world/settings-panel.js:1740 extension/world/world.js:850
+#, stage-format
+msgid "Display {n}"
+msgstr "จอ {n}"
+
+#: extension/world/settings-panel.js:1742
+msgid "Main display"
+msgstr "จอหลัก"
+
+#: extension/world/settings-panel.js:1742
+msgid "Choose it in GNOME Settings › Displays."
+msgstr "เลือกได้ใน ตั้งค่า ของ GNOME › จอแสดงผล"
+
+#: extension/world/settings-panel.js:1744
+msgid "Other displays"
+msgstr "จออื่น"
+
+#. ALWAYS is a tag, in capitals: the other displays always have this bar
+#: extension/world/settings-panel.js:1746
+msgid "Their bar"
+msgstr "แถบของจอเหล่านั้น"
+
+#. ALWAYS is a tag, in capitals: the other displays always have this bar
+#: extension/world/settings-panel.js:1746
+msgid "One bar at the bottom centre: Applications, then the apps open there."
+msgstr "แถบเดียวตรงกลางด้านล่าง: แอปพลิเคชัน ตามด้วยแอปที่เปิดอยู่ที่นั่น"
+
+#. ALWAYS is a tag, in capitals: the other displays always have this bar
+#: extension/world/settings-panel.js:1746
+msgid "ALWAYS"
+msgstr "เสมอ"
+
+#: extension/world/settings-panel.js:1751
+msgid "An add-on brings a place to the world, a widget on Home, or a row in Now."
+msgstr "ส่วนเสริมจะเพิ่มสถานที่ในโลก วิดเจ็ตบนหน้าหลัก หรือแถวใน Now"
+
+#. a card in Settings › Add-ons: the add-ons that work now
+#: extension/world/settings-panel.js:1754
+msgid "Ready"
+msgstr "พร้อมใช้"
+
+#: extension/world/settings-panel.js:1760
+msgid "Coming later"
+msgstr "มาภายหลัง"
+
+#. a tag, in capitals: this add-on comes in a later version
+#: extension/world/settings-panel.js:1763
+msgid "LATER"
+msgstr "ภายหลัง"
+
+#. beside the Stage's three numbers over the world (3 needs you · 2 in motion · 5 done today)
+#: extension/world/topbar.js:57
+msgid "in motion"
+msgstr "กำลังเคลื่อนไหว"
+
+#. beside the Stage's three numbers over the world (3 needs you · 2 in motion · 5 done today)
+#: extension/world/topbar.js:57
+msgid "done today"
+msgstr "เสร็จวันนี้"
+
+#. starts a new conversation with Mantiq (the cards stay)
+#: extension/world/topbar.js:74 extension/world/topbar.js:283 extension/world/topbar.js:289
+msgid "New conversation"
+msgstr "บทสนทนาใหม่"
+
+#. one of the Stage's three numbers over the world, read out; a click flies there
+#: extension/world/topbar.js:226
+#, stage-format
+msgid "{n} need you. Go there"
+msgid_plural "{n} need you. Go there"
+msgstr[0] "{n} รอคุณอยู่ ไปที่นั่น"
+
+#: extension/world/topbar.js:227
+#, stage-format
+msgid "{n} in motion. Go there"
+msgid_plural "{n} in motion. Go there"
+msgstr[0] "{n} กำลังเคลื่อนไหว ไปที่นั่น"
+
+#: extension/world/topbar.js:228
+#, stage-format
+msgid "{n} done today. Go there"
+msgid_plural "{n} done today. Go there"
+msgstr[0] "{n} เสร็จวันนี้ ไปที่นั่น"
+
+#: extension/world/topbar.js:279
+msgid "Click again to start fresh"
+msgstr "คลิกอีกครั้งเพื่อเริ่มใหม่"
+
+#. sections of Mantiq's panel (Mantiq is a name: keep it)
+#: extension/world/topbar.js:336
+msgid "Promises"
+msgstr "คำสัญญา"
+
+#: extension/world/topbar.js:337
+msgid "Nothing promised right now."
+msgstr "ตอนนี้ไม่มีคำสัญญา"
+
+#. under a promise in Mantiq's panel that waits on the user, not on Mantiq
+#: extension/world/topbar.js:346
+msgid "waits on you"
+msgstr "รอคุณอยู่"
+
+#: extension/world/topbar.js:350
+msgid "How Mantiq is doing · measured"
+msgstr "Mantiq ทำได้ดีแค่ไหน · วัดผลแล้ว"
+
+#: extension/world/topbar.js:351
+msgid "Not measured yet."
+msgstr "ยังไม่ได้วัดผล"
+
+#: extension/world/topbar.js:367
+msgid "Learned about you"
+msgstr "สิ่งที่เรียนรู้เกี่ยวกับคุณ"
+
+#: extension/world/topbar.js:368
+msgid "Not enough yet."
+msgstr "ยังไม่พอ"
+
+#. buttons under what Mantiq learned about the user: it is right, or correct it
+#: extension/world/topbar.js:375
+msgid "That's right"
+msgstr "ถูกต้อง"
+
+#: extension/world/topbar.js:380
+msgid "Correct it"
+msgstr "แก้ไข"
+
+#: extension/world/world.js:96
+msgid "Say or type anything."
+msgstr "พูดหรือพิมพ์อะไรก็ได้"
+
+#: extension/world/world.js:103
+msgid "Stage: return Home"
+msgstr "Stage: กลับหน้าหลัก"
+
+#. where the view is, after "Stage ›" at the top left: Stage's home view
+#: extension/world/world.js:109 extension/world/world.js:318
+msgid "Home"
+msgstr "หน้าหลัก"
+
+#. a chip at the top: the whole world (every place) at once
+#: extension/world/world.js:112 extension/world/world.js:251 extension/world/world.js:318
+msgid "World"
+msgstr "โลก"
+
+#. a card in Needs you: an app's window asks for attention; {app} is the app's name
+#: extension/world/world.js:715
+#, stage-format
+msgid "{app} needs you"
+msgstr "{app} รอคุณอยู่"
+
+#: extension/world/world.js:716
+msgid "Open its place to see the window asking for you."
+msgstr "เปิดสถานที่ของมันเพื่อดูหน้าต่างที่รอคุณ"
+
+#. a place in the world for this computer (its system monitor card); the card's title
+#: extension/world/world.js:749 extension/world/world.js:756
+msgid "This laptop"
+msgstr "แล็ปท็อปนี้"
+
+#. the system monitor card's state, small at its top right: its numbers are live
+#: extension/world/world.js:751
+msgid "live"
+msgstr "สด"
+
+#: extension/world/world.js:1034
+msgid "Enter licence key"
+msgstr "ใส่คีย์สัญญาอนุญาต"
+
+#: extension/world/world.js:1035
+msgid "Enter Mantiq key"
+msgstr "ใส่คีย์ Mantiq"
+
+#. a line at the top of the screen; {reason} says why (from the system); Stage OS tries again by itself
+#: extension/world/world.js:1056
+#, stage-format
+msgid "Mantiq's Stage is not reached: {reason} · tried again by itself"
+msgstr "ติดต่อ Stage ของ Mantiq ไม่ได้: {reason} · จะลองใหม่เอง"
+
+#: extension/world/world.js:1057
+msgid "Mantiq's Stage is not reached · tried again by itself"
+msgstr "ติดต่อ Stage ของ Mantiq ไม่ได้ · จะลองใหม่เอง"
+
+#. the user's question over Mantiq's answer, in quotation marks; use the language's own marks
+#: extension/world/world.js:1086
+#, stage-format
+msgid "“{words}”"
+msgstr "“{words}”"
+
+#: extension/world/world.js:1088
+msgid "Mantiq is thinking…"
+msgstr "Mantiq กำลังคิด…"
+
+#. under Mantiq's answer: what it checked for it ({what}: a list), and the time ({time}) it answered
+#: extension/world/world.js:1107
+#, stage-format
+msgid "Checked: {what} · {time}"
+msgstr "ตรวจสอบแล้ว: {what} · {time}"
+
+#. under Mantiq's answer: the time ({time}) it answered
+#: extension/world/world.js:1109
+#, stage-format
+msgid "Said {time}"
+msgstr "ตอบเมื่อ {time}"
+
+#. buttons under Mantiq's answer: keep it as a card in the world; show more or less of it
+#: extension/world/world.js:1122
+msgid "Keep on stage"
+msgstr "เก็บไว้บน Stage"
+
+#: extension/world/world.js:1126
+msgid "Read all"
+msgstr "อ่านทั้งหมด"
+
+#. the state of the card for a newer Stage OS, small at its top right
+#: extension/world/world.js:1190
+msgid "update"
+msgstr "อัปเดต"
+
+#: extension/world/world.js:1191
+msgid "Open the downloaded file to install it."
+msgstr "เปิดไฟล์ที่ดาวน์โหลดเพื่อติดตั้ง"
+
+#: extension/world/world.js:1191
+msgid "Then log out and back in."
+msgstr "จากนั้นออกจากระบบแล้วเข้าใหม่"
+
+#: extension/world/world.js:1477
+msgid "Loading project…"
+msgstr "กำลังโหลดโครงการ…"
+
+#. lines in a project's card: an email ({subject}), a card ({title}) and a promise ({words}) of it
+#: extension/world/world.js:1483
+#, stage-format
+msgid "Mail: {subject}"
+msgstr "อีเมล: {subject}"
+
+#: extension/world/world.js:1484
+#, stage-format
+msgid "Card: {title}"
+msgstr "การ์ด: {title}"
+
+#: extension/world/world.js:1484
+#, stage-format
+msgid "Promise: {words}"
+msgstr "คำสัญญา: {words}"
+
+#: extension/world/world.js:1490
+msgid "Project details are not reachable right now."
+msgstr "ตอนนี้เข้าถึงรายละเอียดโครงการไม่ได้"

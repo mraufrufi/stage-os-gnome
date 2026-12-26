@@ -1,0 +1,5169 @@
+# Stage OS in da.
+# Copyright (C) 2026 Invoxity Inc.
+# This file is distributed under the same licence as Stage OS (GPL-3.0-or-later).
+msgid ""
+msgstr ""
+"Project-Id-Version: stage-world\n"
+"Language: da\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: extension/apps/corner.js:40
+msgid "Stage: the world"
+msgstr "Stage: verden"
+
+#: extension/apps/devices.js:52
+#, stage-format
+msgid "Eject {name} safely"
+msgstr "Skub {name} ud sikkert"
+
+#: extension/apps/devices.js:67
+#, stage-format
+msgid "Open {name} in Files"
+msgstr "Åbn {name} i Filer"
+
+#: extension/apps/devices.js:74 extension/apps/devices.js:79
+msgid "Drives"
+msgstr "Drev"
+
+#: extension/apps/devices.js:83
+msgid "Click a drive to open it in Files"
+msgstr "Klik på et drev for at åbne det i Filer"
+
+#: extension/apps/devices.js:158
+#, stage-format
+msgid "Drives: {names}"
+msgstr "Drev: {names}"
+
+#: extension/apps/devices.js:179
+#, stage-format
+msgid "{size} free"
+msgstr "{size} ledig"
+
+#: extension/apps/devices.js:196
+#, stage-format
+msgid "{name} can be unplugged"
+msgstr "{name} kan tages ud"
+
+#: extension/apps/devices.js:200
+#, stage-format
+msgid "{name} is still in use: {reason}"
+msgstr "{name} er stadig i brug: {reason}"
+
+#: extension/apps/devices.js:201
+#, stage-format
+msgid "{name} was not ejected"
+msgstr "{name} blev ikke skubbet ud"
+
+#. Settings: what a three-finger swipe does: open Applications, Now (Stage OS's panel), the notifications, or nothing
+#: extension/apps/library.js:31 extension/lib/gestures.js:20 extension/lib/settings.js:17 extension/lib/tools.js:113 extension/world/world.js:319 extension/world/world.js:778
+msgid "Applications"
+msgstr "Programmer"
+
+#: extension/apps/library.js:33
+msgid "Find an app, a file or a setting"
+msgstr "Find et program, en fil eller en indstilling"
+
+#. the hint at the foot of Applications; Enter is the key on the keyboard
+#: extension/apps/library.js:51
+msgid "Type to search · Enter to open"
+msgstr "Skriv for at søge · Enter for at åbne"
+
+#: extension/apps/library.js:106
+#, stage-format
+msgid "{n} application"
+msgid_plural "{n} applications"
+msgstr[0] "{n} program"
+msgstr[1] "{n} programmer"
+
+#: extension/apps/library.js:149
+#, stage-format
+msgid "Category: {name}"
+msgstr "Kategori: {name}"
+
+#: extension/apps/library.js:181
+#, stage-format
+msgid "Options for {app}"
+msgstr "Indstillinger for {app}"
+
+#: extension/apps/library.js:203
+msgid "Grid view"
+msgstr "Gittervisning"
+
+#: extension/apps/library.js:203
+msgid "List view"
+msgstr "Listevisning"
+
+#: extension/apps/library.js:209
+msgid "No apps here yet."
+msgstr "Ingen programmer her endnu."
+
+#. a heading in Applications: the apps that have windows open now
+#: extension/apps/library.js:231 extension/lib/app-library.js:20
+msgid "Running"
+msgstr "Kører"
+
+#. under Running in Applications: "3 apps · 5 windows"; {apps} and {windows} are the two counts
+#: extension/apps/library.js:234
+#, stage-format
+msgid "{apps} · {windows}"
+msgstr "{apps} · {windows}"
+
+#. under Running in Applications: "3 apps · 5 windows"; {apps} and {windows} are the two counts
+#: extension/apps/library.js:234 extension/windows/magnetic.js:248 extension/windows/magnetic.js:339 extension/windows/magnetic.js:424
+#, stage-format
+msgid "{n} app"
+msgid_plural "{n} apps"
+msgstr[0] "{n} program"
+msgstr[1] "{n} programmer"
+
+#: extension/apps/library.js:235
+#, stage-format
+msgid "{n} window"
+msgid_plural "{n} windows"
+msgstr[0] "{n} vindue"
+msgstr[1] "{n} vinduer"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18 extension/lib/composer.js:212 extension/world/settings-panel.js:1218
+msgid "Apps"
+msgstr "Programmer"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18 extension/lib/composer.js:214
+msgid "Files"
+msgstr "Filer"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18 extension/lib/apps.js:23 extension/lib/composer.js:214 extension/now/notifications.js:142 extension/world/settings-panel.js:134 extension/world/topbar.js:77
+msgid "Settings"
+msgstr "Indstillinger"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18
+msgid "Ask Mantiq"
+msgstr "Spørg Mantiq"
+
+#. under an app found in Applications; {when} is "today 14:05", "Monday 14:05", "5 Nov"
+#: extension/apps/search.js:115
+#, stage-format
+msgid "last opened {when}"
+msgstr "sidst åbnet {when}"
+
+#: extension/apps/search.js:122
+msgid "opens GNOME Settings at that page"
+msgstr "åbner GNOME Indstillinger på den side"
+
+#. the last search result in Applications: {words} are the words typed, sent to Mantiq
+#: extension/apps/search.js:127
+#, stage-format
+msgid "“{words}” → ask Mantiq"
+msgstr "»{words}« → spørg Mantiq"
+
+#: extension/apps/search.js:128
+msgid "for anything that is not an app, a file or a setting"
+msgstr "til alt, der ikke er et program, en fil eller en indstilling"
+
+#: extension/apps/widgets.js:118
+#, stage-format
+msgid "{group}: {name}"
+msgstr "{group}: {name}"
+
+#. keys on the keyboard, shown on the chosen search result (Tab asks Mantiq, Enter opens)
+#: extension/apps/widgets.js:140
+msgid "Tab"
+msgstr "Tab"
+
+#. keys on the keyboard, shown on the chosen search result (Tab asks Mantiq, Enter opens)
+#: extension/apps/widgets.js:140 extension/composer/composer.js:40 extension/composer/composer.js:40 extension/composer/composer.js:915
+msgid "Enter"
+msgstr "Enter"
+
+#. a menu item on an app: open it (a verb)
+#: extension/apps/widgets.js:205 extension/lib/cardtools.js:74 extension/now/update-bar.js:75 extension/world/card.js:281 extension/world/settings-panel.js:1392
+msgid "Open"
+msgstr "Åbn"
+
+#: extension/apps/widgets.js:206
+msgid "Open a new window"
+msgstr "Åbn et nyt vindue"
+
+#. menu items on an app: take it off the bar, put it on the bar (verbs)
+#: extension/apps/widgets.js:208 extension/takeover/items.js:230
+msgid "Unpin"
+msgstr "Frigør"
+
+#. menu items on an app: take it off the bar, put it on the bar (verbs)
+#: extension/apps/widgets.js:208 extension/takeover/items.js:230
+msgid "Pin"
+msgstr "Fastgør"
+
+#: extension/apps/widgets.js:209
+msgid "Move to another group"
+msgstr "Flyt til en anden gruppe"
+
+#: extension/apps/widgets.js:216
+msgid "Remove…"
+msgstr "Fjern…"
+
+#: extension/apps/widgets.js:230
+msgid "Stage OS never removes software itself. App Center opens on its page, where Ubuntu asks for your password."
+msgstr "Stage OS fjerner aldrig selv software. App Center åbner på dens side, hvor Ubuntu beder om din adgangskode."
+
+#: extension/apps/widgets.js:231
+msgid "Stage OS never removes software itself. Its own uninstaller opens."
+msgstr "Stage OS fjerner aldrig selv software. Dens eget afinstallationsprogram åbner."
+
+#: extension/apps/widgets.js:232
+msgid "Stage OS never removes software itself. It is your own entry: Files opens its folder, so you can remove it there."
+msgstr "Stage OS fjerner aldrig selv software. Det er din egen post: Filer åbner dens mappe, så du kan fjerne den der."
+
+#: extension/apps/widgets.js:233
+#, stage-format
+msgid "Remove {app}?"
+msgstr "Fjern {app}?"
+
+#. a decision's button: not yet (the decision waits)
+#: extension/apps/widgets.js:236 extension/lib/decisions.js:25 extension/lib/stagecards.js:225 extension/world/world.js:1192
+msgid "Not now"
+msgstr "Ikke nu"
+
+#: extension/apps/widgets.js:237
+msgid "Open App Center"
+msgstr "Åbn App Center"
+
+#: extension/apps/widgets.js:237
+msgid "Open its uninstaller"
+msgstr "Åbn afinstallationsprogrammet"
+
+#: extension/apps/widgets.js:238
+msgid "Show in Files"
+msgstr "Vis i Filer"
+
+#. shown on hover over the hand in the top bar: how many things wait for the user
+#: extension/chip.js:138
+#, stage-format
+msgid "{n} needs you"
+msgid_plural "{n} need you"
+msgstr[0] "{n} venter på dig"
+msgstr[1] "{n} venter på dig"
+
+#. the Mantiq chip for screen readers; {name} is "Mantiq" or what Mantiq is doing, {n} how many things wait for the user (English says "need you" for one too)
+#: extension/chip.js:143
+#, stage-format
+msgid "{name}, {n} need you. Open the Stage"
+msgid_plural "{name}, {n} need you. Open the Stage"
+msgstr[0] "{name}, {n} venter på dig. Åbn Stage"
+msgstr[1] "{name}, {n} venter på dig. Åbn Stage"
+
+#: extension/chip.js:144
+#, stage-format
+msgid "{name}. Open the Stage"
+msgstr "{name}. Åbn Stage"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "send"
+msgstr "send"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "Shift"
+msgstr "Skift"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "new line"
+msgstr "ny linje"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40 extension/lib/tools.js:114
+msgid "Esc"
+msgstr "Esc"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "back out"
+msgstr "tilbage"
+
+#. the key hints under Mantiq's panel: drag or scroll (with the mouse) moves the panel's words
+#: extension/composer/composer.js:42
+msgid "drag"
+msgstr "træk"
+
+#. the key hints under Mantiq's panel: drag or scroll (with the mouse) moves the panel's words
+#: extension/composer/composer.js:42
+msgid "scroll"
+msgstr "rul"
+
+#. the key hints under Mantiq's panel: drag or scroll (with the mouse) moves the panel's words
+#: extension/composer/composer.js:42
+msgid "move"
+msgstr "flyt"
+
+#: extension/composer/composer.js:189 extension/composer/composer.js:369 extension/takeover/items.js:333
+msgid "Attach a picture or file for Mantiq"
+msgstr "Vedhæft et billede eller en fil til Mantiq"
+
+#: extension/composer/composer.js:190 extension/composer/composer.js:371 extension/takeover/items.js:334
+msgid "Talk to Mantiq"
+msgstr "Tal med Mantiq"
+
+#: extension/composer/composer.js:220
+msgid "Cancel: nothing is sent"
+msgstr "Annullér: intet sendes"
+
+#. the button that ends the recording and sends what was heard to Mantiq
+#: extension/composer/composer.js:226
+msgid "Done"
+msgstr "Færdig"
+
+#: extension/composer/composer.js:228
+msgid "Done: send what was heard to Mantiq"
+msgstr "Færdig: send det hørte til Mantiq"
+
+#: extension/composer/composer.js:239
+msgid "Listening…"
+msgstr "Lytter…"
+
+#. the button that stops the microphone
+#: extension/composer/composer.js:353 extension/lib/focus.js:139 extension/world/settings-panel.js:479 extension/world/settings-panel.js:550
+msgid "Stop"
+msgstr "Stop"
+
+#: extension/composer/composer.js:354
+msgid "Stop listening"
+msgstr "Stop med at lytte"
+
+#. the button that sends the words to Mantiq
+#: extension/composer/composer.js:389
+msgid "Send"
+msgstr "Send"
+
+#: extension/composer/composer.js:443
+msgid "I did not hear anything. Tap the mic and try again."
+msgstr "Jeg hørte ikke noget. Tryk på mikrofonen, og prøv igen."
+
+#. Mantiq's panel while the microphone is on
+#: extension/composer/composer.js:479
+msgid "Listening"
+msgstr "Lytter"
+
+#: extension/composer/composer.js:480
+msgid "Mantiq is writing down what you say"
+msgstr "Mantiq skriver ned, hvad du siger"
+
+#: extension/composer/composer.js:481
+msgid "The Stage is not reached: your words wait here"
+msgstr "Stage kan ikke nås: dine ord venter her"
+
+#: extension/composer/composer.js:482
+msgid "Enter sends it to Mantiq"
+msgstr "Enter sender det til Mantiq"
+
+#: extension/composer/composer.js:482
+msgid "ready · type, or tap the mic"
+msgstr "klar · skriv, eller tryk på mikrofonen"
+
+#. a heading over the questions asked before (shown in capitals)
+#: extension/composer/composer.js:502 extension/lib/notifications.js:14 extension/lib/topbar.js:89
+msgid "Earlier"
+msgstr "Tidligere"
+
+#: extension/composer/composer.js:508
+#, stage-format
+msgid "Earlier: {question}"
+msgstr "Tidligere: {question}"
+
+#: extension/composer/composer.js:686
+msgid "Type anywhere, or tap the mic"
+msgstr "Skriv hvor som helst, eller tryk på mikrofonen"
+
+#. a result's name for screen readers: its group (Apps, Files, …) and its words
+#: extension/composer/composer.js:901
+#, stage-format
+msgid "{group}: {label}"
+msgstr "{group}: {label}"
+
+#: extension/composer/composer.js:989 extension/world/settings-panel.js:1572
+#, stage-format
+msgid "Remove {name}"
+msgstr "Fjern {name}"
+
+#: extension/composer/composer.js:996
+msgid "Say something about it, or press Enter to send"
+msgstr "Sig noget om det, eller tryk på Enter for at sende"
+
+#. a message on screen: {value} (a calculator's answer) is on the clipboard
+#: extension/composer/composer.js:1096
+#, stage-format
+msgid "Copied {value}"
+msgstr "{value} kopieret"
+
+#: extension/composer/composer.js:1103
+msgid "Your question is copied: paste it in the Stage"
+msgstr "Dit spørgsmål er kopieret: indsæt det i Stage"
+
+#: extension/composer/composer.js:1173 extension/takeover/items.js:326 extension/takeover/items.js:343
+msgid "Ask Mantiq, or search apps and files"
+msgstr "Spørg Mantiq, eller søg i programmer og filer"
+
+#: extension/composer/composer.js:1173 extension/takeover/items.js:343
+msgid "Search apps and files"
+msgstr "Søg i programmer og filer"
+
+#. the hint in the search field; typing ? shows the help
+#: extension/composer/composer.js:1178
+msgid "Search apps, files, settings, or ask Mantiq  ( ? for help )"
+msgstr "Søg i programmer, filer, indstillinger, eller spørg Mantiq  ( ? for hjælp )"
+
+#. the hint in the search field; typing ? shows the help
+#: extension/composer/composer.js:1178
+msgid "Search apps, files and settings  ( ? for help )"
+msgstr "Søg i programmer, filer og indstillinger  ( ? for hjælp )"
+
+#. the title of a reminder's notification when the reminder has none of its own
+#: extension/extension.js:110 extension/extension.js:688 extension/lib/stagecards.js:130
+msgid "Reminder"
+msgstr "Påmindelse"
+
+#: extension/extension.js:210
+#, stage-format
+msgid "Updating Mantiq · {progress}%"
+msgstr "Opdaterer Mantiq · {progress} %"
+
+#: extension/extension.js:210
+#, stage-format
+msgid "Installing Mantiq · {progress}%"
+msgstr "Installerer Mantiq · {progress} %"
+
+#: extension/extension.js:584
+msgid "Mantiq did not take that answer. Try again on its page."
+msgstr "Mantiq modtog ikke det svar. Prøv igen på dens side."
+
+#: extension/extension.js:584 extension/extension.js:593
+msgid "Mantiq's Stage is not reached. Try again in a moment."
+msgstr "Mantiqs Stage kan ikke nås. Prøv igen om lidt."
+
+#: extension/extension.js:593
+msgid "Mantiq did not take that. Try again on its page."
+msgstr "Mantiq modtog ikke det. Prøv igen på dens side."
+
+#: extension/extension.js:661
+#, stage-format
+msgid "Could not open: {reason}"
+msgstr "Kunne ikke åbne: {reason}"
+
+#. stands for a card with no title, in "Removed “the card”"
+#: extension/extension.js:669
+msgid "the card"
+msgstr "kortet"
+
+#: extension/extension.js:672
+#, stage-format
+msgid "Removed “{title}”"
+msgstr "»{title}« fjernet"
+
+#: extension/extension.js:672
+msgid "Undo"
+msgstr "Fortryd"
+
+#: extension/extension.js:676 extension/extension.js:843
+msgid "The Stage did not take it. Try again in a moment."
+msgstr "Stage modtog det ikke. Prøv igen om lidt."
+
+#: extension/extension.js:829
+#, stage-format
+msgid "Not sent: Mantiq's Stage is not reached ({reason}). It is tried again by itself."
+msgstr "Ikke sendt: Mantiqs Stage kan ikke nås ({reason}). Det prøves igen af sig selv."
+
+#: extension/extension.js:829
+msgid "no answer"
+msgstr "intet svar"
+
+#: extension/extension.js:884
+msgid "Mantiq answered"
+msgstr "Mantiq svarede"
+
+#: extension/extension.js:898
+msgid "Listening… press the mic again to send"
+msgstr "Lytter… tryk på mikrofonen igen for at sende"
+
+#: extension/extension.js:913
+msgid "I did not hear anything."
+msgstr "Jeg hørte ikke noget."
+
+#. the focus chip's name for screen readers: {mode} is the mode, {n} the notifications held back
+#: extension/focus/focus.js:45
+#, stage-format
+msgid "{mode}: {n} held back. Click to end"
+msgid_plural "{mode}: {n} held back. Click to end"
+msgstr[0] "{mode}: {n} holdt tilbage. Klik for at afslutte"
+msgstr[1] "{mode}: {n} holdt tilbage. Klik for at afslutte"
+
+#: extension/focus/focus.js:46
+#, stage-format
+msgid "{mode}. Click to end"
+msgstr "{mode}. Klik for at afslutte"
+
+#: extension/focus/focus.js:288 extension/focus/privacy.js:31 extension/lib/sound.js:19
+msgid "An app"
+msgstr "Et program"
+
+#. the name focus modes' notifications come from
+#: extension/focus/focus.js:295
+msgid "Focus"
+msgstr "Fokus"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/focus/privacy.js:76 extension/world/settings-panel.js:162 extension/world/settings-panel.js:1660
+msgid "Privacy"
+msgstr "Privatliv"
+
+#. the privacy lights' name for screen readers: {uses} is "Microphone, Firefox; Camera, In use"
+#: extension/focus/privacy.js:96
+#, stage-format
+msgid "In use: {uses}"
+msgstr "I brug: {uses}"
+
+#: extension/focus/privacy.js:119
+msgid "In use now"
+msgstr "I brug nu"
+
+#. a Stop button in Now's Happening now, read out: {action} (Stop) and {what} (Camera in use)
+#: extension/focus/privacy.js:133 extension/now/inuse.js:64
+#, stage-format
+msgid "{action}: {what}"
+msgstr "{action}: {what}"
+
+#: extension/focus/privacy.js:141
+msgid "Close the app to stop"
+msgstr "Luk programmet for at stoppe"
+
+#. the mode selector's name for no focus mode (banners as usual)
+#: extension/focus/row.js:16 extension/focus/row.js:29 extension/now/now.js:192
+msgid "Normal"
+msgstr "Normal"
+
+#: extension/focus/row.js:40
+msgid "Choose a mode"
+msgstr "Vælg en tilstand"
+
+#: extension/focus/row.js:52
+#, stage-format
+msgid "Mode: {mode}. {detail}"
+msgstr "Tilstand: {mode}. {detail}"
+
+#: extension/focus/row.js:68
+#, stage-format
+msgid "Current mode: {mode}. Choose a mode"
+msgstr "Nuværende tilstand: {mode}. Vælg en tilstand"
+
+#: extension/lib/accent.js:11
+msgid "Amber"
+msgstr "Rav"
+
+#: extension/lib/accent.js:12
+msgid "Blue"
+msgstr "Blå"
+
+#: extension/lib/accent.js:13
+msgid "Green"
+msgstr "Grøn"
+
+#: extension/lib/accent.js:14
+msgid "Violet"
+msgstr "Violet"
+
+#: extension/lib/accent.js:15
+msgid "Pink"
+msgstr "Lyserød"
+
+#: extension/lib/accent.js:16
+msgid "Teal"
+msgstr "Blågrøn"
+
+#. groups of apps in Applications: apps for work (office, development), and pictures, sound and video
+#: extension/lib/app-library.js:8 extension/lib/focus.js:20 extension/now/now.js:192
+msgid "Work"
+msgstr "Arbejde"
+
+#. groups of apps in Applications: apps for work (office, development), and pictures, sound and video
+#: extension/lib/app-library.js:8
+msgid "Media"
+msgstr "Medier"
+
+#: extension/lib/app-library.js:16 extension/lib/tools.js:138
+msgid "All apps"
+msgstr "Alle programmer"
+
+#. a group in Applications: the apps pinned to the bar
+#: extension/lib/app-library.js:18 extension/lib/app-library.js:41
+msgid "Pinned"
+msgstr "Fastgjort"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "For now"
+msgstr "Lige nu"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "Most used this week"
+msgstr "Mest brugt i denne uge"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "New today"
+msgstr "Nyt i dag"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "Quiet"
+msgstr "Ubrugte"
+
+#. in Applications, the heading over the apps that are not pinned
+#: extension/lib/app-library.js:44
+msgid "More apps"
+msgstr "Flere programmer"
+
+#. the name of an app's place in the world when neither the app nor its window has a name
+#: extension/lib/appplaces.js:14 extension/windows/application-places.js:35 extension/world/world.js:715
+msgid "Application"
+msgstr "Program"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Development"
+msgstr "Udvikling"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Internet"
+msgstr "Internet"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Trading"
+msgstr "Handel"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Office"
+msgstr "Kontor"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Graphics"
+msgstr "Grafik"
+
+#: extension/lib/apps.js:23
+msgid "Sound & Video"
+msgstr "Lyd & video"
+
+#: extension/lib/apps.js:23
+msgid "Games"
+msgstr "Spil"
+
+#: extension/lib/apps.js:23
+msgid "Education"
+msgstr "Uddannelse"
+
+#: extension/lib/apps.js:23
+msgid "Utilities"
+msgstr "Værktøjer"
+
+#. a place in the world for this computer (its system monitor card); the card's title
+#: extension/lib/apps.js:23 extension/lib/focus.js:114 extension/lib/tools.js:138 extension/lib/tools.js:139 extension/lib/tools.js:140 extension/lib/tools.js:141 extension/lib/tools.js:142 extension/lib/tools.js:143 extension/world/world.js:749
+msgid "System"
+msgstr "System"
+
+#: extension/lib/apps.js:23
+msgid "Other"
+msgstr "Andet"
+
+#: extension/lib/apps.js:202
+msgid "Opened lately"
+msgstr "Åbnet for nylig"
+
+#: extension/lib/apps.js:203
+msgid "Not opened yet"
+msgstr "Ikke åbnet endnu"
+
+#. how the apps in Applications are sorted: by name (A to Z), by kind, by when they were last opened
+#: extension/lib/apps.js:208
+msgid "A–Z"
+msgstr "A–Å"
+
+#. how the apps in Applications are sorted: by name (A to Z), by kind, by when they were last opened
+#: extension/lib/apps.js:208
+msgid "By kind"
+msgstr "Efter type"
+
+#. how the apps in Applications are sorted: by name (A to Z), by kind, by when they were last opened
+#: extension/lib/apps.js:208 extension/tools/tools.js:187
+msgid "Recent"
+msgstr "Seneste"
+
+#. when an app was last opened ("last opened today 14:05"); {time} is the time of day
+#: extension/lib/apps.js:235
+#, stage-format
+msgid "today {time}"
+msgstr "i dag {time}"
+
+#. when an app was last opened ("last opened yesterday 14:05"); {time} is the time of day
+#: extension/lib/apps.js:237
+#, stage-format
+msgid "yesterday {time}"
+msgstr "i går {time}"
+
+#. when an app was last opened ("last opened Monday 14:05"); {weekday} is a day's name
+#: extension/lib/apps.js:239
+#, stage-format
+msgid "{weekday} {time}"
+msgstr "{weekday} {time}"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat night")
+#: extension/lib/apps.js:249
+#, stage-format
+msgid "{day} night"
+msgstr "{day} nat"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat morning")
+#: extension/lib/apps.js:251
+#, stage-format
+msgid "{day} morning"
+msgstr "{day} morgen"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat afternoon")
+#: extension/lib/apps.js:253
+#, stage-format
+msgid "{day} afternoon"
+msgstr "{day} eftermiddag"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat evening")
+#: extension/lib/apps.js:255
+#, stage-format
+msgid "{day} evening"
+msgstr "{day} aften"
+
+#. the card on Home with what happened while the user was away (the items come from Mantiq)
+#: extension/lib/away.js:30
+msgid "While you were away"
+msgstr "Mens du var væk"
+
+#: extension/lib/away.js:31
+#, stage-format
+msgid "{n} thing happened"
+msgid_plural "{n} things happened"
+msgstr[0] "{n} ting skete"
+msgstr[1] "{n} ting skete"
+
+#. the button on the "While you were away" card: the user has seen it
+#: extension/lib/away.js:35
+msgid "Got it"
+msgstr "Forstået"
+
+#. on a notification banner's top line: it came just now
+#: extension/lib/banner.js:58 extension/lib/stage.js:133
+msgid "now"
+msgstr "nu"
+
+#. on a notification banner's top line: it came {n} minutes ago (short)
+#: extension/lib/banner.js:60 extension/lib/focus.js:86 extension/lib/stage.js:135
+#, stage-format
+msgid "{n} min"
+msgid_plural "{n} min"
+msgstr[0] "{n} min"
+msgstr[1] "{n} min"
+
+#. a time on the 12-hour clock (GNOME's clock set to AM/PM), {time} is like 9:30
+#: extension/lib/bar.js:46 extension/lib/now.js:15
+#, stage-format
+msgid "{time} AM"
+msgstr "{time} AM"
+
+#. a time on the 12-hour clock (GNOME's clock set to AM/PM), {time} is like 9:30
+#: extension/lib/bar.js:46 extension/lib/now.js:15
+#, stage-format
+msgid "{time} PM"
+msgstr "{time} PM"
+
+#. the Notifications panel's sections
+#: extension/lib/calendar.js:58 extension/lib/notifications.js:14 extension/lib/settings.js:10 extension/lib/topbar.js:85 extension/lib/topbar.js:97 extension/world/world.js:733
+msgid "Today"
+msgstr "I dag"
+
+#: extension/lib/calendar.js:59
+msgid "Tomorrow"
+msgstr "I morgen"
+
+#. in the calendar's list of a day's events, instead of a time
+#: extension/lib/calendar.js:76
+msgid "All day"
+msgstr "Hele dagen"
+
+#. an event that began on an earlier day and ends at {time} (a time like 10:00)
+#: extension/lib/calendar.js:78
+#, stage-format
+msgid "until {time}"
+msgstr "til {time}"
+
+#. an event that begins at {time} (a time like 22:00) and ends on a later day
+#: extension/lib/calendar.js:80
+#, stage-format
+msgid "from {time}"
+msgstr "fra {time}"
+
+#. an event's start and end times, like 09:30 – 10:00
+#: extension/lib/calendar.js:83
+#, stage-format
+msgid "{start} – {end}"
+msgstr "{start} – {end}"
+
+#: extension/lib/calendar.js:84
+msgid "Untitled event"
+msgstr "Unavngiven begivenhed"
+
+#: extension/lib/cardtools.js:18 extension/lib/cardtools.js:59
+msgid "Open Gmail"
+msgstr "Åbn Gmail"
+
+#: extension/lib/cardtools.js:19
+msgid "Open GitHub"
+msgstr "Åbn GitHub"
+
+#: extension/lib/cardtools.js:20
+msgid "Open YouTube"
+msgstr "Åbn YouTube"
+
+#: extension/lib/cardtools.js:21 extension/now/calendar.js:109
+msgid "Open Calendar"
+msgstr "Åbn Kalender"
+
+#. a card's button that opens a web site; {site} is its address, e.g. bbc.co.uk
+#: extension/lib/cardtools.js:25
+#, stage-format
+msgid "Open {site}"
+msgstr "Åbn {site}"
+
+#: extension/lib/cardtools.js:52
+msgid "Open link"
+msgstr "Åbn link"
+
+#. a card's button that opens the mail app
+#: extension/lib/cardtools.js:62
+msgid "Open mail"
+msgstr "Åbn e-mail"
+
+#. a notification card's buttons: open it, or let it go
+#: extension/lib/cardtools.js:74 extension/world/world.js:1128
+msgid "Dismiss"
+msgstr "Afvis"
+
+#. a card's buttons: Less folds its details back; Ask asks Mantiq about the card
+#: extension/lib/cardtools.js:76 extension/lib/cardtools.js:78 extension/now/now.js:234 extension/world/world.js:1126
+msgid "Less"
+msgstr "Mindre"
+
+#. a card's buttons: Less folds its details back; Ask asks Mantiq about the card
+#: extension/lib/cardtools.js:76 extension/lib/cardtools.js:78
+msgid "Ask"
+msgstr "Spørg"
+
+#. a card's buttons: Details opens its full content, Less folds it back; Ask asks Mantiq about it
+#: extension/lib/cardtools.js:78
+msgid "Details"
+msgstr "Detaljer"
+
+#. a card's button: the card leaves the Stage (Undo brings it back)
+#: extension/lib/cardtools.js:82 extension/world/settings-panel.js:1515
+msgid "Remove"
+msgstr "Fjern"
+
+#. quick actions in the composer (Stage OS's search); short, as a menu item
+#: extension/lib/composer.js:139 extension/lib/tools.js:139
+msgid "Lock the screen"
+msgstr "Lås skærmen"
+
+#: extension/lib/composer.js:140
+msgid "Suspend"
+msgstr "Hviletilstand"
+
+#: extension/lib/composer.js:141
+msgid "Restart…"
+msgstr "Genstart…"
+
+#: extension/lib/composer.js:142
+msgid "Power off…"
+msgstr "Sluk…"
+
+#: extension/lib/composer.js:143
+msgid "Log out…"
+msgstr "Log ud…"
+
+#: extension/lib/composer.js:144
+msgid "Turn off dark style"
+msgstr "Slå mørk stil fra"
+
+#: extension/lib/composer.js:144
+msgid "Turn on dark style"
+msgstr "Slå mørk stil til"
+
+#: extension/lib/composer.js:145
+msgid "Turn off Wi-Fi"
+msgstr "Slå Wi-fi fra"
+
+#: extension/lib/composer.js:145
+msgid "Turn on Wi-Fi"
+msgstr "Slå Wi-fi til"
+
+#: extension/lib/composer.js:146
+msgid "Turn off Do Not Disturb"
+msgstr "Slå Forstyr ikke fra"
+
+#: extension/lib/composer.js:146
+msgid "Turn on Do Not Disturb"
+msgstr "Slå Forstyr ikke til"
+
+#: extension/lib/composer.js:148
+msgid "Turn off night light"
+msgstr "Slå natlys fra"
+
+#: extension/lib/composer.js:148
+msgid "Turn on night light"
+msgstr "Slå natlys til"
+
+#: extension/lib/composer.js:149 extension/lib/composer.js:196
+msgid "Take a screenshot"
+msgstr "Tag et skærmbillede"
+
+#. a quick action: opens Now (Stage OS's panel of notifications, calendar and controls)
+#: extension/lib/composer.js:151
+msgid "Open Now"
+msgstr "Åbn »Nu«"
+
+#. a quick action: shows the world (Stage OS's zoomable view of everything)
+#: extension/lib/composer.js:153
+msgid "Show the world"
+msgstr "Vis verden"
+
+#: extension/lib/composer.js:154
+msgid "Show all apps"
+msgstr "Vis alle programmer"
+
+#. quick actions that turn on a focus mode
+#: extension/lib/composer.js:157
+msgid "Focus: Work"
+msgstr "Fokus: Arbejde"
+
+#: extension/lib/composer.js:158
+msgid "Focus: Sleep"
+msgstr "Fokus: Søvn"
+
+#: extension/lib/composer.js:159
+msgid "Focus: Meeting (1 hour)"
+msgstr "Fokus: Møde (1 time)"
+
+#: extension/lib/composer.js:160
+msgid "Focus: Presenting"
+msgstr "Fokus: Præsentation"
+
+#: extension/lib/composer.js:161
+msgid "Mode: Travel (power saver)"
+msgstr "Tilstand: Rejse (strømbesparelse)"
+
+#: extension/lib/composer.js:162
+msgid "Focus: Prayer (20 min)"
+msgstr "Fokus: Bøn (20 min)"
+
+#. a quick action that ends the focus mode; {focus} is its name (Work, Sleep, …) or the word "focus"
+#: extension/lib/composer.js:164
+#, stage-format
+msgid "End {focus}"
+msgstr "Afslut {focus}"
+
+#. a quick action that ends the focus mode; {focus} is its name (Work, Sleep, …) or the word "focus"
+#: extension/lib/composer.js:164
+msgid "focus"
+msgstr "fokus"
+
+#: extension/lib/composer.js:166 extension/lib/settings.js:27 extension/lib/tools.js:117
+msgid "Clipboard history"
+msgstr "Udklipsholderhistorik"
+
+#: extension/lib/composer.js:167 extension/lib/tools.js:118 extension/tools/tools.js:260
+msgid "Emoji"
+msgstr "Emoji"
+
+#: extension/lib/composer.js:168
+msgid "Keys: every shortcut"
+msgstr "Taster: alle genveje"
+
+#: extension/lib/composer.js:170
+msgid "Attach the last screenshot (for Mantiq)"
+msgstr "Vedhæft det seneste skærmbillede (til Mantiq)"
+
+#. the composer's help (typing ? shows it): what each example does
+#: extension/lib/composer.js:189
+msgid "Open an app by a few of its letters"
+msgstr "Åbn et program med nogle få af dets bogstaver"
+
+#: extension/lib/composer.js:190
+msgid "Files, settings and open windows by name"
+msgstr "Filer, indstillinger og åbne vinduer efter navn"
+
+#: extension/lib/composer.js:191
+msgid "Light or dark style"
+msgstr "Lys eller mørk stil"
+
+#: extension/lib/composer.js:192
+msgid "Wi-Fi, night light, Do Not Disturb"
+msgstr "Wi-fi, natlys, Forstyr ikke"
+
+#: extension/lib/composer.js:193
+msgid "A calculator (Enter copies the answer)"
+msgstr "En lommeregner (Enter kopierer svaret)"
+
+#: extension/lib/composer.js:194
+msgid "Unit conversion"
+msgstr "Enhedsomregning"
+
+#: extension/lib/composer.js:195
+msgid "Lock, suspend, restart, power off (restart and power off ask first)"
+msgstr "Lås, hviletilstand, genstart, sluk (genstart og sluk spørger først)"
+
+#: extension/lib/composer.js:197
+msgid "Keep where every window is, by name; type the name to bring it back"
+msgstr "Gem, hvor hvert vindue er, under et navn; skriv navnet for at få det tilbage"
+
+#. headings of the composer's (Stage OS's search) groups of results
+#: extension/lib/composer.js:212
+msgid "Calculator"
+msgstr "Lommeregner"
+
+#. headings of the composer's (Stage OS's search) groups of results
+#: extension/lib/composer.js:212
+msgid "Top hit"
+msgstr "Bedste resultat"
+
+#. headings of the composer's (Stage OS's search) groups of results
+#: extension/lib/composer.js:212 extension/lib/tools.js:121 extension/lib/tools.js:122 extension/lib/tools.js:123 extension/lib/tools.js:124 extension/lib/tools.js:125 extension/lib/tools.js:126 extension/lib/tools.js:128 extension/lib/tools.js:129 extension/lib/tools.js:130 extension/lib/tools.js:131 extension/lib/tools.js:132 extension/world/world.js:666
+msgid "Windows"
+msgstr "Vinduer"
+
+#. headings of the composer's groups of results: files, GNOME Settings, quick actions, the web, help
+#: extension/lib/composer.js:214
+msgid "Actions"
+msgstr "Handlinger"
+
+#. headings of the composer's groups of results: files, GNOME Settings, quick actions, the web, help
+#: extension/lib/composer.js:214
+msgid "Web"
+msgstr "Web"
+
+#. headings of the composer's groups of results: files, GNOME Settings, quick actions, the web, help
+#: extension/lib/composer.js:214
+msgid "Help"
+msgstr "Hjælp"
+
+#. under a calculator's answer in the composer; {sum} is what was typed
+#: extension/lib/composer.js:239 extension/lib/composer.js:244
+#, stage-format
+msgid "{sum} · Enter copies it"
+msgstr "{sum} · Enter kopierer det"
+
+#. under an app's name in the composer's results
+#: extension/lib/composer.js:256 extension/lib/notifications.js:54 extension/now/notifications.js:186
+msgid "App"
+msgstr "Program"
+
+#. under a window's title in the composer's results; {app} is the app's name
+#: extension/lib/composer.js:259
+#, stage-format
+msgid "{app} · open window"
+msgstr "{app} · åbent vindue"
+
+#. under a window's title in the composer's results; {app} is the app's name
+#: extension/lib/composer.js:259
+msgid "Open window"
+msgstr "Åbent vindue"
+
+#. under a quick action in the composer's results
+#: extension/lib/composer.js:270
+msgid "Action"
+msgstr "Handling"
+
+#. a composer row: keeps where every window is, under the name the user typed ({name})
+#: extension/lib/composer.js:277
+#, stage-format
+msgid "Save these windows as “{name}”"
+msgstr "Gem disse vinduer som »{name}«"
+
+#: extension/lib/composer.js:278
+msgid "Named view · replaces the one kept before"
+msgstr "Navngiven visning · erstatter den, der blev gemt før"
+
+#: extension/lib/composer.js:278
+msgid "Named view · where every window is now"
+msgstr "Navngiven visning · hvor hvert vindue er nu"
+
+#: extension/lib/composer.js:281
+#, stage-format
+msgid "Forget the view “{name}”"
+msgstr "Glem visningen »{name}«"
+
+#: extension/lib/composer.js:282
+msgid "Named view · the windows stay where they are"
+msgstr "Navngiven visning · vinduerne bliver, hvor de er"
+
+#: extension/lib/composer.js:284
+#, stage-format
+msgid "Bring back “{name}”"
+msgstr "Hent »{name}« tilbage"
+
+#: extension/lib/composer.js:285
+#, stage-format
+msgid "Named view · {n} window"
+msgid_plural "Named view · {n} windows"
+msgstr[0] "Navngiven visning · {n} vindue"
+msgstr[1] "Navngiven visning · {n} vinduer"
+
+#: extension/lib/composer.js:289
+#, stage-format
+msgid "Search the web for “{words}”"
+msgstr "Søg på nettet efter »{words}«"
+
+#: extension/lib/composer.js:290
+msgid "Opens your browser · nothing is sent before you choose this"
+msgstr "Åbner din browser · intet sendes, før du vælger dette"
+
+#. the composer's row that sends the typed words ({words}) to Mantiq
+#: extension/lib/composer.js:293
+#, stage-format
+msgid "Ask Mantiq: {words}"
+msgstr "Spørg Mantiq: {words}"
+
+#: extension/lib/composer.js:294
+msgid "Mantiq answers here, in the world"
+msgstr "Mantiq svarer her, i verden"
+
+#: extension/lib/decisions.js:27
+msgid "Open on the Stage"
+msgstr "Åbn i Stage"
+
+#: extension/lib/decisions.js:33 extension/lib/stagecards.js:224
+msgid "Install"
+msgstr "Installér"
+
+#: extension/lib/decisions.js:33 extension/lib/decisions.js:45 extension/lib/stagecards.js:224
+msgid "Approve"
+msgstr "Godkend"
+
+#: extension/lib/decisions.js:38
+msgid "I have a question"
+msgstr "Jeg har et spørgsmål"
+
+#. a decision's button: Mantiq explains the decision before the user decides
+#: extension/lib/decisions.js:42
+msgid "Read why"
+msgstr "Læs hvorfor"
+
+#. a decision's button: Mantiq explains the decision before the user decides
+#: extension/lib/decisions.js:42
+msgid "Explain"
+msgstr "Forklar"
+
+#: extension/lib/decisions.js:44
+msgid "See the plan"
+msgstr "Se planen"
+
+#: extension/lib/decisions.js:47
+msgid "Explain more"
+msgstr "Forklar mere"
+
+#. the steps of a decision, in a row on its card: Explanation, Plan, Decide (step 1)
+#: extension/lib/decisions.js:50
+msgid "Mantiq is explaining"
+msgstr "Mantiq forklarer"
+
+#. the steps of a decision, in a row on its card: Explanation, Plan, Decide (step 1)
+#: extension/lib/decisions.js:50
+msgid "Explanation"
+msgstr "Forklaring"
+
+#. a decision's step 2, the plan (a noun)
+#: extension/lib/decisions.js:52
+msgid "Plan"
+msgstr "Plan"
+
+#. a decision's step 3, where the user decides (a verb)
+#: extension/lib/decisions.js:54
+msgid "Decide"
+msgstr "Beslut"
+
+#. a focus mode: none is on (banners show as usual)
+#: extension/lib/focus.js:17 extension/world/settings-panel.js:1217 extension/world/settings-panel.js:1290 extension/world/settings-panel.js:1355
+msgid "Off"
+msgstr "Fra"
+
+#. a focus mode: none is on (banners show as usual)
+#: extension/lib/focus.js:17
+msgid "Banners show as usual"
+msgstr "Bannere vises som normalt"
+
+#. GNOME's Do Not Disturb (its own name for it)
+#: extension/lib/focus.js:18 extension/now/notifications.js:101
+msgid "Do Not Disturb"
+msgstr "Forstyr ikke"
+
+#: extension/lib/focus.js:18
+msgid "No banners; critical ones still come through"
+msgstr "Ingen bannere; kritiske kommer stadig igennem"
+
+#. a focus mode's name: working (only the work apps' banners come through)
+#: extension/lib/focus.js:20
+msgid "Only the apps on the work list"
+msgstr "Kun programmerne på arbejdslisten"
+
+#. a focus mode's name: in a meeting
+#: extension/lib/focus.js:22 extension/now/now.js:192
+msgid "Meeting"
+msgstr "Møde"
+
+#. a focus mode's name: in a meeting
+#: extension/lib/focus.js:22
+msgid "No banners for an hour; microphone and sound on, sound at 50 %"
+msgstr "Ingen bannere i en time; mikrofon og lyd til, lyd på 50 %"
+
+#. a focus mode's name: showing the screen to others
+#: extension/lib/focus.js:25 extension/now/now.js:192
+msgid "Presenting"
+msgstr "Præsentation"
+
+#. a focus mode's name: showing the screen to others
+#: extension/lib/focus.js:25
+msgid "Nothing pops up; the screen stays on, full bright, night light off"
+msgstr "Intet dukker op; skærmen forbliver tændt, fuld lysstyrke, natlys fra"
+
+#. a focus mode's name: travelling (saves battery)
+#: extension/lib/focus.js:28 extension/now/now.js:193
+msgid "Travel"
+msgstr "Rejse"
+
+#. a focus mode's name: travelling (saves battery)
+#: extension/lib/focus.js:28
+msgid "Saves battery: Power Saver, dimmer, Bluetooth off; banners as usual"
+msgstr "Sparer batteri: strømbesparelse, dæmpet, Bluetooth fra; bannere som normalt"
+
+#. a focus mode's name: sleeping (nothing comes through)
+#: extension/lib/focus.js:31 extension/now/now.js:193
+msgid "Sleep"
+msgstr "Søvn"
+
+#. a focus mode's name: sleeping (nothing comes through)
+#: extension/lib/focus.js:31
+msgid "Nothing until you end it; dark, warm, quiet"
+msgstr "Intet, før du afslutter det; mørkt, varmt, stille"
+
+#. a focus mode's name: praying (20 minutes without notifications)
+#: extension/lib/focus.js:34 extension/now/now.js:193
+msgid "Prayer"
+msgstr "Bøn"
+
+#. a focus mode's name: praying (20 minutes without notifications)
+#: extension/lib/focus.js:34
+msgid "Nothing for 20 minutes, then it ends by itself"
+msgstr "Intet i 20 minutter, så slutter det af sig selv"
+
+#. who sent notifications during a focus mode: {apps} are up to three app names, {n} how many more
+#: extension/lib/focus.js:100
+#, stage-format
+msgid "{apps} and {n} more"
+msgid_plural "{apps} and {n} more"
+msgstr[0] "{apps} og {n} mere"
+msgstr[1] "{apps} og {n} mere"
+
+#. a notification when a focus mode ends: {mode} is the mode's name, {n} how many notifications came
+#: extension/lib/focus.js:102
+#, stage-format
+msgid "While you were in {mode}: {n}"
+msgstr "Mens du var i {mode}: {n}"
+
+#. a notification when a focus mode ends: {mode} is the mode's name, {n} how many notifications came
+#: extension/lib/focus.js:102 extension/lib/gestures.js:20 extension/lib/settings.js:26 extension/now/notifications.js:41 extension/now/notifications.js:44 extension/now/notifications.js:73 extension/now/notifications.js:80 extension/now/notifications.js:94
+msgid "Notifications"
+msgstr "Underretninger"
+
+#. a critical notification shown as a card in Needs you: its title when it has none, and the line above it ("Critical · Battery"); {app} is who sent it, System when nobody is named
+#: extension/lib/focus.js:113
+msgid "Critical"
+msgstr "Kritisk"
+
+#: extension/lib/focus.js:114
+#, stage-format
+msgid "Critical · {app}"
+msgstr "Kritisk · {app}"
+
+#: extension/lib/focus.js:115
+msgid "Open the notification"
+msgstr "Åbn underretningen"
+
+#. a privacy light's list: the microphone, camera or location is in use, by an app not named
+#: extension/lib/focus.js:129 extension/now/inuse.js:58
+msgid "In use"
+msgstr "I brug"
+
+#. a privacy light's button: mute the microphone (a verb)
+#: extension/lib/focus.js:132 extension/lib/usual.js:19
+msgid "Microphone"
+msgstr "Mikrofon"
+
+#. a privacy light's button: mute the microphone (a verb)
+#: extension/lib/focus.js:132
+msgid "Mute"
+msgstr "Slå lyd fra"
+
+#: extension/lib/focus.js:133
+msgid "Camera"
+msgstr "Kamera"
+
+#. a privacy light's button: turn location services off
+#: extension/lib/focus.js:135
+msgid "Location"
+msgstr "Placering"
+
+#. a privacy light's button: turn location services off
+#: extension/lib/focus.js:135
+msgid "Turn off"
+msgstr "Slå fra"
+
+#: extension/lib/focus.js:136 extension/lib/tools.js:141
+msgid "Screen recording"
+msgstr "Skærmoptagelse"
+
+#: extension/lib/focus.js:136
+msgid "Screen sharing"
+msgstr "Skærmdeling"
+
+#: extension/lib/focus.js:137 extension/now/inuse.js:53
+msgid "Recording the screen"
+msgstr "Optager skærmen"
+
+#: extension/lib/focus.js:137 extension/now/inuse.js:53
+msgid "Sharing the screen"
+msgstr "Deler skærmen"
+
+#. Settings: which way three fingers swipe on the touchpad
+#: extension/lib/gestures.js:11
+msgid "Left to right"
+msgstr "Venstre mod højre"
+
+#: extension/lib/gestures.js:12
+msgid "Right to left"
+msgstr "Højre mod venstre"
+
+#: extension/lib/gestures.js:13
+msgid "Bottom to top"
+msgstr "Nedefra og op"
+
+#: extension/lib/gestures.js:14
+msgid "Top to bottom"
+msgstr "Oppefra og ned"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Previous app"
+msgstr "Forrige program"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Next app"
+msgstr "Næste program"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Show the Stage"
+msgstr "Vis Stage"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Back to the app"
+msgstr "Tilbage til programmet"
+
+#. Settings: what a three-finger swipe does: open Applications, Now (Stage OS's panel), the notifications, or nothing
+#: extension/lib/gestures.js:20 extension/lib/topbar.js:52 extension/lib/welcome.js:18 extension/now/now.js:67 extension/now/now.js:111 extension/now/now.js:116 extension/world/topbar.js:236
+msgid "Now"
+msgstr "Nu"
+
+#. Settings: what a three-finger swipe does: open Applications, Now (Stage OS's panel), the notifications, or nothing
+#: extension/lib/gestures.js:20
+msgid "Nothing"
+msgstr "Intet"
+
+#: extension/lib/grounds.js:10
+msgid "Stars"
+msgstr "Stjerner"
+
+#: extension/lib/grounds.js:10
+msgid "Today's ground; they drift a little with the lens."
+msgstr "Dagens grund; de driver lidt med linsen."
+
+#: extension/lib/grounds.js:11
+msgid "Plain"
+msgstr "Enkel"
+
+#: extension/lib/grounds.js:11
+msgid "Nothing but the ground colour."
+msgstr "Kun grundfarven."
+
+#: extension/lib/grounds.js:12
+msgid "Dot grid"
+msgstr "Prikgitter"
+
+#: extension/lib/grounds.js:12
+msgid "A quiet grid, like a cutting mat."
+msgstr "Et roligt gitter, som en skæremåtte."
+
+#: extension/lib/grounds.js:13
+msgid "Graph paper"
+msgstr "Millimeterpapir"
+
+#: extension/lib/grounds.js:13
+msgid "Fine lines, a stronger one every fifth."
+msgstr "Fine linjer, hver femte kraftigere."
+
+#: extension/lib/grounds.js:14
+msgid "Dusk"
+msgstr "Tusmørke"
+
+#: extension/lib/grounds.js:14
+msgid "A cool sky fading into the ground."
+msgstr "En kølig himmel, der toner ud i grunden."
+
+#: extension/lib/grounds.js:15
+msgid "Contours"
+msgstr "Højdekurver"
+
+#: extension/lib/grounds.js:15
+msgid "Height lines, as on a map."
+msgstr "Højdekurver, som på et kort."
+
+#: extension/lib/grounds.js:16
+msgid "Horizon"
+msgstr "Horisont"
+
+#: extension/lib/grounds.js:16
+msgid "A soft light under the bar."
+msgstr "Et blødt lys under bjælken."
+
+#: extension/lib/grounds.js:17
+msgid "Your wallpaper"
+msgstr "Din skrivebordsbaggrund"
+
+#: extension/lib/grounds.js:17
+msgid "GNOME's picture, blurred and dimmed."
+msgstr "GNOMEs billede, sløret og dæmpet."
+
+#: extension/lib/grounds.js:19
+msgid "Aurora"
+msgstr "Aurora"
+
+#: extension/lib/grounds.js:19
+msgid "Soft glows of indigo, teal and a little warmth."
+msgstr "Bløde skær af indigo, blågrøn og lidt varme."
+
+#: extension/lib/grounds.js:20
+msgid "Misty ridges"
+msgstr "Tågede bjergkamme"
+
+#: extension/lib/grounds.js:20
+msgid "Blue mountains fading into fog, a pale moon."
+msgstr "Blå bjerge, der forsvinder i tåge, en bleg måne."
+
+#: extension/lib/grounds.js:21
+msgid "Northern lights"
+msgstr "Nordlys"
+
+#: extension/lib/grounds.js:21
+msgid "Bands of green and violet light over a dark ridge."
+msgstr "Bånd af grønt og violet lys over en mørk bjergkam."
+
+#: extension/lib/grounds.js:22
+msgid "Deep ocean"
+msgstr "Dybhav"
+
+#: extension/lib/grounds.js:22
+msgid "Teal depth with soft rays from above."
+msgstr "Blågrøn dybde med bløde stråler fra oven."
+
+#: extension/lib/grounds.js:23
+msgid "Night forest"
+msgstr "Natskov"
+
+#: extension/lib/grounds.js:23
+msgid "Rows of pines, mist between them, a moon glow."
+msgstr "Rækker af fyrretræer, tåge imellem, et måneskær."
+
+#: extension/lib/grounds.js:24
+msgid "Dunes"
+msgstr "Klitter"
+
+#: extension/lib/grounds.js:24
+msgid "Sand curves in layers under the sky."
+msgstr "Sandkurver i lag under himlen."
+
+#: extension/lib/grounds.js:25
+msgid "Moonlit lake"
+msgstr "Måneskinssø"
+
+#: extension/lib/grounds.js:25
+msgid "Still water, a low shore, the moon's line on it."
+msgstr "Stille vand, en lav bred, månens stribe på det."
+
+#: extension/lib/grounds.js:26
+msgid "Morning mist"
+msgstr "Morgentåge"
+
+#: extension/lib/grounds.js:26
+msgid "Pale ridges in fog and a low warm sun."
+msgstr "Blege bjergkamme i tåge og en lav varm sol."
+
+#: extension/lib/grounds.js:27
+msgid "Sand"
+msgstr "Sand"
+
+#: extension/lib/grounds.js:27
+msgid "Soft dune layers in warm beige."
+msgstr "Bløde klitlag i varm beige."
+
+#: extension/lib/grounds.js:28
+msgid "Glacier"
+msgstr "Gletsjer"
+
+#: extension/lib/grounds.js:28
+msgid "Ice blue peaks and snow."
+msgstr "Isblå tinder og sne."
+
+#. the name shown for another extension's icon when it gives no name at all
+#: extension/lib/indicators.js:17
+msgid "Extension"
+msgstr "Udvidelse"
+
+#: extension/lib/lens.js:14 extension/lib/stagecards.js:139
+msgid "Untitled"
+msgstr "Unavngivet"
+
+#. a group of cards in the world (Library, Found for you), by what they are
+#: extension/lib/lens.js:19 extension/lib/lens.js:19
+msgid "Documents"
+msgstr "Dokumenter"
+
+#. a group of cards in the world (Library, Found for you), by what they are
+#: extension/lib/lens.js:19 extension/lib/lens.js:19
+msgid "Pictures"
+msgstr "Billeder"
+
+#. a group of cards in the world (Library, Found for you), by what they are
+#: extension/lib/lens.js:19
+msgid "Videos"
+msgstr "Videoer"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Notes"
+msgstr "Noter"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Tables"
+msgstr "Tabeller"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Comparisons"
+msgstr "Sammenligninger"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Connections"
+msgstr "Forbindelser"
+
+#. a group of cards in the world: what fits no other group
+#: extension/lib/lens.js:23
+msgid "Reference"
+msgstr "Opslag"
+
+#. a card's earlier values, oldest first: 'History: 3 → 5 → 4'
+#: extension/lib/lens.js:34
+#, stage-format
+msgid "History: {values}"
+msgstr "Historik: {values}"
+
+#. a line between two linked cards on the Map, when the link has no name of its own
+#: extension/lib/lens.js:69
+msgid "linked"
+msgstr "forbundet"
+
+#: extension/lib/lens.js:98
+#, stage-format
+msgid "{n} item"
+msgid_plural "{n} items"
+msgstr[0] "{n} element"
+msgstr[1] "{n} elementer"
+
+#: extension/lib/lens.js:136
+msgid "Project"
+msgstr "Projekt"
+
+#: extension/lib/lens.js:137
+#, stage-format
+msgid "{n} related card"
+msgid_plural "{n} related cards"
+msgstr[0] "{n} relateret kort"
+msgstr[1] "{n} relaterede kort"
+
+#: extension/lib/lens.js:145
+msgid "Product"
+msgstr "Produkt"
+
+#: extension/lib/lens.js:146
+#, stage-format
+msgid "Last commit: {when}"
+msgstr "Seneste commit: {when}"
+
+#: extension/lib/lens.js:153
+msgid "Completed"
+msgstr "Fuldført"
+
+#: extension/lib/lens.js:352 extension/lib/settings.js:16 extension/world/settings-panel.js:1229 extension/world/world.js:319
+msgid "Running apps"
+msgstr "Kørende programmer"
+
+#. the parts of Mantiq's memory, as the Memory place shows them
+#: extension/lib/lens.js:375
+msgid "Mantiq's mind"
+msgstr "Mantiqs sind"
+
+#. the parts of Mantiq's memory, as the Memory place shows them
+#: extension/lib/lens.js:375
+msgid "Work and projects"
+msgstr "Arbejde og projekter"
+
+#. the parts of Mantiq's memory: the user's documents, the archive, conversations with Mantiq
+#: extension/lib/lens.js:377
+msgid "Your documents"
+msgstr "Dine dokumenter"
+
+#. the parts of Mantiq's memory: the user's documents, the archive, conversations with Mantiq
+#: extension/lib/lens.js:377
+msgid "Archive"
+msgstr "Arkiv"
+
+#. the parts of Mantiq's memory: the user's documents, the archive, conversations with Mantiq
+#: extension/lib/lens.js:377
+msgid "Conversations"
+msgstr "Samtaler"
+
+#: extension/lib/licence.js:67
+msgid "Mantiq isn't set up on this computer"
+msgstr "Mantiq er ikke sat op på denne computer"
+
+#: extension/lib/licence.js:68
+msgid "Mantiq isn't set up on this computer."
+msgstr "Mantiq er ikke sat op på denne computer."
+
+#: extension/lib/licence.js:70
+msgid "Mantiq needs its licence key"
+msgstr "Mantiq skal bruge sin licensnøgle"
+
+#: extension/lib/licence.js:71
+msgid "Mantiq needs its licence key: enter it in Settings › Licence."
+msgstr "Mantiq skal bruge sin licensnøgle: indtast den i Indstillinger › Licens."
+
+#: extension/lib/licence.js:73
+msgid "Mantiq is newer than this Stage OS · update needed"
+msgstr "Mantiq er nyere end dette Stage OS · opdatering nødvendig"
+
+#: extension/lib/licence.js:74
+msgid "Mantiq is newer than this Stage OS: update Stage OS to answer here."
+msgstr "Mantiq er nyere end dette Stage OS: opdatér Stage OS for at svare her."
+
+#: extension/lib/mantiq-install.js:46
+msgid "This key is not valid for Mantiq."
+msgstr "Denne nøgle er ikke gyldig til Mantiq."
+
+#: extension/lib/mantiq-install.js:47
+msgid "Mantiq is not ready to download yet. Try again later."
+msgstr "Mantiq kan ikke hentes endnu. Prøv igen senere."
+
+#: extension/lib/mantiq-install.js:48
+#, stage-format
+msgid "The shop did not answer as expected (HTTP {status}). Try again later."
+msgstr "Butikken svarede ikke som forventet (HTTP {status}). Prøv igen senere."
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113
+msgid "Low"
+msgstr "Lav"
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113 extension/world/settings-panel.js:1226
+msgid "Medium"
+msgstr "Middel"
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113
+msgid "High"
+msgstr "Høj"
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113
+msgid "Urgent"
+msgstr "Haster"
+
+#. the Notifications panel's sections
+#: extension/lib/notifications.js:14
+msgid "Needs attention"
+msgstr "Kræver opmærksomhed"
+
+#. the Notifications panel's sections
+#: extension/lib/notifications.js:14 extension/lib/topbar.js:85 extension/lib/topbar.js:86 extension/lib/topbar.js:87
+msgid "This week"
+msgstr "Denne uge"
+
+#. the first filter in the Notifications panel: every app's notifications
+#: extension/lib/notifications.js:60
+msgid "All"
+msgstr "Alle"
+
+#. under a row of several notifications from one app folded into one
+#: extension/lib/notifications.js:80
+#, stage-format
+msgid "{app} · {n} more"
+msgid_plural "{app} · {n} more"
+msgstr[0] "{app} · {n} mere"
+msgstr[1] "{app} · {n} mere"
+
+#. in Now's week, instead of a time beside an event that lasts the whole day
+#: extension/lib/now.js:114
+msgid "all day"
+msgstr "hele dagen"
+
+#. a place in the world: windows asking for the user's attention
+#: extension/lib/places.js:107 extension/lib/settings.js:9 extension/lib/stage.js:150 extension/lib/stage.js:152 extension/lib/stagecards.js:130 extension/world/world.js:719 extension/world/world.js:740
+msgid "Needs you"
+msgstr "Venter på dig"
+
+#. a place in the world: windows used in the last hour
+#: extension/lib/places.js:109 extension/lib/settings.js:11 extension/world/world.js:732
+msgid "In motion"
+msgstr "I gang"
+
+#. a place in the world: windows not used for a while
+#: extension/lib/places.js:113
+msgid "Resting"
+msgstr "Hviler"
+
+#: extension/lib/settings-schema.js:87 extension/world/settings-panel.js:809 extension/world/settings-panel.js:1514
+msgid "Save"
+msgstr "Gem"
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/lib/settings-schema.js:160 extension/world/settings-panel.js:1354
+msgid "Subscription"
+msgstr "Abonnement"
+
+#: extension/lib/settings-schema.js:160
+msgid "API"
+msgstr "API"
+
+#: extension/lib/settings-schema.js:160
+msgid "Custom API"
+msgstr "Tilpasset API"
+
+#: extension/lib/settings-schema.js:160
+msgid "This computer"
+msgstr "Denne computer"
+
+#: extension/lib/settings.js:9
+msgid "Mantiq asks before acting: approvals and questions."
+msgstr "Mantiq spørger, før det handler: godkendelser og spørgsmål."
+
+#: extension/lib/settings.js:10
+msgid "What is due today and what got done."
+msgstr "Hvad der skal gøres i dag, og hvad der blev gjort."
+
+#: extension/lib/settings.js:11
+msgid "What Mantiq is working on now."
+msgstr "Hvad Mantiq arbejder på nu."
+
+#: extension/lib/settings.js:12 extension/world/world.js:736
+msgid "Projects"
+msgstr "Projekter"
+
+#: extension/lib/settings.js:12
+msgid "One hub per project and product."
+msgstr "Ét samlingssted pr. projekt og produkt."
+
+#: extension/lib/settings.js:13 extension/world/world.js:734
+msgid "Found for you"
+msgstr "Fundet til dig"
+
+#: extension/lib/settings.js:13
+msgid "New things from the last day."
+msgstr "Nye ting fra det seneste døgn."
+
+#: extension/lib/settings.js:14 extension/world/world.js:735
+msgid "Library"
+msgstr "Bibliotek"
+
+#: extension/lib/settings.js:14
+msgid "Everything kept, by topic."
+msgstr "Alt, der er gemt, efter emne."
+
+#. a place in the world: what Mantiq remembers
+#: extension/lib/settings.js:15 extension/sysmon.js:242 extension/world/world.js:769
+msgid "Memory"
+msgstr "Hukommelse"
+
+#: extension/lib/settings.js:15
+msgid "The memory map and its search."
+msgstr "Hukommelseskortet og dets søgning."
+
+#: extension/lib/settings.js:16
+msgid "Your open apps, side by side."
+msgstr "Dine åbne programmer, side om side."
+
+#: extension/lib/settings.js:17
+msgid "Every app, pinned first."
+msgstr "Alle programmer, fastgjorte først."
+
+#: extension/lib/settings.js:25
+msgid "Media controls"
+msgstr "Mediekontroller"
+
+#: extension/lib/settings.js:25
+msgid "Play, pause and skip in Now."
+msgstr "Afspil, pause og spring over i Nu."
+
+#: extension/lib/settings.js:26
+msgid "The bell and its panel."
+msgstr "Klokken og dens panel."
+
+#: extension/lib/settings.js:27
+msgid "Copied things kept for Super+V."
+msgstr "Kopierede ting gemt til Super+V."
+
+#: extension/lib/settings.js:28
+msgid "Magnetic tiling"
+msgstr "Magnetisk fliselægning"
+
+#: extension/lib/settings.js:28
+msgid "Drop an app on another to tile them."
+msgstr "Slip et program på et andet for at lægge dem side om side."
+
+#: extension/lib/settings.js:29
+msgid "Weather"
+msgstr "Vejr"
+
+#: extension/lib/settings.js:29
+msgid "Today and tomorrow on Home."
+msgstr "I dag og i morgen på Hjem."
+
+#: extension/lib/settings.js:30
+msgid "Agenda"
+msgstr "Dagsorden"
+
+#: extension/lib/settings.js:30
+msgid "Your calendar as a place."
+msgstr "Din kalender som et sted."
+
+#: extension/lib/settings.js:31 extension/sysmon.js:285 extension/world/settings-panel.js:1215
+msgid "System monitor"
+msgstr "Systemovervågning"
+
+#: extension/lib/settings.js:31
+msgid "CPU, memory and battery."
+msgstr "Processor, hukommelse og batteri."
+
+#: extension/lib/settings.js:32
+msgid "Watchlist"
+msgstr "Overvågningsliste"
+
+#: extension/lib/settings.js:32
+msgid "Prices you follow, as a place."
+msgstr "Priser, du følger, som et sted."
+
+#. the Mantiq chip in the top bar while Mantiq works
+#: extension/lib/stage.js:109
+msgid "Mantiq · working"
+msgstr "Mantiq · arbejder"
+
+#. how long ago, on a card: hours (short)
+#: extension/lib/stage.js:138
+#, stage-format
+msgid "{n} h"
+msgid_plural "{n} h"
+msgstr[0] "{n} t"
+msgstr[1] "{n} t"
+
+#. how long ago, on a card: days (short)
+#: extension/lib/stage.js:140
+#, stage-format
+msgid "{n} d"
+msgid_plural "{n} d"
+msgstr[0] "{n} d"
+msgstr[1] "{n} d"
+
+#: extension/lib/stage.js:152
+msgid "Needs you · important"
+msgstr "Venter på dig · vigtigt"
+
+#: extension/lib/stage.js:158 extension/lib/stagecards.js:193
+msgid "A decision"
+msgstr "En beslutning"
+
+#: extension/lib/stage.js:160
+msgid "Decision"
+msgstr "Beslutning"
+
+#. a card's state, in small letters on the card (Needs you, working, waiting, done, reference)
+#: extension/lib/stagecards.js:118
+msgctxt "card state"
+msgid "needs you"
+msgstr "venter på dig"
+
+#: extension/lib/stagecards.js:119
+msgctxt "card state"
+msgid "working"
+msgstr "i gang"
+
+#: extension/lib/stagecards.js:120
+msgctxt "card state"
+msgid "waiting"
+msgstr "venter"
+
+#: extension/lib/stagecards.js:121
+msgctxt "card state"
+msgid "done"
+msgstr "færdig"
+
+#: extension/lib/stagecards.js:122
+msgctxt "card state"
+msgid "reference"
+msgstr "opslag"
+
+#. the small line above a card's title: a reminder that has rung, or a card that needs the user
+#: extension/lib/stagecards.js:130
+msgid "Card"
+msgstr "Kort"
+
+#. where a card comes from, on the card: the user's own files (Mantiq's memory)
+#: extension/lib/stagecards.js:137
+msgid "your files"
+msgstr "dine filer"
+
+#: extension/lib/stagecards.js:195
+msgid "Decision · needs you"
+msgstr "Beslutning · venter på dig"
+
+#. the system monitor: the free space on the disk; {size} is a number ("20.1"), GB gigabytes
+#: extension/lib/sysmon.js:91
+#, stage-format
+msgid "{size} GB left"
+msgstr "{size} GB tilbage"
+
+#: extension/lib/tools.js:88
+msgctxt "keyboard label"
+msgid "Ctrl"
+msgstr "Ctrl"
+
+#: extension/lib/tools.js:88
+msgctxt "keyboard label"
+msgid "Super"
+msgstr "Super"
+
+#: extension/lib/tools.js:91
+msgctxt "keyboard label"
+msgid "Shift"
+msgstr "Skift"
+
+#: extension/lib/tools.js:92
+msgctxt "keyboard label"
+msgid "Alt"
+msgstr "Alt"
+
+#: extension/lib/tools.js:96
+msgctxt "keyboard label"
+msgid "Space"
+msgstr "Mellemrum"
+
+#: extension/lib/tools.js:96
+msgctxt "keyboard label"
+msgid "Enter"
+msgstr "Enter"
+
+#: extension/lib/tools.js:97
+msgctxt "keyboard label"
+msgid "Esc"
+msgstr "Esc"
+
+#: extension/lib/tools.js:97
+msgctxt "keyboard label"
+msgid "Print"
+msgstr "Print Screen"
+
+#: extension/lib/tools.js:98
+msgctxt "keyboard label"
+msgid "Page Up"
+msgstr "Page Up"
+
+#: extension/lib/tools.js:98
+msgctxt "keyboard label"
+msgid "Page Down"
+msgstr "Page Down"
+
+#: extension/lib/tools.js:99
+msgctxt "keyboard label"
+msgid "Tab"
+msgstr "Tab"
+
+#: extension/lib/tools.js:100
+msgctxt "keyboard label"
+msgid "Backspace"
+msgstr "Backspace"
+
+#: extension/lib/tools.js:100
+msgctxt "keyboard label"
+msgid "Delete"
+msgstr "Delete"
+
+#: extension/lib/tools.js:101
+msgctxt "keyboard label"
+msgid "Home"
+msgstr "Home"
+
+#: extension/lib/tools.js:101
+msgctxt "keyboard label"
+msgid "End"
+msgstr "End"
+
+#. the keys sheet: what a key does, and the key (Super is the key with the logo on it)
+#: extension/lib/tools.js:111
+msgid "Return to Stage home"
+msgstr "Tilbage til Stage-hjem"
+
+#. the keys sheet: what a key does, and the key (Super is the key with the logo on it)
+#: extension/lib/tools.js:111
+msgid "Super"
+msgstr "Super"
+
+#. the keys sheet: press Super twice
+#: extension/lib/tools.js:113
+msgid "Super, Super"
+msgstr "Super, Super"
+
+#: extension/lib/tools.js:114
+msgid "Back from a card or place; home / whole canvas"
+msgstr "Tilbage fra et kort eller sted; hjem / hele lærredet"
+
+#: extension/lib/tools.js:115
+msgid "Now: notifications, controls, time"
+msgstr "Nu: underretninger, kontroller, tid"
+
+#: extension/lib/tools.js:116
+msgid "Search: type in the world, or click the bar's field"
+msgstr "Søg: skriv i verden, eller klik på bjælkens felt"
+
+#: extension/lib/tools.js:116
+msgid "type anything in the world"
+msgstr "skriv hvad som helst i verden"
+
+#: extension/lib/tools.js:119
+msgid "This sheet"
+msgstr "Denne oversigt"
+
+#. the keys sheet: a group of keys for the windows on the screen (not Microsoft Windows)
+#: extension/lib/tools.js:121
+msgid "Window switcher (hold Alt)"
+msgstr "Vinduesskifter (hold Alt nede)"
+
+#: extension/lib/tools.js:122
+msgid "Switch apps"
+msgstr "Skift program"
+
+#: extension/lib/tools.js:123
+msgid "Snap layouts"
+msgstr "Fastgørelseslayouts"
+
+#: extension/lib/tools.js:124
+msgid "Maximise"
+msgstr "Maksimér"
+
+#: extension/lib/tools.js:125
+msgid "Restore"
+msgstr "Gendan"
+
+#: extension/lib/tools.js:126
+msgid "Minimise"
+msgstr "Minimér"
+
+#. the keys sheet: close the window (a verb)
+#: extension/lib/tools.js:128 extension/now/banner.js:85 extension/world/topbar.js:131
+msgid "Close"
+msgstr "Luk"
+
+#: extension/lib/tools.js:129
+msgid "Full screen"
+msgstr "Fuldskærm"
+
+#: extension/lib/tools.js:130
+msgid "Window menu"
+msgstr "Vinduesmenu"
+
+#: extension/lib/tools.js:131
+msgid "Left half"
+msgstr "Venstre halvdel"
+
+#: extension/lib/tools.js:132
+msgid "Right half"
+msgstr "Højre halvdel"
+
+#. the keys sheet: keys used in Stage OS's zoomable world (the tiles, the cards)
+#: extension/lib/tools.js:134 extension/lib/tools.js:135 extension/lib/tools.js:137
+msgid "In the world"
+msgstr "I verden"
+
+#. the keys sheet: keys used in Stage OS's zoomable world (the tiles, the cards)
+#: extension/lib/tools.js:134
+msgid "Step through tiles"
+msgstr "Gå gennem felter"
+
+#. the keys sheet: keys used in Stage OS's zoomable world (the tiles, the cards)
+#: extension/lib/tools.js:134
+msgid "Tab · Shift+Tab · F6"
+msgstr "Tab · Skift+Tab · F6"
+
+#: extension/lib/tools.js:135
+msgid "Move, open"
+msgstr "Flyt, åbn"
+
+#: extension/lib/tools.js:135
+msgid "Arrows · Enter"
+msgstr "Piletaster · Enter"
+
+#. the keys sheet: + zooms in, − zooms out, 0 goes back home
+#: extension/lib/tools.js:137
+msgid "Zoom"
+msgstr "Zoom"
+
+#. the keys sheet: + zooms in, − zooms out, 0 goes back home
+#: extension/lib/tools.js:137
+msgid "+ · − · 0 for home"
+msgstr "+ · − · 0 for hjem"
+
+#: extension/lib/tools.js:140
+msgid "Screenshot"
+msgstr "Skærmbillede"
+
+#: extension/lib/tools.js:142
+msgid "Run a command"
+msgstr "Kør en kommando"
+
+#: extension/lib/tools.js:143
+msgid "Next input source"
+msgstr "Næste inputkilde"
+
+#. the Stage's strip over the world: what Mantiq runs now, or what comes next
+#: extension/lib/topbar.js:52
+msgid "Next"
+msgstr "Næste"
+
+#. on the Mantiq chip over the world: how many promises Mantiq has open
+#: extension/lib/topbar.js:60
+#, stage-format
+msgid "{n} promise"
+msgid_plural "{n} promises"
+msgstr[0] "{n} løfte"
+msgstr[1] "{n} løfter"
+
+#: extension/lib/topbar.js:86 extension/lib/topbar.js:97
+msgid "Yesterday"
+msgstr "I går"
+
+#. the History window's title: the conversations with Mantiq, day by day
+#: extension/lib/topbar.js:94 extension/world/history-panel.js:54 extension/world/history-panel.js:77 extension/world/topbar.js:75
+msgid "History"
+msgstr "Historik"
+
+#. under History's title: how many messages that day's conversation has
+#: extension/lib/topbar.js:99
+#, stage-format
+msgid "{n} message"
+msgid_plural "{n} messages"
+msgstr[0] "{n} besked"
+msgstr[1] "{n} beskeder"
+
+#. under History's title: how many messages that day's conversation has
+#: extension/lib/topbar.js:99
+msgid "Nothing said"
+msgstr "Intet sagt"
+
+#. who said it, over a message in History (You · 12:00; Mantiq · 12:01)
+#: extension/lib/topbar.js:123
+#, stage-format
+msgid "You · {time}"
+msgstr "Dig · {time}"
+
+#. a switch's state in Now's "Not usual" (Wi-Fi off · usually on)
+#: extension/lib/usual.js:11 extension/lib/usual.js:13
+msgctxt "switch"
+msgid "on"
+msgstr "til"
+
+#. a switch's state in Now's "Not usual" (Wi-Fi off · usually on)
+#: extension/lib/usual.js:11
+msgctxt "switch"
+msgid "off"
+msgstr "fra"
+
+#. the sound's or the microphone's state in Now's "Not usual" (Sound muted · usually on)
+#: extension/lib/usual.js:13
+msgctxt "switch"
+msgid "muted"
+msgstr "lydløs"
+
+#: extension/lib/usual.js:15
+msgid "Wi-Fi"
+msgstr "Wi-fi"
+
+#: extension/lib/usual.js:16
+msgid "Airplane mode"
+msgstr "Flytilstand"
+
+#: extension/lib/usual.js:17
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+#: extension/lib/usual.js:18
+msgid "Sound"
+msgstr "Lyd"
+
+#. GNOME's power modes, as GNOME's quick settings name them
+#: extension/lib/usual.js:21
+msgid "Power mode"
+msgstr "Strømtilstand"
+
+#. GNOME's power modes, as GNOME's quick settings name them
+#: extension/lib/usual.js:21
+msgid "Power Saver"
+msgstr "Strømbesparelse"
+
+#. GNOME's power modes, as GNOME's quick settings name them
+#: extension/lib/usual.js:21
+msgid "Balanced"
+msgstr "Balanceret"
+
+#: extension/lib/usual.js:22
+msgid "Performance"
+msgstr "Ydeevne"
+
+#: extension/lib/usual.js:23
+msgid "Night Light"
+msgstr "Natlys"
+
+#: extension/lib/usual.js:24
+msgid "Dark style"
+msgstr "Mørk stil"
+
+#. a row in Now's "Not usual": {setting} (Night Light) is {state} (off) though the mode on, {mode} (Sleep), has it {wanted} (on)
+#: extension/lib/usual.js:66
+#, stage-format
+msgid "{setting} {state} · {mode} has it {wanted}"
+msgstr "{setting} {state} · {mode} har det {wanted}"
+
+#. a row in Now's "Not usual": {setting} (Night Light) is {state} (off) though the mode on, {mode} (Sleep), has it {wanted} (on)
+#: extension/lib/usual.js:66
+msgid "the mode"
+msgstr "tilstanden"
+
+#. a row in Now's "Not usual": {setting} (Wi-Fi) is {state} (off), and usually {wanted} (on)
+#: extension/lib/usual.js:68
+#, stage-format
+msgid "{setting} {state} · usually {wanted}"
+msgstr "{setting} {state} · normalt {wanted}"
+
+#. Settings › About: a test build of Stage OS; {n} is its number, {date} when it was built, {commit} its git commit
+#: extension/lib/version.js:15
+#, stage-format
+msgid "Build {n} · {date} · {commit}"
+msgstr "Build {n} · {date} · {commit}"
+
+#: extension/lib/welcome.js:12 extension/takeover/welcome-card.js:44
+msgid "Welcome to Stage OS"
+msgstr "Velkommen til Stage OS"
+
+#: extension/lib/welcome.js:13
+msgid "Your whole desktop as one world: your apps, your files and what Mantiq is working on, each in its own place. Zoom out to see everything, zoom in to work."
+msgstr "Hele dit skrivebord som én verden: dine programmer, dine filer og det, Mantiq arbejder på, hver på sin plads. Zoom ud for at se det hele, zoom ind for at arbejde."
+
+#: extension/lib/welcome.js:14
+msgid "One bar for everything"
+msgstr "Én bjælke til alt"
+
+#: extension/lib/welcome.js:15
+msgid "Type to search apps, files and settings, or ask Mantiq. Your open apps sit beside it; right-click one to pin or close it. The time and Now are at its end."
+msgstr "Skriv for at søge efter programmer, filer og indstillinger, eller spørg Mantiq. Dine åbne programmer sidder ved siden af; højreklik på et for at fastgøre eller lukke det. Klokken og Nu er for enden."
+
+#: extension/lib/welcome.js:16
+msgid "The world is home"
+msgstr "Verden er hjemme"
+
+#: extension/lib/welcome.js:17
+msgid "Press Super to fly home. Running apps, Applications, Memory and Projects each have a place around it; scroll or pinch to move between them."
+msgstr "Tryk på Super for at flyve hjem. Kørende programmer, Programmer, Hukommelse og Projekter har hver sin plads omkring det; rul eller knib for at bevæge dig mellem dem."
+
+#: extension/lib/welcome.js:19
+msgid "Wi-Fi, sound, brightness, focus modes and notifications in one panel. Choose Work or Do not disturb when you need quiet."
+msgstr "Wi-fi, lyd, lysstyrke, fokustilstande og underretninger i ét panel. Vælg Arbejde eller Forstyr ikke, når du har brug for ro."
+
+#: extension/lib/welcome.js:20
+msgid "Mantiq, when you want it"
+msgstr "Mantiq, når du vil"
+
+#: extension/lib/welcome.js:21
+msgid "Stage OS is free and works on its own. With a Mantiq key your assistant joins in: enter it in Settings › Mantiq."
+msgstr "Stage OS er gratis og fungerer på egen hånd. Med en Mantiq-nøgle er din assistent med: indtast den i Indstillinger › Mantiq."
+
+#: extension/lib/welcome.js:22
+msgid "GNOME is one switch away"
+msgstr "GNOME er én kontakt væk"
+
+#: extension/lib/welcome.js:23
+msgid "Turn Stage OS off in Extensions and GNOME comes back exactly as it was, at once. Turn it on again whenever you like."
+msgstr "Slå Stage OS fra i Udvidelser, og GNOME kommer straks tilbage præcis, som det var. Slå det til igen, når du vil."
+
+#: extension/lib/welcome.js:29
+msgid "Drives, as an icon"
+msgstr "Drev som et ikon"
+
+#: extension/lib/welcome.js:30
+msgid "A drive now shows as one icon in the bar, without its long name. Click it for the Drives panel: open a drive in Files, or eject it safely."
+msgstr "Et drev vises nu som ét ikon i bjælken, uden sit lange navn. Klik på det for panelet Drev: åbn et drev i Filer, eller skub det ud sikkert."
+
+#: extension/lib/welcome.js:31
+msgid "Stage OS speaks your language"
+msgstr "Stage OS taler dit sprog"
+
+#: extension/lib/welcome.js:32
+msgid "Stage OS follows GNOME’s language: 95 languages, with dates and day names to match. Urdu, Arabic, Persian and Hebrew turn the layout right to left."
+msgstr "Stage OS følger GNOMEs sprog: 95 sprog, med datoer og dagnavne der passer. Urdu, arabisk, persisk og hebraisk vender layoutet fra højre mod venstre."
+
+#: extension/lib/welcome.js:33
+msgid "Every window, at a glance"
+msgstr "Hvert vindue med et blik"
+
+#: extension/lib/welcome.js:34
+msgid "Rest the pointer on an app with several windows to see them all; click the one you want. Right-click an app to pin it, unpin it or close its windows."
+msgstr "Hold markøren over et program med flere vinduer for at se dem alle; klik på det, du vil have. Højreklik på et program for at fastgøre det, frigøre det eller lukke dets vinduer."
+
+#: extension/lib/welcome.js:35
+msgid "Mantiq updates, one after another"
+msgstr "Mantiq-opdateringer, den ene efter den anden"
+
+#: extension/lib/welcome.js:36
+msgid "After a Mantiq update, Settings offers the next one straight away, without logging out."
+msgstr "Efter en Mantiq-opdatering tilbyder Indstillinger straks den næste, uden at du skal logge ud."
+
+#: extension/lib/windows.js:24
+#, stage-format
+msgid "Snap group · {n} window"
+msgid_plural "Snap group · {n} windows"
+msgstr[0] "Fastgørelsesgruppe · {n} vindue"
+msgstr[1] "Fastgørelsesgruppe · {n} vinduer"
+
+#. a snap layout (Super+Z): two windows side by side
+#: extension/lib/windows.js:51
+msgid "Halves"
+msgstr "Halvdele"
+
+#. a snap layout (Super+Z): two windows side by side
+#: extension/lib/windows.js:51 extension/lib/windows.js:60
+msgid "left half"
+msgstr "venstre halvdel"
+
+#. a snap layout (Super+Z): two windows side by side
+#: extension/lib/windows.js:51
+msgid "right half"
+msgstr "højre halvdel"
+
+#. a snap layout (Super+Z): one window two thirds wide, another one third
+#: extension/lib/windows.js:53
+msgid "Two thirds and one third"
+msgstr "To tredjedele og en tredjedel"
+
+#: extension/lib/windows.js:54
+msgid "left two thirds"
+msgstr "venstre to tredjedele"
+
+#: extension/lib/windows.js:54 extension/lib/windows.js:57
+msgid "right third"
+msgstr "højre tredjedel"
+
+#. a snap layout (Super+Z): three windows side by side
+#: extension/lib/windows.js:56
+msgid "Thirds"
+msgstr "Tredjedele"
+
+#: extension/lib/windows.js:57
+msgid "left third"
+msgstr "venstre tredjedel"
+
+#: extension/lib/windows.js:57
+msgid "middle third"
+msgstr "midterste tredjedel"
+
+#. a snap layout (Super+Z): one big window on the left, two stacked on the right
+#: extension/lib/windows.js:59
+msgid "One big, two stacked"
+msgstr "Ét stort, to stablet"
+
+#: extension/lib/windows.js:60 extension/lib/windows.js:63
+msgid "top right"
+msgstr "øverst til højre"
+
+#: extension/lib/windows.js:60 extension/lib/windows.js:63
+msgid "bottom right"
+msgstr "nederst til højre"
+
+#. a snap layout (Super+Z): four windows, one in each corner
+#: extension/lib/windows.js:62
+msgid "Quarters"
+msgstr "Kvarte"
+
+#: extension/lib/windows.js:63
+msgid "top left"
+msgstr "øverst til venstre"
+
+#: extension/lib/windows.js:63
+msgid "bottom left"
+msgstr "nederst til venstre"
+
+#. a snap zone's name: {layout} is the layout (Halves, Thirds, …), {zone} where in it (left half, top right, …)
+#: extension/lib/windows.js:86
+#, stage-format
+msgid "{layout}: {zone}"
+msgstr "{layout}: {zone}"
+
+#: extension/now/apps-volume.js:27
+msgid "APPS PLAYING SOUND"
+msgstr "PROGRAMMER, DER AFSPILLER LYD"
+
+#. an app's own volume slider in Now, {app} its name
+#: extension/now/apps-volume.js:106
+#, stage-format
+msgid "{app} volume"
+msgstr "Lydstyrke for {app}"
+
+#. an app's mute button in Now, {app} its name
+#: extension/now/apps-volume.js:110
+#, stage-format
+msgid "Mute {app}"
+msgstr "Slå lyd fra for {app}"
+
+#. the top line of Mantiq's amber banner when it needs the user (Mantiq is a name: keep it)
+#: extension/now/banner.js:62 extension/now/banner.js:258
+msgid "Notification"
+msgstr "Underretning"
+
+#. the top line of Mantiq's amber banner when it needs the user (Mantiq is a name: keep it)
+#: extension/now/banner.js:258
+msgid "Mantiq · needs you"
+msgstr "Mantiq · venter på dig"
+
+#. on the banner: {n} more notifications from the same app are folded into it
+#: extension/now/banner.js:288 extension/now/now.js:901 extension/now/now.js:929
+#, stage-format
+msgid "+{n} more"
+msgid_plural "+{n} more"
+msgstr[0] "+{n} mere"
+msgstr[1] "+{n} mere"
+
+#: extension/now/banner.js:290
+#, stage-format
+msgid "{n} more from {app}: open the list"
+msgid_plural "{n} more from {app}: open the list"
+msgstr[0] "{n} mere fra {app}: åbn listen"
+msgstr[1] "{n} mere fra {app}: åbn listen"
+
+#: extension/now/banner.js:291
+#, stage-format
+msgid "{n} more from this app: open the list"
+msgid_plural "{n} more from this app: open the list"
+msgstr[0] "{n} mere fra dette program: åbn listen"
+msgstr[1] "{n} mere fra dette program: åbn listen"
+
+#. on the banner: this is the first of {total} notifications waiting their turn
+#: extension/now/banner.js:295
+#, stage-format
+msgid "1 of {total}"
+msgstr "1 af {total}"
+
+#: extension/now/calendar.js:40 extension/now/calendar.js:46 extension/now/calendar.js:58
+msgid "Calendar"
+msgstr "Kalender"
+
+#: extension/now/calendar.js:78
+msgid "Previous month"
+msgstr "Forrige måned"
+
+#: extension/now/calendar.js:81
+msgid "Next month"
+msgstr "Næste måned"
+
+#. the caption over tomorrow's events in the calendar, in capitals where the language has them
+#: extension/now/calendar.js:96
+msgid "TOMORROW"
+msgstr "I MORGEN"
+
+#: extension/now/calendar.js:102
+msgid "Add Google, Microsoft or Nextcloud in Online Accounts, and their events show here."
+msgstr "Tilføj Google, Microsoft eller Nextcloud i Onlinekonti, så vises deres begivenheder her."
+
+#. the button that opens GNOME Settings' Online Accounts (GNOME's own name for it)
+#: extension/now/calendar.js:113
+msgid "Online Accounts"
+msgstr "Onlinekonti"
+
+#. the month's button over the calendar (a click goes back to today); {month} is like December
+#: extension/now/calendar.js:183
+#, stage-format
+msgid "{month}: back to today"
+msgstr "{month}: tilbage til i dag"
+
+#. a day in the calendar's month, {day} like Tuesday 22 December
+#: extension/now/calendar.js:197
+#, stage-format
+msgid "{day}, has events"
+msgstr "{day}, har begivenheder"
+
+#: extension/now/calendar.js:217
+msgid "Nothing on the calendar"
+msgstr "Intet i kalenderen"
+
+#. an event in the calendar's list that is happening at this moment: {time}, {event} (its title)
+#: extension/now/calendar.js:231
+#, stage-format
+msgid "{time}, {event}, now"
+msgstr "{time}, {event}, nu"
+
+#. beside an event in the calendar that is happening at this moment
+#: extension/now/calendar.js:240
+msgctxt "event"
+msgid "now"
+msgstr "nu"
+
+#: extension/now/devices.js:24
+msgid "Brightness unavailable: this display does not expose a brightness control"
+msgstr "Lysstyrke ikke tilgængelig: denne skærm har ingen lysstyrkekontrol"
+
+#: extension/now/devices.js:29
+msgid "Brightness unavailable"
+msgstr "Lysstyrke ikke tilgængelig"
+
+#. the back button over a quick setting's menu in Now (back to Now's Device section)
+#: extension/now/devices.js:140
+msgid "Device"
+msgstr "Enhed"
+
+#: extension/now/devices.js:142
+msgid "Back to device controls"
+msgstr "Tilbage til enhedskontroller"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Microphone in use"
+msgstr "Mikrofon i brug"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Camera in use"
+msgstr "Kamera i brug"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Location in use"
+msgstr "Placering i brug"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Screen"
+msgstr "Skærm"
+
+#. a media player's buttons in Now: the previous track, play, the next track
+#: extension/now/media.js:86
+msgctxt "media"
+msgid "Previous"
+msgstr "Forrige"
+
+#: extension/now/media.js:87 extension/now/media.js:122
+msgid "Play"
+msgstr "Afspil"
+
+#: extension/now/media.js:89
+msgctxt "media"
+msgid "Next"
+msgstr "Næste"
+
+#. a media player's line in Now when it names no track and no app
+#: extension/now/media.js:118
+msgid "Playing"
+msgstr "Afspiller"
+
+#: extension/now/media.js:122
+msgid "Pause"
+msgstr "Pause"
+
+#. the bell on the bar, read out: {n} notifications not yet seen
+#: extension/now/notifications.js:73
+#, stage-format
+msgid "Notifications, {n} new"
+msgid_plural "Notifications, {n} new"
+msgstr[0] "Underretninger, {n} ny"
+msgstr[1] "Underretninger, {n} nye"
+
+#: extension/now/notifications.js:98 extension/now/notifications.js:108
+msgid "Search notifications"
+msgstr "Søg i underretninger"
+
+#: extension/now/notifications.js:103
+msgid "Close notifications"
+msgstr "Luk underretninger"
+
+#: extension/now/notifications.js:112
+msgid "Do Not Disturb is on · banners wait here, urgent ones still come"
+msgstr "Forstyr ikke er slået til · bannere venter her, hastende kommer stadig"
+
+#: extension/now/notifications.js:131
+msgid "All caught up"
+msgstr "Helt opdateret"
+
+#: extension/now/notifications.js:132
+msgid "New notifications will show up here."
+msgstr "Nye underretninger vises her."
+
+#: extension/now/notifications.js:137
+msgid "Mark all as read"
+msgstr "Markér alle som læst"
+
+#: extension/now/notifications.js:139
+msgid "Clear all"
+msgstr "Ryd alle"
+
+#. beside the Notifications panel's title: {n} not yet seen
+#: extension/now/notifications.js:276
+#, stage-format
+msgid "{n} new"
+msgid_plural "{n} new"
+msgstr[0] "{n} ny"
+msgstr[1] "{n} nye"
+
+#. a section's heading in the Notifications panel, read out: {section} (Today), {n} notifications in it, and what a click does
+#: extension/now/notifications.js:307
+#, stage-format
+msgid "{section}, {n}, fold"
+msgstr "{section}, {n}, fold sammen"
+
+#. a section's heading in the Notifications panel, read out: {section} (Today), {n} notifications in it, and what a click does
+#: extension/now/notifications.js:307
+#, stage-format
+msgid "{section}, {n}, unfold"
+msgstr "{section}, {n}, fold ud"
+
+#. the close button on a row of {n} notifications from {app}, or on one ({name}: its title)
+#: extension/now/notifications.js:357
+#, stage-format
+msgid "Dismiss the {n} notification from {app}"
+msgid_plural "Dismiss the {n} notifications from {app}"
+msgstr[0] "Afvis {n} underretning fra {app}"
+msgstr[1] "Afvis de {n} underretninger fra {app}"
+
+#: extension/now/notifications.js:358
+#, stage-format
+msgid "Dismiss {name}"
+msgstr "Afvis {name}"
+
+#: extension/now/now.js:69
+msgid "Now: controls and modes"
+msgstr "Nu: kontroller og tilstande"
+
+#: extension/now/now.js:118
+msgid "Close Now"
+msgstr "Luk Nu"
+
+#. section captions in Now, in capitals where the language has them
+#: extension/now/now.js:125
+msgid "HAPPENING NOW"
+msgstr "SKER NU"
+
+#. a section caption in Now (the focus mode: Normal, Do not disturb, Work, …)
+#: extension/now/now.js:140
+msgid "MODE"
+msgstr "TILSTAND"
+
+#. a section caption in Now (sound, brightness, Wi-Fi, Bluetooth: this computer's controls)
+#: extension/now/now.js:144
+msgid "DEVICE"
+msgstr "ENHED"
+
+#. the focus modes, on chips in Now
+#: extension/now/now.js:192
+msgid "Do not disturb"
+msgstr "Forstyr ikke"
+
+#. a mode's chip in Now, read out: {mode} (Work) and what it does, {description}
+#: extension/now/now.js:197
+#, stage-format
+msgid "Mode: {mode}. {description}"
+msgstr "Tilstand: {mode}. {description}"
+
+#. the chip after the modes in Now that shows them all (then Less folds them)
+#: extension/now/now.js:208 extension/now/now.js:234
+msgid "More"
+msgstr "Mere"
+
+#: extension/now/now.js:209 extension/now/now.js:241
+msgid "More modes"
+msgstr "Flere tilstande"
+
+#: extension/now/now.js:241
+msgid "Fewer modes"
+msgstr "Færre tilstande"
+
+#: extension/now/now.js:318
+msgid "Stage OS Settings"
+msgstr "Stage OS-indstillinger"
+
+#. over Now's day strip: today's whole-day events, {events} their titles
+#: extension/now/now.js:871
+#, stage-format
+msgid "All day: {events}"
+msgstr "Hele dagen: {events}"
+
+#. over Now's day strip: today's whole-day events, {events} their titles
+#: extension/now/now.js:871
+msgid "Nothing on the calendar today"
+msgstr "Intet i kalenderen i dag"
+
+#. a dot on Now's day strip: {n} notifications came in the hour {hour} (like 09)
+#: extension/now/now.js:891
+#, stage-format
+msgid "{n} notification at {hour}"
+msgid_plural "{n} notifications at {hour}"
+msgstr[0] "{n} underretning kl. {hour}"
+msgstr[1] "{n} underretninger kl. {hour}"
+
+#. a download's size in megabytes, e.g. "12.5 MB"
+#: extension/now/update-bar.js:28
+#, stage-format
+msgid "{size} MB"
+msgstr "{size} MB"
+
+#: extension/now/update-bar.js:40
+msgid "Stage OS update"
+msgstr "Stage OS-opdatering"
+
+#. a button on the update bar; it lists what is new in the newer Stage OS
+#: extension/now/update-bar.js:69
+msgid "What's new"
+msgstr "Nyheder"
+
+#. a button on the update bar; it lists what is new in the newer Stage OS
+#: extension/now/update-bar.js:69
+msgid "What's new in this Stage OS"
+msgstr "Nyheder i dette Stage OS"
+
+#. a button on the update bar; it downloads the newer Stage OS
+#: extension/now/update-bar.js:71 extension/world/settings-panel.js:1617 extension/world/settings-panel.js:1649 extension/world/settings-panel.js:1671 extension/world/world.js:1192
+msgid "Download"
+msgstr "Hent"
+
+#. a button on the update bar; it downloads the newer Stage OS
+#: extension/now/update-bar.js:71
+msgid "Download the new Stage OS"
+msgstr "Hent det nye Stage OS"
+
+#. a button on the update bar; it stops the download
+#: extension/now/update-bar.js:73 extension/world/settings-panel.js:840 extension/world/settings-panel.js:840 extension/world/settings-panel.js:1393
+msgid "Cancel"
+msgstr "Annullér"
+
+#. a button on the update bar; it stops the download
+#: extension/now/update-bar.js:73
+msgid "Cancel the download"
+msgstr "Annullér overførslen"
+
+#. a button on the update bar; it opens the downloaded file to install it
+#: extension/now/update-bar.js:75
+msgid "Open the downloaded Stage OS to install it"
+msgstr "Åbn det hentede Stage OS for at installere det"
+
+#: extension/now/update-bar.js:79 extension/world/settings-panel.js:480 extension/world/settings-panel.js:1583
+msgid "Try again"
+msgstr "Prøv igen"
+
+#: extension/now/update-bar.js:79
+msgid "Download the new Stage OS again"
+msgstr "Hent det nye Stage OS igen"
+
+#: extension/now/update-bar.js:80
+msgid "Fold the update bar"
+msgstr "Fold opdateringsbjælken sammen"
+
+#: extension/now/update-bar.js:89
+msgid "A new Stage OS is ready: open the update bar"
+msgstr "Et nyt Stage OS er klar: åbn opdateringsbjælken"
+
+#: extension/now/update-bar.js:140
+#, stage-format
+msgid "What's new in Stage OS {version}"
+msgstr "Nyheder i Stage OS {version}"
+
+#: extension/now/update-bar.js:173
+#, stage-format
+msgid "Stage OS {version} is ready"
+msgstr "Stage OS {version} er klar"
+
+#: extension/now/update-bar.js:190
+#, stage-format
+msgid "Downloading… {got} of {total}"
+msgstr "Henter… {got} af {total}"
+
+#: extension/now/update-bar.js:191
+#, stage-format
+msgid "Downloading… {got}"
+msgstr "Henter… {got}"
+
+#: extension/now/update-bar.js:195
+msgid "Downloaded. Open it to install, then log out and back in."
+msgstr "Hentet. Åbn det for at installere, log derefter ud og ind igen."
+
+#: extension/now/update-bar.js:197
+msgid "The download did not finish. Try again."
+msgstr "Overførslen blev ikke færdig. Prøv igen."
+
+#: extension/now/update-bar.js:200
+msgid "A newer Stage OS is ready to download."
+msgstr "Et nyere Stage OS er klar til at blive hentet."
+
+#. a section caption in Now: the switches that are not as the user usually has them
+#: extension/now/usual.js:86
+msgid "NOT USUAL"
+msgstr "IKKE SOM NORMALT"
+
+#: extension/now/usual.js:88
+msgid "Everything as usual."
+msgstr "Alt som normalt."
+
+#. a button in Now's "Not usual": puts the switch back as usual
+#: extension/now/usual.js:131
+msgid "Set back"
+msgstr "Sæt tilbage"
+
+#. {setting} like Wi-Fi, {state} like on
+#: extension/now/usual.js:133
+#, stage-format
+msgid "Set {setting} back to {state}"
+msgstr "Sæt {setting} tilbage til {state}"
+
+#. a button in Now's "Not usual": what the switch is now becomes the usual
+#: extension/now/usual.js:139
+msgid "Keep as usual"
+msgstr "Behold som normalt"
+
+#. {setting} like Wi-Fi, {state} like off
+#: extension/now/usual.js:141
+#, stage-format
+msgid "Keep {setting} {state} as usual"
+msgstr "Behold {setting} {state} som normalt"
+
+#. the title of the file chooser that picks a file to send to Mantiq
+#: extension/stage/attach.js:93
+msgid "Attach for Mantiq"
+msgstr "Vedhæft til Mantiq"
+
+#. Mantiq's install was stopped by the user
+#: extension/stage/installer.js:55 extension/stage/installer.js:285
+msgid "Stopped."
+msgstr "Stoppet."
+
+#. Mantiq's install was stopped by the user
+#: extension/stage/installer.js:55
+msgid "The shop is not reached. Check the internet connection and try again."
+msgstr "Butikken kan ikke nås. Tjek internetforbindelsen, og prøv igen."
+
+#: extension/stage/installer.js:62
+msgid "The shop's answer could not be used (no signature, or not as expected). Nothing was installed."
+msgstr "Butikkens svar kunne ikke bruges (ingen signatur, eller ikke som forventet). Intet blev installeret."
+
+#: extension/stage/installer.js:68
+msgid "The shop address in Stage OS's settings is not allowed."
+msgstr "Butiksadressen i Stage OS' indstillinger er ikke tilladt."
+
+#: extension/stage/installer.js:80
+msgid "Checking the key…"
+msgstr "Kontrollerer nøglen…"
+
+#: extension/stage/installer.js:85
+#, stage-format
+msgid "Mantiq {version} is ready to install ({mb} MB)."
+msgstr "Mantiq {version} er klar til installation ({mb} MB)."
+
+#: extension/stage/installer.js:86
+#, stage-format
+msgid "Mantiq is ready to install ({mb} MB)."
+msgstr "Mantiq er klar til installation ({mb} MB)."
+
+#: extension/stage/installer.js:90
+msgid "The key could not be checked. Try again."
+msgstr "Nøglen kunne ikke kontrolleres. Prøv igen."
+
+#: extension/stage/installer.js:120
+msgid "Asking the shop for Mantiq…"
+msgstr "Spørger butikken efter Mantiq…"
+
+#: extension/stage/installer.js:123
+msgid "Mantiq is on."
+msgstr "Mantiq er slået til."
+
+#: extension/stage/installer.js:123
+msgid "Mantiq is installed but has not answered yet. It may need a moment, or a log out and in."
+msgstr "Mantiq er installeret, men har ikke svaret endnu. Det kan have brug for et øjeblik eller at du logger ud og ind."
+
+#: extension/stage/installer.js:132
+msgid "Asking Mantiq for the update…"
+msgstr "Spørger Mantiq efter opdateringen…"
+
+#: extension/stage/installer.js:137
+msgid "Mantiq could not get the update from the shop. Try again later."
+msgstr "Mantiq kunne ikke hente opdateringen fra butikken. Prøv igen senere."
+
+#: extension/stage/installer.js:140
+msgid "The update could not be used (no signature, or not as expected). Nothing was changed."
+msgstr "Opdateringen kunne ikke bruges (ingen signatur, eller ikke som forventet). Intet blev ændret."
+
+#: extension/stage/installer.js:143
+msgid "Mantiq is updated."
+msgstr "Mantiq er opdateret."
+
+#: extension/stage/installer.js:143
+msgid "Mantiq is updated but has not answered yet. It may need a moment."
+msgstr "Mantiq er opdateret, men har ikke svaret endnu. Det kan have brug for et øjeblik."
+
+#: extension/stage/installer.js:163
+msgid "Unpacking…"
+msgstr "Pakker ud…"
+
+#: extension/stage/installer.js:165
+msgid "The package is not as expected: nothing was installed."
+msgstr "Pakken er ikke som forventet: intet blev installeret."
+
+#: extension/stage/installer.js:173
+msgid "Mantiq is updated. Starting it…"
+msgstr "Mantiq er opdateret. Starter det…"
+
+#: extension/stage/installer.js:173
+msgid "Mantiq is installed. Starting it…"
+msgstr "Mantiq er installeret. Starter det…"
+
+#: extension/stage/installer.js:175
+#, stage-format
+msgid "Mantiq is updated to {version}."
+msgstr "Mantiq er opdateret til {version}."
+
+#: extension/stage/installer.js:181
+msgid "The update stopped. Try again."
+msgstr "Opdateringen stoppede. Prøv igen."
+
+#: extension/stage/installer.js:181
+msgid "The install stopped. Nothing more was changed. Try again."
+msgstr "Installationen stoppede. Intet andet blev ændret. Prøv igen."
+
+#: extension/stage/installer.js:193
+#, stage-format
+msgid "Downloading Mantiq {version}…"
+msgstr "Henter Mantiq {version}…"
+
+#: extension/stage/installer.js:193
+msgid "Downloading Mantiq…"
+msgstr "Henter Mantiq…"
+
+#: extension/stage/installer.js:199
+msgid "The download did not start. Try again."
+msgstr "Overførslen startede ikke. Prøv igen."
+
+#: extension/stage/installer.js:202
+msgid "The download link ran out. Try again."
+msgstr "Overførselslinket er udløbet. Prøv igen."
+
+#: extension/stage/installer.js:202
+#, stage-format
+msgid "The download did not start (HTTP {status}). Try again."
+msgstr "Overførslen startede ikke (HTTP {status}). Prøv igen."
+
+#: extension/stage/installer.js:212
+msgid "The download is bigger than the shop said: nothing was installed."
+msgstr "Overførslen er større, end butikken angav: intet blev installeret."
+
+#: extension/stage/installer.js:218
+#, stage-format
+msgid "Downloading Mantiq… {pct}%"
+msgstr "Henter Mantiq… {pct} %"
+
+#: extension/stage/installer.js:225
+msgid "Checking the download…"
+msgstr "Kontrollerer overførslen…"
+
+#: extension/stage/installer.js:227
+msgid "The download did not match its checksum: nothing was installed. Try again."
+msgstr "Overførslen passede ikke med sin kontrolsum: intet blev installeret. Prøv igen."
+
+#: extension/stage/installer.js:233
+msgid "Checking Mantiq's signature…"
+msgstr "Kontrollerer Mantiqs signatur…"
+
+#: extension/stage/installer.js:237
+msgid "Stage OS has no key to check Mantiq's signature: nothing was installed."
+msgstr "Stage OS har ingen nøgle til at kontrollere Mantiqs signatur: intet blev installeret."
+
+#: extension/stage/installer.js:247
+msgid "Mantiq's signature did not check out: nothing was installed."
+msgstr "Mantiqs signatur holdt ikke: intet blev installeret."
+
+#: extension/stage/installer.js:252
+msgid "The package has no installer: nothing was installed."
+msgstr "Pakken har intet installationsprogram: intet blev installeret."
+
+#: extension/stage/installer.js:253 extension/stage/installer.js:276
+msgid "Installing Mantiq…"
+msgstr "Installerer Mantiq…"
+
+#: extension/stage/installer.js:274
+msgid "Mantiq's installer stopped."
+msgstr "Mantiqs installationsprogram stoppede."
+
+#: extension/stage/installer.js:285
+msgid "Mantiq's installer stopped before the end. Try again."
+msgstr "Mantiqs installationsprogram stoppede før slutningen. Prøv igen."
+
+#: extension/stage/stage-update.js:80
+msgid "The shop did not answer. Try again later."
+msgstr "Butikken svarede ikke. Prøv igen senere."
+
+#: extension/stage/stage-update.js:84
+msgid "The shop's answer could not be read. Try again later."
+msgstr "Butikkens svar kunne ikke læses. Prøv igen senere."
+
+#: extension/stage/stage-update.js:87
+#, stage-format
+msgid "Stage OS {version} is the newest."
+msgstr "Stage OS {version} er den nyeste."
+
+#: extension/stage/stage-update.js:91 extension/stage/stage-update.js:166
+msgid "The shop is not reached. Check the internet connection."
+msgstr "Butikken kan ikke nås. Tjek internetforbindelsen."
+
+#: extension/stage/stage-update.js:141
+msgid "The shop did not give the file. Try again later."
+msgstr "Butikken leverede ikke filen. Prøv igen senere."
+
+#: extension/stage/stage-update.js:158
+msgid "The download was damaged. Try again."
+msgstr "Overførslen var beskadiget. Prøv igen."
+
+#. the system monitor's rows: the processor (CPU), the memory, the disk and the network
+#: extension/sysmon.js:240 extension/sysmon.js:290
+msgid "CPU"
+msgstr "CPU"
+
+#: extension/sysmon.js:244
+msgid "Disk"
+msgstr "Disk"
+
+#. the system monitor's network row; Net is its short form on a small card
+#: extension/sysmon.js:248
+msgid "Net"
+msgstr "Net"
+
+#. the system monitor's network row; Net is its short form on a small card
+#: extension/sysmon.js:248
+msgid "Network"
+msgstr "Netværk"
+
+#. the system monitor's ring on the bar: the memory in use (RAM)
+#: extension/sysmon.js:292
+msgid "RAM"
+msgstr "RAM"
+
+#. the system monitor on the bar, for screen readers; {cpu} and {memory} are percentages
+#: extension/sysmon.js:314
+#, stage-format
+msgid "System: CPU {cpu}%, memory {memory}%. Open for details"
+msgstr "System: CPU {cpu} %, hukommelse {memory} %. Åbn for detaljer"
+
+#: extension/takeover/displays.js:43
+msgid "Open apps on this display, or Applications"
+msgstr "Åbne programmer på denne skærm, eller Programmer"
+
+#: extension/takeover/items.js:62
+msgid "Stage: Applications"
+msgstr "Stage: Programmer"
+
+#. on an app's menu in the bar: closes all its {n} windows here (one window says "Close window")
+#: extension/takeover/items.js:236 extension/takeover/previews.js:155 extension/world/tile.js:59
+msgid "Close window"
+msgstr "Luk vindue"
+
+#. on an app's menu in the bar: closes all its {n} windows here (one window says "Close window")
+#: extension/takeover/items.js:236
+#, stage-format
+msgid "Close {n} window"
+msgid_plural "Close {n} windows"
+msgstr[0] "Luk {n} vindue"
+msgstr[1] "Luk {n} vinduer"
+
+#: extension/takeover/items.js:301
+msgid "Search apps, files, settings, or ask Mantiq"
+msgstr "Søg i programmer, filer, indstillinger, eller spørg Mantiq"
+
+#: extension/takeover/items.js:304
+msgid "Search apps, files, settings"
+msgstr "Søg i programmer, filer, indstillinger"
+
+#: extension/takeover/items.js:331 extension/takeover/items.js:344
+msgid "Ask Mantiq, or search apps, files and settings; or just start typing"
+msgstr "Spørg Mantiq, eller søg i programmer, filer og indstillinger; eller begynd bare at skrive"
+
+#: extension/takeover/items.js:344
+msgid "Search apps, files and settings"
+msgstr "Søg i programmer, filer og indstillinger"
+
+#: extension/takeover/previews.js:105
+#, stage-format
+msgid "Windows of {app}"
+msgstr "Vinduer for {app}"
+
+#: extension/takeover/split-bar.js:128
+msgid "Super: Stage home; double click for Applications"
+msgstr "Super: Stage-hjem; dobbeltklik for Programmer"
+
+#: extension/takeover/split-bar.js:230 extension/takeover/split-bar.js:259
+msgid "Other extensions"
+msgstr "Andre udvidelser"
+
+#: extension/takeover/split-bar.js:255
+#, stage-format
+msgid "Other extensions: {n}"
+msgstr "Andre udvidelser: {n}"
+
+#: extension/takeover/split-bar.js:292
+#, stage-format
+msgid "Unpin {name} from the bar"
+msgstr "Frigør {name} fra bjælken"
+
+#: extension/takeover/split-bar.js:292
+#, stage-format
+msgid "Pin {name} to the bar"
+msgstr "Fastgør {name} til bjælken"
+
+#: extension/takeover/split-bar.js:339
+#, stage-format
+msgid "{n} pinned to the bar: unpin one to pin another"
+msgid_plural "{n} pinned to the bar: unpin one to pin another"
+msgstr[0] "{n} fastgjort til bjælken: frigør et for at fastgøre et andet"
+msgstr[1] "{n} fastgjort til bjælken: frigør et for at fastgøre et andet"
+
+#: extension/takeover/split-bar.js:340
+#, stage-format
+msgid "Pin up to {n} to sit in the bar"
+msgid_plural "Pin up to {n} to sit in the bar"
+msgstr[0] "Fastgør op til {n} for at have dem på bjælken"
+msgstr[1] "Fastgør op til {n} for at have dem på bjælken"
+
+#: extension/takeover/welcome-card.js:44
+#, stage-format
+msgid "What’s new in Stage OS {version}"
+msgstr "Nyt i Stage OS {version}"
+
+#. the welcome or what's-new card: the previous slide
+#: extension/takeover/welcome-card.js:68
+msgid "Back"
+msgstr "Tilbage"
+
+#. over the welcome card's picture: which slide this is ("Welcome · 2 of 6"), in capitals as shown
+#: extension/takeover/welcome-card.js:112
+#, stage-format
+msgid "Welcome · {n} of {total}"
+msgstr "Velkommen · {n} af {total}"
+
+#. over the what's-new card's picture ("What's new in 1.2.30 · 2 of 4"), in capitals as shown
+#: extension/takeover/welcome-card.js:114
+#, stage-format
+msgid "What’s new in {version} · {n} of {total}"
+msgstr "Nyt i {version} · {n} af {total}"
+
+#. the welcome card's last button (after the first install, after an update): it closes the card for good
+#: extension/takeover/welcome-card.js:121
+msgid "Start using Stage OS"
+msgstr "Begynd at bruge Stage OS"
+
+#. the welcome card's last button (after the first install, after an update): it closes the card for good
+#: extension/takeover/welcome-card.js:121
+msgid "Finish"
+msgstr "Afslut"
+
+#. the welcome card's button to the next slide
+#: extension/takeover/welcome-card.js:123
+msgctxt "button"
+msgid "Next"
+msgstr "Næste"
+
+#. clipboard-history is the setting's name: keep it as it is
+#: extension/tools/tools.js:118
+msgid "Clipboard history is off (the setting clipboard-history)"
+msgstr "Udklipsholderhistorik er slået fra (indstillingen clipboard-history)"
+
+#: extension/tools/tools.js:121
+msgid "Nothing copied has those words"
+msgstr "Intet kopieret indeholder de ord"
+
+#: extension/tools/tools.js:121
+msgid "Nothing copied yet. Copy something and it shows here"
+msgstr "Intet kopieret endnu. Kopiér noget, så vises det her"
+
+#: extension/tools/tools.js:175
+msgid "No emoji by that name"
+msgstr "Ingen emoji med det navn"
+
+#: extension/tools/tools.js:175
+#, stage-format
+msgid "No emoji list on this computer ({file})"
+msgstr "Ingen emojiliste på denne computer ({file})"
+
+#: extension/tools/tools.js:189
+msgid "Smileys and people"
+msgstr "Smileys og personer"
+
+#: extension/tools/tools.js:230
+msgid "No keys with those words"
+msgstr "Ingen taster med de ord"
+
+#: extension/tools/tools.js:256
+msgid "Clipboard"
+msgstr "Udklipsholder"
+
+#: extension/tools/tools.js:256
+msgid "Search what you copied"
+msgstr "Søg i det, du har kopieret"
+
+#. the clipboard history's hint: the keys and what they do (Ctrl+P pins the chosen copy)
+#: extension/tools/tools.js:258
+msgid "Enter pastes · Ctrl+P pins · Delete forgets · Esc closes"
+msgstr "Enter indsætter · Ctrl+P fastgør · Delete glemmer · Esc lukker"
+
+#. the emoji picker's search field; emoji are found by their English names (Unicode's)
+#: extension/tools/tools.js:262
+msgid "Search emoji: heart, thumbs up, moon"
+msgstr "Søg emoji: heart, thumbs up, moon"
+
+#. the keys sheet: a list of the keyboard shortcuts
+#: extension/tools/tools.js:265
+msgid "Keys"
+msgstr "Taster"
+
+#. the keys sheet: a list of the keyboard shortcuts
+#: extension/tools/tools.js:265
+msgid "Search the keys"
+msgstr "Søg i taster"
+
+#. Settings → Keyboard is GNOME Settings' Keyboard page: use GNOME's own words for it
+#: extension/tools/tools.js:267
+msgid "The keys as they are set now; change GNOME's in Settings → Keyboard"
+msgstr "Tasterne, som de er sat op nu; ændr GNOMEs i Indstillinger → Tastatur"
+
+#. the names of Stage OS's player window (a video) and of its viewer window (documents, pictures)
+#: extension/viewer/app.js:51 extension/viewer/app.js:54 extension/viewer/app.js:129 extension/windows/application-places.js:32
+msgid "Now playing"
+msgstr "Afspilles nu"
+
+#. the names of Stage OS's player window (a video) and of its viewer window (documents, pictures)
+#: extension/viewer/app.js:51 extension/viewer/app.js:54
+msgid "Stage viewer"
+msgstr "Stage-fremviser"
+
+#. the player window's title; {title} is the video's title
+#: extension/viewer/app.js:129
+#, stage-format
+msgid "Now playing · {title}"
+msgstr "Afspilles nu · {title}"
+
+#: extension/windows/magnetic.js:234
+msgid "The tiles are still arranging."
+msgstr "Felterne arrangeres stadig."
+
+#: extension/windows/magnetic.js:236
+msgid "No room for more tiles."
+msgstr "Ingen plads til flere felter."
+
+#: extension/windows/magnetic.js:237
+msgid "One of those windows is no longer available."
+msgstr "Et af de vinduer er ikke længere tilgængeligt."
+
+#: extension/windows/magnetic.js:238
+msgid "Separate this window before attaching it elsewhere."
+msgstr "Adskil dette vindue, før du sætter det på et andet sted."
+
+#: extension/windows/magnetic.js:261
+msgid "The drag was canceled."
+msgstr "Trækket blev annulleret."
+
+#: extension/windows/magnetic.js:265
+msgid "These apps need more room to tile together."
+msgstr "Disse programmer har brug for mere plads for at ligge side om side."
+
+#: extension/windows/magnetic.js:451
+#, stage-format
+msgid "{name} needs more room; its windows were restored"
+msgstr "{name} har brug for mere plads; dets vinduer blev gendannet"
+
+#: extension/windows/magnetic.js:488
+msgid "Drag tiled apps to another display"
+msgstr "Træk programmerne side om side til en anden skærm"
+
+#: extension/windows/magnetic.js:511
+msgid "Resize columns between tiled apps; use arrow keys"
+msgstr "Tilpas kolonner mellem programmerne; brug piletasterne"
+
+#: extension/windows/magnetic.js:511
+msgid "Resize rows between tiled apps; use arrow keys"
+msgstr "Tilpas rækker mellem programmerne; brug piletasterne"
+
+#: extension/windows/magnetic.js:548
+msgid "These apps need more room"
+msgstr "Disse programmer har brug for mere plads"
+
+#. stands for a window with no name, in "Snap “this window”"
+#: extension/windows/snap.js:113
+msgid "this window"
+msgstr "dette vindue"
+
+#: extension/windows/snap.js:149
+msgid "Focus a window first, then snap it"
+msgstr "Fokusér et vindue først, og fastgør det derefter"
+
+#: extension/windows/snap.js:152
+#, stage-format
+msgid "Snap “{name}”"
+msgstr "Fastgør »{name}«"
+
+#: extension/windows/snap.js:153
+msgid "Pick where it goes. The other places are filled next."
+msgstr "Vælg, hvor det skal hen. De andre pladser fyldes bagefter."
+
+#. snap assist's question; {zone} is where the window goes (left half, top right, …)
+#: extension/windows/snap.js:193
+#, stage-format
+msgid "Choose a window for the {zone}"
+msgstr "Vælg et vindue til {zone}"
+
+#. snap assist's question; {zone} is where the window goes (left half, top right, …)
+#: extension/windows/snap.js:193
+msgid "Esc leaves it empty"
+msgstr "Esc lader den være tom"
+
+#: extension/windows/views.js:83
+#, stage-format
+msgid "Saved “{name}” · {n} window"
+msgid_plural "Saved “{name}” · {n} windows"
+msgstr[0] "»{name}« gemt · {n} vindue"
+msgstr[1] "»{name}« gemt · {n} vinduer"
+
+#: extension/windows/views.js:89
+#, stage-format
+msgid "Forgot “{name}”"
+msgstr "»{name}« glemt"
+
+#. a saved window view being brought back: its name in quotation marks (use your language's own)
+#: extension/windows/views.js:122
+#, stage-format
+msgid "“{name}”"
+msgstr "»{name}«"
+
+#. a card's footer: how long it has waited for the user; {time} is a short time ("2 h")
+#: extension/world/card.js:142
+#, stage-format
+msgid "waiting {time}"
+msgstr "venter i {time}"
+
+#. a card's state, small at its top right: it waits for the user ("needs you") or is only there to read ("reference")
+#: extension/world/card.js:146 extension/world/topbar.js:57
+msgid "needs you"
+msgstr "venter på dig"
+
+#. a card's state, small at its top right: it waits for the user ("needs you") or is only there to read ("reference")
+#: extension/world/card.js:146
+msgid "reference"
+msgstr "opslag"
+
+#. a screen reader's name for an item a summary card lists; {item} is its words
+#: extension/world/card.js:190
+#, stage-format
+msgid "Open: {item}"
+msgstr "Åbn: {item}"
+
+#. a card's progress: {done} of its {n} steps are done ("6 / 8 steps")
+#: extension/world/card.js:231
+#, stage-format
+msgid "{done} / {n} steps"
+msgid_plural "{done} / {n} steps"
+msgstr[0] "{done} / {n} trin"
+msgstr[1] "{done} / {n} trin"
+
+#. a card's current step, under its progress; {step} is the step's words (from Mantiq)
+#: extension/world/card.js:236
+#, stage-format
+msgid "blocked: {step}"
+msgstr "blokeret: {step}"
+
+#. a card's current step, under its progress; {step} is the step's words (from Mantiq)
+#: extension/world/card.js:236
+#, stage-format
+msgid "now: {step}"
+msgstr "nu: {step}"
+
+#. a card's button back to the summary card it was opened from; keep the ‹ arrow
+#: extension/world/card.js:264
+msgid "‹  Back"
+msgstr "‹  Tilbage"
+
+#. a card's button once its tap has gone to Mantiq; keep the ✓ at the start
+#: extension/world/card.js:385
+msgid "✓ Sent"
+msgstr "✓ Sendt"
+
+#. a screen reader's name for an old card shown as a dot; {title} is the card's title, {age} how old it is; a click grows the dot back into its card
+#: extension/world/card.js:468
+#, stage-format
+msgid "{title}, {age}. Grow it back"
+msgstr "{title}, {age}. Gør stor igen"
+
+#. a chip at the screen's edge that flies the view to a place; {place} is its name
+#: extension/world/compass.js:38
+#, stage-format
+msgid "Fly to {place}, {n} items"
+msgid_plural "Fly to {place}, {n} items"
+msgstr[0] "Flyv til {place}, {n} element"
+msgstr[1] "Flyv til {place}, {n} elementer"
+
+#: extension/world/compass.js:39
+#, stage-format
+msgid "Fly to {place}"
+msgstr "Flyv til {place}"
+
+#: extension/world/displays.js:192
+msgid "Move to this display"
+msgstr "Flyt til denne skærm"
+
+#: extension/world/displays.js:192
+#, stage-format
+msgid "Move to display {n}"
+msgstr "Flyt til skærm {n}"
+
+#: extension/world/history-panel.js:55 extension/world/history-panel.js:56
+msgid "Search every day"
+msgstr "Søg i alle dage"
+
+#: extension/world/history-panel.js:64
+msgid "More days above"
+msgstr "Flere dage ovenfor"
+
+#: extension/world/history-panel.js:65
+msgid "More days below"
+msgstr "Flere dage nedenfor"
+
+#. two lines under History's list of days
+#: extension/world/history-panel.js:68
+msgid ""
+"Kept by Mantiq on this computer\n"
+"Last 14 days"
+msgstr ""
+"Gemt af Mantiq på denne computer\n"
+"Seneste 14 dage"
+
+#: extension/world/history-panel.js:82 extension/world/history-panel.js:83
+msgid "Find in this day"
+msgstr "Søg i denne dag"
+
+#: extension/world/history-panel.js:93
+msgid "Close History"
+msgstr "Luk historik"
+
+#: extension/world/history-panel.js:104
+msgid "Carry on where you left off:"
+msgstr "Fortsæt, hvor du slap:"
+
+#: extension/world/history-panel.js:105 extension/world/history-panel.js:105
+msgid "Continue in the Ask bar"
+msgstr "Fortsæt i spørgebjælken"
+
+#. History's keys: the arrow keys change the day, Ctrl F finds, Esc closes; keep the key names
+#: extension/world/history-panel.js:108
+msgid "↑ ↓ days · Ctrl F find · Esc close"
+msgstr "↑ ↓ dage · Ctrl F søg · Esc luk"
+
+#. Search every day found nothing; {words} is what the user typed
+#: extension/world/history-panel.js:170
+msgid "Looking…"
+msgstr "Leder…"
+
+#. Search every day found nothing; {words} is what the user typed
+#: extension/world/history-panel.js:170
+#, stage-format
+msgid "No day has “{words}”."
+msgstr "Ingen dag indeholder »{words}«."
+
+#. beside a day in History's list while searching every day: how many times the words are in it
+#: extension/world/history-panel.js:181
+#, stage-format
+msgid "{n} found"
+msgid_plural "{n} found"
+msgstr[0] "{n} fundet"
+msgstr[1] "{n} fundet"
+
+#: extension/world/history-panel.js:205
+msgid "Nothing said on this day."
+msgstr "Intet blev sagt denne dag."
+
+#: extension/world/history-panel.js:205
+msgid "Mantiq's Stage is not reached."
+msgstr "Mantiqs Stage kan ikke nås."
+
+#: extension/world/history-panel.js:208 extension/world/history-panel.js:208
+msgid "Go to Today"
+msgstr "Gå til i dag"
+
+#: extension/world/history-panel.js:237
+#, stage-format
+msgid "Go to the card {title}"
+msgstr "Gå til kortet {title}"
+
+#. a button on a message in History: copy its words
+#: extension/world/history-panel.js:256 extension/world/history-panel.js:263 extension/world/settings-panel.js:864
+msgid "Copy"
+msgstr "Kopiér"
+
+#. the Copy button once the code is on the clipboard
+#: extension/world/history-panel.js:258 extension/world/settings-panel.js:867
+msgid "Copied"
+msgstr "Kopieret"
+
+#: extension/world/history-panel.js:259
+msgid "Copy this message"
+msgstr "Kopiér denne besked"
+
+#: extension/world/history-panel.js:261
+msgid "Ask again"
+msgstr "Spørg igen"
+
+#: extension/world/history-panel.js:261
+msgid "Ask this again"
+msgstr "Spørg om dette igen"
+
+#. the Memory place's heading, in capitals (what Mantiq remembers)
+#: extension/world/memory.js:35
+msgid "MEMORY"
+msgstr "HUKOMMELSE"
+
+#: extension/world/memory.js:37 extension/world/memory.js:37
+msgid "Search what I remember"
+msgstr "Søg i det, jeg husker"
+
+#. a button: search Mantiq's memory for the words typed
+#: extension/world/memory.js:47 extension/world/settings-panel.js:1600
+msgid "Search"
+msgstr "Søg"
+
+#: extension/world/memory.js:55
+msgid "Loading memory…"
+msgstr "Indlæser hukommelse…"
+
+#: extension/world/memory.js:70
+#, stage-format
+msgid "{n} things remembered"
+msgid_plural "{n} things remembered"
+msgstr[0] "{n} ting husket"
+msgstr[1] "{n} ting husket"
+
+#: extension/world/memory.js:70
+msgid "Nothing remembered yet"
+msgstr "Intet husket endnu"
+
+#: extension/world/memory.js:75
+msgid "Memory is not reachable. Reopen this place to try again."
+msgstr "Hukommelsen kan ikke nås. Åbn dette sted igen for at prøve igen."
+
+#. a heading in the Memory place, in capitals: a small map of what Mantiq remembers
+#: extension/world/memory.js:84
+msgid "THE MAP"
+msgstr "KORTET"
+
+#. a screen reader's name for an area of the memory map; {zone} is its name
+#: extension/world/memory.js:111
+#, stage-format
+msgid "{zone}: {n} things. Open the map"
+msgid_plural "{zone}: {n} things. Open the map"
+msgstr[0] "{zone}: {n} ting. Åbn kortet"
+msgstr[1] "{zone}: {n} ting. Åbn kortet"
+
+#. headings in the Memory place, in capitals: what Mantiq learned lately, and the people it knows
+#: extension/world/memory.js:116
+msgid "LEARNED LATELY"
+msgstr "LÆRT FOR NYLIG"
+
+#. headings in the Memory place, in capitals: what Mantiq learned lately, and the people it knows
+#: extension/world/memory.js:116
+msgid "Nothing dated yet"
+msgstr "Intet dateret endnu"
+
+#: extension/world/memory.js:117
+msgid "PEOPLE"
+msgstr "PERSONER"
+
+#: extension/world/memory.js:117
+msgid "No people yet"
+msgstr "Ingen personer endnu"
+
+#: extension/world/memory.js:131
+msgid "Searching…"
+msgstr "Søger…"
+
+#. a heading in capitals over what a memory search found; {words} is what the user typed
+#: extension/world/memory.js:141
+#, stage-format
+msgid "RESULTS · {words}"
+msgstr "RESULTATER · {words}"
+
+#: extension/world/memory.js:143
+msgid "Memory search is not reachable"
+msgstr "Hukommelsessøgningen kan ikke nås"
+
+#: extension/world/memory.js:143
+msgid "No matching memories"
+msgstr "Ingen matchende minder"
+
+#. a small arrow over a list that scrolls (its name for screen readers): more rows above
+#: extension/world/scroll-arrows.js:39
+msgid "More above"
+msgstr "Mere ovenfor"
+
+#. a small arrow over a list that scrolls (its name for screen readers): more rows below
+#: extension/world/scroll-arrows.js:41
+msgid "More below"
+msgstr "Mere nedenfor"
+
+#. words Settings' search finds the Places section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:76
+msgid "needs you today in motion projects found library memory running apps applications world"
+msgstr "venter idag gang projekter fundet bibliotek hukommelse kører programmer apps verden"
+
+#. words Settings' search finds the Look section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:78
+msgid "theme dark light panels transparent solid accent colour color background wallpaper stars drift motion animation app switch fly slide"
+msgstr "tema mørk lys paneler gennemsigtig massiv accent accentfarve farve baggrund skrivebordsbaggrund stjerner drive bevægelse animation program skifte flyve glide"
+
+#. words Settings' search finds the Bar and apps section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:80
+msgid "bar layout centred edge system monitor cpu memory app strip dock pinned running side icon size super key home"
+msgstr "bjælke layout centreret kant system overvågning cpu hukommelse program strimmel dok fastgjort kører side ikon størrelse super tast hjem"
+
+#. words Settings' search finds the Touchpad section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:82
+msgid "swipe three fingers gestures"
+msgstr "stryg tre fingre bevægelser"
+
+#. words Settings' search finds the Displays section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:84
+msgid "monitor screen main second other"
+msgstr "skærm monitor hoved anden andre"
+
+#. words Settings' search finds the Add-ons section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:86
+msgid "add-ons media notifications bell clipboard magnetic tiling weather agenda watchlist"
+msgstr "tilføjelser medier underretninger klokke udklipsholder magnetisk fliselægning vejr dagsorden overvågningsliste"
+
+#. words Settings' search finds the Privacy section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:88
+msgid "updates check download version error reports"
+msgstr "opdateringer tjek hent version fejl rapporter"
+
+#. words Settings' search finds Mantiq's AI engines section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:90
+msgid "ai engines provider model key second engine claude chatgpt ollama"
+msgstr "ai motorer udbyder model nøgle anden motor claude chatgpt ollama"
+
+#. words Settings' search finds the Get Mantiq section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:92
+msgid "mantiq key install licence get"
+msgstr "mantiq nøgle installér licens hent"
+
+#: extension/world/settings-panel.js:97 extension/world/settings-panel.js:98
+msgid "AI engines"
+msgstr "AI-motorer"
+
+#: extension/world/settings-panel.js:97 extension/world/settings-panel.js:99
+msgid "Voice"
+msgstr "Stemme"
+
+#: extension/world/settings-panel.js:97
+msgid "Mail and calendar"
+msgstr "E-mail og kalender"
+
+#: extension/world/settings-panel.js:97
+msgid "My day"
+msgstr "Min dag"
+
+#: extension/world/settings-panel.js:98
+msgid "Claude, ChatGPT, an API key or a model on this computer."
+msgstr "Claude, ChatGPT, en API-nøgle eller en model på denne computer."
+
+#: extension/world/settings-panel.js:99
+msgid "Talk to it; it can speak up when something moves."
+msgstr "Tal med det; det kan sige til, når noget sker."
+
+#: extension/world/settings-panel.js:100
+msgid "Mail and accounts"
+msgstr "E-mail og konti"
+
+#: extension/world/settings-panel.js:100
+msgid "It watches your mailboxes and tells you what matters."
+msgstr "Det holder øje med dine postkasser og fortæller dig, hvad der er vigtigt."
+
+#: extension/world/settings-panel.js:101
+msgid "Routines"
+msgstr "Rutiner"
+
+#: extension/world/settings-panel.js:101
+msgid "A morning brief and a weekly review."
+msgstr "En morgenbriefing og en ugentlig gennemgang."
+
+#: extension/world/settings-panel.js:102
+msgid "Places in the world"
+msgstr "Steder i verden"
+
+#: extension/world/settings-panel.js:102
+msgid "Needs you, Today, In motion, Projects, Found, Library, Memory."
+msgstr "Venter på dig, I dag, I gang, Projekter, Fundet, Bibliotek, Hukommelse."
+
+#: extension/world/settings-panel.js:103
+msgid "Asks before acting"
+msgstr "Spørger, før det handler"
+
+#: extension/world/settings-panel.js:103
+msgid "Nothing happens without your Approve."
+msgstr "Intet sker uden dit Godkend."
+
+#. a tag on an add-on in Settings: it shows in Now (the quick panel); keep it short
+#: extension/world/settings-panel.js:107
+msgid "NOW"
+msgstr "NU"
+
+#. a tag on an add-on in Settings: it shows on the bar; keep it short
+#: extension/world/settings-panel.js:109
+msgid "BAR"
+msgstr "BJÆLKE"
+
+#. a tag on an add-on in Settings: it works with a keyboard shortcut; keep it short
+#: extension/world/settings-panel.js:111
+msgid "KEYS"
+msgstr "TASTER"
+
+#. a tag on an add-on in Settings: it works in the zoomable world; keep it short
+#: extension/world/settings-panel.js:113
+msgid "WORLD"
+msgstr "VERDEN"
+
+#. a tag on an add-on in Settings: it is a widget on Home; keep it short
+#: extension/world/settings-panel.js:115
+msgid "WIDGET"
+msgstr "WIDGET"
+
+#. a tag on an add-on in Settings: it is a place in the world; keep it short
+#: extension/world/settings-panel.js:117
+msgid "PLACE"
+msgstr "STED"
+
+#: extension/world/settings-panel.js:136 extension/world/settings-panel.js:137
+msgid "Search settings"
+msgstr "Søg i indstillinger"
+
+#: extension/world/settings-panel.js:150
+msgid "More settings above"
+msgstr "Flere indstillinger ovenfor"
+
+#: extension/world/settings-panel.js:151
+msgid "More settings below"
+msgstr "Flere indstillinger nedenfor"
+
+#. a heading in Settings' side list, in capitals: Stage OS's own sections (Stage OS is a name)
+#: extension/world/settings-panel.js:159
+msgid "STAGE OS · THE DESKTOP"
+msgstr "STAGE OS · SKRIVEBORDET"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1117
+msgid "Places"
+msgstr "Steder"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1138
+msgid "Look"
+msgstr "Udseende"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1211
+msgid "Bar and apps"
+msgstr "Bjælke og programmer"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1689
+msgid "Touchpad"
+msgstr "Touchpad"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1713
+msgid "Displays"
+msgstr "Skærme"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1751
+msgid "Add-ons"
+msgstr "Tilføjelser"
+
+#: extension/world/settings-panel.js:177
+msgid "Made by Invoxity Inc."
+msgstr "Lavet af Invoxity Inc."
+
+#: extension/world/settings-panel.js:181
+msgid "Stage OS · development copy"
+msgstr "Stage OS · udviklingsversion"
+
+#: extension/world/settings-panel.js:192
+#, stage-format
+msgid "Write to support: {email}"
+msgstr "Skriv til support: {email}"
+
+#: extension/world/settings-panel.js:193
+msgid "The Invoxity website, opens a page"
+msgstr "Invoxitys websted, åbner en side"
+
+#: extension/world/settings-panel.js:221
+msgid "Close Settings"
+msgstr "Luk indstillinger"
+
+#. a heading in Settings' side list, in capitals: Mantiq's sections (Mantiq is a name)
+#: extension/world/settings-panel.js:297
+msgid "MANTIQ · THE ASSISTANT"
+msgstr "MANTIQ · ASSISTENTEN"
+
+#: extension/world/settings-panel.js:309 extension/world/settings-panel.js:1277
+msgid "Mantiq and AI"
+msgstr "Mantiq og AI"
+
+#: extension/world/settings-panel.js:313 extension/world/settings-panel.js:488 extension/world/world.js:136 extension/world/world.js:140 extension/world/world.js:1035
+msgid "Get Mantiq"
+msgstr "Hent Mantiq"
+
+#: extension/world/settings-panel.js:454
+#, stage-format
+msgid "Mantiq {version} is ready"
+msgstr "Mantiq {version} er klar"
+
+#: extension/world/settings-panel.js:455
+#, stage-format
+msgid "You have {version}. Your memory, settings and licence stay."
+msgstr "Du har {version}. Din hukommelse, dine indstillinger og din licens bliver."
+
+#: extension/world/settings-panel.js:456
+msgid "Your memory, settings and licence stay."
+msgstr "Din hukommelse, dine indstillinger og din licens bliver."
+
+#: extension/world/settings-panel.js:457 extension/world/settings-panel.js:457 extension/world/settings-panel.js:481 extension/world/settings-panel.js:481
+#, stage-format
+msgid "Update Mantiq to {version}"
+msgstr "Opdatér Mantiq til {version}"
+
+#: extension/world/settings-panel.js:467
+#, stage-format
+msgid "Updating Mantiq: {pct}%"
+msgstr "Opdaterer Mantiq: {pct} %"
+
+#. Mantiq's update is running (a row in Settings)
+#: extension/world/settings-panel.js:477
+msgid "Updating"
+msgstr "Opdaterer"
+
+#. Mantiq's update is running (a row in Settings)
+#: extension/world/settings-panel.js:477
+msgid "You can close Settings: it goes on."
+msgstr "Du kan lukke Indstillinger: det fortsætter."
+
+#. a button: it stops the update or install
+#: extension/world/settings-panel.js:479
+msgid "Stop updating Mantiq"
+msgstr "Stop opdateringen af Mantiq"
+
+#: extension/world/settings-panel.js:489
+msgid "Mantiq isn't answering on this computer. Enter your Mantiq key to reinstall it: your memory, settings and licence stay."
+msgstr "Mantiq svarer ikke på denne computer. Indtast din Mantiq-nøgle for at geninstallere det: din hukommelse, dine indstillinger og din licens bliver."
+
+#: extension/world/settings-panel.js:490
+msgid "Your assistant, on this computer. Stage OS is free and works without it."
+msgstr "Din assistent, på denne computer. Stage OS er gratis og virker uden den."
+
+#: extension/world/settings-panel.js:502 extension/world/settings-panel.js:511 extension/world/settings-panel.js:511
+msgid "Reinstall Mantiq"
+msgstr "Geninstallér Mantiq"
+
+#: extension/world/settings-panel.js:502
+msgid "Have a Mantiq key?"
+msgstr "Har du en Mantiq-nøgle?"
+
+#: extension/world/settings-panel.js:503
+msgid "Enter it and Mantiq installs here: downloaded from account.invoxity.com, checked, and installed for you alone, without an admin password."
+msgstr "Indtast den, så installeres Mantiq her: hentet fra account.invoxity.com, kontrolleret og installeret kun til dig, uden administratoradgangskode."
+
+#: extension/world/settings-panel.js:510
+msgid "Downloaded from account.invoxity.com, checked, and installed for you alone, without an admin password."
+msgstr "Hentet fra account.invoxity.com, kontrolleret og installeret kun til dig, uden administratoradgangskode."
+
+#: extension/world/settings-panel.js:511 extension/world/settings-panel.js:511
+msgid "Install Mantiq"
+msgstr "Installér Mantiq"
+
+#: extension/world/settings-panel.js:512
+msgid "Another key"
+msgstr "En anden nøgle"
+
+#: extension/world/settings-panel.js:512 extension/world/settings-panel.js:512
+msgid "Use another key"
+msgstr "Brug en anden nøgle"
+
+#: extension/world/settings-panel.js:517
+msgid "Paste your Mantiq key"
+msgstr "Indsæt din Mantiq-nøgle"
+
+#: extension/world/settings-panel.js:517
+msgid "Mantiq key"
+msgstr "Mantiq-nøgle"
+
+#. a button beside the Mantiq key: it checks the key with the shop
+#: extension/world/settings-panel.js:525
+msgid "Check"
+msgstr "Kontrollér"
+
+#. a button beside the Mantiq key: it checks the key with the shop
+#: extension/world/settings-panel.js:525
+msgid "Check this Mantiq key"
+msgstr "Kontrollér denne Mantiq-nøgle"
+
+#: extension/world/settings-panel.js:526
+msgid "The key is checked with account.invoxity.com. It is not kept or shown here."
+msgstr "Nøglen kontrolleres hos account.invoxity.com. Den gemmes og vises ikke her."
+
+#: extension/world/settings-panel.js:538
+#, stage-format
+msgid "Installing Mantiq: {pct}%"
+msgstr "Installerer Mantiq: {pct} %"
+
+#. Mantiq's install is running (a row in Settings)
+#: extension/world/settings-panel.js:549
+msgid "Installing"
+msgstr "Installerer"
+
+#. Mantiq's install is running (a row in Settings)
+#: extension/world/settings-panel.js:549
+msgid "You can close Settings: it goes on, and the world shows how far it is."
+msgstr "Du kan lukke Indstillinger: det fortsætter, og verden viser, hvor langt det er."
+
+#: extension/world/settings-panel.js:550
+msgid "Stop installing Mantiq"
+msgstr "Stop installationen af Mantiq"
+
+#: extension/world/settings-panel.js:551
+msgid "No key yet?"
+msgstr "Ingen nøgle endnu?"
+
+#: extension/world/settings-panel.js:551
+msgid "Mantiq keys come from account.invoxity.com."
+msgstr "Mantiq-nøgler kommer fra account.invoxity.com."
+
+#: extension/world/settings-panel.js:552
+msgid "Get Mantiq ↗"
+msgstr "Hent Mantiq ↗"
+
+#: extension/world/settings-panel.js:552
+msgid "Get Mantiq, opens a page"
+msgstr "Hent Mantiq, åbner en side"
+
+#: extension/world/settings-panel.js:554
+msgid "What Mantiq adds"
+msgstr "Hvad Mantiq tilføjer"
+
+#: extension/world/settings-panel.js:670 extension/world/settings-panel.js:1281
+msgid "Reading the Stage…"
+msgstr "Læser Stage…"
+
+#: extension/world/settings-panel.js:683 extension/world/settings-panel.js:1290
+msgid "Main engine"
+msgstr "Hovedmotor"
+
+#: extension/world/settings-panel.js:683
+msgid "Show the main engine"
+msgstr "Vis hovedmotoren"
+
+#: extension/world/settings-panel.js:683
+msgid "Second engine · on"
+msgstr "Anden motor · til"
+
+#: extension/world/settings-panel.js:683
+msgid "Second engine · off"
+msgstr "Anden motor · fra"
+
+#: extension/world/settings-panel.js:683
+msgid "Show the second engine"
+msgstr "Vis anden motor"
+
+#: extension/world/settings-panel.js:751
+msgid "Not saved: a number, please."
+msgstr "Ikke gemt: angiv et tal."
+
+#. the name of the − button beside a number in Settings; {setting} is the setting's name
+#: extension/world/settings-panel.js:758
+#, stage-format
+msgid "{setting}: less"
+msgstr "{setting}: mindre"
+
+#. the name of the + button beside a number in Settings; {setting} is the setting's name
+#: extension/world/settings-panel.js:762
+#, stage-format
+msgid "{setting}: more"
+msgstr "{setting}: mere"
+
+#: extension/world/settings-panel.js:773 extension/world/settings-panel.js:967 extension/world/settings-panel.js:989 extension/world/settings-panel.js:1004
+#, stage-format
+msgid "Not saved: {reason}"
+msgstr "Ikke gemt: {reason}"
+
+#: extension/world/settings-panel.js:773
+msgid "Not saved: not in the right form."
+msgstr "Ikke gemt: ikke i det rigtige format."
+
+#. the hint in a time field: hours and minutes, typed as digits like 07:30
+#: extension/world/settings-panel.js:788
+msgid "HH:MM"
+msgstr "TT:MM"
+
+#: extension/world/settings-panel.js:793
+msgid "Not saved: a time as HH:MM, like 07:30."
+msgstr "Ikke gemt: et klokkeslæt som TT:MM, f.eks. 07:30."
+
+#: extension/world/settings-panel.js:806
+msgid "Saved. Paste a new one to replace it"
+msgstr "Gemt. Indsæt en ny for at erstatte den"
+
+#: extension/world/settings-panel.js:806
+msgid "Paste it here"
+msgstr "Indsæt det her"
+
+#: extension/world/settings-panel.js:809 extension/world/settings-panel.js:1514
+#, stage-format
+msgid "Save the {name}"
+msgstr "Gem {name}"
+
+#: extension/world/settings-panel.js:815
+#, stage-format
+msgid "{name}, opens a page"
+msgstr "{name}, åbner en side"
+
+#. the name of the button that confirms an action in Settings; {action} is the action's name (Remove, Pause…)
+#: extension/world/settings-panel.js:839
+#, stage-format
+msgid "{action}: yes"
+msgstr "{action}: ja"
+
+#: extension/world/settings-panel.js:868
+#, stage-format
+msgid "Copy {code}"
+msgstr "Kopiér {code}"
+
+#: extension/world/settings-panel.js:879 extension/world/settings-panel.js:1020
+msgid "Working…"
+msgstr "Arbejder…"
+
+#: extension/world/settings-panel.js:882 extension/world/settings-panel.js:1025
+msgid "Did not work."
+msgstr "Det virkede ikke."
+
+#: extension/world/settings-panel.js:882 extension/world/settings-panel.js:1025
+msgid "Done."
+msgstr "Færdig."
+
+#: extension/world/settings-panel.js:884 extension/world/settings-panel.js:1032 extension/world/settings-panel.js:1437
+#, stage-format
+msgid "Did not work: {reason}"
+msgstr "Det virkede ikke: {reason}"
+
+#: extension/world/settings-panel.js:951
+#, stage-format
+msgid "{field}: a time as HH:MM, like 07:30."
+msgstr "{field}: et klokkeslæt som TT:MM, f.eks. 07:30."
+
+#: extension/world/settings-panel.js:952
+#, stage-format
+msgid "{field}: not in the right form."
+msgstr "{field}: ikke i det rigtige format."
+
+#: extension/world/settings-panel.js:952
+#, stage-format
+msgid "{field}: please fill it in."
+msgstr "{field}: udfyld det."
+
+#: extension/world/settings-panel.js:960 extension/world/settings-panel.js:997
+msgid "Checking…"
+msgstr "Kontrollerer…"
+
+#: extension/world/settings-panel.js:965 extension/world/settings-panel.js:1001
+msgid "Saved."
+msgstr "Gemt."
+
+#: extension/world/settings-panel.js:1117
+msgid "What the world shows. Switch off what you don't use; nothing is deleted."
+msgstr "Hvad verden viser. Slå det fra, du ikke bruger; intet slettes."
+
+#. tags on a place in Settings, in capitals: it needs Mantiq / it cannot be switched off
+#: extension/world/settings-panel.js:1125
+msgid "WITH MANTIQ"
+msgstr "MED MANTIQ"
+
+#. tags on a place in Settings, in capitals: it needs Mantiq / it cannot be switched off
+#: extension/world/settings-panel.js:1125
+msgid "ALWAYS ON"
+msgstr "ALTID TIL"
+
+#: extension/world/settings-panel.js:1126
+#, stage-format
+msgid "Show {place}"
+msgstr "Vis {place}"
+
+#: extension/world/settings-panel.js:1131
+msgid "Always there"
+msgstr "Altid der"
+
+#: extension/world/settings-panel.js:1133
+msgid "From Mantiq"
+msgstr "Fra Mantiq"
+
+#: extension/world/settings-panel.js:1138
+msgid "How Stage OS looks. Dark Style in Now switches it too."
+msgstr "Hvordan Stage OS ser ud. Mørk stil i Nu skifter det også."
+
+#: extension/world/settings-panel.js:1140
+msgid "Theme"
+msgstr "Tema"
+
+#. the theme's choices; Dark Style is GNOME's own switch of that name
+#: extension/world/settings-panel.js:1144
+msgid "Follow Dark Style"
+msgstr "Følg mørk stil"
+
+#. the theme's choices; Dark Style is GNOME's own switch of that name
+#: extension/world/settings-panel.js:1144
+msgid "Light"
+msgstr "Lyst"
+
+#. the theme's choices; Dark Style is GNOME's own switch of that name
+#: extension/world/settings-panel.js:1144
+msgid "Dark"
+msgstr "Mørkt"
+
+#: extension/world/settings-panel.js:1145
+#, stage-format
+msgid "Theme: {name}"
+msgstr "Tema: {name}"
+
+#. a card in Settings › Look: the panels' surfaces (solid or transparent)
+#: extension/world/settings-panel.js:1164
+msgid "Surfaces"
+msgstr "Overflader"
+
+#: extension/world/settings-panel.js:1165
+msgid "Panels"
+msgstr "Paneler"
+
+#: extension/world/settings-panel.js:1165
+msgid "Transparent: the bar, cards, Now and menus let the background show through."
+msgstr "Gennemsigtig: bjælken, kort, Nu og menuer lader baggrunden skinne igennem."
+
+#: extension/world/settings-panel.js:1166
+msgid "Solid"
+msgstr "Massiv"
+
+#: extension/world/settings-panel.js:1166
+msgid "Transparent"
+msgstr "Gennemsigtig"
+
+#. a card in Settings › Look: the accent colour
+#: extension/world/settings-panel.js:1169
+msgid "Accent"
+msgstr "Accent"
+
+#: extension/world/settings-panel.js:1172
+#, stage-format
+msgid "Accent: {name}"
+msgstr "Accent: {name}"
+
+#: extension/world/settings-panel.js:1182
+msgid "What the accent colours"
+msgstr "Hvad accentfarven farver"
+
+#: extension/world/settings-panel.js:1182
+msgid "What needs you, Approve and the counts. Everything else stays grey."
+msgstr "Det, der venter på dig, Godkend og tallene. Alt andet forbliver gråt."
+
+#: extension/world/settings-panel.js:1183
+msgid "Background"
+msgstr "Baggrund"
+
+#: extension/world/settings-panel.js:1187
+#, stage-format
+msgid "Background: {name}"
+msgstr "Baggrund: {name}"
+
+#: extension/world/settings-panel.js:1199
+msgid "Drifts with the world"
+msgstr "Driver med verden"
+
+#: extension/world/settings-panel.js:1199
+msgid "It moves a little as you pan and zoom."
+msgstr "Den bevæger sig lidt, når du panorerer og zoomer."
+
+#: extension/world/settings-panel.js:1200
+msgid "Background drifts"
+msgstr "Baggrunden driver"
+
+#. a card in Settings › Look: animations
+#: extension/world/settings-panel.js:1202
+msgid "Motion"
+msgstr "Bevægelse"
+
+#: extension/world/settings-panel.js:1203 extension/world/settings-panel.js:1204
+msgid "Smooth motion"
+msgstr "Blød bevægelse"
+
+#: extension/world/settings-panel.js:1203
+msgid "Off: the world jumps instead of flying."
+msgstr "Fra: verden springer i stedet for at flyve."
+
+#: extension/world/settings-panel.js:1205
+msgid "App switch"
+msgstr "Programskift"
+
+#: extension/world/settings-panel.js:1205
+msgid "How the camera goes from one app to the next: flies, glides sideways, or the app comes at once."
+msgstr "Hvordan kameraet går fra ét program til det næste: det flyver, glider sidelæns, eller programmet er der med det samme."
+
+#. how the camera moves to the next app: it flies, it slides sideways, or it is there at once
+#: extension/world/settings-panel.js:1207
+msgid "Fly"
+msgstr "Flyv"
+
+#. how the camera moves to the next app: it flies, it slides sideways, or it is there at once
+#: extension/world/settings-panel.js:1207
+msgid "Slide"
+msgstr "Glid"
+
+#. how the camera moves to the next app: it flies, it slides sideways, or it is there at once
+#: extension/world/settings-panel.js:1207
+msgid "Instant"
+msgstr "Øjeblikkelig"
+
+#: extension/world/settings-panel.js:1211
+msgid "The bar at the bottom and the app strip."
+msgstr "Bjælken forneden og programstrimlen."
+
+#: extension/world/settings-panel.js:1212
+msgid "The bar"
+msgstr "Bjælken"
+
+#: extension/world/settings-panel.js:1213
+msgid "Layout"
+msgstr "Layout"
+
+#: extension/world/settings-panel.js:1213
+msgid "Centred floats in the middle; edge to edge runs along the whole bottom, the ask field in its middle."
+msgstr "Centreret svæver i midten; kant til kant går langs hele bunden, med spørgefeltet i midten."
+
+#: extension/world/settings-panel.js:1214
+msgid "Centred"
+msgstr "Centreret"
+
+#: extension/world/settings-panel.js:1214
+msgid "Edge to edge"
+msgstr "Kant til kant"
+
+#: extension/world/settings-panel.js:1215
+msgid "CPU, memory, disk and network: on the bar beside the battery (a click shows the rest), or as a live card in This laptop."
+msgstr "CPU, hukommelse, disk og netværk: på bjælken ved siden af batteriet (et klik viser resten), eller som et livekort i Denne bærbare."
+
+#. where the system monitor shows: nowhere, on the bar, or as a card
+#: extension/world/settings-panel.js:1217
+msgid "On the bar"
+msgstr "På bjælken"
+
+#. where the system monitor shows: nowhere, on the bar, or as a card
+#: extension/world/settings-panel.js:1217
+msgid "A card"
+msgstr "Et kort"
+
+#. a row in Settings › Bar and apps: which apps the app strip shows
+#: extension/world/settings-panel.js:1220
+msgid "Shows"
+msgstr "Viser"
+
+#. a row in Settings › Bar and apps: which apps the app strip shows
+#: extension/world/settings-panel.js:1220
+msgid "Pinned apps stay even when closed; a mark shows which are open."
+msgstr "Fastgjorte programmer bliver, også når de er lukket; et mærke viser, hvilke der er åbne."
+
+#: extension/world/settings-panel.js:1221
+msgid "Pinned and running"
+msgstr "Fastgjorte og kørende"
+
+#: extension/world/settings-panel.js:1221
+msgid "Running only"
+msgstr "Kun kørende"
+
+#. a row in Settings › Bar and apps: where the app strip is
+#: extension/world/settings-panel.js:1223
+msgid "Where"
+msgstr "Hvor"
+
+#. a row in Settings › Bar and apps: where the app strip is
+#: extension/world/settings-panel.js:1223
+msgid "A strip at the left or right edge of the screen, or in the bar after the mark, with Ask in its middle."
+msgstr "En strimmel i skærmens venstre eller højre kant, eller i bjælken efter mærket, med Spørg i midten."
+
+#: extension/world/settings-panel.js:1224
+msgid "Left edge"
+msgstr "Venstre kant"
+
+#: extension/world/settings-panel.js:1224
+msgid "Right edge"
+msgstr "Højre kant"
+
+#: extension/world/settings-panel.js:1224
+msgid "In the bar"
+msgstr "I bjælken"
+
+#: extension/world/settings-panel.js:1225
+msgid "Icon size"
+msgstr "Ikonstørrelse"
+
+#: extension/world/settings-panel.js:1225
+msgid "In the strip and in Applications (in the bar, at most medium)."
+msgstr "I strimlen og i Programmer (i bjælken højst mellem)."
+
+#: extension/world/settings-panel.js:1226
+msgid "Small"
+msgstr "Lille"
+
+#: extension/world/settings-panel.js:1226
+msgid "Large"
+msgstr "Stor"
+
+#: extension/world/settings-panel.js:1227
+msgid "Super key"
+msgstr "Super-tast"
+
+#: extension/world/settings-panel.js:1228
+msgid "Home while apps are open"
+msgstr "Hjem, mens programmer er åbne"
+
+#: extension/world/settings-panel.js:1228
+msgid "Where Super goes, and where the world comes back after anything closes. A second Super goes to the other."
+msgstr "Hvor Super går hen, og hvor verden vender tilbage, når noget lukkes. Et andet tryk på Super går til det andet."
+
+#: extension/world/settings-panel.js:1229
+msgid "Stage home"
+msgstr "Stage-hjem"
+
+#: extension/world/settings-panel.js:1277
+msgid "Which engine answers you, and the one that answers when it can't."
+msgstr "Hvilken motor der svarer dig, og den, der svarer, når den ikke kan."
+
+#: extension/world/settings-panel.js:1282
+msgid "Mantiq's Stage has not loaded its engines yet: it shows them after its next restart."
+msgstr "Mantiqs Stage har ikke indlæst sine motorer endnu: de vises efter næste genstart."
+
+#: extension/world/settings-panel.js:1283
+#, stage-format
+msgid "The Stage is not reached: {reason}"
+msgstr "Stage kan ikke nås: {reason}"
+
+#: extension/world/settings-panel.js:1290
+msgid "Second engine"
+msgstr "Anden motor"
+
+#: extension/world/settings-panel.js:1309
+msgid "Answers at once when the main engine can't: its usage limit, a sign-in that ran out, or the local model not running. It answers without tools, mail or files, and says so."
+msgstr "Svarer med det samme, når hovedmotoren ikke kan: dens forbrugsgrænse, et log ind, der er udløbet, eller at den lokale model ikke kører. Den svarer uden værktøjer, e-mail eller filer og siger det."
+
+#: extension/world/settings-panel.js:1319
+#, stage-format
+msgid "→ Using {engine} ({model}), falling back to {second}."
+msgstr "→ Bruger {engine} ({model}), med {second} som reserve."
+
+#: extension/world/settings-panel.js:1319
+#, stage-format
+msgid "→ Using {engine} ({model}), with no fallback (the second engine is off)."
+msgstr "→ Bruger {engine} ({model}), uden reserve (den anden motor er slået fra)."
+
+#: extension/world/settings-panel.js:1320
+#, stage-format
+msgid "→ Using {engine}, falling back to {second}."
+msgstr "→ Bruger {engine}, med {second} som reserve."
+
+#: extension/world/settings-panel.js:1320
+#, stage-format
+msgid "→ Using {engine}, with no fallback (the second engine is off)."
+msgstr "→ Bruger {engine}, uden reserve (den anden motor er slået fra)."
+
+#: extension/world/settings-panel.js:1327
+#, stage-format
+msgid "Mantiq is restarting to switch to {engine}…"
+msgstr "Mantiq genstarter for at skifte til {engine}…"
+
+#: extension/world/settings-panel.js:1329
+#, stage-format
+msgid "Not switched yet: {reason}."
+msgstr "Ikke skiftet endnu: {reason}."
+
+#: extension/world/settings-panel.js:1331
+#, stage-format
+msgid "{engine} is at its usage limit until {until}. The second engine is answering for now."
+msgstr "{engine} har nået sin forbrugsgrænse indtil {until}. Den anden motor svarer indtil videre."
+
+#: extension/world/settings-panel.js:1332
+#, stage-format
+msgid "{engine} is at its usage limit until {until}. Messages wait until then."
+msgstr "{engine} har nået sin forbrugsgrænse indtil {until}. Beskeder venter til da."
+
+#: extension/world/settings-panel.js:1335
+#, stage-format
+msgid "{engine}: its sign-in ran out. The second engine is answering for now."
+msgstr "{engine}: log ind er udløbet. Den anden motor svarer indtil videre."
+
+#: extension/world/settings-panel.js:1336
+#, stage-format
+msgid "{engine}: its sign-in ran out. Messages wait for a sign-in."
+msgstr "{engine}: log ind er udløbet. Beskeder venter på et log ind."
+
+#: extension/world/settings-panel.js:1338
+#, stage-format
+msgid "{engine} is answering."
+msgstr "{engine} svarer."
+
+#: extension/world/settings-panel.js:1346
+msgid "This Stage can't switch its main engine yet: it can after its next restart."
+msgstr "Denne Stage kan ikke skifte hovedmotor endnu: det kan den efter næste genstart."
+
+#: extension/world/settings-panel.js:1347
+msgid "This Stage can't choose the second engine this way yet: it can after its next restart."
+msgstr "Denne Stage kan ikke vælge den anden motor på denne måde endnu: det kan den efter næste genstart."
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/world/settings-panel.js:1354
+msgid "API key"
+msgstr "API-nøgle"
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/world/settings-panel.js:1354
+msgid "Custom endpoint"
+msgstr "Tilpasset slutpunkt"
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/world/settings-panel.js:1354
+msgid "Local model"
+msgstr "Lokal model"
+
+#: extension/world/settings-panel.js:1363
+msgid "The second engine is off"
+msgstr "Den anden motor er slået fra"
+
+#: extension/world/settings-panel.js:1363
+msgid "A message waits for the main engine when it can't answer."
+msgstr "En besked venter på hovedmotoren, når den ikke kan svare."
+
+#: extension/world/settings-panel.js:1369
+msgid "This is the main engine too: it can't stand in for itself. Choose another one."
+msgstr "Dette er også hovedmotoren: den kan ikke træde til for sig selv. Vælg en anden."
+
+#: extension/world/settings-panel.js:1375
+msgid "Signed in with your plan"
+msgstr "Logget ind med dit abonnement"
+
+#: extension/world/settings-panel.js:1375
+#, stage-format
+msgid "Signed in with {method}"
+msgstr "Logget ind med {method}"
+
+#: extension/world/settings-panel.js:1376
+msgid "Not signed in"
+msgstr "Ikke logget ind"
+
+#: extension/world/settings-panel.js:1376
+msgid "Sign-in not known"
+msgstr "Log ind ukendt"
+
+#. a tag, in capitals: this engine or model is the one in use
+#: extension/world/settings-panel.js:1379 extension/world/settings-panel.js:1419 extension/world/settings-panel.js:1435 extension/world/settings-panel.js:1569
+msgid "IN USE"
+msgstr "I BRUG"
+
+#. a button: use this engine or model
+#: extension/world/settings-panel.js:1381 extension/world/settings-panel.js:1419 extension/world/settings-panel.js:1435 extension/world/settings-panel.js:1571
+msgid "Use"
+msgstr "Brug"
+
+#. a button: use this engine or model
+#: extension/world/settings-panel.js:1381 extension/world/settings-panel.js:1417 extension/world/settings-panel.js:1419 extension/world/settings-panel.js:1571
+#, stage-format
+msgid "Use {name}"
+msgstr "Brug {name}"
+
+#: extension/world/settings-panel.js:1383
+msgid "Sign in"
+msgstr "Log ind"
+
+#: extension/world/settings-panel.js:1384
+#, stage-format
+msgid "Sign in to {name}"
+msgstr "Log ind på {name}"
+
+#. a button: it opens the Codex sign-in page
+#: extension/world/settings-panel.js:1392
+msgid "Open the Codex sign-in page"
+msgstr "Åbn Codex' log ind-side"
+
+#. {code} is a code to type on the sign-in page at {url}
+#: extension/world/settings-panel.js:1395
+#, stage-format
+msgid "Codex sign-in: enter {code}"
+msgstr "Codex-log ind: indtast {code}"
+
+#. {code} is a code to type on the sign-in page at {url}
+#: extension/world/settings-panel.js:1395
+#, stage-format
+msgid "at {url}"
+msgstr "på {url}"
+
+#: extension/world/settings-panel.js:1397
+#, stage-format
+msgid "Codex sign-in did not work: {reason}"
+msgstr "Codex-log ind virkede ikke: {reason}"
+
+#. a heading, in capitals: the AI model to use
+#: extension/world/settings-panel.js:1401 extension/world/settings-panel.js:1412
+msgid "MODEL"
+msgstr "MODEL"
+
+#. a heading, in capitals: the API providers to choose from and how many there are
+#: extension/world/settings-panel.js:1407
+#, stage-format
+msgid "PROVIDER · {n} AVAILABLE"
+msgid_plural "PROVIDER · {n} AVAILABLE"
+msgstr[0] "UDBYDER · {n} TILGÆNGELIG"
+msgstr[1] "UDBYDER · {n} TILGÆNGELIGE"
+
+#. a note beside an API provider: its API key is saved on this computer
+#: extension/world/settings-panel.js:1409
+msgid "key saved"
+msgstr "nøgle gemt"
+
+#. a note beside an API provider: its API key is saved on this computer
+#: extension/world/settings-panel.js:1409
+msgid "Provider"
+msgstr "Udbyder"
+
+#: extension/world/settings-panel.js:1411
+#, stage-format
+msgid "{provider} API key"
+msgstr "API-nøgle til {provider}"
+
+#: extension/world/settings-panel.js:1416
+#, stage-format
+msgid "Mantiq answers through {provider}"
+msgstr "Mantiq svarer via {provider}"
+
+#: extension/world/settings-panel.js:1417
+#, stage-format
+msgid "Use {name} · {model}"
+msgstr "Brug {name} · {model}"
+
+#: extension/world/settings-panel.js:1418
+msgid "Save the key first."
+msgstr "Gem nøglen først."
+
+#: extension/world/settings-panel.js:1418
+msgid "Choose a model first."
+msgstr "Vælg en model først."
+
+#: extension/world/settings-panel.js:1418 extension/world/settings-panel.js:1434
+msgid "Mantiq switches now; the conversation starts fresh."
+msgstr "Mantiq skifter nu; samtalen starter forfra."
+
+#. a heading, in capitals: a custom AI endpoint's address
+#: extension/world/settings-panel.js:1425
+msgid "ENDPOINT"
+msgstr "SLUTPUNKT"
+
+#. the hint in the endpoint address field; keep the two addresses as they are
+#: extension/world/settings-panel.js:1427
+msgid "https://…/v1  (or http://127.0.0.1:… on this laptop)"
+msgstr "https://…/v1  (eller http://127.0.0.1:… på denne bærbare)"
+
+#. the hint in the endpoint address field; keep the two addresses as they are
+#: extension/world/settings-panel.js:1427
+msgid "Endpoint address"
+msgstr "Slutpunktsadresse"
+
+#. a row: which API the custom endpoint speaks (Anthropic's or OpenAI Responses)
+#: extension/world/settings-panel.js:1429
+msgid "It speaks"
+msgstr "Den taler"
+
+#. a row: which API the custom endpoint speaks (Anthropic's or OpenAI Responses)
+#: extension/world/settings-panel.js:1429
+msgid "Claude Code runs an Anthropic-style endpoint; Codex runs an OpenAI Responses one."
+msgstr "Claude Code kører et slutpunkt i Anthropic-stil; Codex kører et til OpenAI Responses."
+
+#: extension/world/settings-panel.js:1431
+msgid "Model name, e.g. qwen3-coder"
+msgstr "Modelnavn, f.eks. qwen3-coder"
+
+#: extension/world/settings-panel.js:1431 extension/world/settings-panel.js:1522 extension/world/settings-panel.js:1522
+msgid "Model name"
+msgstr "Modelnavn"
+
+#: extension/world/settings-panel.js:1432
+msgid "Endpoint key (if it needs one)"
+msgstr "Slutpunktsnøgle (hvis den skal bruge en)"
+
+#: extension/world/settings-panel.js:1434
+msgid "Mantiq answers through this endpoint"
+msgstr "Mantiq svarer via dette slutpunkt"
+
+#: extension/world/settings-panel.js:1434 extension/world/settings-panel.js:1435
+msgid "Use this endpoint"
+msgstr "Brug dette slutpunkt"
+
+#: extension/world/settings-panel.js:1508
+msgid "Saved. Paste a new key to replace it"
+msgstr "Gemt. Indsæt en ny nøgle for at erstatte den"
+
+#: extension/world/settings-panel.js:1508
+msgid "Paste the key"
+msgstr "Indsæt nøglen"
+
+#: extension/world/settings-panel.js:1515
+#, stage-format
+msgid "Remove the {name}"
+msgstr "Fjern {name}"
+
+#: extension/world/settings-panel.js:1516
+msgid "Stored on this laptop only. Billed per token by the provider."
+msgstr "Gemt kun på denne bærbare. Faktureres pr. token af udbyderen."
+
+#: extension/world/settings-panel.js:1532
+#, stage-format
+msgid "Asking {provider} for its models…"
+msgstr "Spørger {provider} efter dets modeller…"
+
+#. a model's size in gigabytes, e.g. "4.7 GB"
+#: extension/world/settings-panel.js:1552
+#, stage-format
+msgid "{size} GB"
+msgstr "{size} GB"
+
+#: extension/world/settings-panel.js:1553
+msgid "Runs on this laptop through Ollama: nothing leaves it. A small model is slower and less sure than a plan or a provider."
+msgstr "Kører på denne bærbare via Ollama: intet forlader den. En lille model er langsommere og mindre sikker end et abonnement eller en udbyder."
+
+#: extension/world/settings-panel.js:1561
+msgid "MODELS ON THIS LAPTOP"
+msgstr "MODELLER PÅ DENNE BÆRBARE"
+
+#. keep the command (systemctl --user start ollama) as it is
+#: extension/world/settings-panel.js:1564
+msgid "Ollama is not running"
+msgstr "Ollama kører ikke"
+
+#. keep the command (systemctl --user start ollama) as it is
+#: extension/world/settings-panel.js:1564
+msgid "It runs as your user: systemctl --user start ollama"
+msgstr "Det kører som din bruger: systemctl --user start ollama"
+
+#: extension/world/settings-panel.js:1566
+msgid "No model yet"
+msgstr "Ingen model endnu"
+
+#: extension/world/settings-panel.js:1566
+msgid "Find one below and download it."
+msgstr "Find en nedenfor, og hent den."
+
+#: extension/world/settings-panel.js:1580
+#, stage-format
+msgid "Downloading {name}"
+msgstr "Henter {name}"
+
+#: extension/world/settings-panel.js:1580
+#, stage-format
+msgid "Failed: {reason}"
+msgstr "Mislykkedes: {reason}"
+
+#. a model's download; {status} is Ollama's own word for the step
+#: extension/world/settings-panel.js:1582
+#, stage-format
+msgid "{status} · {pct}% of {size}"
+msgstr "{status} · {pct} % af {size}"
+
+#: extension/world/settings-panel.js:1593
+msgid "FIND A MODEL"
+msgstr "FIND EN MODEL"
+
+#: extension/world/settings-panel.js:1595
+msgid "Search models, e.g. qwen, llama, gemma"
+msgstr "Søg efter modeller, f.eks. qwen, llama, gemma"
+
+#: extension/world/settings-panel.js:1603
+msgid "Searching ollama.com…"
+msgstr "Søger på ollama.com…"
+
+#: extension/world/settings-panel.js:1604
+#, stage-format
+msgid "Search did not work: {reason}"
+msgstr "Søgningen virkede ikke: {reason}"
+
+#: extension/world/settings-panel.js:1605
+msgid "Nothing found."
+msgstr "Intet fundet."
+
+#. tags on a model found on ollama.com: no size of it fits this laptop / it comes in one size only
+#: extension/world/settings-panel.js:1610
+msgid "too big for this laptop"
+msgstr "for stor til denne bærbare"
+
+#. tags on a model found on ollama.com: no size of it fits this laptop / it comes in one size only
+#: extension/world/settings-panel.js:1610
+msgid "one size"
+msgstr "én størrelse"
+
+#: extension/world/settings-panel.js:1613 extension/world/settings-panel.js:1617
+#, stage-format
+msgid "Download {name}"
+msgstr "Hent {name}"
+
+#: extension/world/settings-panel.js:1642
+msgid "Up to date."
+msgstr "Opdateret."
+
+#. a card for a newer Stage OS; {version} is its number ("1.2.31")
+#: extension/world/settings-panel.js:1646 extension/world/settings-panel.js:1668 extension/world/world.js:1188
+#, stage-format
+msgid "Stage OS {version} is available"
+msgstr "Stage OS {version} er tilgængelig"
+
+#: extension/world/settings-panel.js:1649 extension/world/settings-panel.js:1671
+#, stage-format
+msgid "Download Stage OS {version}"
+msgstr "Hent Stage OS {version}"
+
+#: extension/world/settings-panel.js:1652
+msgid "Open the downloaded file to install it, then log out and back in."
+msgstr "Åbn den hentede fil for at installere den, log derefter ud og ind igen."
+
+#: extension/world/settings-panel.js:1660
+msgid "What Stage OS sends from this computer. Nothing, unless you turn it on here."
+msgstr "Hvad Stage OS sender fra denne computer. Intet, medmindre du slår det til her."
+
+#: extension/world/settings-panel.js:1662
+msgid "Updates"
+msgstr "Opdateringer"
+
+#: extension/world/settings-panel.js:1663 extension/world/settings-panel.js:1665
+msgid "Check for Stage OS updates"
+msgstr "Søg efter Stage OS-opdateringer"
+
+#: extension/world/settings-panel.js:1664
+msgid "Once a day, ask account.invoxity.com for the newest Stage OS version number. Nothing about you is sent. Stage OS never installs anything by itself."
+msgstr "Én gang om dagen spørge account.invoxity.com efter det nyeste versionsnummer af Stage OS. Intet om dig sendes. Stage OS installerer aldrig noget af sig selv."
+
+#: extension/world/settings-panel.js:1668
+msgid "Stage OS updates"
+msgstr "Stage OS-opdateringer"
+
+#: extension/world/settings-panel.js:1669
+msgid "Download it, open the downloaded file to install it, then log out and back in."
+msgstr "Hent det, åbn den hentede fil for at installere den, log derefter ud og ind igen."
+
+#: extension/world/settings-panel.js:1670
+#, stage-format
+msgid "This is Stage OS {version}."
+msgstr "Dette er Stage OS {version}."
+
+#: extension/world/settings-panel.js:1670
+msgid "This is Stage OS."
+msgstr "Dette er Stage OS."
+
+#. a button in Settings › Privacy: ask now whether a newer Stage OS is out
+#: extension/world/settings-panel.js:1674
+msgid "Check now"
+msgstr "Tjek nu"
+
+#. a button in Settings › Privacy: ask now whether a newer Stage OS is out
+#: extension/world/settings-panel.js:1674
+msgid "Check for a newer Stage OS now"
+msgstr "Søg efter et nyere Stage OS nu"
+
+#: extension/world/settings-panel.js:1679 extension/world/settings-panel.js:1681
+msgid "Beta testing"
+msgstr "Betatest"
+
+#: extension/world/settings-panel.js:1680
+msgid "Get new Stage OS versions before everyone else. They may have bugs. Turn it off to go back to the releases with the next update."
+msgstr "Få nye Stage OS-versioner før alle andre. De kan have fejl. Slå det fra for at gå tilbage til de almindelige udgivelser med næste opdatering."
+
+#: extension/world/settings-panel.js:1682
+msgid "Errors"
+msgstr "Fejl"
+
+#: extension/world/settings-panel.js:1683 extension/world/settings-panel.js:1685
+msgid "Send error reports"
+msgstr "Send fejlrapporter"
+
+#: extension/world/settings-panel.js:1684
+msgid "When Stage OS fails, send the kind of error and where in Stage OS's own code it happened, and once per version which version runs here. No files, messages or names."
+msgstr "Når Stage OS fejler, send typen af fejl og hvor i Stage OS' egen kode det skete, og én gang pr. version hvilken version der kører her. Ingen filer, beskeder eller navne."
+
+#: extension/world/settings-panel.js:1689
+msgid "Three fingers. Off, GNOME's own swipes come back."
+msgstr "Tre fingre. Fra: GNOMEs egne strygninger vender tilbage."
+
+#: extension/world/settings-panel.js:1692 extension/world/settings-panel.js:1693
+msgid "Three-finger swipes"
+msgstr "Strygning med tre fingre"
+
+#: extension/world/settings-panel.js:1692
+msgid "Stage OS reads them, on the desktop and in the world."
+msgstr "Stage OS læser dem, på skrivebordet og i verden."
+
+#: extension/world/settings-panel.js:1695
+msgid "Each swipe"
+msgstr "Hver strygning"
+
+#: extension/world/settings-panel.js:1713
+msgid "The Stage lives on the main display. Others hold their own apps."
+msgstr "Stage bor på hovedskærmen. Andre har deres egne programmer."
+
+#: extension/world/settings-panel.js:1716
+msgid "Your displays"
+msgstr "Dine skærme"
+
+#. a display's number on the drawing of the displays; main: the main display
+#: extension/world/settings-panel.js:1727
+#, stage-format
+msgid "{n} · main"
+msgstr "{n} · hoved"
+
+#. tags under a display, in capitals: it holds the Stage and apps / only apps
+#: extension/world/settings-panel.js:1732 extension/world/settings-panel.js:1740
+msgid "STAGE + APPS"
+msgstr "STAGE + PROGRAMMER"
+
+#. tags under a display, in capitals: it holds the Stage and apps / only apps
+#: extension/world/settings-panel.js:1732 extension/world/settings-panel.js:1740
+msgid "APPS"
+msgstr "PROGRAMMER"
+
+#: extension/world/settings-panel.js:1740
+#, stage-format
+msgid "Display {n} · main"
+msgstr "Skærm {n} · hoved"
+
+#. a tag on a window shown from another screen; {n} is the screen's number
+#: extension/world/settings-panel.js:1740 extension/world/world.js:850
+#, stage-format
+msgid "Display {n}"
+msgstr "Skærm {n}"
+
+#: extension/world/settings-panel.js:1742
+msgid "Main display"
+msgstr "Hovedskærm"
+
+#: extension/world/settings-panel.js:1742
+msgid "Choose it in GNOME Settings › Displays."
+msgstr "Vælg den i GNOME Indstillinger › Skærme."
+
+#: extension/world/settings-panel.js:1744
+msgid "Other displays"
+msgstr "Andre skærme"
+
+#. ALWAYS is a tag, in capitals: the other displays always have this bar
+#: extension/world/settings-panel.js:1746
+msgid "Their bar"
+msgstr "Deres bjælke"
+
+#. ALWAYS is a tag, in capitals: the other displays always have this bar
+#: extension/world/settings-panel.js:1746
+msgid "One bar at the bottom centre: Applications, then the apps open there."
+msgstr "Én bjælke forneden i midten: Programmer, derefter de programmer, der er åbne der."
+
+#. ALWAYS is a tag, in capitals: the other displays always have this bar
+#: extension/world/settings-panel.js:1746
+msgid "ALWAYS"
+msgstr "ALTID"
+
+#: extension/world/settings-panel.js:1751
+msgid "An add-on brings a place to the world, a widget on Home, or a row in Now."
+msgstr "En tilføjelse giver et sted i verden, en widget på Hjem eller en række i Nu."
+
+#. a card in Settings › Add-ons: the add-ons that work now
+#: extension/world/settings-panel.js:1754
+msgid "Ready"
+msgstr "Klar"
+
+#: extension/world/settings-panel.js:1760
+msgid "Coming later"
+msgstr "Kommer senere"
+
+#. a tag, in capitals: this add-on comes in a later version
+#: extension/world/settings-panel.js:1763
+msgid "LATER"
+msgstr "SENERE"
+
+#. beside the Stage's three numbers over the world (3 needs you · 2 in motion · 5 done today)
+#: extension/world/topbar.js:57
+msgid "in motion"
+msgstr "i gang"
+
+#. beside the Stage's three numbers over the world (3 needs you · 2 in motion · 5 done today)
+#: extension/world/topbar.js:57
+msgid "done today"
+msgstr "færdige i dag"
+
+#. starts a new conversation with Mantiq (the cards stay)
+#: extension/world/topbar.js:74 extension/world/topbar.js:283 extension/world/topbar.js:289
+msgid "New conversation"
+msgstr "Ny samtale"
+
+#. one of the Stage's three numbers over the world, read out; a click flies there
+#: extension/world/topbar.js:226
+#, stage-format
+msgid "{n} need you. Go there"
+msgid_plural "{n} need you. Go there"
+msgstr[0] "{n} venter på dig. Gå derhen"
+msgstr[1] "{n} venter på dig. Gå derhen"
+
+#: extension/world/topbar.js:227
+#, stage-format
+msgid "{n} in motion. Go there"
+msgid_plural "{n} in motion. Go there"
+msgstr[0] "{n} i gang. Gå derhen"
+msgstr[1] "{n} i gang. Gå derhen"
+
+#: extension/world/topbar.js:228
+#, stage-format
+msgid "{n} done today. Go there"
+msgid_plural "{n} done today. Go there"
+msgstr[0] "{n} færdig i dag. Gå derhen"
+msgstr[1] "{n} færdige i dag. Gå derhen"
+
+#: extension/world/topbar.js:279
+msgid "Click again to start fresh"
+msgstr "Klik igen for at starte forfra"
+
+#. sections of Mantiq's panel (Mantiq is a name: keep it)
+#: extension/world/topbar.js:336
+msgid "Promises"
+msgstr "Løfter"
+
+#: extension/world/topbar.js:337
+msgid "Nothing promised right now."
+msgstr "Intet lovet lige nu."
+
+#. under a promise in Mantiq's panel that waits on the user, not on Mantiq
+#: extension/world/topbar.js:346
+msgid "waits on you"
+msgstr "venter på dig"
+
+#: extension/world/topbar.js:350
+msgid "How Mantiq is doing · measured"
+msgstr "Hvordan det går Mantiq · målt"
+
+#: extension/world/topbar.js:351
+msgid "Not measured yet."
+msgstr "Ikke målt endnu."
+
+#: extension/world/topbar.js:367
+msgid "Learned about you"
+msgstr "Lært om dig"
+
+#: extension/world/topbar.js:368
+msgid "Not enough yet."
+msgstr "Ikke nok endnu."
+
+#. buttons under what Mantiq learned about the user: it is right, or correct it
+#: extension/world/topbar.js:375
+msgid "That's right"
+msgstr "Det er rigtigt"
+
+#: extension/world/topbar.js:380
+msgid "Correct it"
+msgstr "Ret det"
+
+#: extension/world/world.js:96
+msgid "Say or type anything."
+msgstr "Sig eller skriv hvad som helst."
+
+#: extension/world/world.js:103
+msgid "Stage: return Home"
+msgstr "Stage: tilbage til Hjem"
+
+#. where the view is, after "Stage ›" at the top left: Stage's home view
+#: extension/world/world.js:109 extension/world/world.js:318
+msgid "Home"
+msgstr "Hjem"
+
+#. a chip at the top: the whole world (every place) at once
+#: extension/world/world.js:112 extension/world/world.js:251 extension/world/world.js:318
+msgid "World"
+msgstr "Verden"
+
+#. a card in Needs you: an app's window asks for attention; {app} is the app's name
+#: extension/world/world.js:715
+#, stage-format
+msgid "{app} needs you"
+msgstr "{app} venter på dig"
+
+#: extension/world/world.js:716
+msgid "Open its place to see the window asking for you."
+msgstr "Åbn dets sted for at se vinduet, der beder om dig."
+
+#. a place in the world for this computer (its system monitor card); the card's title
+#: extension/world/world.js:749 extension/world/world.js:756
+msgid "This laptop"
+msgstr "Denne bærbare"
+
+#. the system monitor card's state, small at its top right: its numbers are live
+#: extension/world/world.js:751
+msgid "live"
+msgstr "live"
+
+#: extension/world/world.js:1034
+msgid "Enter licence key"
+msgstr "Indtast licensnøgle"
+
+#: extension/world/world.js:1035
+msgid "Enter Mantiq key"
+msgstr "Indtast Mantiq-nøgle"
+
+#. a line at the top of the screen; {reason} says why (from the system); Stage OS tries again by itself
+#: extension/world/world.js:1056
+#, stage-format
+msgid "Mantiq's Stage is not reached: {reason} · tried again by itself"
+msgstr "Mantiqs Stage kan ikke nås: {reason} · prøves igen af sig selv"
+
+#: extension/world/world.js:1057
+msgid "Mantiq's Stage is not reached · tried again by itself"
+msgstr "Mantiqs Stage kan ikke nås · prøves igen af sig selv"
+
+#. the user's question over Mantiq's answer, in quotation marks; use the language's own marks
+#: extension/world/world.js:1086
+#, stage-format
+msgid "“{words}”"
+msgstr "»{words}«"
+
+#: extension/world/world.js:1088
+msgid "Mantiq is thinking…"
+msgstr "Mantiq tænker…"
+
+#. under Mantiq's answer: what it checked for it ({what}: a list), and the time ({time}) it answered
+#: extension/world/world.js:1107
+#, stage-format
+msgid "Checked: {what} · {time}"
+msgstr "Kontrolleret: {what} · {time}"
+
+#. under Mantiq's answer: the time ({time}) it answered
+#: extension/world/world.js:1109
+#, stage-format
+msgid "Said {time}"
+msgstr "Sagt {time}"
+
+#. buttons under Mantiq's answer: keep it as a card in the world; show more or less of it
+#: extension/world/world.js:1122
+msgid "Keep on stage"
+msgstr "Behold på Stage"
+
+#: extension/world/world.js:1126
+msgid "Read all"
+msgstr "Læs alt"
+
+#. the state of the card for a newer Stage OS, small at its top right
+#: extension/world/world.js:1190
+msgid "update"
+msgstr "opdatering"
+
+#: extension/world/world.js:1191
+msgid "Open the downloaded file to install it."
+msgstr "Åbn den hentede fil for at installere den."
+
+#: extension/world/world.js:1191
+msgid "Then log out and back in."
+msgstr "Log derefter ud og ind igen."
+
+#: extension/world/world.js:1477
+msgid "Loading project…"
+msgstr "Indlæser projekt…"
+
+#. lines in a project's card: an email ({subject}), a card ({title}) and a promise ({words}) of it
+#: extension/world/world.js:1483
+#, stage-format
+msgid "Mail: {subject}"
+msgstr "E-mail: {subject}"
+
+#: extension/world/world.js:1484
+#, stage-format
+msgid "Card: {title}"
+msgstr "Kort: {title}"
+
+#: extension/world/world.js:1484
+#, stage-format
+msgid "Promise: {words}"
+msgstr "Løfte: {words}"
+
+#: extension/world/world.js:1490
+msgid "Project details are not reachable right now."
+msgstr "Projektdetaljer kan ikke nås lige nu."

@@ -2,6 +2,7 @@
 // Copyright (C) 2026 Invoxity Inc.
 // Per-app volume, without GNOME: which of the sound server's playback streams are apps to set, their names, and
 // levels. Pure: no GNOME imports, tested in test/unit.
+import {_} from './i18n.js';
 
 // Not apps to set: the event sounds, the shell itself and the sound settings' own test streams.
 export const SKIP_APPS = ['org.gnome.VolumeControl', 'org.PulseAudio.pavucontrol', 'org.gnome.Shell', 'gnome-shell',
@@ -15,7 +16,7 @@ export function appStreams(streams, max) {
     const out = [];
     for (const s of streams ?? []) {
         if (!s || s.event || SKIP_APPS.includes(s.appId)) continue;
-        const name = (s.name || s.description || 'An app').trim();
+        const name = (s.name || s.description || _('An app')).trim();
         const desc = (s.description || '').trim();
         out.push({id: s.id, name, sub: desc && desc !== name ? desc : '', icon: s.icon || 'audio-x-generic-symbolic',
             level: max > 0 ? clamp(s.volume / max, 0, 1) : 0, muted: !!s.muted});

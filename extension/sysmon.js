@@ -17,6 +17,7 @@ import * as PopupMenu from 'resource:///org/gnome/shell/ui/popupMenu.js';
 import {VERTICAL} from './compat.js';
 import {cpuPercent, parseMeminfo, parseNetDev, parseStat, pickTemp, rate, view} from './lib/sysmon.js';
 import {guard} from './lib/guard.js';
+import {_, fmt} from './lib/i18n.js';
 
 const EVERY_MS = 2000;
 const HISTORY = 30;
@@ -235,14 +236,16 @@ class StageSystemDetails extends St.BoxLayout {
         };
         this._cpuSpark = new Spark({bars: 16, style_class: 'stage-sys-spark'});
         this._cpuSpark.x_expand = true;
-        this._cpu = row('CPU', this._cpuSpark);
+        // Translators: the system monitor's rows: the processor (CPU), the memory, the disk and the network
+        this._cpu = row(_('CPU'), this._cpuSpark);
         this._memMeter = new Meter();
-        this._mem = row('Memory', this._memMeter);
+        this._mem = row(_('Memory'), this._memMeter);
         this._diskMeter = new Meter();
-        this._disk = row('Disk', this._diskMeter);
+        this._disk = row(_('Disk'), this._diskMeter);
         this._netSpark = new Spark({bars: 16, style_class: 'stage-sys-spark'});
         this._netSpark.x_expand = true;
-        this._net = row(compact ? 'Net' : 'Network', this._netSpark);
+        // Translators: the system monitor's network row; Net is its short form on a small card
+        this._net = row(compact ? _('Net') : _('Network'), this._netSpark);
         this.connect('notify::mapped', guard('sysmon', () => this._follow()));
         this.connect('destroy', guard('sysmon', () => {
             this._stop?.();
@@ -279,13 +282,14 @@ class StageSystemDetails extends St.BoxLayout {
 export const SystemButton = GObject.registerClass(
 class StageSystemButton extends PanelMenu.Button {
     _init() {
-        super._init(0.5, 'System monitor', false);
+        super._init(0.5, _('System monitor'), false);
         this.add_style_class_name('stage-sys-button');
         // compact (the user, 19 Dec): CPU and RAM as two small rings, the number inside; the history graph is in the
         // details. _cpu and _ram are the numbers shown in them
         const box = new St.BoxLayout({style_class: 'stage-sys-pill stage-sys-rings', y_align: Clutter.ActorAlign.CENTER});
-        this._cpuRing = new Ring('CPU');
-        this._ramRing = new Ring('RAM');
+        this._cpuRing = new Ring(_('CPU'));
+        // Translators: the system monitor's ring on the bar: the memory in use (RAM)
+        this._ramRing = new Ring(_('RAM'));
         this._cpu = this._cpuRing.label;
         this._ram = this._ramRing.label;
         box.add_child(this._cpuRing);
@@ -306,6 +310,7 @@ class StageSystemButton extends PanelMenu.Button {
     show(v) {
         this._cpuRing.set(v.cpu);
         this._ramRing.set(v.memPct ?? NaN, !!v.memLow);
-        this.accessible_name = `System: CPU ${v.cpu}%, memory ${v.memPct ?? '—'}%. Open for details`;
+        // Translators: the system monitor on the bar, for screen readers; {cpu} and {memory} are percentages
+        this.accessible_name = fmt(_('System: CPU {cpu}%, memory {memory}%. Open for details'), {cpu: v.cpu, memory: v.memPct ?? '—'});
     }
 });

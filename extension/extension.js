@@ -7,6 +7,7 @@ import {awayItems} from './lib/away.js';
 import {SystemButton, sampler} from './sysmon.js';
 import {placeOf} from './lib/sysmon.js';
 import GLib from 'gi://GLib';
+import {useGettext, setLanguage, _, fmt} from './lib/i18n.js';
 import Shell from 'gi://Shell';
 import Gio from 'gi://Gio';
 import GObject from 'gi://GObject';
@@ -54,11 +55,18 @@ import {autoplays, isVideoTarget} from './lib/stagecards.js';
 import {Swipes} from './windows/gestures.js';
 import {ONE_BAR, stripInset} from './lib/bar.js';
 import {guard} from './lib/guard.js';
+import {slidesFor, welcomeKind} from './lib/welcome.js';
+import {WelcomeCard} from './takeover/welcome-card.js';
 import {start as startErrors, stop as stopErrors, running as errorsRunning, captureError} from './errors.js';
+
+// Stage OS's words in GNOME's language (lib/i18n.js; the catalogues are bound when GNOME constructs the extension)
+useGettext(GLib);
+setLanguage(GLib.get_language_names()[0]);
 
 // the user's Stage launcher (a Chrome app window on the Stage's web page)
 const STAGE_APP = 'assistant-stage.desktop';
 
+const WELCOME_AFTER_MS = 1500;   // the welcome or what's-new card: this long after the takeover, then until the world is open
 const REINSTALL_AFTER_S = 120;   // Mantiq not answering this long: Settings offers Reinstall
 
 export default class StageWorldExtension extends Extension {
@@ -99,7 +107,7 @@ export default class StageWorldExtension extends Extension {
         setSmooth(this._settings.get_boolean('smooth-motion'));
         this.cardOpener = id => openStage(this._settings, id);   // tests replace it
         this.stageOpener = (id, hash) => openStage(this._settings, id, hash);   // tests replace it
-        this.ringer = () => global.display.get_sound_player().play_from_theme('alarm-clock-elapsed', 'Reminder', null);
+        this.ringer = () => global.display.get_sound_player().play_from_theme('alarm-clock-elapsed', _('Reminder'), null);
         this._places = new Places(this._settings);
         this._usage = new UsageLog(this._settings);
         // Mantiq's Stage on this computer: Stage OS is one of its screens (the chip and the world read it; the user's taps,
@@ -199,7 +207,8 @@ export default class StageWorldExtension extends Extension {
             mantiqView: () => (this._stage ? {...this._stage.summary.view(), reason: this._stage.lastError ?? '',
                 gateLine: this._mantiq?.view.line ?? null, gateLink: this._mantiq?.view.link ?? null,
                 gateAction: this._installable() ? 'install' : this._mantiq?.view.action ?? null,
-                ...(this._installer?.busy ? {gateLine: `${this._installer._updating ? 'Updating' : 'Installing'} Mantiq · ${this._installer.state.progress}%`} : {})} : null),
+                ...(this._installer?.busy ? {gateLine: fmt(this._installer._updating ? _('Updating Mantiq · {progress}%') : _('Installing Mantiq · {progress}%'),
+                    {progress: this._installer.state.progress})} : {})} : null),
             // Settings › Mantiq without Mantiq: the key field that installs it, its progress, its answer
             mantiqInstall: () => (this._installable() || this._reinstallable() || this._installer?.busy || this._installer?.state.phase === 'failed'
                 ? this._installer : null),
@@ -208,8 +217,11 @@ export default class StageWorldExtension extends Extension {
             // Settings › Mantiq: a newer Mantiq in the shop (contract 1.2) and the update's progress
             mantiqUpdate: () => {
                 const inst = this._installer;
-                const mine = inst?._updating && (inst.busy || ['done', 'failed'].includes(inst.state.phase));
                 const update = this._mantiq?.update ?? null;
+                // a finished update stays on show only until Mantiq offers a newer one than it installed: that one
+                // is offered again at once, without a new session (22 Dec: 0.13.0 hidden behind 0.11.1's done line)
+                const newer = !!update && update.version !== inst?._updateTarget;
+                const mine = inst?._updating && (inst.busy || inst.state.phase === 'failed' || (inst.state.phase === 'done' && !newer));
                 return update || mine ? {update, installer: inst, running: !!mine} : null;
             },
             onMantiqUpdate: () => this._updateMantiq(),
@@ -329,6 +341,7 @@ export default class StageWorldExtension extends Extension {
                 if(this._takeover?.now)this._takeover.now.onStageSettings=()=>{this.openSettingsAt('').catch(e=>console.warn(`stage-world: Settings: ${e.message}`));};
                 this._magnetic?.refreshGeometry();
                 if(this._world.isOpen)this._world.relayout(0);
+                this._welcomeLater();
             },
             // the mark opens Applications in the last view (Super stays the world at home)
             onMark: () => this._apps?.toggle(),
@@ -568,7 +581,7 @@ export default class StageWorldExtension extends Extension {
             // to the user on the card and on the screen, and the button comes back
             this._stage?.post('/decision', action.decision).catch(e => {
                 console.warn(`stage-world: /decision: ${e.message}`);
-                const why = e.reason ?? (e.status ? 'Mantiq did not take that answer. Try again on its page.' : "Mantiq's Stage is not reached. Try again in a moment.");
+                const why = e.reason ?? (e.status ? _('Mantiq did not take that answer. Try again on its page.') : _("Mantiq's Stage is not reached. Try again in a moment."));
                 this._world?.actionRefused?.(id, action, why);
                 showOsd(null, why, null, null);
             });
@@ -577,7 +590,7 @@ export default class StageWorldExtension extends Extension {
         // a decision's 3 steps (lib/decisions.js): the user's own taps, as the Stage's page sends them
         const refused = what => e => {
             console.warn(`stage-world: ${what}: ${e.message}`);
-            const why = e.reason ?? (e.status ? 'Mantiq did not take that. Try again on its page.' : "Mantiq's Stage is not reached. Try again in a moment.");
+            const why = e.reason ?? (e.status ? _('Mantiq did not take that. Try again on its page.') : _("Mantiq's Stage is not reached. Try again in a moment."));
             this._world?.actionRefused?.(id, action, why);
             showOsd(null, why, null, null);
         };
@@ -645,21 +658,22 @@ export default class StageWorldExtension extends Extension {
                 else if (tool.app === 'mail') Gio.AppInfo.get_default_for_uri_scheme('mailto')?.launch([], global.create_app_launch_context(0, -1));
             } catch (e) {
                 console.warn(`stage-world: ${tool.label}: ${e.message}`);
-                this._world?.toast?.(`Could not open: ${e.message}`);
+                this._world?.toast?.(fmt(_('Could not open: {reason}'), {reason: e.message}));
             }
             return 'app';
         case 'dismiss':   // a critical notification's card: the notification goes; Needs you follows
             if (this._focus?.dismissCritical(id)) this._world?.relayout?.(300);
             return 'dismiss';
         case 'remove': {
-            const title = String(data?.title ?? 'the card').slice(0, 60);
+            // Translators: stands for a card with no title, in "Removed “the card”"
+            const title = String(data?.title ?? _('the card')).slice(0, 60);
             this._stage?.post('/card/remove', {id}).then(r => {
                 const undo = r?.undo;
-                this._world?.toast?.(`Removed “${title}”`, undo ? 'Undo' : null,
+                this._world?.toast?.(fmt(_('Removed “{title}”'), {title}), undo ? _('Undo') : null,
                     undo ? () => this._stage?.post('/card/restore', {undo}).catch(e => console.warn(`stage-world: undo: ${e.message}`)) : null);
             }).catch(e => {
                 console.warn(`stage-world: /card/remove: ${e.message}`);
-                this._world?.toast?.('The Stage did not take it. Try again in a moment.');
+                this._world?.toast?.(_('The Stage did not take it. Try again in a moment.'));
             });
             return 'remove';
         }
@@ -670,7 +684,8 @@ export default class StageWorldExtension extends Extension {
     // A Stage alert (a reminder that rang): a GNOME notification from Mantiq with GNOME's alarm sound, while Stage OS
     // is on (it is ours: off, the Stage alone tells). Opening it shows Needs you.
     _alert(data) {
-        const title = String(data?.title ?? 'Reminder'), body = String(data?.text ?? '');
+        // Translators: the title of a reminder's notification when the reminder has none of its own
+        const title = String(data?.title ?? _('Reminder')), body = String(data?.text ?? '');
         if (this._notifyMantiq(title, body, MessageTray.Urgency.HIGH, true)) {
             this.rang = {title, at: Date.now()};
             this.ringer();
@@ -811,7 +826,7 @@ export default class StageWorldExtension extends Extension {
         if (!this._stage.online) {
             // Mantiq lives in Stage OS: never the web page; it says why the words did not go
             this._world?.showAnswer({asked: text, waiting: true,
-                say: `Not sent: Mantiq's Stage is not reached (${this._stage.lastError || 'no answer'}). It is tried again by itself.`});
+                say: fmt(_("Not sent: Mantiq's Stage is not reached ({reason}). It is tried again by itself."), {reason: this._stage.lastError || _('no answer')})});
             return true;
         }
         // pictures go with the question as the Stage's page sends them: "[Attached files: …]"
@@ -825,7 +840,7 @@ export default class StageWorldExtension extends Extension {
         this._askRefs = null;
         this._stage.say(withFiles(text, paths), refs).catch(e => {
             console.warn(`stage-world: /say: ${e.message}`);
-            this._world?.showAnswer({asked: text, waiting: true, say: 'The Stage did not take it. Try again in a moment.'});
+            this._world?.showAnswer({asked: text, waiting: true, say: _('The Stage did not take it. Try again in a moment.')});
         });
         return true;
     }
@@ -866,7 +881,7 @@ export default class StageWorldExtension extends Extension {
                 if (v.go && (v.view === null || v.view === undefined)) this._world?.flyToCard(v.go);
             }).catch(e => console.warn(`stage-world: the answer: ${e.message}`));
         } else {
-            this._notifyMantiq(v.say || 'Mantiq answered', v.details.join(' · '), MessageTray.Urgency.NORMAL);
+            this._notifyMantiq(v.say || _('Mantiq answered'), v.details.join(' · '), MessageTray.Urgency.NORMAL);
         }
         if (!v.quiet && this._stage?.summary.snap?.tts !== false && v.say) this._speak(v.say);
     }
@@ -880,7 +895,7 @@ export default class StageWorldExtension extends Extension {
             this._voice?.stop();
             if (how !== 'dock') {
                 this._showAtHome();
-                this._world?.showAnswer({asked: '', waiting: true, say: 'Listening… press the mic again to send'});
+                this._world?.showAnswer({asked: '', waiting: true, say: _('Listening… press the mic again to send')});
             }
             await m.start().catch(e => console.warn(`stage-world: the mic: ${e.message}`));
             this._takeover?.bar?.ask && (this._takeover.bar.ask.listening = m.listening);
@@ -895,7 +910,7 @@ export default class StageWorldExtension extends Extension {
         }
         const text = String(heard?.text ?? '').trim();
         if (text) this.ask(text);
-        else this._world?.showAnswer({asked: '', waiting: true, say: 'I did not hear anything.'});
+        else this._world?.showAnswer({asked: '', waiting: true, say: _('I did not hear anything.')});
         return text;
     }
 
@@ -993,6 +1008,7 @@ export default class StageWorldExtension extends Extension {
     _updateMantiq() {
         if (!this._installer || this._installer.busy || !this._mantiq?.update) return;
         this._installer._updating = true;
+        this._installer._updateTarget = this._mantiq.update.version;
         this._installer.update(() => this._stage.post('/api/update/ticket', {}), target => this._waitUpdated(target))
             .finally(() => this._mantiq?.refresh());
     }
@@ -1067,7 +1083,48 @@ export default class StageWorldExtension extends Extension {
         }
     }
 
+    // The welcome (first install) or what's new (an update): once per version, a moment after the takeover settles
+    // (over the open world: at login it opens a moment later, and not while anything holds the keyboard, so the card
+    // waits for it, ten seconds at most)
+    _welcomeLater() {
+        if (this._welcomeTimer || this._welcome) return;
+        let waited = 0;
+        this._welcomeTimer = GLib.timeout_add(GLib.PRIORITY_DEFAULT, WELCOME_AFTER_MS, guard('extension', () => {
+            waited += WELCOME_AFTER_MS;
+            const settled = this._world?.state === 'open' && !this._world._anim;
+            if (!settled && waited < 10000) return GLib.SOURCE_CONTINUE;
+            this._welcomeTimer = 0;
+            this.maybeWelcome();
+            return GLib.SOURCE_REMOVE;
+        }));
+    }
+
+    // kind: the tests' (and Settings' later) own choice; else lib/welcome.js decides from seen-version
+    maybeWelcome(kind = null) {
+        if (this._welcome || !this._takeover?.applied || Main.sessionMode.isLocked) return null;
+        const current = String(this.metadata['version-name'] ?? '');
+        const seen = this._settings.get_string('seen-version');
+        const configured = this._settings.settings_schema.list_keys().some(k => k !== 'seen-version' && this._settings.get_user_value(k) !== null);
+        kind ??= welcomeKind({seen, current, configured});
+        if (!kind) {
+            if (current && seen !== current) this._settings.set_string('seen-version', current);
+            return null;
+        }
+        const slides = slidesFor(kind, current);
+        if (!slides.length) return null;
+        this._welcome = new WelcomeCard({kind, slides, version: current, dir: this.dir, onFinish: () => {
+            this._welcome = null;
+            this._settings.set_string('seen-version', current);
+        }});
+        this._welcome.open();
+        return this._welcome;
+    }
+
     _disable() {
+        if (this._welcomeTimer) GLib.source_remove(this._welcomeTimer);
+        this._welcomeTimer = 0;
+        this._welcome?.destroy();
+        this._welcome = null;
         if (this._silentTimer) GLib.source_remove(this._silentTimer);
         this._silentTimer = 0; this._silentSince = 0;
         if (this._awayTimer) GLib.source_remove(this._awayTimer);

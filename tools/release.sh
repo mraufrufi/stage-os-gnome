@@ -25,6 +25,11 @@ P="$WORK/stage-os"; mkdir -p "$P/stage-world@invoxity.com"
 git archive HEAD extension | tar -x -C "$WORK"
 cp -r "$WORK/extension/." "$P/stage-world@invoxity.com/"
 glib-compile-schemas "$P/stage-world@invoxity.com/schemas"
+# every language (docs/languages.md): the strings list must match the code, the catalogues must be sound
+node "$ROOT/tools/i18n/extract.mjs" --check || { echo "po/stage-world.pot does not match the code: node tools/i18n/extract.mjs, then po.py update" >&2; exit 1; }
+git archive HEAD po tools/i18n | tar -x -C "$WORK"
+python3 "$WORK/tools/i18n/po.py" check >/dev/null || { echo "a translation breaks the rules: python3 tools/i18n/po.py check" >&2; exit 1; }
+python3 "$WORK/tools/i18n/po.py" compile "$P/stage-world@invoxity.com/locale"
 "$ROOT/tools/controxity-key.sh" "$P/stage-world@invoxity.com/errors.js"
 grep -qE "^const KEY = (PENDING|'pub_[A-Za-z0-9._-]+');" "$P/stage-world@invoxity.com/errors.js" \
   || { echo "the built errors.js holds something other than PENDING or a pub_ key" >&2; exit 1; }

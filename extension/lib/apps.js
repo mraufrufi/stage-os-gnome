@@ -8,6 +8,7 @@
 // Until there is enough of it, a row says so or stays hidden: never a made-up order.
 
 import {fuzzy} from './composer.js';
+import {_, N_, fmt, weekdayName, monthName, dateText} from './i18n.js';
 
 // The freedesktop main categories, in the order they decide an app's kind (as docs/design/apps/scan.py)
 export const KINDS = [
@@ -16,8 +17,10 @@ export const KINDS = [
     ['Network', 'Internet'], ['Game', 'Games'], ['Education', 'Education'], ['Science', 'Education'],
     ['Settings', 'Settings'], ['System', 'System'], ['Utility', 'Utilities'],
 ];
-export const KIND_ORDER = ['Development', 'Internet', 'Trading', 'Office', 'Graphics', 'Sound & Video', 'Games',
-    'Education', 'Utilities', 'System', 'Settings', 'Other'];
+// (the kinds stay English where they are kept and compared; shown, they are translated: _(kind))
+// Translators: the groups apps are sorted into in Applications (their categories)
+export const KIND_ORDER = [N_('Development'), N_('Internet'), N_('Trading'), N_('Office'), N_('Graphics'),
+    N_('Sound & Video'), N_('Games'), N_('Education'), N_('Utilities'), N_('System'), N_('Settings'), N_('Other')];
 
 // the user's own group (5 Dec): MetaTrader 5, MetaEditor and CrossOver are Trading until he moves one
 export const DEFAULT_GROUPS = [{group: 'Trading', match: /^(metatrader|metaeditor|crossover)\b/i}];
@@ -196,11 +199,13 @@ export function recentGroups(apps, launches) {
     const last = lastLaunch(launches);
     const opened = apps.filter(a => last.has(a.id)).sort((a, b) => last.get(b.id) - last.get(a.id));
     const rest = apps.filter(a => !last.has(a.id)).sort((a, b) => collator(a.name, b.name));
-    return [...(opened.length ? [{key: 'Opened lately', apps: opened}] : []),
-        ...(rest.length ? [{key: 'Not opened yet', apps: rest}] : [])];
+    return [...(opened.length ? [{key: _('Opened lately'), apps: opened}] : []),
+        ...(rest.length ? [{key: _('Not opened yet'), apps: rest}] : [])];
 }
 
-export const SORTS = [['az', 'A–Z'], ['kind', 'By kind'], ['recent', 'Recent']];
+// the labels are shown with _(label)
+// Translators: how the apps in Applications are sorted: by name (A to Z), by kind, by when they were last opened
+export const SORTS = [['az', N_('A–Z')], ['kind', N_('By kind')], ['recent', N_('Recent')]];
 export function allGroups(apps, sort, launches = []) {
     if (sort === 'kind') return kindGroups(apps);
     if (sort === 'recent') return recentGroups(apps, launches);
@@ -222,23 +227,32 @@ export function searchApps(q, apps, limit = 6) {
 
 // ---------- when, in words ----------
 
-const DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 const pad = n => String(n).padStart(2, '0');
 export function whenText(t, now) {
     const d = new Date(t), n = new Date(now);
     const time = `${pad(d.getHours())}:${pad(d.getMinutes())}`;
-    if (dayKey(t) === dayKey(now)) return `today ${time}`;
-    if (dayKey(t) === dayKey(now - DAY)) return `yesterday ${time}`;
-    if (now - t < 6 * DAY) return `${DAYS[d.getDay()]} ${time}`;
-    return `${d.getDate()} ${['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][d.getMonth()]}` +
-        (d.getFullYear() === n.getFullYear() ? '' : ` ${d.getFullYear()}`);
+    // Translators: when an app was last opened ("last opened today 14:05"); {time} is the time of day
+    if (dayKey(t) === dayKey(now)) return fmt(_('today {time}'), {time});
+    // Translators: when an app was last opened ("last opened yesterday 14:05"); {time} is the time of day
+    if (dayKey(t) === dayKey(now - DAY)) return fmt(_('yesterday {time}'), {time});
+    // Translators: when an app was last opened ("last opened Monday 14:05"); {weekday} is a day's name
+    if (now - t < 6 * DAY) return fmt(_('{weekday} {time}'), {weekday: weekdayName(d), time});
+    const thisYear = d.getFullYear() === n.getFullYear();
+    return dateText(d, {day: 'numeric', month: 'short', ...(thisYear ? {} : {year: 'numeric'})},
+        x => `${x.getDate()} ${monthName(x, 'short')}` + (thisYear ? '' : ` ${x.getFullYear()}`));
 }
 
 // "Sat evening", for For now's caption
 export function partOfDay(now) {
-    const d = new Date(now), h = d.getHours();
-    const part = h < 5 ? 'night' : h < 12 ? 'morning' : h < 17 ? 'afternoon' : h < 22 ? 'evening' : 'night';
-    return `${DAYS[d.getDay()].slice(0, 3)} ${part}`;
+    const d = new Date(now), h = d.getHours(), day = weekdayName(d, 'short');
+    // Translators: For now's caption in Applications: a short day name and a part of the day ("Sat night")
+    if (h < 5 || h >= 22) return fmt(_('{day} night'), {day});
+    // Translators: For now's caption in Applications: a short day name and a part of the day ("Sat morning")
+    if (h < 12) return fmt(_('{day} morning'), {day});
+    // Translators: For now's caption in Applications: a short day name and a part of the day ("Sat afternoon")
+    if (h < 17) return fmt(_('{day} afternoon'), {day});
+    // Translators: For now's caption in Applications: a short day name and a part of the day ("Sat evening")
+    return fmt(_('{day} evening'), {day});
 }
 
 // ---------- recent files (GTK's recently-used.xbel, read only) ----------

@@ -2,6 +2,7 @@
 // Copyright (C) 2026 Invoxity Inc.
 // Reading the Stage (Mantiq's Stage on this computer) for Stage OS: the chip and the world. Pure: no GNOME imports,
 // tested in test/unit. What the user sends goes through stage/client.js.
+import {_, ngettext, fmt} from './i18n.js';
 
 // What needs the user, as lib/stagecards.js says it (not imported: stagecards imports this file)
 const needsYou = c => c.status === 'needs-you' || (c.kind === 'reminder' && !!c.fired);
@@ -104,7 +105,8 @@ export class StageSummary {
     view() {
         if (!this.online) return {text: 'Mantiq', state: 'offline', count: 0};
         const count = this.needsYou();
-        if (this.busy) return {text: shorten(this.line ? `Mantiq · ${this.line}` : 'Mantiq · working', 40), state: 'working', count};
+        // Translators: the Mantiq chip in the top bar while Mantiq works
+        if (this.busy) return {text: shorten(this.line ? `Mantiq · ${this.line}` : _('Mantiq · working'), 40), state: 'working', count};
         return {text: 'Mantiq', state: 'ready', count};
     }
 }
@@ -127,10 +129,15 @@ const IMPORTANT = new Set(['high', 'urgent']);
 export function ago(at, now = Date.now()) {
     if (!at || !isFinite(at)) return '';
     const m = Math.max(0, Math.round((now - at) / 60000));
-    if (m < 1) return 'now';
-    if (m < 60) return `${m} min`;
-    if (m < 48 * 60) return `${Math.round(m / 60)} h`;
-    return `${Math.round(m / 1440)} d`;
+    // Translators: how long ago, on a card: just now
+    if (m < 1) return _('now');
+    // Translators: how long ago, on a card: minutes (short)
+    if (m < 60) return fmt(ngettext('{n} min', '{n} min', m), {n: m});
+    const h = Math.round(m / 60), d = Math.round(m / 1440);
+    // Translators: how long ago, on a card: hours (short)
+    if (m < 48 * 60) return fmt(ngettext('{n} h', '{n} h', h), {n: h});
+    // Translators: how long ago, on a card: days (short)
+    return fmt(ngettext('{n} d', '{n} d', d), {n: d});
 }
 
 const asText = v => typeof v === 'string' ? v : v && typeof v === 'object' && typeof v.text === 'string' ? v.text : '';
@@ -140,17 +147,17 @@ const asText = v => typeof v === 'string' ? v : v && typeof v === 'object' && ty
 export function needsCards(summary, now = Date.now()) {
     const cards = (summary?.cards ?? []).filter(c => c && c.status === 'needs-you' && c.id).map(c => ({
         id: String(c.id), kind: 'card',
-        title: shorten(c.title || 'Needs you', 90),
+        title: shorten(c.title || _('Needs you'), 90),
         lines: (Array.isArray(c.lines) ? c.lines : []).map(asText).filter(Boolean).slice(0, 2).map(l => shorten(l, 160)),
-        eye: IMPORTANT.has(c.importance) ? 'Needs you · important' : 'Needs you',
+        eye: IMPORTANT.has(c.importance) ? _('Needs you · important') : _('Needs you'),
         at: c.updatedAt || c.createdAt || 0,
         important: IMPORTANT.has(c.importance),
     }));
     const decisions = (summary?.decisions ?? []).filter(d => d && d.id).map(d => ({
         id: String(d.id), kind: 'decision',
-        title: shorten(d.title || d.name || 'A decision', 90),
+        title: shorten(d.title || d.name || _('A decision'), 90),
         lines: [asText(d.detail) || asText(d.question)].filter(Boolean).map(l => shorten(l, 160)),
-        eye: 'Decision', at: d.at || d.createdAt || 0, important: true,
+        eye: _('Decision'), at: d.at || d.createdAt || 0, important: true,
     }));
     return [...cards, ...decisions]
         .sort((a, b) => Number(b.important) - Number(a.important) || b.at - a.at)

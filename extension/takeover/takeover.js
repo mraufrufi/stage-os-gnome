@@ -22,6 +22,7 @@ import {AskField, BarApps, ComposerField, StageMark} from './items.js';
 import {splitBar} from './split-bar.js';
 import {Now} from '../now/now.js';
 import {guard} from '../lib/guard.js';
+import {isJoinedScript} from '../lib/i18n.js';
 
 const LOGIN_S = 30;   // enabled within this many seconds of the shell starting: a login
 // The module stays loaded while the extension goes off and on (every lock and unlock does that): only the first
@@ -315,6 +316,12 @@ export class Takeover {
                 if (cls && cls !== want && ui.has_style_class_name(cls)) ui.remove_style_class_name(cls);
             }
             if (want && !ui.has_style_class_name(want)) ui.add_style_class_name(want);
+            // a script whose letters join: no spaced-out captions (letter-spacing pulls them apart)
+            const joined = isJoinedScript(GLib.get_language_names()[0]);
+            if (joined !== ui.has_style_class_name('stage-joined')) {
+                if (joined) ui.add_style_class_name('stage-joined');
+                else ui.remove_style_class_name('stage-joined');
+            }
             // Urdu in Nastaliq is in the stylesheet itself (on #uiGroup, gone with it); off only takes it out
             const plain = !this._settings.get_boolean('nastaliq');
             if (plain !== ui.has_style_class_name('stage-plain-urdu')) {
@@ -338,6 +345,7 @@ export class Takeover {
             if (ui.has_style_class_name('stage-light')) ui.remove_style_class_name('stage-light');
             if (ui.has_style_class_name('stage-clear')) ui.remove_style_class_name('stage-clear');
             if (ui.has_style_class_name('stage-plain-urdu')) ui.remove_style_class_name('stage-plain-urdu');
+            if (ui.has_style_class_name('stage-joined')) ui.remove_style_class_name('stage-joined');
             for (const a of ACCENTS) {
                 const cls = accentClass(a.id);
                 if (cls && ui.has_style_class_name(cls)) ui.remove_style_class_name(cls);

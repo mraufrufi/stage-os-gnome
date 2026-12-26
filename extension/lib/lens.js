@@ -7,22 +7,31 @@ import {cardView, needsYou, dueToday, FOUND_KINDS, inWorld, stagePlaces, impRank
 import {layoutWorld} from './layout.js';
 import {union, intersects, toScreen} from './camera.js';
 import {isAppPlace,tilePreview} from './magnetic.js';
+import {_, N_, ngettext, fmt, dateLocale, isEnglish} from './i18n.js';
 
 const moving = new Set(['working', 'running', 'waiting', 'blocked', 'paused']);
 const text = v => typeof v === 'string' ? v : String(v?.text ?? '');
-const title = c => String(c.title || 'Untitled');
+const title = c => String(c.title || _('Untitled'));
 const key = s => encodeURIComponent(String(s).toLowerCase());
 const projectKey = name => String(name).toLowerCase().replace(/[ _-]+/g, '');
 const projectName = name => ({stageos: 'Stage OS', mantiq: 'Mantiq'}[projectKey(name)] || String(name));
-const kinds = {pdf: 'Documents', doc: 'Documents', image: 'Pictures', gallery: 'Pictures', video: 'Videos',
-    note: 'Notes', table: 'Tables', compare: 'Comparisons', dot: 'Connections'};
+// Translators: a group of cards in the world (Library, Found for you), by what they are
+const kinds = {pdf: N_('Documents'), doc: N_('Documents'), image: N_('Pictures'), gallery: N_('Pictures'), video: N_('Videos'),
+    // Translators: groups of cards in the world: notes, tables, comparisons, links between cards
+    note: N_('Notes'), table: N_('Tables'), compare: N_('Comparisons'), dot: N_('Connections')};
+// Translators: a group of cards in the world: what fits no other group
+const REFERENCE = N_('Reference');
+// the groups' names are Stage OS's own words, shown in the user's language; a project's or a search's name is not
+const OWN_TOPICS = new Set([...Object.values(kinds), REFERENCE]);
+const topicTitle = name => (OWN_TOPICS.has(name) ? _(name) : name);
 
 export function fullCard(c, now = Date.now()) {
     const v = cardView(c, now);
     const lines = [c.value !== null && c.value !== undefined ? `${c.value}${c.unit ? ` ${c.unit}` : ''}` : '',
         ...(c.lines ?? []).map(text), c.excerpt || ''].filter(Boolean);
     return {...v, status: c.status, title: title(c), lines: lines.slice(0, 4),
-        fullLines: [...lines, ...(Array.isArray(c.series) && c.series.length ? [`History: ${c.series.join(' → ')}`] : [])],
+        // Translators: a card's earlier values, oldest first: 'History: 3 → 5 → 4'
+        fullLines: [...lines, ...(Array.isArray(c.series) && c.series.length ? [fmt(_('History: {values}'), {values: c.series.join(' → ')})] : [])],
         fullSteps: (c.steps ?? []).map(s => ({label: String(s.label ?? ''), state: s.state || 'next'})),
         rows: c.rows ?? [], items: c.items ?? [], columns: c.columns ?? [],
         actions: (c.actions ?? []).filter(a => a?.label && (a.say || a.open)),
@@ -46,7 +55,7 @@ function topic(c, found = false, ignoreProject = false) {
     if (explicit) return String(explicit);
     if (c.project && !ignoreProject) return projectName(c.project);
     const prefix = /^([^:]{4,40}):\s/.exec(title(c));
-    return prefix?.[1] || kinds[c.kind] || 'Reference';
+    return prefix?.[1] || kinds[c.kind] || REFERENCE;
 }
 
 // An edge records an actual card link or a named reference. No inferred application relationships.
@@ -56,7 +65,8 @@ export function evidenceLinks(cards) {
         a = String(a); b = String(b);
         const k = [a, b].sort().join('|');
         if (a === b || !ids.has(a) || !ids.has(b) || seen.has(k)) return;
-        seen.add(k); out.push({from: a, to: b, label: String(label || 'linked')});
+        // Translators: a line between two linked cards on the Map, when the link has no name of its own
+        seen.add(k); out.push({from: a, to: b, label: String(label || _('linked'))});
     };
     for (const c of cards) {
         for (const l of c.links ?? []) if (l?.to) add(c.id, l.to, l.label);
@@ -84,8 +94,8 @@ function hubsFor(cards, place, now) {
         if (!groups.has(name)) groups.set(name, []);
         groups.get(name).push(c);
     }
-    return [...groups].map(([name, members]) => hubFace({id: `hub:${place}:${key(name)}`, kind: 'hub', title: name,
-        eye: `${members.length} item${members.length === 1 ? '' : 's'}`, lines: [], actions: [], steps: [],
+    return [...groups].map(([name, members]) => hubFace({id: `hub:${place}:${key(name)}`, kind: 'hub', title: topicTitle(name),
+        eye: fmt(ngettext('{n} item', '{n} items', members.length), {n: members.length}), lines: [], actions: [], steps: [],
         members: members.map(c => fullCard(c, now)), count: members.length, region: place,
         amber: members.some(needsYou)}));
 }
@@ -123,8 +133,8 @@ export function lensPlaces(snapshot, {now = Date.now(), grown = new Set(), expan
     const projectNames = [...new Set(['Mantiq', 'Stage OS', ...cards.map(c => c.project).filter(Boolean).map(projectName)])];
     out.projects = projectNames.map(name => {
         const members = cards.filter(c => projectKey(c.project || '') === projectKey(name));
-        return hubFace({id: `hub:projects:${key(name)}`, kind: 'hub', title: name, eye: 'Project',
-            lines: [`${members.length} related card${members.length === 1 ? '' : 's'}`],
+        return hubFace({id: `hub:projects:${key(name)}`, kind: 'hub', title: name, eye: _('Project'),
+            lines: [fmt(ngettext('{n} related card', '{n} related cards', members.length), {n: members.length})],
             members: hubsFor(members, `topics:${name}`, now), count: members.length, region: 'projects',
             actions: [], steps: [], amber: members.some(needsYou)});
     });
@@ -132,14 +142,15 @@ export function lensPlaces(snapshot, {now = Date.now(), grown = new Set(), expan
         const name = String(t.name || t.title || t.id);
         if (projectNames.some(n => projectKey(n) === projectKey(name))) continue;
         out.projects.push(hubFace({id: `hub:product:${key(t.id)}`, product: String(t.id), kind: 'hub', title: name,
-            eye: String(t.dot || t.status || 'Product'), lines: [t.line || t.headline || '', t.next || '',
-                t.facts?.lastCommit ? `Last commit: ${t.facts.lastCommit}` : ''].filter(Boolean),
+            eye: String(t.dot || t.status || _('Product')), lines: [t.line || t.headline || '', t.next || '',
+                t.facts?.lastCommit ? fmt(_('Last commit: {when}'), {when: t.facts.lastCommit}) : ''].filter(Boolean),
             members: [], count: t.facts?.cards ?? 0, actions: [], steps: [], region: 'projects',
             dot:t.dot||t.status||'',sub:String(t.line||t.headline||'').slice(0,80)}));
     }
     // Keep the checked Today feed; do not manufacture events from unrelated cards.
     for (const t of world.today ?? []) out.today.push({id: `today:${key(t.at)}:${key(t.text)}`,
-        kind: 'event', title: String(t.text || 'Completed'), eye: new Date(t.at).toLocaleTimeString([], {hour: '2-digit', minute: '2-digit'}),
+        // (English keeps the system's own time format, as before)
+        kind: 'event', title: String(t.text || _('Completed')), eye: new Date(t.at).toLocaleTimeString(isEnglish() ? [] : dateLocale(), {hour: '2-digit', minute: '2-digit'}),
         lines: [t.detail || t.note || ''].filter(Boolean), actions: [], steps: [], size: {w: 560, h: 220}});
     const register = h => {out.hubs.set(h.id, h); for (const m of h.members ?? []) if (m.kind === 'hub') register(m);};
     for (const p of ['library', 'found', 'projects']) out[p].forEach(register);
@@ -338,7 +349,7 @@ export function compassItems(layout, cam, vp, groups) {
     const result = [];
     const apps = groups.filter(g => isAppPlace(g.id));
     const destinations = groups.filter(g => !isAppPlace(g.id));
-    if (layout.runningApps && apps.length) destinations.unshift({id: 'running-apps', title: 'Running apps',
+    if (layout.runningApps && apps.length) destinations.unshift({id: 'running-apps', title: _('Running apps'),
         box: layout.runningApps, count: new Set(apps.flatMap(g=>g.appIds??[g.app??g.id])).size, amber: apps.some(g => g.amber), pinned: true});
     for (const g of destinations) {
         if (g.id === 'orbit') continue;
@@ -360,8 +371,10 @@ export function compassItems(layout, cam, vp, groups) {
     return result;
 }
 
-export const MEMORY_ZONES = [['mind', "Mantiq's mind"], ['work', 'Work and projects'],
-    ['docs', 'Your documents'], ['archive', 'Archive'], ['talk', 'Conversations']];
+// Translators: the parts of Mantiq's memory, as the Memory place shows them
+export const MEMORY_ZONES = [['mind', N_("Mantiq's mind")], ['work', N_('Work and projects')],
+    // Translators: the parts of Mantiq's memory: the user's documents, the archive, conversations with Mantiq
+    ['docs', N_('Your documents')], ['archive', N_('Archive')], ['talk', N_('Conversations')]];
 export const memoryZone = n => ['docs', 'archive', 'talk'].includes(n.cat) ? n.cat
     : ['work', 'project'].includes(n.cat) ? 'work' : 'mind';
 
@@ -379,7 +392,7 @@ export function memorySummary(graph = {}) {
         const k = [za, zb].sort().join('|');
         const v = zoneLinks.get(k) ?? {from: za, to: zb, count: 0}; v.count++; zoneLinks.set(k, v);
     }
-    return {zones: MEMORY_ZONES.map(([id, label]) => ({id, label, count: nodes.filter(n => memoryZone(n) === id).length})),
+    return {zones: MEMORY_ZONES.map(([id, label]) => ({id, label: _(label), count: nodes.filter(n => memoryZone(n) === id).length})),
         zoneLinks: [...zoneLinks.values()],
         learned: nodes.filter(n => n.src && n.date && ['memory', 'rules', 'journal', 'people', 'project', 'skills'].includes(n.cat))
             .sort((a, b) => String(b.date).localeCompare(String(a.date))).slice(0, 5),

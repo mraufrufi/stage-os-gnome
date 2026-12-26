@@ -15,9 +15,10 @@ import St from 'gi://St';
 
 import * as Main from 'resource:///org/gnome/shell/ui/main.js';
 
-import {LAYOUTS, addGroup, leaveGroup, nextEmpty, zoneRect} from '../lib/windows.js';
+import {LAYOUTS, addGroup, leaveGroup, nextEmpty, zoneLabel, zoneRect} from '../lib/windows.js';
 import {monitorAt} from '../lib/displays.js';
 import {guard} from '../lib/guard.js';
+import {_, fmt} from '../lib/i18n.js';
 
 // the display under the pointer: a shortcut's sheet opens there
 function pointerMonitor() {
@@ -108,7 +109,8 @@ class StageSheet extends St.Widget {
 });
 
 const appOf = w => Shell.WindowTracker.get_default().get_window_app(w);
-const nameOf = w => appOf(w)?.get_name() || w.get_title() || 'this window';
+// Translators: stands for a window with no name, in "Snap “this window”"
+const nameOf = w => appOf(w)?.get_name() || w.get_title() || _('this window');
 
 // The windows that can be snapped: normal windows on this workspace, most recent first.
 function snappable(ws = global.workspace_manager.get_active_workspace()) {
@@ -144,18 +146,18 @@ export class Snap {
         this._onArrange?.();
         this.closeSheet();
         if (!win || win.get_window_type() !== Meta.WindowType.NORMAL) {
-            showOsd(null, 'Focus a window first, then snap it', null, null);
+            showOsd(null, _('Focus a window first, then snap it'), null, null);
             return false;
         }
-        const sheet = this.sheet = new Sheet({name: 'stageSnap', title: `Snap “${nameOf(win)}”`,
-            text: 'Pick where it goes. The other places are filled next.'});
+        const sheet = this.sheet = new Sheet({name: 'stageSnap', title: fmt(_('Snap “{name}”'), {name: nameOf(win)}),
+            text: _('Pick where it goes. The other places are filled next.')});
         sheet.add_style_class_name('stage-snap');
         sheet.body.add_style_class_name('stage-snap-layouts');
         for (const [layout, L] of Object.entries(LAYOUTS)) {
             const lay = new St.Widget({style_class: 'stage-snap-layout', layout_manager: new Clutter.FixedLayout(),
-                width: 120, height: 76, accessible_name: L.label});
+                width: 120, height: 76, accessible_name: _(L.label)});
             L.zones.forEach(([x, y, w, h], zone) => {
-                const b = sheet.button({style_class: 'stage-snap-zone', accessible_name: `${L.label}: ${L.names[zone]}`,
+                const b = sheet.button({style_class: 'stage-snap-zone', accessible_name: zoneLabel(layout, zone),
                     x: Math.round(x * 120) + 3, y: Math.round(y * 76) + 3,
                     width: Math.round(w * 120) - 6, height: Math.round(h * 76) - 6}, () => this.pick(win, layout, zone));
                 b.snap = {layout, zone};
@@ -187,7 +189,8 @@ export class Snap {
             return;
         }
         const sheet = this.sheet = new Sheet({name: 'stageSnapAssist',
-            title: `Choose a window for the ${LAYOUTS[layout].names[empty]}`, hint: 'Esc leaves it empty'});
+            // Translators: snap assist's question; {zone} is where the window goes (left half, top right, …)
+            title: fmt(_('Choose a window for the {zone}'), {zone: _(LAYOUTS[layout].names[empty])}), hint: _('Esc leaves it empty')});
         sheet.add_style_class_name('stage-snap-assist');
         sheet.body.orientation = Clutter.Orientation.VERTICAL;
         for (const w of others) {

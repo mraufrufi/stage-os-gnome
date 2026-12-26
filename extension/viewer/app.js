@@ -9,7 +9,20 @@ import GLib from 'gi://GLib';
 import Gdk from 'gi://Gdk?version=3.0';
 import Gtk from 'gi://Gtk?version=3.0';
 import WebKit from 'gi://WebKit2?version=4.1';
+import Gettext from 'gettext';
 import {BRIDGE_SCRIPT, goLine, readBridgeMessage} from '../lib/viewerbridge.js';
+import {DOMAIN, _, fmt, setLanguage, useGettext} from '../lib/i18n.js';
+
+// Its words in GNOME's language: this is a process of its own, so it binds the extension's catalogues itself
+// (locale/<lang>/LC_MESSAGES/stage-world.mo in the extension's folder, the parent of this file's)
+try {
+    const extDir = GLib.path_get_dirname(GLib.path_get_dirname(GLib.filename_from_uri(import.meta.url)[0]));
+    Gettext.bindtextdomain(DOMAIN, GLib.build_filenamev([extDir, 'locale']));
+    useGettext(GLib);
+    setLanguage(GLib.get_language_names()[0]);
+} catch (e) {
+    printerr(`stage-os-viewer: no translations: ${e.message}`);
+}
 
 function stageOsVersion() {
     try {
@@ -34,10 +47,11 @@ if (!/^http:\/\/(127\.0\.0\.1|localhost)(:\d+)?\//.test(url)) {
 const PLAYER = GLib.getenv('STAGE_VIEWER_MODE') === 'player';
 const PLAYER_CHROME = 130;
 GLib.set_prgname(PLAYER ? 'stage-os-player' : 'stage-os-viewer');
-GLib.set_application_name(PLAYER ? 'Now playing' : 'Stage viewer');
+// Translators: the names of Stage OS's player window (a video) and of its viewer window (documents, pictures)
+GLib.set_application_name(PLAYER ? _('Now playing') : _('Stage viewer'));
 Gtk.init(null);
 
-const win = new Gtk.Window({title: PLAYER ? 'Now playing' : 'Stage viewer', decorated: false});
+const win = new Gtk.Window({title: PLAYER ? _('Now playing') : _('Stage viewer'), decorated: false});
 const screen = Gdk.Screen.get_default();
 const mon = screen.get_display().get_primary_monitor()?.get_workarea();
 if (PLAYER) {
@@ -111,7 +125,8 @@ view.connect('close', () => win.destroy());
 // the player names what plays (Alt+Tab, the strip's tooltip): "Now playing · <the video's title>"
 if (PLAYER) view.connect('notify::title', () => {
     const t = (view.get_title() || '').trim();
-    win.set_title(t && t !== 'Stage' ? `Now playing · ${t}` : 'Now playing');
+    // Translators: the player window's title; {title} is the video's title
+    win.set_title(t && t !== 'Stage' ? fmt(_('Now playing · {title}'), {title: t}) : _('Now playing'));
 });
 // failures only (no addresses or titles of what loads fine)
 view.connect('web-process-terminated', (v, r) => printerr(`stage viewer: the page's process ended (${r})`));

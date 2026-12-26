@@ -15,6 +15,7 @@ import * as PanelMenu from 'resource:///org/gnome/shell/ui/panelMenu.js';
 
 import {lights} from '../lib/focus.js';
 import {guard} from '../lib/guard.js';
+import {_, fmt} from '../lib/i18n.js';
 
 // apps that only show the input level (GNOME skips them too)
 const LEVEL_ONLY = ['org.gnome.VolumeControl', 'org.PulseAudio.pavucontrol'];
@@ -27,7 +28,7 @@ export function readPrivacy() {
         const control = qs?._volumeInput?._control;
         state.mic = (control?.get_source_outputs() ?? [])
             .filter(o => !LEVEL_ONLY.includes(o.get_application_id()))
-            .map(o => o.get_name() || o.get_application_id() || 'An app');
+            .map(o => o.get_name() || o.get_application_id() || _('An app'));
     } catch {}
     try {
         const cm = qs?._camera?._cameraMonitor;
@@ -72,7 +73,7 @@ export function stopPrivacy(id) {
 export const PrivacyLights = GObject.registerClass(
 class StagePrivacyLights extends PanelMenu.Button {
     _init() {
-        super._init(0.5, 'Privacy', false);
+        super._init(0.5, _('Privacy'), false);
         this.add_style_class_name('stage-privacy');
         this._box = new St.BoxLayout({style_class: 'stage-privacy-lights', y_align: Clutter.ActorAlign.CENTER});
         this.add_child(this._box);
@@ -91,7 +92,8 @@ class StagePrivacyLights extends PanelMenu.Button {
             const i = new St.Icon({icon_name: l.icon, style_class: `system-status-icon stage-privacy-light ${l.id}`});
             this._box.add_child(i);
         }
-        this.accessible_name = this.list.length ? `In use: ${this.list.map(l => `${l.label}, ${l.what}`).join('; ')}` : '';
+        // Translators: the privacy lights' name for screen readers: {uses} is "Microphone, Firefox; Camera, In use"
+        this.accessible_name = this.list.length ? fmt(_('In use: {uses}'), {uses: this.list.map(l => `${l.label}, ${l.what}`).join('; ')}) : '';
         this._fill();
         if (!this.visible && this.menu.isOpen) this.menu.close();
     }
@@ -114,7 +116,7 @@ class StagePrivacyLights extends PanelMenu.Button {
 
     _fill() {
         this.menu.box.destroy_all_children();
-        const head = new St.Label({style_class: 'stage-privacy-head', text: 'In use now'});
+        const head = new St.Label({style_class: 'stage-privacy-head', text: _('In use now')});
         this.menu.box.add_child(head);
         for (const l of this.list) {
             const row = new St.BoxLayout({style_class: 'stage-privacy-row'});
@@ -128,7 +130,7 @@ class StagePrivacyLights extends PanelMenu.Button {
             row.add_child(text);
             if (l.stop) {
                 const b = new St.Button({style_class: 'stage-privacy-stop', label: l.stop, can_focus: true,
-                    y_align: Clutter.ActorAlign.CENTER, accessible_name: `${l.stop}: ${l.label}`});
+                    y_align: Clutter.ActorAlign.CENTER, accessible_name: fmt(_('{action}: {what}'), {action: l.stop, what: l.label})});
                 b.privacyId = l.id;
                 b.connect('clicked', guard('focus/privacy', () => {
                     this.stop(l.id);
@@ -136,7 +138,7 @@ class StagePrivacyLights extends PanelMenu.Button {
                 }));
                 row.add_child(b);
             } else {
-                row.add_child(new St.Label({style_class: 'stage-privacy-what', text: 'Close the app to stop',
+                row.add_child(new St.Label({style_class: 'stage-privacy-what', text: _('Close the app to stop'),
                     y_align: Clutter.ActorAlign.CENTER}));
             }
             this.menu.box.add_child(row);

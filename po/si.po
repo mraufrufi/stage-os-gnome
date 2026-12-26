@@ -1,0 +1,5169 @@
+# Stage OS in si.
+# Copyright (C) 2026 Invoxity Inc.
+# This file is distributed under the same licence as Stage OS (GPL-3.0-or-later).
+msgid ""
+msgstr ""
+"Project-Id-Version: stage-world\n"
+"Language: si\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: extension/apps/corner.js:40
+msgid "Stage: the world"
+msgstr "Stage: ලෝකය"
+
+#: extension/apps/devices.js:52
+#, stage-format
+msgid "Eject {name} safely"
+msgstr "{name} ආරක්ෂිතව ඉවත් කරන්න"
+
+#: extension/apps/devices.js:67
+#, stage-format
+msgid "Open {name} in Files"
+msgstr "{name} ගොනු තුළ විවෘත කරන්න"
+
+#: extension/apps/devices.js:74 extension/apps/devices.js:79
+msgid "Drives"
+msgstr "ධාවක"
+
+#: extension/apps/devices.js:83
+msgid "Click a drive to open it in Files"
+msgstr "ගොනු තුළ විවෘත කිරීමට ධාවකයක් ක්ලික් කරන්න"
+
+#: extension/apps/devices.js:158
+#, stage-format
+msgid "Drives: {names}"
+msgstr "ධාවක: {names}"
+
+#: extension/apps/devices.js:179
+#, stage-format
+msgid "{size} free"
+msgstr "{size} ඉතිරියි"
+
+#: extension/apps/devices.js:196
+#, stage-format
+msgid "{name} can be unplugged"
+msgstr "{name} දැන් ගලවා ගත හැක"
+
+#: extension/apps/devices.js:200
+#, stage-format
+msgid "{name} is still in use: {reason}"
+msgstr "{name} තවම භාවිතයේ ඇත: {reason}"
+
+#: extension/apps/devices.js:201
+#, stage-format
+msgid "{name} was not ejected"
+msgstr "{name} ඉවත් නොකෙරිණි"
+
+#. Settings: what a three-finger swipe does: open Applications, Now (Stage OS's panel), the notifications, or nothing
+#: extension/apps/library.js:31 extension/lib/gestures.js:20 extension/lib/settings.js:17 extension/lib/tools.js:113 extension/world/world.js:319 extension/world/world.js:778
+msgid "Applications"
+msgstr "යෙදුම්"
+
+#: extension/apps/library.js:33
+msgid "Find an app, a file or a setting"
+msgstr "යෙදුමක්, ගොනුවක් හෝ සැකසුමක් සොයන්න"
+
+#. the hint at the foot of Applications; Enter is the key on the keyboard
+#: extension/apps/library.js:51
+msgid "Type to search · Enter to open"
+msgstr "සෙවීමට ටයිප් කරන්න · විවෘත කිරීමට Enter"
+
+#: extension/apps/library.js:106
+#, stage-format
+msgid "{n} application"
+msgid_plural "{n} applications"
+msgstr[0] "යෙදුම් {n}"
+msgstr[1] "යෙදුම් {n}"
+
+#: extension/apps/library.js:149
+#, stage-format
+msgid "Category: {name}"
+msgstr "ප්‍රවර්ගය: {name}"
+
+#: extension/apps/library.js:181
+#, stage-format
+msgid "Options for {app}"
+msgstr "{app} සඳහා විකල්ප"
+
+#: extension/apps/library.js:203
+msgid "Grid view"
+msgstr "ජාලක දසුන"
+
+#: extension/apps/library.js:203
+msgid "List view"
+msgstr "ලැයිස්තු දසුන"
+
+#: extension/apps/library.js:209
+msgid "No apps here yet."
+msgstr "තවම මෙහි යෙදුම් නැත."
+
+#. a heading in Applications: the apps that have windows open now
+#: extension/apps/library.js:231 extension/lib/app-library.js:20
+msgid "Running"
+msgstr "ධාවනය වන"
+
+#. under Running in Applications: "3 apps · 5 windows"; {apps} and {windows} are the two counts
+#: extension/apps/library.js:234
+#, stage-format
+msgid "{apps} · {windows}"
+msgstr "{apps} · {windows}"
+
+#. under Running in Applications: "3 apps · 5 windows"; {apps} and {windows} are the two counts
+#: extension/apps/library.js:234 extension/windows/magnetic.js:248 extension/windows/magnetic.js:339 extension/windows/magnetic.js:424
+#, stage-format
+msgid "{n} app"
+msgid_plural "{n} apps"
+msgstr[0] "යෙදුම් {n}"
+msgstr[1] "යෙදුම් {n}"
+
+#: extension/apps/library.js:235
+#, stage-format
+msgid "{n} window"
+msgid_plural "{n} windows"
+msgstr[0] "කවුළු {n}"
+msgstr[1] "කවුළු {n}"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18 extension/lib/composer.js:212 extension/world/settings-panel.js:1218
+msgid "Apps"
+msgstr "යෙදුම්"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18 extension/lib/composer.js:214
+msgid "Files"
+msgstr "ගොනු"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18 extension/lib/apps.js:23 extension/lib/composer.js:214 extension/now/notifications.js:142 extension/world/settings-panel.js:134 extension/world/topbar.js:77
+msgid "Settings"
+msgstr "සැකසුම්"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18
+msgid "Ask Mantiq"
+msgstr "Mantiq ගෙන් අසන්න"
+
+#. under an app found in Applications; {when} is "today 14:05", "Monday 14:05", "5 Nov"
+#: extension/apps/search.js:115
+#, stage-format
+msgid "last opened {when}"
+msgstr "අවසන් වරට විවෘත කළේ {when}"
+
+#: extension/apps/search.js:122
+msgid "opens GNOME Settings at that page"
+msgstr "GNOME සැකසුම්හි එම පිටුව විවෘත කරයි"
+
+#. the last search result in Applications: {words} are the words typed, sent to Mantiq
+#: extension/apps/search.js:127
+#, stage-format
+msgid "“{words}” → ask Mantiq"
+msgstr "“{words}” → Mantiq ගෙන් අසන්න"
+
+#: extension/apps/search.js:128
+msgid "for anything that is not an app, a file or a setting"
+msgstr "යෙදුමක්, ගොනුවක් හෝ සැකසුමක් නොවන ඕනෑම දෙයකට"
+
+#: extension/apps/widgets.js:118
+#, stage-format
+msgid "{group}: {name}"
+msgstr "{group}: {name}"
+
+#. keys on the keyboard, shown on the chosen search result (Tab asks Mantiq, Enter opens)
+#: extension/apps/widgets.js:140
+msgid "Tab"
+msgstr "Tab"
+
+#. keys on the keyboard, shown on the chosen search result (Tab asks Mantiq, Enter opens)
+#: extension/apps/widgets.js:140 extension/composer/composer.js:40 extension/composer/composer.js:40 extension/composer/composer.js:915
+msgid "Enter"
+msgstr "Enter"
+
+#. a menu item on an app: open it (a verb)
+#: extension/apps/widgets.js:205 extension/lib/cardtools.js:74 extension/now/update-bar.js:75 extension/world/card.js:281 extension/world/settings-panel.js:1392
+msgid "Open"
+msgstr "විවෘත කරන්න"
+
+#: extension/apps/widgets.js:206
+msgid "Open a new window"
+msgstr "නව කවුළුවක් විවෘත කරන්න"
+
+#. menu items on an app: take it off the bar, put it on the bar (verbs)
+#: extension/apps/widgets.js:208 extension/takeover/items.js:230
+msgid "Unpin"
+msgstr "ඇමිණීම ඉවත් කරන්න"
+
+#. menu items on an app: take it off the bar, put it on the bar (verbs)
+#: extension/apps/widgets.js:208 extension/takeover/items.js:230
+msgid "Pin"
+msgstr "අමුණන්න"
+
+#: extension/apps/widgets.js:209
+msgid "Move to another group"
+msgstr "වෙනත් කණ්ඩායමකට ගෙන යන්න"
+
+#: extension/apps/widgets.js:216
+msgid "Remove…"
+msgstr "ඉවත් කරන්න…"
+
+#: extension/apps/widgets.js:230
+msgid "Stage OS never removes software itself. App Center opens on its page, where Ubuntu asks for your password."
+msgstr "Stage OS කිසිවිටෙක තනිවම මෘදුකාංග ඉවත් නොකරයි. App Center එහි පිටුවෙන් විවෘත වන අතර, එහිදී Ubuntu ඔබගේ මුරපදය අසයි."
+
+#: extension/apps/widgets.js:231
+msgid "Stage OS never removes software itself. Its own uninstaller opens."
+msgstr "Stage OS කිසිවිටෙක තනිවම මෘදුකාංග ඉවත් නොකරයි. එහිම අස්ථාපකය විවෘත වේ."
+
+#: extension/apps/widgets.js:232
+msgid "Stage OS never removes software itself. It is your own entry: Files opens its folder, so you can remove it there."
+msgstr "Stage OS කිසිවිටෙක තනිවම මෘදුකාංග ඉවත් නොකරයි. මෙය ඔබගේම ඇතුළත් කිරීමකි: ගොනු එහි බහාලුම විවෘත කරයි, එවිට ඔබට එය එතැනින් ඉවත් කළ හැක."
+
+#: extension/apps/widgets.js:233
+#, stage-format
+msgid "Remove {app}?"
+msgstr "{app} ඉවත් කරන්නද?"
+
+#. a decision's button: not yet (the decision waits)
+#: extension/apps/widgets.js:236 extension/lib/decisions.js:25 extension/lib/stagecards.js:225 extension/world/world.js:1192
+msgid "Not now"
+msgstr "දැන් නොවේ"
+
+#: extension/apps/widgets.js:237
+msgid "Open App Center"
+msgstr "App Center විවෘත කරන්න"
+
+#: extension/apps/widgets.js:237
+msgid "Open its uninstaller"
+msgstr "එහි අස්ථාපකය විවෘත කරන්න"
+
+#: extension/apps/widgets.js:238
+msgid "Show in Files"
+msgstr "ගොනු තුළ පෙන්වන්න"
+
+#. shown on hover over the hand in the top bar: how many things wait for the user
+#: extension/chip.js:138
+#, stage-format
+msgid "{n} needs you"
+msgid_plural "{n} need you"
+msgstr[0] "{n}කට ඔබ අවශ්‍යයි"
+msgstr[1] "{n}කට ඔබ අවශ්‍යයි"
+
+#. the Mantiq chip for screen readers; {name} is "Mantiq" or what Mantiq is doing, {n} how many things wait for the user (English says "need you" for one too)
+#: extension/chip.js:143
+#, stage-format
+msgid "{name}, {n} need you. Open the Stage"
+msgid_plural "{name}, {n} need you. Open the Stage"
+msgstr[0] "{name}, {n}කට ඔබ අවශ්‍යයි. Stage විවෘත කරන්න"
+msgstr[1] "{name}, {n}කට ඔබ අවශ්‍යයි. Stage විවෘත කරන්න"
+
+#: extension/chip.js:144
+#, stage-format
+msgid "{name}. Open the Stage"
+msgstr "{name}. Stage විවෘත කරන්න"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "send"
+msgstr "යවන්න"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "Shift"
+msgstr "Shift"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "new line"
+msgstr "නව පේළිය"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40 extension/lib/tools.js:114
+msgid "Esc"
+msgstr "Esc"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "back out"
+msgstr "ආපසු යන්න"
+
+#. the key hints under Mantiq's panel: drag or scroll (with the mouse) moves the panel's words
+#: extension/composer/composer.js:42
+msgid "drag"
+msgstr "අදින්න"
+
+#. the key hints under Mantiq's panel: drag or scroll (with the mouse) moves the panel's words
+#: extension/composer/composer.js:42
+msgid "scroll"
+msgstr "අනුචලනය"
+
+#. the key hints under Mantiq's panel: drag or scroll (with the mouse) moves the panel's words
+#: extension/composer/composer.js:42
+msgid "move"
+msgstr "ගෙනයන්න"
+
+#: extension/composer/composer.js:189 extension/composer/composer.js:369 extension/takeover/items.js:333
+msgid "Attach a picture or file for Mantiq"
+msgstr "Mantiq සඳහා පින්තූරයක් හෝ ගොනුවක් අමුණන්න"
+
+#: extension/composer/composer.js:190 extension/composer/composer.js:371 extension/takeover/items.js:334
+msgid "Talk to Mantiq"
+msgstr "Mantiq සමඟ කතා කරන්න"
+
+#: extension/composer/composer.js:220
+msgid "Cancel: nothing is sent"
+msgstr "අවලංගු කරන්න: කිසිවක් නොයැවේ"
+
+#. the button that ends the recording and sends what was heard to Mantiq
+#: extension/composer/composer.js:226
+msgid "Done"
+msgstr "හරි"
+
+#: extension/composer/composer.js:228
+msgid "Done: send what was heard to Mantiq"
+msgstr "හරි: ඇසූ දේ Mantiq වෙත යවන්න"
+
+#: extension/composer/composer.js:239
+msgid "Listening…"
+msgstr "සවන් දෙමින්…"
+
+#. the button that stops the microphone
+#: extension/composer/composer.js:353 extension/lib/focus.js:139 extension/world/settings-panel.js:479 extension/world/settings-panel.js:550
+msgid "Stop"
+msgstr "නවත්වන්න"
+
+#: extension/composer/composer.js:354
+msgid "Stop listening"
+msgstr "සවන් දීම නවත්වන්න"
+
+#. the button that sends the words to Mantiq
+#: extension/composer/composer.js:389
+msgid "Send"
+msgstr "යවන්න"
+
+#: extension/composer/composer.js:443
+msgid "I did not hear anything. Tap the mic and try again."
+msgstr "මට කිසිවක් ඇසුණේ නැත. මයික්‍රෆෝනය තට්ටු කර නැවත උත්සාහ කරන්න."
+
+#. Mantiq's panel while the microphone is on
+#: extension/composer/composer.js:479
+msgid "Listening"
+msgstr "සවන් දෙමින්"
+
+#: extension/composer/composer.js:480
+msgid "Mantiq is writing down what you say"
+msgstr "ඔබ කියන දේ Mantiq ලියාගනිමින් සිටී"
+
+#: extension/composer/composer.js:481
+msgid "The Stage is not reached: your words wait here"
+msgstr "Stage වෙත ළඟා විය නොහැක: ඔබගේ වචන මෙහි රැඳී සිටී"
+
+#: extension/composer/composer.js:482
+msgid "Enter sends it to Mantiq"
+msgstr "Enter එය Mantiq වෙත යවයි"
+
+#: extension/composer/composer.js:482
+msgid "ready · type, or tap the mic"
+msgstr "සූදානම් · ටයිප් කරන්න, නැතහොත් මයික් තට්ටු කරන්න"
+
+#. a heading over the questions asked before (shown in capitals)
+#: extension/composer/composer.js:502 extension/lib/notifications.js:14 extension/lib/topbar.js:89
+msgid "Earlier"
+msgstr "පෙර"
+
+#: extension/composer/composer.js:508
+#, stage-format
+msgid "Earlier: {question}"
+msgstr "පෙර: {question}"
+
+#: extension/composer/composer.js:686
+msgid "Type anywhere, or tap the mic"
+msgstr "ඕනෑම තැනක ටයිප් කරන්න, නැතහොත් මයික් තට්ටු කරන්න"
+
+#. a result's name for screen readers: its group (Apps, Files, …) and its words
+#: extension/composer/composer.js:901
+#, stage-format
+msgid "{group}: {label}"
+msgstr "{group}: {label}"
+
+#: extension/composer/composer.js:989 extension/world/settings-panel.js:1572
+#, stage-format
+msgid "Remove {name}"
+msgstr "{name} ඉවත් කරන්න"
+
+#: extension/composer/composer.js:996
+msgid "Say something about it, or press Enter to send"
+msgstr "ඒ ගැන යමක් කියන්න, නැතහොත් යැවීමට Enter ඔබන්න"
+
+#. a message on screen: {value} (a calculator's answer) is on the clipboard
+#: extension/composer/composer.js:1096
+#, stage-format
+msgid "Copied {value}"
+msgstr "{value} පිටපත් විය"
+
+#: extension/composer/composer.js:1103
+msgid "Your question is copied: paste it in the Stage"
+msgstr "ඔබගේ ප්‍රශ්නය පිටපත් විය: එය Stage හි අලවන්න"
+
+#: extension/composer/composer.js:1173 extension/takeover/items.js:326 extension/takeover/items.js:343
+msgid "Ask Mantiq, or search apps and files"
+msgstr "Mantiq ගෙන් අසන්න, හෝ යෙදුම් සහ ගොනු සොයන්න"
+
+#: extension/composer/composer.js:1173 extension/takeover/items.js:343
+msgid "Search apps and files"
+msgstr "යෙදුම් සහ ගොනු සොයන්න"
+
+#. the hint in the search field; typing ? shows the help
+#: extension/composer/composer.js:1178
+msgid "Search apps, files, settings, or ask Mantiq  ( ? for help )"
+msgstr "යෙදුම්, ගොනු, සැකසුම් සොයන්න, නැතහොත් Mantiq ගෙන් අසන්න  ( උදව්වට ? )"
+
+#. the hint in the search field; typing ? shows the help
+#: extension/composer/composer.js:1178
+msgid "Search apps, files and settings  ( ? for help )"
+msgstr "යෙදුම්, ගොනු සහ සැකසුම් සොයන්න  ( උදව්වට ? )"
+
+#. the title of a reminder's notification when the reminder has none of its own
+#: extension/extension.js:110 extension/extension.js:688 extension/lib/stagecards.js:130
+msgid "Reminder"
+msgstr "මතක් කිරීම"
+
+#: extension/extension.js:210
+#, stage-format
+msgid "Updating Mantiq · {progress}%"
+msgstr "Mantiq යාවත්කාලීන වේ · {progress}%"
+
+#: extension/extension.js:210
+#, stage-format
+msgid "Installing Mantiq · {progress}%"
+msgstr "Mantiq ස්ථාපනය වේ · {progress}%"
+
+#: extension/extension.js:584
+msgid "Mantiq did not take that answer. Try again on its page."
+msgstr "Mantiq එම පිළිතුර භාර නොගත්තේය. එහි පිටුවෙන් නැවත උත්සාහ කරන්න."
+
+#: extension/extension.js:584 extension/extension.js:593
+msgid "Mantiq's Stage is not reached. Try again in a moment."
+msgstr "Mantiq හි Stage වෙත ළඟා විය නොහැක. මොහොතකින් නැවත උත්සාහ කරන්න."
+
+#: extension/extension.js:593
+msgid "Mantiq did not take that. Try again on its page."
+msgstr "Mantiq එය භාර නොගත්තේය. එහි පිටුවෙන් නැවත උත්සාහ කරන්න."
+
+#: extension/extension.js:661
+#, stage-format
+msgid "Could not open: {reason}"
+msgstr "විවෘත කළ නොහැකි විය: {reason}"
+
+#. stands for a card with no title, in "Removed “the card”"
+#: extension/extension.js:669
+msgid "the card"
+msgstr "කාඩ්පත"
+
+#: extension/extension.js:672
+#, stage-format
+msgid "Removed “{title}”"
+msgstr "“{title}” ඉවත් කළා"
+
+#: extension/extension.js:672
+msgid "Undo"
+msgstr "අහෝසි කරන්න"
+
+#: extension/extension.js:676 extension/extension.js:843
+msgid "The Stage did not take it. Try again in a moment."
+msgstr "Stage එය භාර නොගත්තේය. මොහොතකින් නැවත උත්සාහ කරන්න."
+
+#: extension/extension.js:829
+#, stage-format
+msgid "Not sent: Mantiq's Stage is not reached ({reason}). It is tried again by itself."
+msgstr "නොයැවිණි: Mantiq හි Stage වෙත ළඟා විය නොහැක ({reason}). එය ස්වයංක්‍රීයව නැවත උත්සාහ කෙරේ."
+
+#: extension/extension.js:829
+msgid "no answer"
+msgstr "පිළිතුරක් නැත"
+
+#: extension/extension.js:884
+msgid "Mantiq answered"
+msgstr "Mantiq පිළිතුරු දුන්නේය"
+
+#: extension/extension.js:898
+msgid "Listening… press the mic again to send"
+msgstr "සවන් දෙමින්… යැවීමට මයික් නැවත ඔබන්න"
+
+#: extension/extension.js:913
+msgid "I did not hear anything."
+msgstr "මට කිසිවක් ඇසුණේ නැත."
+
+#. the focus chip's name for screen readers: {mode} is the mode, {n} the notifications held back
+#: extension/focus/focus.js:45
+#, stage-format
+msgid "{mode}: {n} held back. Click to end"
+msgid_plural "{mode}: {n} held back. Click to end"
+msgstr[0] "{mode}: {n}ක් රඳවා ඇත. අවසන් කිරීමට ක්ලික් කරන්න"
+msgstr[1] "{mode}: {n}ක් රඳවා ඇත. අවසන් කිරීමට ක්ලික් කරන්න"
+
+#: extension/focus/focus.js:46
+#, stage-format
+msgid "{mode}. Click to end"
+msgstr "{mode}. අවසන් කිරීමට ක්ලික් කරන්න"
+
+#: extension/focus/focus.js:288 extension/focus/privacy.js:31 extension/lib/sound.js:19
+msgid "An app"
+msgstr "යෙදුමක්"
+
+#. the name focus modes' notifications come from
+#: extension/focus/focus.js:295
+msgid "Focus"
+msgstr "අවධානය"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/focus/privacy.js:76 extension/world/settings-panel.js:162 extension/world/settings-panel.js:1660
+msgid "Privacy"
+msgstr "පෞද්ගලිකත්වය"
+
+#. the privacy lights' name for screen readers: {uses} is "Microphone, Firefox; Camera, In use"
+#: extension/focus/privacy.js:96
+#, stage-format
+msgid "In use: {uses}"
+msgstr "භාවිතයේ: {uses}"
+
+#: extension/focus/privacy.js:119
+msgid "In use now"
+msgstr "දැන් භාවිතයේ"
+
+#. a Stop button in Now's Happening now, read out: {action} (Stop) and {what} (Camera in use)
+#: extension/focus/privacy.js:133 extension/now/inuse.js:64
+#, stage-format
+msgid "{action}: {what}"
+msgstr "{action}: {what}"
+
+#: extension/focus/privacy.js:141
+msgid "Close the app to stop"
+msgstr "නැවැත්වීමට යෙදුම වසන්න"
+
+#. the mode selector's name for no focus mode (banners as usual)
+#: extension/focus/row.js:16 extension/focus/row.js:29 extension/now/now.js:192
+msgid "Normal"
+msgstr "සාමාන්‍ය"
+
+#: extension/focus/row.js:40
+msgid "Choose a mode"
+msgstr "ප්‍රකාරයක් තෝරන්න"
+
+#: extension/focus/row.js:52
+#, stage-format
+msgid "Mode: {mode}. {detail}"
+msgstr "ප්‍රකාරය: {mode}. {detail}"
+
+#: extension/focus/row.js:68
+#, stage-format
+msgid "Current mode: {mode}. Choose a mode"
+msgstr "වත්මන් ප්‍රකාරය: {mode}. ප්‍රකාරයක් තෝරන්න"
+
+#: extension/lib/accent.js:11
+msgid "Amber"
+msgstr "ඇම්බර්"
+
+#: extension/lib/accent.js:12
+msgid "Blue"
+msgstr "නිල්"
+
+#: extension/lib/accent.js:13
+msgid "Green"
+msgstr "කොළ"
+
+#: extension/lib/accent.js:14
+msgid "Violet"
+msgstr "දම්"
+
+#: extension/lib/accent.js:15
+msgid "Pink"
+msgstr "රෝස"
+
+#: extension/lib/accent.js:16
+msgid "Teal"
+msgstr "නිල්කොළ"
+
+#. groups of apps in Applications: apps for work (office, development), and pictures, sound and video
+#: extension/lib/app-library.js:8 extension/lib/focus.js:20 extension/now/now.js:192
+msgid "Work"
+msgstr "වැඩ"
+
+#. groups of apps in Applications: apps for work (office, development), and pictures, sound and video
+#: extension/lib/app-library.js:8
+msgid "Media"
+msgstr "මාධ්‍ය"
+
+#: extension/lib/app-library.js:16 extension/lib/tools.js:138
+msgid "All apps"
+msgstr "සියලු යෙදුම්"
+
+#. a group in Applications: the apps pinned to the bar
+#: extension/lib/app-library.js:18 extension/lib/app-library.js:41
+msgid "Pinned"
+msgstr "ඇමිණූ"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "For now"
+msgstr "දැනට"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "Most used this week"
+msgstr "මෙම සතියේ වැඩිපුර භාවිත කළ"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "New today"
+msgstr "අද අලුත්"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "Quiet"
+msgstr "නිහඬ"
+
+#. in Applications, the heading over the apps that are not pinned
+#: extension/lib/app-library.js:44
+msgid "More apps"
+msgstr "තවත් යෙදුම්"
+
+#. the name of an app's place in the world when neither the app nor its window has a name
+#: extension/lib/appplaces.js:14 extension/windows/application-places.js:35 extension/world/world.js:715
+msgid "Application"
+msgstr "යෙදුම"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Development"
+msgstr "සංවර්ධනය"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Internet"
+msgstr "අන්තර්ජාලය"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Trading"
+msgstr "වෙළඳාම"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Office"
+msgstr "කාර්යාල"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Graphics"
+msgstr "චිත්‍රක"
+
+#: extension/lib/apps.js:23
+msgid "Sound & Video"
+msgstr "ශබ්ද සහ වීඩියෝ"
+
+#: extension/lib/apps.js:23
+msgid "Games"
+msgstr "ක්‍රීඩා"
+
+#: extension/lib/apps.js:23
+msgid "Education"
+msgstr "අධ්‍යාපනය"
+
+#: extension/lib/apps.js:23
+msgid "Utilities"
+msgstr "උපයෝගිතා"
+
+#. a place in the world for this computer (its system monitor card); the card's title
+#: extension/lib/apps.js:23 extension/lib/focus.js:114 extension/lib/tools.js:138 extension/lib/tools.js:139 extension/lib/tools.js:140 extension/lib/tools.js:141 extension/lib/tools.js:142 extension/lib/tools.js:143 extension/world/world.js:749
+msgid "System"
+msgstr "පද්ධතිය"
+
+#: extension/lib/apps.js:23
+msgid "Other"
+msgstr "වෙනත්"
+
+#: extension/lib/apps.js:202
+msgid "Opened lately"
+msgstr "මෑතකදී විවෘත කළ"
+
+#: extension/lib/apps.js:203
+msgid "Not opened yet"
+msgstr "තවම විවෘත නොකළ"
+
+#. how the apps in Applications are sorted: by name (A to Z), by kind, by when they were last opened
+#: extension/lib/apps.js:208
+msgid "A–Z"
+msgstr "A–Z"
+
+#. how the apps in Applications are sorted: by name (A to Z), by kind, by when they were last opened
+#: extension/lib/apps.js:208
+msgid "By kind"
+msgstr "වර්ගය අනුව"
+
+#. how the apps in Applications are sorted: by name (A to Z), by kind, by when they were last opened
+#: extension/lib/apps.js:208 extension/tools/tools.js:187
+msgid "Recent"
+msgstr "මෑත"
+
+#. when an app was last opened ("last opened today 14:05"); {time} is the time of day
+#: extension/lib/apps.js:235
+#, stage-format
+msgid "today {time}"
+msgstr "අද {time}"
+
+#. when an app was last opened ("last opened yesterday 14:05"); {time} is the time of day
+#: extension/lib/apps.js:237
+#, stage-format
+msgid "yesterday {time}"
+msgstr "ඊයේ {time}"
+
+#. when an app was last opened ("last opened Monday 14:05"); {weekday} is a day's name
+#: extension/lib/apps.js:239
+#, stage-format
+msgid "{weekday} {time}"
+msgstr "{weekday} {time}"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat night")
+#: extension/lib/apps.js:249
+#, stage-format
+msgid "{day} night"
+msgstr "{day} රාත්‍රිය"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat morning")
+#: extension/lib/apps.js:251
+#, stage-format
+msgid "{day} morning"
+msgstr "{day} උදෑසන"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat afternoon")
+#: extension/lib/apps.js:253
+#, stage-format
+msgid "{day} afternoon"
+msgstr "{day} දහවල්"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat evening")
+#: extension/lib/apps.js:255
+#, stage-format
+msgid "{day} evening"
+msgstr "{day} සවස"
+
+#. the card on Home with what happened while the user was away (the items come from Mantiq)
+#: extension/lib/away.js:30
+msgid "While you were away"
+msgstr "ඔබ නොමැති අතරතුර"
+
+#: extension/lib/away.js:31
+#, stage-format
+msgid "{n} thing happened"
+msgid_plural "{n} things happened"
+msgstr[0] "දේවල් {n}ක් සිදු විය"
+msgstr[1] "දේවල් {n}ක් සිදු විය"
+
+#. the button on the "While you were away" card: the user has seen it
+#: extension/lib/away.js:35
+msgid "Got it"
+msgstr "තේරුණා"
+
+#. on a notification banner's top line: it came just now
+#: extension/lib/banner.js:58 extension/lib/stage.js:133
+msgid "now"
+msgstr "දැන්"
+
+#. on a notification banner's top line: it came {n} minutes ago (short)
+#: extension/lib/banner.js:60 extension/lib/focus.js:86 extension/lib/stage.js:135
+#, stage-format
+msgid "{n} min"
+msgid_plural "{n} min"
+msgstr[0] "මිනි. {n}"
+msgstr[1] "මිනි. {n}"
+
+#. a time on the 12-hour clock (GNOME's clock set to AM/PM), {time} is like 9:30
+#: extension/lib/bar.js:46 extension/lib/now.js:15
+#, stage-format
+msgid "{time} AM"
+msgstr "පෙ.ව. {time}"
+
+#. a time on the 12-hour clock (GNOME's clock set to AM/PM), {time} is like 9:30
+#: extension/lib/bar.js:46 extension/lib/now.js:15
+#, stage-format
+msgid "{time} PM"
+msgstr "ප.ව. {time}"
+
+#. the Notifications panel's sections
+#: extension/lib/calendar.js:58 extension/lib/notifications.js:14 extension/lib/settings.js:10 extension/lib/topbar.js:85 extension/lib/topbar.js:97 extension/world/world.js:733
+msgid "Today"
+msgstr "අද"
+
+#: extension/lib/calendar.js:59
+msgid "Tomorrow"
+msgstr "හෙට"
+
+#. in the calendar's list of a day's events, instead of a time
+#: extension/lib/calendar.js:76
+msgid "All day"
+msgstr "දවස පුරා"
+
+#. an event that began on an earlier day and ends at {time} (a time like 10:00)
+#: extension/lib/calendar.js:78
+#, stage-format
+msgid "until {time}"
+msgstr "{time} තෙක්"
+
+#. an event that begins at {time} (a time like 22:00) and ends on a later day
+#: extension/lib/calendar.js:80
+#, stage-format
+msgid "from {time}"
+msgstr "{time} සිට"
+
+#. an event's start and end times, like 09:30 – 10:00
+#: extension/lib/calendar.js:83
+#, stage-format
+msgid "{start} – {end}"
+msgstr "{start} – {end}"
+
+#: extension/lib/calendar.js:84
+msgid "Untitled event"
+msgstr "මාතෘකාවක් නැති සිදුවීම"
+
+#: extension/lib/cardtools.js:18 extension/lib/cardtools.js:59
+msgid "Open Gmail"
+msgstr "Gmail විවෘත කරන්න"
+
+#: extension/lib/cardtools.js:19
+msgid "Open GitHub"
+msgstr "GitHub විවෘත කරන්න"
+
+#: extension/lib/cardtools.js:20
+msgid "Open YouTube"
+msgstr "YouTube විවෘත කරන්න"
+
+#: extension/lib/cardtools.js:21 extension/now/calendar.js:109
+msgid "Open Calendar"
+msgstr "දින දර්ශනය විවෘත කරන්න"
+
+#. a card's button that opens a web site; {site} is its address, e.g. bbc.co.uk
+#: extension/lib/cardtools.js:25
+#, stage-format
+msgid "Open {site}"
+msgstr "{site} විවෘත කරන්න"
+
+#: extension/lib/cardtools.js:52
+msgid "Open link"
+msgstr "සබැඳිය විවෘත කරන්න"
+
+#. a card's button that opens the mail app
+#: extension/lib/cardtools.js:62
+msgid "Open mail"
+msgstr "තැපෑල විවෘත කරන්න"
+
+#. a notification card's buttons: open it, or let it go
+#: extension/lib/cardtools.js:74 extension/world/world.js:1128
+msgid "Dismiss"
+msgstr "ඉවතලන්න"
+
+#. a card's buttons: Less folds its details back; Ask asks Mantiq about the card
+#: extension/lib/cardtools.js:76 extension/lib/cardtools.js:78 extension/now/now.js:234 extension/world/world.js:1126
+msgid "Less"
+msgstr "අඩුවෙන්"
+
+#. a card's buttons: Less folds its details back; Ask asks Mantiq about the card
+#: extension/lib/cardtools.js:76 extension/lib/cardtools.js:78
+msgid "Ask"
+msgstr "අසන්න"
+
+#. a card's buttons: Details opens its full content, Less folds it back; Ask asks Mantiq about it
+#: extension/lib/cardtools.js:78
+msgid "Details"
+msgstr "විස්තර"
+
+#. a card's button: the card leaves the Stage (Undo brings it back)
+#: extension/lib/cardtools.js:82 extension/world/settings-panel.js:1515
+msgid "Remove"
+msgstr "ඉවත් කරන්න"
+
+#. quick actions in the composer (Stage OS's search); short, as a menu item
+#: extension/lib/composer.js:139 extension/lib/tools.js:139
+msgid "Lock the screen"
+msgstr "තිරය අගුළු දමන්න"
+
+#: extension/lib/composer.js:140
+msgid "Suspend"
+msgstr "අත්හිටුවන්න"
+
+#: extension/lib/composer.js:141
+msgid "Restart…"
+msgstr "නැවත අරඹන්න…"
+
+#: extension/lib/composer.js:142
+msgid "Power off…"
+msgstr "බලය විසන්ධි කරන්න…"
+
+#: extension/lib/composer.js:143
+msgid "Log out…"
+msgstr "පිටවන්න…"
+
+#: extension/lib/composer.js:144
+msgid "Turn off dark style"
+msgstr "අඳුරු විලාසය අක්‍රිය කරන්න"
+
+#: extension/lib/composer.js:144
+msgid "Turn on dark style"
+msgstr "අඳුරු විලාසය සක්‍රිය කරන්න"
+
+#: extension/lib/composer.js:145
+msgid "Turn off Wi-Fi"
+msgstr "Wi-Fi අක්‍රිය කරන්න"
+
+#: extension/lib/composer.js:145
+msgid "Turn on Wi-Fi"
+msgstr "Wi-Fi සක්‍රිය කරන්න"
+
+#: extension/lib/composer.js:146
+msgid "Turn off Do Not Disturb"
+msgstr "බාධා නොකරන්න අක්‍රිය කරන්න"
+
+#: extension/lib/composer.js:146
+msgid "Turn on Do Not Disturb"
+msgstr "බාධා නොකරන්න සක්‍රිය කරන්න"
+
+#: extension/lib/composer.js:148
+msgid "Turn off night light"
+msgstr "රාත්‍රී ආලෝකය අක්‍රිය කරන්න"
+
+#: extension/lib/composer.js:148
+msgid "Turn on night light"
+msgstr "රාත්‍රී ආලෝකය සක්‍රිය කරන්න"
+
+#: extension/lib/composer.js:149 extension/lib/composer.js:196
+msgid "Take a screenshot"
+msgstr "තිර රුවක් ගන්න"
+
+#. a quick action: opens Now (Stage OS's panel of notifications, calendar and controls)
+#: extension/lib/composer.js:151
+msgid "Open Now"
+msgstr "Now විවෘත කරන්න"
+
+#. a quick action: shows the world (Stage OS's zoomable view of everything)
+#: extension/lib/composer.js:153
+msgid "Show the world"
+msgstr "ලෝකය පෙන්වන්න"
+
+#: extension/lib/composer.js:154
+msgid "Show all apps"
+msgstr "සියලු යෙදුම් පෙන්වන්න"
+
+#. quick actions that turn on a focus mode
+#: extension/lib/composer.js:157
+msgid "Focus: Work"
+msgstr "අවධානය: වැඩ"
+
+#: extension/lib/composer.js:158
+msgid "Focus: Sleep"
+msgstr "අවධානය: නින්ද"
+
+#: extension/lib/composer.js:159
+msgid "Focus: Meeting (1 hour)"
+msgstr "අවධානය: රැස්වීම (පැය 1)"
+
+#: extension/lib/composer.js:160
+msgid "Focus: Presenting"
+msgstr "අවධානය: ඉදිරිපත් කිරීම"
+
+#: extension/lib/composer.js:161
+msgid "Mode: Travel (power saver)"
+msgstr "ප්‍රකාරය: සංචාරය (බල සුරැකුම)"
+
+#: extension/lib/composer.js:162
+msgid "Focus: Prayer (20 min)"
+msgstr "අවධානය: යාඥාව (මිනි. 20)"
+
+#. a quick action that ends the focus mode; {focus} is its name (Work, Sleep, …) or the word "focus"
+#: extension/lib/composer.js:164
+#, stage-format
+msgid "End {focus}"
+msgstr "{focus} අවසන් කරන්න"
+
+#. a quick action that ends the focus mode; {focus} is its name (Work, Sleep, …) or the word "focus"
+#: extension/lib/composer.js:164
+msgid "focus"
+msgstr "අවධානය"
+
+#: extension/lib/composer.js:166 extension/lib/settings.js:27 extension/lib/tools.js:117
+msgid "Clipboard history"
+msgstr "පසුරු පුවරු ඉතිහාසය"
+
+#: extension/lib/composer.js:167 extension/lib/tools.js:118 extension/tools/tools.js:260
+msgid "Emoji"
+msgstr "ඉමොජි"
+
+#: extension/lib/composer.js:168
+msgid "Keys: every shortcut"
+msgstr "යතුරු: සියලු කෙටිමං"
+
+#: extension/lib/composer.js:170
+msgid "Attach the last screenshot (for Mantiq)"
+msgstr "අවසන් තිර රුව අමුණන්න (Mantiq සඳහා)"
+
+#. the composer's help (typing ? shows it): what each example does
+#: extension/lib/composer.js:189
+msgid "Open an app by a few of its letters"
+msgstr "අකුරු කිහිපයකින් යෙදුමක් විවෘත කරන්න"
+
+#: extension/lib/composer.js:190
+msgid "Files, settings and open windows by name"
+msgstr "නමින් ගොනු, සැකසුම් සහ විවෘත කවුළු"
+
+#: extension/lib/composer.js:191
+msgid "Light or dark style"
+msgstr "ලා හෝ අඳුරු විලාසය"
+
+#: extension/lib/composer.js:192
+msgid "Wi-Fi, night light, Do Not Disturb"
+msgstr "Wi-Fi, රාත්‍රී ආලෝකය, බාධා නොකරන්න"
+
+#: extension/lib/composer.js:193
+msgid "A calculator (Enter copies the answer)"
+msgstr "ගණක යන්ත්‍රයක් (Enter පිළිතුර පිටපත් කරයි)"
+
+#: extension/lib/composer.js:194
+msgid "Unit conversion"
+msgstr "ඒකක පරිවර්තනය"
+
+#: extension/lib/composer.js:195
+msgid "Lock, suspend, restart, power off (restart and power off ask first)"
+msgstr "අගුළු, අත්හිටුවීම, නැවත ඇරඹීම, බලය විසන්ධිය (නැවත ඇරඹීම සහ විසන්ධිය පළමුව අසයි)"
+
+#: extension/lib/composer.js:197
+msgid "Keep where every window is, by name; type the name to bring it back"
+msgstr "සෑම කවුළුවක්ම ඇති තැන නමකින් තබාගන්න; ආපසු ගැනීමට නම ටයිප් කරන්න"
+
+#. headings of the composer's (Stage OS's search) groups of results
+#: extension/lib/composer.js:212
+msgid "Calculator"
+msgstr "ගණක යන්ත්‍රය"
+
+#. headings of the composer's (Stage OS's search) groups of results
+#: extension/lib/composer.js:212
+msgid "Top hit"
+msgstr "හොඳම ගැළපීම"
+
+#. headings of the composer's (Stage OS's search) groups of results
+#: extension/lib/composer.js:212 extension/lib/tools.js:121 extension/lib/tools.js:122 extension/lib/tools.js:123 extension/lib/tools.js:124 extension/lib/tools.js:125 extension/lib/tools.js:126 extension/lib/tools.js:128 extension/lib/tools.js:129 extension/lib/tools.js:130 extension/lib/tools.js:131 extension/lib/tools.js:132 extension/world/world.js:666
+msgid "Windows"
+msgstr "කවුළු"
+
+#. headings of the composer's groups of results: files, GNOME Settings, quick actions, the web, help
+#: extension/lib/composer.js:214
+msgid "Actions"
+msgstr "ක්‍රියා"
+
+#. headings of the composer's groups of results: files, GNOME Settings, quick actions, the web, help
+#: extension/lib/composer.js:214
+msgid "Web"
+msgstr "වෙබ්"
+
+#. headings of the composer's groups of results: files, GNOME Settings, quick actions, the web, help
+#: extension/lib/composer.js:214
+msgid "Help"
+msgstr "උදව්"
+
+#. under a calculator's answer in the composer; {sum} is what was typed
+#: extension/lib/composer.js:239 extension/lib/composer.js:244
+#, stage-format
+msgid "{sum} · Enter copies it"
+msgstr "{sum} · Enter එය පිටපත් කරයි"
+
+#. under an app's name in the composer's results
+#: extension/lib/composer.js:256 extension/lib/notifications.js:54 extension/now/notifications.js:186
+msgid "App"
+msgstr "යෙදුම"
+
+#. under a window's title in the composer's results; {app} is the app's name
+#: extension/lib/composer.js:259
+#, stage-format
+msgid "{app} · open window"
+msgstr "{app} · විවෘත කවුළුව"
+
+#. under a window's title in the composer's results; {app} is the app's name
+#: extension/lib/composer.js:259
+msgid "Open window"
+msgstr "විවෘත කවුළුව"
+
+#. under a quick action in the composer's results
+#: extension/lib/composer.js:270
+msgid "Action"
+msgstr "ක්‍රියාව"
+
+#. a composer row: keeps where every window is, under the name the user typed ({name})
+#: extension/lib/composer.js:277
+#, stage-format
+msgid "Save these windows as “{name}”"
+msgstr "මෙම කවුළු “{name}” ලෙස සුරකින්න"
+
+#: extension/lib/composer.js:278
+msgid "Named view · replaces the one kept before"
+msgstr "නම් කළ දසුන · පෙර තිබූ එක ප්‍රතිස්ථාපනය කරයි"
+
+#: extension/lib/composer.js:278
+msgid "Named view · where every window is now"
+msgstr "නම් කළ දසුන · දැන් සෑම කවුළුවක්ම ඇති තැන"
+
+#: extension/lib/composer.js:281
+#, stage-format
+msgid "Forget the view “{name}”"
+msgstr "“{name}” දසුන අමතක කරන්න"
+
+#: extension/lib/composer.js:282
+msgid "Named view · the windows stay where they are"
+msgstr "නම් කළ දසුන · කවුළු ඇති තැනම පවතී"
+
+#: extension/lib/composer.js:284
+#, stage-format
+msgid "Bring back “{name}”"
+msgstr "“{name}” ආපසු ගෙනෙන්න"
+
+#: extension/lib/composer.js:285
+#, stage-format
+msgid "Named view · {n} window"
+msgid_plural "Named view · {n} windows"
+msgstr[0] "නම් කළ දසුන · කවුළු {n}"
+msgstr[1] "නම් කළ දසුන · කවුළු {n}"
+
+#: extension/lib/composer.js:289
+#, stage-format
+msgid "Search the web for “{words}”"
+msgstr "වෙබයේ “{words}” සොයන්න"
+
+#: extension/lib/composer.js:290
+msgid "Opens your browser · nothing is sent before you choose this"
+msgstr "ඔබගේ බ්‍රවුසරය විවෘත වේ · ඔබ මෙය තේරීමට පෙර කිසිවක් නොයැවේ"
+
+#. the composer's row that sends the typed words ({words}) to Mantiq
+#: extension/lib/composer.js:293
+#, stage-format
+msgid "Ask Mantiq: {words}"
+msgstr "Mantiq ගෙන් අසන්න: {words}"
+
+#: extension/lib/composer.js:294
+msgid "Mantiq answers here, in the world"
+msgstr "Mantiq මෙහිම, ලෝකය තුළ පිළිතුරු දෙයි"
+
+#: extension/lib/decisions.js:27
+msgid "Open on the Stage"
+msgstr "Stage මත විවෘත කරන්න"
+
+#: extension/lib/decisions.js:33 extension/lib/stagecards.js:224
+msgid "Install"
+msgstr "ස්ථාපනය කරන්න"
+
+#: extension/lib/decisions.js:33 extension/lib/decisions.js:45 extension/lib/stagecards.js:224
+msgid "Approve"
+msgstr "අනුමත කරන්න"
+
+#: extension/lib/decisions.js:38
+msgid "I have a question"
+msgstr "මට ප්‍රශ්නයක් ඇත"
+
+#. a decision's button: Mantiq explains the decision before the user decides
+#: extension/lib/decisions.js:42
+msgid "Read why"
+msgstr "හේතුව කියවන්න"
+
+#. a decision's button: Mantiq explains the decision before the user decides
+#: extension/lib/decisions.js:42
+msgid "Explain"
+msgstr "පහදන්න"
+
+#: extension/lib/decisions.js:44
+msgid "See the plan"
+msgstr "සැලැස්ම බලන්න"
+
+#: extension/lib/decisions.js:47
+msgid "Explain more"
+msgstr "තවත් පහදන්න"
+
+#. the steps of a decision, in a row on its card: Explanation, Plan, Decide (step 1)
+#: extension/lib/decisions.js:50
+msgid "Mantiq is explaining"
+msgstr "Mantiq පහදමින් සිටී"
+
+#. the steps of a decision, in a row on its card: Explanation, Plan, Decide (step 1)
+#: extension/lib/decisions.js:50
+msgid "Explanation"
+msgstr "පැහැදිලි කිරීම"
+
+#. a decision's step 2, the plan (a noun)
+#: extension/lib/decisions.js:52
+msgid "Plan"
+msgstr "සැලැස්ම"
+
+#. a decision's step 3, where the user decides (a verb)
+#: extension/lib/decisions.js:54
+msgid "Decide"
+msgstr "තීරණය කරන්න"
+
+#. a focus mode: none is on (banners show as usual)
+#: extension/lib/focus.js:17 extension/world/settings-panel.js:1217 extension/world/settings-panel.js:1290 extension/world/settings-panel.js:1355
+msgid "Off"
+msgstr "අක්‍රිය"
+
+#. a focus mode: none is on (banners show as usual)
+#: extension/lib/focus.js:17
+msgid "Banners show as usual"
+msgstr "බැනර් සුපුරුදු ලෙස පෙන්වයි"
+
+#. GNOME's Do Not Disturb (its own name for it)
+#: extension/lib/focus.js:18 extension/now/notifications.js:101
+msgid "Do Not Disturb"
+msgstr "බාධා නොකරන්න"
+
+#: extension/lib/focus.js:18
+msgid "No banners; critical ones still come through"
+msgstr "බැනර් නැත; තීරණාත්මක ඒවා තවමත් පැමිණේ"
+
+#. a focus mode's name: working (only the work apps' banners come through)
+#: extension/lib/focus.js:20
+msgid "Only the apps on the work list"
+msgstr "වැඩ ලැයිස්තුවේ යෙදුම් පමණි"
+
+#. a focus mode's name: in a meeting
+#: extension/lib/focus.js:22 extension/now/now.js:192
+msgid "Meeting"
+msgstr "රැස්වීම"
+
+#. a focus mode's name: in a meeting
+#: extension/lib/focus.js:22
+msgid "No banners for an hour; microphone and sound on, sound at 50 %"
+msgstr "පැයක් බැනර් නැත; මයික්‍රෆෝනය සහ ශබ්දය සක්‍රියයි, ශබ්දය 50 %"
+
+#. a focus mode's name: showing the screen to others
+#: extension/lib/focus.js:25 extension/now/now.js:192
+msgid "Presenting"
+msgstr "ඉදිරිපත් කිරීම"
+
+#. a focus mode's name: showing the screen to others
+#: extension/lib/focus.js:25
+msgid "Nothing pops up; the screen stays on, full bright, night light off"
+msgstr "කිසිවක් මතු නොවේ; තිරය පවතී, පූර්ණ දීප්තිය, රාත්‍රී ආලෝකය අක්‍රිය"
+
+#. a focus mode's name: travelling (saves battery)
+#: extension/lib/focus.js:28 extension/now/now.js:193
+msgid "Travel"
+msgstr "සංචාරය"
+
+#. a focus mode's name: travelling (saves battery)
+#: extension/lib/focus.js:28
+msgid "Saves battery: Power Saver, dimmer, Bluetooth off; banners as usual"
+msgstr "බැටරිය සුරකියි: බල සුරැකුම, අඳුරු තිරය, Bluetooth අක්‍රිය; බැනර් සුපුරුදු ලෙස"
+
+#. a focus mode's name: sleeping (nothing comes through)
+#: extension/lib/focus.js:31 extension/now/now.js:193
+msgid "Sleep"
+msgstr "නින්ද"
+
+#. a focus mode's name: sleeping (nothing comes through)
+#: extension/lib/focus.js:31
+msgid "Nothing until you end it; dark, warm, quiet"
+msgstr "ඔබ අවසන් කරන තුරු කිසිවක් නැත; අඳුරු, උණුසුම්, නිහඬ"
+
+#. a focus mode's name: praying (20 minutes without notifications)
+#: extension/lib/focus.js:34 extension/now/now.js:193
+msgid "Prayer"
+msgstr "යාඥාව"
+
+#. a focus mode's name: praying (20 minutes without notifications)
+#: extension/lib/focus.js:34
+msgid "Nothing for 20 minutes, then it ends by itself"
+msgstr "මිනිත්තු 20ක් කිසිවක් නැත, පසුව ස්වයංක්‍රීයව අවසන් වේ"
+
+#. who sent notifications during a focus mode: {apps} are up to three app names, {n} how many more
+#: extension/lib/focus.js:100
+#, stage-format
+msgid "{apps} and {n} more"
+msgid_plural "{apps} and {n} more"
+msgstr[0] "{apps} සහ තවත් {n}"
+msgstr[1] "{apps} සහ තවත් {n}"
+
+#. a notification when a focus mode ends: {mode} is the mode's name, {n} how many notifications came
+#: extension/lib/focus.js:102
+#, stage-format
+msgid "While you were in {mode}: {n}"
+msgstr "ඔබ {mode} හි සිටියදී: {n}"
+
+#. a notification when a focus mode ends: {mode} is the mode's name, {n} how many notifications came
+#: extension/lib/focus.js:102 extension/lib/gestures.js:20 extension/lib/settings.js:26 extension/now/notifications.js:41 extension/now/notifications.js:44 extension/now/notifications.js:73 extension/now/notifications.js:80 extension/now/notifications.js:94
+msgid "Notifications"
+msgstr "දැනුම්දීම්"
+
+#. a critical notification shown as a card in Needs you: its title when it has none, and the line above it ("Critical · Battery"); {app} is who sent it, System when nobody is named
+#: extension/lib/focus.js:113
+msgid "Critical"
+msgstr "තීරණාත්මක"
+
+#: extension/lib/focus.js:114
+#, stage-format
+msgid "Critical · {app}"
+msgstr "තීරණාත්මක · {app}"
+
+#: extension/lib/focus.js:115
+msgid "Open the notification"
+msgstr "දැනුම්දීම විවෘත කරන්න"
+
+#. a privacy light's list: the microphone, camera or location is in use, by an app not named
+#: extension/lib/focus.js:129 extension/now/inuse.js:58
+msgid "In use"
+msgstr "භාවිතයේ"
+
+#. a privacy light's button: mute the microphone (a verb)
+#: extension/lib/focus.js:132 extension/lib/usual.js:19
+msgid "Microphone"
+msgstr "මයික්‍රෆෝනය"
+
+#. a privacy light's button: mute the microphone (a verb)
+#: extension/lib/focus.js:132
+msgid "Mute"
+msgstr "නිශ්ශබ්ද කරන්න"
+
+#: extension/lib/focus.js:133
+msgid "Camera"
+msgstr "කැමරාව"
+
+#. a privacy light's button: turn location services off
+#: extension/lib/focus.js:135
+msgid "Location"
+msgstr "ස්ථානය"
+
+#. a privacy light's button: turn location services off
+#: extension/lib/focus.js:135
+msgid "Turn off"
+msgstr "අක්‍රිය කරන්න"
+
+#: extension/lib/focus.js:136 extension/lib/tools.js:141
+msgid "Screen recording"
+msgstr "තිර පටිගත කිරීම"
+
+#: extension/lib/focus.js:136
+msgid "Screen sharing"
+msgstr "තිර බෙදාගැනීම"
+
+#: extension/lib/focus.js:137 extension/now/inuse.js:53
+msgid "Recording the screen"
+msgstr "තිරය පටිගත වෙමින්"
+
+#: extension/lib/focus.js:137 extension/now/inuse.js:53
+msgid "Sharing the screen"
+msgstr "තිරය බෙදාගනිමින්"
+
+#. Settings: which way three fingers swipe on the touchpad
+#: extension/lib/gestures.js:11
+msgid "Left to right"
+msgstr "වමේ සිට දකුණට"
+
+#: extension/lib/gestures.js:12
+msgid "Right to left"
+msgstr "දකුණේ සිට වමට"
+
+#: extension/lib/gestures.js:13
+msgid "Bottom to top"
+msgstr "පහළ සිට ඉහළට"
+
+#: extension/lib/gestures.js:14
+msgid "Top to bottom"
+msgstr "ඉහළ සිට පහළට"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Previous app"
+msgstr "පෙර යෙදුම"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Next app"
+msgstr "ඊළඟ යෙදුම"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Show the Stage"
+msgstr "Stage පෙන්වන්න"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Back to the app"
+msgstr "යෙදුම වෙත ආපසු"
+
+#. Settings: what a three-finger swipe does: open Applications, Now (Stage OS's panel), the notifications, or nothing
+#: extension/lib/gestures.js:20 extension/lib/topbar.js:52 extension/lib/welcome.js:18 extension/now/now.js:67 extension/now/now.js:111 extension/now/now.js:116 extension/world/topbar.js:236
+msgid "Now"
+msgstr "Now"
+
+#. Settings: what a three-finger swipe does: open Applications, Now (Stage OS's panel), the notifications, or nothing
+#: extension/lib/gestures.js:20
+msgid "Nothing"
+msgstr "කිසිවක් නැත"
+
+#: extension/lib/grounds.js:10
+msgid "Stars"
+msgstr "තාරකා"
+
+#: extension/lib/grounds.js:10
+msgid "Today's ground; they drift a little with the lens."
+msgstr "අද පසුබිම; කාචය සමඟ ඒවා මඳක් පාවෙයි."
+
+#: extension/lib/grounds.js:11
+msgid "Plain"
+msgstr "සරල"
+
+#: extension/lib/grounds.js:11
+msgid "Nothing but the ground colour."
+msgstr "පසුබිම් වර්ණය හැර කිසිවක් නැත."
+
+#: extension/lib/grounds.js:12
+msgid "Dot grid"
+msgstr "තිත් ජාලකය"
+
+#: extension/lib/grounds.js:12
+msgid "A quiet grid, like a cutting mat."
+msgstr "කපන පැදුරක් වැනි නිහඬ ජාලකයක්."
+
+#: extension/lib/grounds.js:13
+msgid "Graph paper"
+msgstr "ප්‍රස්තාර කඩදාසි"
+
+#: extension/lib/grounds.js:13
+msgid "Fine lines, a stronger one every fifth."
+msgstr "සිහින් රේඛා, සෑම පස්වැන්නක්ම තද."
+
+#: extension/lib/grounds.js:14
+msgid "Dusk"
+msgstr "සැඳෑ අඳුර"
+
+#: extension/lib/grounds.js:14
+msgid "A cool sky fading into the ground."
+msgstr "පසුබිමට මැකී යන සිසිල් අහසක්."
+
+#: extension/lib/grounds.js:15
+msgid "Contours"
+msgstr "සමෝච්ච රේඛා"
+
+#: extension/lib/grounds.js:15
+msgid "Height lines, as on a map."
+msgstr "සිතියමක මෙන් උස රේඛා."
+
+#: extension/lib/grounds.js:16
+msgid "Horizon"
+msgstr "ක්ෂිතිජය"
+
+#: extension/lib/grounds.js:16
+msgid "A soft light under the bar."
+msgstr "තීරුව යට මෘදු ආලෝකයක්."
+
+#: extension/lib/grounds.js:17
+msgid "Your wallpaper"
+msgstr "ඔබගේ බිතුපත"
+
+#: extension/lib/grounds.js:17
+msgid "GNOME's picture, blurred and dimmed."
+msgstr "GNOME හි පින්තූරය, බොඳ කර අඳුරු කළ."
+
+#: extension/lib/grounds.js:19
+msgid "Aurora"
+msgstr "අරෝරා"
+
+#: extension/lib/grounds.js:19
+msgid "Soft glows of indigo, teal and a little warmth."
+msgstr "ඉන්ඩිගෝ, නිල්කොළ සහ මඳ උණුසුමක මෘදු දිලිසීම්."
+
+#: extension/lib/grounds.js:20
+msgid "Misty ridges"
+msgstr "මීදුම් කඳු වැටි"
+
+#: extension/lib/grounds.js:20
+msgid "Blue mountains fading into fog, a pale moon."
+msgstr "මීදුමට මැකී යන නිල් කඳු, ලා හඳක්."
+
+#: extension/lib/grounds.js:21
+msgid "Northern lights"
+msgstr "උත්තර ආලෝක"
+
+#: extension/lib/grounds.js:21
+msgid "Bands of green and violet light over a dark ridge."
+msgstr "අඳුරු කඳු මුදුනක් උඩ කොළ සහ දම් ආලෝක තීරු."
+
+#: extension/lib/grounds.js:22
+msgid "Deep ocean"
+msgstr "ගැඹුරු සාගරය"
+
+#: extension/lib/grounds.js:22
+msgid "Teal depth with soft rays from above."
+msgstr "ඉහළින් මෘදු කිරණ සහිත නිල්කොළ ගැඹුර."
+
+#: extension/lib/grounds.js:23
+msgid "Night forest"
+msgstr "රාත්‍රී වනාන්තරය"
+
+#: extension/lib/grounds.js:23
+msgid "Rows of pines, mist between them, a moon glow."
+msgstr "පයින් පේළි, ඒ අතර මීදුම, සඳ එළිය."
+
+#: extension/lib/grounds.js:24
+msgid "Dunes"
+msgstr "වැලි කඳු"
+
+#: extension/lib/grounds.js:24
+msgid "Sand curves in layers under the sky."
+msgstr "අහස යට ස්ථරවල වැලි වක්‍ර."
+
+#: extension/lib/grounds.js:25
+msgid "Moonlit lake"
+msgstr "සඳ එළියේ විල"
+
+#: extension/lib/grounds.js:25
+msgid "Still water, a low shore, the moon's line on it."
+msgstr "නිසල ජලය, පහත් වෙරළක්, එහි සඳේ රේඛාව."
+
+#: extension/lib/grounds.js:26
+msgid "Morning mist"
+msgstr "උදෑසන මීදුම"
+
+#: extension/lib/grounds.js:26
+msgid "Pale ridges in fog and a low warm sun."
+msgstr "මීදුමේ ලා කඳු වැටි සහ පහත් උණුසුම් හිරු."
+
+#: extension/lib/grounds.js:27
+msgid "Sand"
+msgstr "වැලි"
+
+#: extension/lib/grounds.js:27
+msgid "Soft dune layers in warm beige."
+msgstr "උණුසුම් බේජ් වර්ණයේ මෘදු වැලි ස්ථර."
+
+#: extension/lib/grounds.js:28
+msgid "Glacier"
+msgstr "ග්ලැසියරය"
+
+#: extension/lib/grounds.js:28
+msgid "Ice blue peaks and snow."
+msgstr "අයිස් නිල් කඳු මුදුන් සහ හිම."
+
+#. the name shown for another extension's icon when it gives no name at all
+#: extension/lib/indicators.js:17
+msgid "Extension"
+msgstr "දිගුව"
+
+#: extension/lib/lens.js:14 extension/lib/stagecards.js:139
+msgid "Untitled"
+msgstr "මාතෘකාවක් නැති"
+
+#. a group of cards in the world (Library, Found for you), by what they are
+#: extension/lib/lens.js:19 extension/lib/lens.js:19
+msgid "Documents"
+msgstr "ලේඛන"
+
+#. a group of cards in the world (Library, Found for you), by what they are
+#: extension/lib/lens.js:19 extension/lib/lens.js:19
+msgid "Pictures"
+msgstr "පින්තූර"
+
+#. a group of cards in the world (Library, Found for you), by what they are
+#: extension/lib/lens.js:19
+msgid "Videos"
+msgstr "වීඩියෝ"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Notes"
+msgstr "සටහන්"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Tables"
+msgstr "වගු"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Comparisons"
+msgstr "සැසඳීම්"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Connections"
+msgstr "සම්බන්ධතා"
+
+#. a group of cards in the world: what fits no other group
+#: extension/lib/lens.js:23
+msgid "Reference"
+msgstr "යොමු"
+
+#. a card's earlier values, oldest first: 'History: 3 → 5 → 4'
+#: extension/lib/lens.js:34
+#, stage-format
+msgid "History: {values}"
+msgstr "ඉතිහාසය: {values}"
+
+#. a line between two linked cards on the Map, when the link has no name of its own
+#: extension/lib/lens.js:69
+msgid "linked"
+msgstr "සම්බන්ධිත"
+
+#: extension/lib/lens.js:98
+#, stage-format
+msgid "{n} item"
+msgid_plural "{n} items"
+msgstr[0] "අයිතම {n}"
+msgstr[1] "අයිතම {n}"
+
+#: extension/lib/lens.js:136
+msgid "Project"
+msgstr "ව්‍යාපෘතිය"
+
+#: extension/lib/lens.js:137
+#, stage-format
+msgid "{n} related card"
+msgid_plural "{n} related cards"
+msgstr[0] "සම්බන්ධ කාඩ්පත් {n}"
+msgstr[1] "සම්බන්ධ කාඩ්පත් {n}"
+
+#: extension/lib/lens.js:145
+msgid "Product"
+msgstr "නිෂ්පාදනය"
+
+#: extension/lib/lens.js:146
+#, stage-format
+msgid "Last commit: {when}"
+msgstr "අවසන් කොමිටය: {when}"
+
+#: extension/lib/lens.js:153
+msgid "Completed"
+msgstr "සම්පූර්ණයි"
+
+#: extension/lib/lens.js:352 extension/lib/settings.js:16 extension/world/settings-panel.js:1229 extension/world/world.js:319
+msgid "Running apps"
+msgstr "ධාවනය වන යෙදුම්"
+
+#. the parts of Mantiq's memory, as the Memory place shows them
+#: extension/lib/lens.js:375
+msgid "Mantiq's mind"
+msgstr "Mantiq හි මනස"
+
+#. the parts of Mantiq's memory, as the Memory place shows them
+#: extension/lib/lens.js:375
+msgid "Work and projects"
+msgstr "වැඩ සහ ව්‍යාපෘති"
+
+#. the parts of Mantiq's memory: the user's documents, the archive, conversations with Mantiq
+#: extension/lib/lens.js:377
+msgid "Your documents"
+msgstr "ඔබගේ ලේඛන"
+
+#. the parts of Mantiq's memory: the user's documents, the archive, conversations with Mantiq
+#: extension/lib/lens.js:377
+msgid "Archive"
+msgstr "සංරක්ෂිතය"
+
+#. the parts of Mantiq's memory: the user's documents, the archive, conversations with Mantiq
+#: extension/lib/lens.js:377
+msgid "Conversations"
+msgstr "සංවාද"
+
+#: extension/lib/licence.js:67
+msgid "Mantiq isn't set up on this computer"
+msgstr "මෙම පරිගණකයේ Mantiq සකසා නැත"
+
+#: extension/lib/licence.js:68
+msgid "Mantiq isn't set up on this computer."
+msgstr "මෙම පරිගණකයේ Mantiq සකසා නැත."
+
+#: extension/lib/licence.js:70
+msgid "Mantiq needs its licence key"
+msgstr "Mantiq ට එහි බලපත්‍ර යතුර අවශ්‍යයි"
+
+#: extension/lib/licence.js:71
+msgid "Mantiq needs its licence key: enter it in Settings › Licence."
+msgstr "Mantiq ට එහි බලපත්‍ර යතුර අවශ්‍යයි: එය සැකසුම් › බලපත්‍රය තුළ ඇතුළත් කරන්න."
+
+#: extension/lib/licence.js:73
+msgid "Mantiq is newer than this Stage OS · update needed"
+msgstr "Mantiq මෙම Stage OS ට වඩා අලුත් · යාවත්කාලීනයක් අවශ්‍යයි"
+
+#: extension/lib/licence.js:74
+msgid "Mantiq is newer than this Stage OS: update Stage OS to answer here."
+msgstr "Mantiq මෙම Stage OS ට වඩා අලුත්: මෙහි පිළිතුරු දීමට Stage OS යාවත්කාලීන කරන්න."
+
+#: extension/lib/mantiq-install.js:46
+msgid "This key is not valid for Mantiq."
+msgstr "මෙම යතුර Mantiq සඳහා වලංගු නැත."
+
+#: extension/lib/mantiq-install.js:47
+msgid "Mantiq is not ready to download yet. Try again later."
+msgstr "Mantiq තවම බාගැනීමට සූදානම් නැත. පසුව නැවත උත්සාහ කරන්න."
+
+#: extension/lib/mantiq-install.js:48
+#, stage-format
+msgid "The shop did not answer as expected (HTTP {status}). Try again later."
+msgstr "සාප්පුව බලාපොරොත්තු වූ ලෙස පිළිතුරු නොදුන්නේය (HTTP {status}). පසුව නැවත උත්සාහ කරන්න."
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113
+msgid "Low"
+msgstr "අඩු"
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113 extension/world/settings-panel.js:1226
+msgid "Medium"
+msgstr "මධ්‍යම"
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113
+msgid "High"
+msgstr "ඉහළ"
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113
+msgid "Urgent"
+msgstr "හදිසි"
+
+#. the Notifications panel's sections
+#: extension/lib/notifications.js:14
+msgid "Needs attention"
+msgstr "අවධානය අවශ්‍යයි"
+
+#. the Notifications panel's sections
+#: extension/lib/notifications.js:14 extension/lib/topbar.js:85 extension/lib/topbar.js:86 extension/lib/topbar.js:87
+msgid "This week"
+msgstr "මෙම සතිය"
+
+#. the first filter in the Notifications panel: every app's notifications
+#: extension/lib/notifications.js:60
+msgid "All"
+msgstr "සියල්ල"
+
+#. under a row of several notifications from one app folded into one
+#: extension/lib/notifications.js:80
+#, stage-format
+msgid "{app} · {n} more"
+msgid_plural "{app} · {n} more"
+msgstr[0] "{app} · තවත් {n}"
+msgstr[1] "{app} · තවත් {n}"
+
+#. in Now's week, instead of a time beside an event that lasts the whole day
+#: extension/lib/now.js:114
+msgid "all day"
+msgstr "දවස පුරා"
+
+#. a place in the world: windows asking for the user's attention
+#: extension/lib/places.js:107 extension/lib/settings.js:9 extension/lib/stage.js:150 extension/lib/stage.js:152 extension/lib/stagecards.js:130 extension/world/world.js:719 extension/world/world.js:740
+msgid "Needs you"
+msgstr "ඔබ අවශ්‍යයි"
+
+#. a place in the world: windows used in the last hour
+#: extension/lib/places.js:109 extension/lib/settings.js:11 extension/world/world.js:732
+msgid "In motion"
+msgstr "ක්‍රියාත්මක"
+
+#. a place in the world: windows not used for a while
+#: extension/lib/places.js:113
+msgid "Resting"
+msgstr "විවේකයේ"
+
+#: extension/lib/settings-schema.js:87 extension/world/settings-panel.js:809 extension/world/settings-panel.js:1514
+msgid "Save"
+msgstr "සුරකින්න"
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/lib/settings-schema.js:160 extension/world/settings-panel.js:1354
+msgid "Subscription"
+msgstr "දායකත්වය"
+
+#: extension/lib/settings-schema.js:160
+msgid "API"
+msgstr "API"
+
+#: extension/lib/settings-schema.js:160
+msgid "Custom API"
+msgstr "අභිරුචි API"
+
+#: extension/lib/settings-schema.js:160
+msgid "This computer"
+msgstr "මෙම පරිගණකය"
+
+#: extension/lib/settings.js:9
+msgid "Mantiq asks before acting: approvals and questions."
+msgstr "Mantiq ක්‍රියා කිරීමට පෙර අසයි: අනුමැතීන් සහ ප්‍රශ්න."
+
+#: extension/lib/settings.js:10
+msgid "What is due today and what got done."
+msgstr "අද කළ යුතු දේ සහ අවසන් වූ දේ."
+
+#: extension/lib/settings.js:11
+msgid "What Mantiq is working on now."
+msgstr "Mantiq දැන් වැඩ කරන දේ."
+
+#: extension/lib/settings.js:12 extension/world/world.js:736
+msgid "Projects"
+msgstr "ව්‍යාපෘති"
+
+#: extension/lib/settings.js:12
+msgid "One hub per project and product."
+msgstr "සෑම ව්‍යාපෘතියකට සහ නිෂ්පාදනයකට එක් මධ්‍යස්ථානයක්."
+
+#: extension/lib/settings.js:13 extension/world/world.js:734
+msgid "Found for you"
+msgstr "ඔබට හමු වූ"
+
+#: extension/lib/settings.js:13
+msgid "New things from the last day."
+msgstr "පසුගිය දිනයේ නව දේ."
+
+#: extension/lib/settings.js:14 extension/world/world.js:735
+msgid "Library"
+msgstr "පුස්තකාලය"
+
+#: extension/lib/settings.js:14
+msgid "Everything kept, by topic."
+msgstr "තබාගත් සියල්ල, මාතෘකාව අනුව."
+
+#. a place in the world: what Mantiq remembers
+#: extension/lib/settings.js:15 extension/sysmon.js:242 extension/world/world.js:769
+msgid "Memory"
+msgstr "මතකය"
+
+#: extension/lib/settings.js:15
+msgid "The memory map and its search."
+msgstr "මතක සිතියම සහ එහි සෙවුම."
+
+#: extension/lib/settings.js:16
+msgid "Your open apps, side by side."
+msgstr "ඔබගේ විවෘත යෙදුම්, පැත්තෙන් පැත්තට."
+
+#: extension/lib/settings.js:17
+msgid "Every app, pinned first."
+msgstr "සෑම යෙදුමක්ම, ඇමිණූ ඒවා පළමුව."
+
+#: extension/lib/settings.js:25
+msgid "Media controls"
+msgstr "මාධ්‍ය පාලන"
+
+#: extension/lib/settings.js:25
+msgid "Play, pause and skip in Now."
+msgstr "Now තුළ ධාවනය, විරාමය සහ මඟ හැරීම."
+
+#: extension/lib/settings.js:26
+msgid "The bell and its panel."
+msgstr "සීනුව සහ එහි පුවරුව."
+
+#: extension/lib/settings.js:27
+msgid "Copied things kept for Super+V."
+msgstr "Super+V සඳහා තබාගත් පිටපත් කළ දේ."
+
+#: extension/lib/settings.js:28
+msgid "Magnetic tiling"
+msgstr "චුම්බක ටයිල් කිරීම"
+
+#: extension/lib/settings.js:28
+msgid "Drop an app on another to tile them."
+msgstr "ටයිල් කිරීමට එක් යෙදුමක් තවත් එකක් මතට දමන්න."
+
+#: extension/lib/settings.js:29
+msgid "Weather"
+msgstr "කාලගුණය"
+
+#: extension/lib/settings.js:29
+msgid "Today and tomorrow on Home."
+msgstr "මුල් පිටුවේ අද සහ හෙට."
+
+#: extension/lib/settings.js:30
+msgid "Agenda"
+msgstr "න්‍යාය පත්‍රය"
+
+#: extension/lib/settings.js:30
+msgid "Your calendar as a place."
+msgstr "ස්ථානයක් ලෙස ඔබගේ දින දර්ශනය."
+
+#: extension/lib/settings.js:31 extension/sysmon.js:285 extension/world/settings-panel.js:1215
+msgid "System monitor"
+msgstr "පද්ධති නිරීක්ෂකය"
+
+#: extension/lib/settings.js:31
+msgid "CPU, memory and battery."
+msgstr "CPU, මතකය සහ බැටරිය."
+
+#: extension/lib/settings.js:32
+msgid "Watchlist"
+msgstr "නිරීක්ෂණ ලැයිස්තුව"
+
+#: extension/lib/settings.js:32
+msgid "Prices you follow, as a place."
+msgstr "ස්ථානයක් ලෙස, ඔබ අනුගමනය කරන මිල."
+
+#. the Mantiq chip in the top bar while Mantiq works
+#: extension/lib/stage.js:109
+msgid "Mantiq · working"
+msgstr "Mantiq · වැඩ කරයි"
+
+#. how long ago, on a card: hours (short)
+#: extension/lib/stage.js:138
+#, stage-format
+msgid "{n} h"
+msgid_plural "{n} h"
+msgstr[0] "පැය {n}"
+msgstr[1] "පැය {n}"
+
+#. how long ago, on a card: days (short)
+#: extension/lib/stage.js:140
+#, stage-format
+msgid "{n} d"
+msgid_plural "{n} d"
+msgstr[0] "දින {n}"
+msgstr[1] "දින {n}"
+
+#: extension/lib/stage.js:152
+msgid "Needs you · important"
+msgstr "ඔබ අවශ්‍යයි · වැදගත්"
+
+#: extension/lib/stage.js:158 extension/lib/stagecards.js:193
+msgid "A decision"
+msgstr "තීරණයක්"
+
+#: extension/lib/stage.js:160
+msgid "Decision"
+msgstr "තීරණය"
+
+#. a card's state, in small letters on the card (Needs you, working, waiting, done, reference)
+#: extension/lib/stagecards.js:118
+msgctxt "card state"
+msgid "needs you"
+msgstr "ඔබ අවශ්‍යයි"
+
+#: extension/lib/stagecards.js:119
+msgctxt "card state"
+msgid "working"
+msgstr "වැඩ කරමින්"
+
+#: extension/lib/stagecards.js:120
+msgctxt "card state"
+msgid "waiting"
+msgstr "රැඳී සිටී"
+
+#: extension/lib/stagecards.js:121
+msgctxt "card state"
+msgid "done"
+msgstr "අවසන්"
+
+#: extension/lib/stagecards.js:122
+msgctxt "card state"
+msgid "reference"
+msgstr "යොමු"
+
+#. the small line above a card's title: a reminder that has rung, or a card that needs the user
+#: extension/lib/stagecards.js:130
+msgid "Card"
+msgstr "කාඩ්පත"
+
+#. where a card comes from, on the card: the user's own files (Mantiq's memory)
+#: extension/lib/stagecards.js:137
+msgid "your files"
+msgstr "ඔබගේ ගොනු"
+
+#: extension/lib/stagecards.js:195
+msgid "Decision · needs you"
+msgstr "තීරණය · ඔබ අවශ්‍යයි"
+
+#. the system monitor: the free space on the disk; {size} is a number ("20.1"), GB gigabytes
+#: extension/lib/sysmon.js:91
+#, stage-format
+msgid "{size} GB left"
+msgstr "{size} GB ඉතිරියි"
+
+#: extension/lib/tools.js:88
+msgctxt "keyboard label"
+msgid "Ctrl"
+msgstr "Ctrl"
+
+#: extension/lib/tools.js:88
+msgctxt "keyboard label"
+msgid "Super"
+msgstr "Super"
+
+#: extension/lib/tools.js:91
+msgctxt "keyboard label"
+msgid "Shift"
+msgstr "Shift"
+
+#: extension/lib/tools.js:92
+msgctxt "keyboard label"
+msgid "Alt"
+msgstr "Alt"
+
+#: extension/lib/tools.js:96
+msgctxt "keyboard label"
+msgid "Space"
+msgstr "Space"
+
+#: extension/lib/tools.js:96
+msgctxt "keyboard label"
+msgid "Enter"
+msgstr "Enter"
+
+#: extension/lib/tools.js:97
+msgctxt "keyboard label"
+msgid "Esc"
+msgstr "Esc"
+
+#: extension/lib/tools.js:97
+msgctxt "keyboard label"
+msgid "Print"
+msgstr "Print"
+
+#: extension/lib/tools.js:98
+msgctxt "keyboard label"
+msgid "Page Up"
+msgstr "Page Up"
+
+#: extension/lib/tools.js:98
+msgctxt "keyboard label"
+msgid "Page Down"
+msgstr "Page Down"
+
+#: extension/lib/tools.js:99
+msgctxt "keyboard label"
+msgid "Tab"
+msgstr "Tab"
+
+#: extension/lib/tools.js:100
+msgctxt "keyboard label"
+msgid "Backspace"
+msgstr "Backspace"
+
+#: extension/lib/tools.js:100
+msgctxt "keyboard label"
+msgid "Delete"
+msgstr "Delete"
+
+#: extension/lib/tools.js:101
+msgctxt "keyboard label"
+msgid "Home"
+msgstr "Home"
+
+#: extension/lib/tools.js:101
+msgctxt "keyboard label"
+msgid "End"
+msgstr "End"
+
+#. the keys sheet: what a key does, and the key (Super is the key with the logo on it)
+#: extension/lib/tools.js:111
+msgid "Return to Stage home"
+msgstr "Stage මුල් පිටුවට ආපසු යන්න"
+
+#. the keys sheet: what a key does, and the key (Super is the key with the logo on it)
+#: extension/lib/tools.js:111
+msgid "Super"
+msgstr "Super"
+
+#. the keys sheet: press Super twice
+#: extension/lib/tools.js:113
+msgid "Super, Super"
+msgstr "Super, Super"
+
+#: extension/lib/tools.js:114
+msgid "Back from a card or place; home / whole canvas"
+msgstr "කාඩ්පතකින් හෝ ස්ථානයකින් ආපසු; මුල් පිටුව / සම්පූර්ණ කැන්වසය"
+
+#: extension/lib/tools.js:115
+msgid "Now: notifications, controls, time"
+msgstr "Now: දැනුම්දීම්, පාලන, වේලාව"
+
+#: extension/lib/tools.js:116
+msgid "Search: type in the world, or click the bar's field"
+msgstr "සෙවුම: ලෝකය තුළ ටයිප් කරන්න, නැතහොත් තීරුවේ ක්ෂේත්‍රය ක්ලික් කරන්න"
+
+#: extension/lib/tools.js:116
+msgid "type anything in the world"
+msgstr "ලෝකය තුළ ඕනෑම දෙයක් ටයිප් කරන්න"
+
+#: extension/lib/tools.js:119
+msgid "This sheet"
+msgstr "මෙම පත්‍රිකාව"
+
+#. the keys sheet: a group of keys for the windows on the screen (not Microsoft Windows)
+#: extension/lib/tools.js:121
+msgid "Window switcher (hold Alt)"
+msgstr "කවුළු මාරු කිරීම (Alt අල්ලා ගන්න)"
+
+#: extension/lib/tools.js:122
+msgid "Switch apps"
+msgstr "යෙදුම් මාරු කරන්න"
+
+#: extension/lib/tools.js:123
+msgid "Snap layouts"
+msgstr "ස්නැප් පිරිසැලසුම්"
+
+#: extension/lib/tools.js:124
+msgid "Maximise"
+msgstr "විහිදන්න"
+
+#: extension/lib/tools.js:125
+msgid "Restore"
+msgstr "යළි පිහිටුවන්න"
+
+#: extension/lib/tools.js:126
+msgid "Minimise"
+msgstr "හකුළන්න"
+
+#. the keys sheet: close the window (a verb)
+#: extension/lib/tools.js:128 extension/now/banner.js:85 extension/world/topbar.js:131
+msgid "Close"
+msgstr "වසන්න"
+
+#: extension/lib/tools.js:129
+msgid "Full screen"
+msgstr "පූර්ණ තිරය"
+
+#: extension/lib/tools.js:130
+msgid "Window menu"
+msgstr "කවුළු මෙනුව"
+
+#: extension/lib/tools.js:131
+msgid "Left half"
+msgstr "වම් භාගය"
+
+#: extension/lib/tools.js:132
+msgid "Right half"
+msgstr "දකුණු භාගය"
+
+#. the keys sheet: keys used in Stage OS's zoomable world (the tiles, the cards)
+#: extension/lib/tools.js:134 extension/lib/tools.js:135 extension/lib/tools.js:137
+msgid "In the world"
+msgstr "ලෝකය තුළ"
+
+#. the keys sheet: keys used in Stage OS's zoomable world (the tiles, the cards)
+#: extension/lib/tools.js:134
+msgid "Step through tiles"
+msgstr "ටයිල් හරහා පියවරෙන් යන්න"
+
+#. the keys sheet: keys used in Stage OS's zoomable world (the tiles, the cards)
+#: extension/lib/tools.js:134
+msgid "Tab · Shift+Tab · F6"
+msgstr "Tab · Shift+Tab · F6"
+
+#: extension/lib/tools.js:135
+msgid "Move, open"
+msgstr "ගෙනයන්න, විවෘත කරන්න"
+
+#: extension/lib/tools.js:135
+msgid "Arrows · Enter"
+msgstr "ඊතල · Enter"
+
+#. the keys sheet: + zooms in, − zooms out, 0 goes back home
+#: extension/lib/tools.js:137
+msgid "Zoom"
+msgstr "විශාලනය"
+
+#. the keys sheet: + zooms in, − zooms out, 0 goes back home
+#: extension/lib/tools.js:137
+msgid "+ · − · 0 for home"
+msgstr "+ · − · මුල් පිටුවට 0"
+
+#: extension/lib/tools.js:140
+msgid "Screenshot"
+msgstr "තිර රුව"
+
+#: extension/lib/tools.js:142
+msgid "Run a command"
+msgstr "විධානයක් ධාවනය කරන්න"
+
+#: extension/lib/tools.js:143
+msgid "Next input source"
+msgstr "ඊළඟ ආදාන මූලාශ්‍රය"
+
+#. the Stage's strip over the world: what Mantiq runs now, or what comes next
+#: extension/lib/topbar.js:52
+msgid "Next"
+msgstr "ඊළඟ"
+
+#. on the Mantiq chip over the world: how many promises Mantiq has open
+#: extension/lib/topbar.js:60
+#, stage-format
+msgid "{n} promise"
+msgid_plural "{n} promises"
+msgstr[0] "පොරොන්දු {n}"
+msgstr[1] "පොරොන්දු {n}"
+
+#: extension/lib/topbar.js:86 extension/lib/topbar.js:97
+msgid "Yesterday"
+msgstr "ඊයේ"
+
+#. the History window's title: the conversations with Mantiq, day by day
+#: extension/lib/topbar.js:94 extension/world/history-panel.js:54 extension/world/history-panel.js:77 extension/world/topbar.js:75
+msgid "History"
+msgstr "ඉතිහාසය"
+
+#. under History's title: how many messages that day's conversation has
+#: extension/lib/topbar.js:99
+#, stage-format
+msgid "{n} message"
+msgid_plural "{n} messages"
+msgstr[0] "පණිවිඩ {n}"
+msgstr[1] "පණිවිඩ {n}"
+
+#. under History's title: how many messages that day's conversation has
+#: extension/lib/topbar.js:99
+msgid "Nothing said"
+msgstr "කිසිවක් කියා නැත"
+
+#. who said it, over a message in History (You · 12:00; Mantiq · 12:01)
+#: extension/lib/topbar.js:123
+#, stage-format
+msgid "You · {time}"
+msgstr "ඔබ · {time}"
+
+#. a switch's state in Now's "Not usual" (Wi-Fi off · usually on)
+#: extension/lib/usual.js:11 extension/lib/usual.js:13
+msgctxt "switch"
+msgid "on"
+msgstr "සක්‍රිය"
+
+#. a switch's state in Now's "Not usual" (Wi-Fi off · usually on)
+#: extension/lib/usual.js:11
+msgctxt "switch"
+msgid "off"
+msgstr "අක්‍රිය"
+
+#. the sound's or the microphone's state in Now's "Not usual" (Sound muted · usually on)
+#: extension/lib/usual.js:13
+msgctxt "switch"
+msgid "muted"
+msgstr "නිශ්ශබ්ද"
+
+#: extension/lib/usual.js:15
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: extension/lib/usual.js:16
+msgid "Airplane mode"
+msgstr "ගුවන් යානා ප්‍රකාරය"
+
+#: extension/lib/usual.js:17
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+#: extension/lib/usual.js:18
+msgid "Sound"
+msgstr "ශබ්දය"
+
+#. GNOME's power modes, as GNOME's quick settings name them
+#: extension/lib/usual.js:21
+msgid "Power mode"
+msgstr "බල ප්‍රකාරය"
+
+#. GNOME's power modes, as GNOME's quick settings name them
+#: extension/lib/usual.js:21
+msgid "Power Saver"
+msgstr "බල සුරැකුම"
+
+#. GNOME's power modes, as GNOME's quick settings name them
+#: extension/lib/usual.js:21
+msgid "Balanced"
+msgstr "සමතුලිත"
+
+#: extension/lib/usual.js:22
+msgid "Performance"
+msgstr "කාර්යසාධනය"
+
+#: extension/lib/usual.js:23
+msgid "Night Light"
+msgstr "රාත්‍රී ආලෝකය"
+
+#: extension/lib/usual.js:24
+msgid "Dark style"
+msgstr "අඳුරු විලාසය"
+
+#. a row in Now's "Not usual": {setting} (Night Light) is {state} (off) though the mode on, {mode} (Sleep), has it {wanted} (on)
+#: extension/lib/usual.js:66
+#, stage-format
+msgid "{setting} {state} · {mode} has it {wanted}"
+msgstr "{setting} {state} · {mode} එය {wanted} ලෙස තබයි"
+
+#. a row in Now's "Not usual": {setting} (Night Light) is {state} (off) though the mode on, {mode} (Sleep), has it {wanted} (on)
+#: extension/lib/usual.js:66
+msgid "the mode"
+msgstr "ප්‍රකාරය"
+
+#. a row in Now's "Not usual": {setting} (Wi-Fi) is {state} (off), and usually {wanted} (on)
+#: extension/lib/usual.js:68
+#, stage-format
+msgid "{setting} {state} · usually {wanted}"
+msgstr "{setting} {state} · සාමාන්‍යයෙන් {wanted}"
+
+#. Settings › About: a test build of Stage OS; {n} is its number, {date} when it was built, {commit} its git commit
+#: extension/lib/version.js:15
+#, stage-format
+msgid "Build {n} · {date} · {commit}"
+msgstr "බිල්ඩ් {n} · {date} · {commit}"
+
+#: extension/lib/welcome.js:12 extension/takeover/welcome-card.js:44
+msgid "Welcome to Stage OS"
+msgstr "Stage OS වෙත සාදරයෙන් පිළිගනිමු"
+
+#: extension/lib/welcome.js:13
+msgid "Your whole desktop as one world: your apps, your files and what Mantiq is working on, each in its own place. Zoom out to see everything, zoom in to work."
+msgstr "ඔබේ මුළු වැඩතලයම එක් ලෝකයක් ලෙස: ඔබේ යෙදුම්, ඔබේ ගොනු සහ Mantiq වැඩ කරන දේ, එක් එක් දේ තම තැනේ. සියල්ල බැලීමට කුඩා කරන්න, වැඩ කිරීමට විශාල කරන්න."
+
+#: extension/lib/welcome.js:14
+msgid "One bar for everything"
+msgstr "සියල්ලට එක් තීරුවක්"
+
+#: extension/lib/welcome.js:15
+msgid "Type to search apps, files and settings, or ask Mantiq. Your open apps sit beside it; right-click one to pin or close it. The time and Now are at its end."
+msgstr "යෙදුම්, ගොනු සහ සැකසුම් සෙවීමට ටයිප් කරන්න, නැතහොත් Mantiq ගෙන් අසන්න. ඔබේ විවෘත යෙදුම් එය අසල ඇත; ඇමිණීමට හෝ වැසීමට එකක් මත දකුණු-ක්ලික් කරන්න. වේලාව සහ Now එහි අගේ ඇත."
+
+#: extension/lib/welcome.js:16
+msgid "The world is home"
+msgstr "ලෝකයයි නිවස"
+
+#: extension/lib/welcome.js:17
+msgid "Press Super to fly home. Running apps, Applications, Memory and Projects each have a place around it; scroll or pinch to move between them."
+msgstr "නිවසට පියාසර කිරීමට Super ඔබන්න. ධාවනය වන යෙදුම්, යෙදුම්, මතකය සහ ව්‍යාපෘති එක් එක් එකට එය වටා තැනක් ඇත; ඒවා අතර යාමට අනුචලනය කරන්න හෝ ඇඟිලි හකුළන්න."
+
+#: extension/lib/welcome.js:19
+msgid "Wi-Fi, sound, brightness, focus modes and notifications in one panel. Choose Work or Do not disturb when you need quiet."
+msgstr "Wi-Fi, ශබ්දය, දීප්තිය, අවධාන ප්‍රකාර සහ දැනුම්දීම් එක් පුවරුවක. නිශ්ශබ්දතාව අවශ්‍ය විට වැඩ හෝ බාධා නොකරන්න තෝරන්න."
+
+#: extension/lib/welcome.js:20
+msgid "Mantiq, when you want it"
+msgstr "Mantiq, ඔබට අවශ්‍ය විට"
+
+#: extension/lib/welcome.js:21
+msgid "Stage OS is free and works on its own. With a Mantiq key your assistant joins in: enter it in Settings › Mantiq."
+msgstr "Stage OS නොමිලේ වන අතර තනිවම ක්‍රියා කරයි. Mantiq යතුරක් සමඟ ඔබේ සහායකයා එක්වේ: එය සැකසුම් › Mantiq තුළ ඇතුළත් කරන්න."
+
+#: extension/lib/welcome.js:22
+msgid "GNOME is one switch away"
+msgstr "GNOME එක් ස්විචයක් පමණක් දුරින්"
+
+#: extension/lib/welcome.js:23
+msgid "Turn Stage OS off in Extensions and GNOME comes back exactly as it was, at once. Turn it on again whenever you like."
+msgstr "දිගු තුළ Stage OS අක්‍රිය කරන්න, GNOME වහාම පෙර තිබූ ආකාරයටම නැවත පැමිණේ. ඕනෑම විටෙක එය නැවත සක්‍රිය කරන්න."
+
+#: extension/lib/welcome.js:29
+msgid "Drives, as an icon"
+msgstr "ධාවක, නිරූපකයක් ලෙස"
+
+#: extension/lib/welcome.js:30
+msgid "A drive now shows as one icon in the bar, without its long name. Click it for the Drives panel: open a drive in Files, or eject it safely."
+msgstr "ධාවකයක් දැන් තීරුවේ එහි දිගු නම නොමැතිව එක් නිරූපකයක් ලෙස පෙන්වයි. ධාවක පුවරුව සඳහා එය ක්ලික් කරන්න: ගොනු තුළ ධාවකයක් විවෘත කරන්න, නැතහොත් එය ආරක්ෂිතව ඉවත් කරන්න."
+
+#: extension/lib/welcome.js:31
+msgid "Stage OS speaks your language"
+msgstr "Stage OS ඔබේ භාෂාව කතා කරයි"
+
+#: extension/lib/welcome.js:32
+msgid "Stage OS follows GNOME’s language: 95 languages, with dates and day names to match. Urdu, Arabic, Persian and Hebrew turn the layout right to left."
+msgstr "Stage OS GNOME හි භාෂාව අනුගමනය කරයි: භාෂා 95ක්, ගැළපෙන දින සහ දින නාම සමඟ. උර්දු, අරාබි, පර්සියානු සහ හෙබ්‍රෙව් භාෂාවලදී පිරිසැලසුම දකුණේ සිට වමට හැරේ."
+
+#: extension/lib/welcome.js:33
+msgid "Every window, at a glance"
+msgstr "සෑම කවුළුවක්ම, එක බැල්මකින්"
+
+#: extension/lib/welcome.js:34
+msgid "Rest the pointer on an app with several windows to see them all; click the one you want. Right-click an app to pin it, unpin it or close its windows."
+msgstr "කවුළු කිහිපයක් ඇති යෙදුමක් මත දර්ශකය තබා ඒවා සියල්ල බලන්න; ඔබට අවශ්‍ය එක ක්ලික් කරන්න. යෙදුමක් ඇමිණීමට, ඇමිණීම ඉවත් කිරීමට හෝ එහි කවුළු වැසීමට එය මත දකුණු-ක්ලික් කරන්න."
+
+#: extension/lib/welcome.js:35
+msgid "Mantiq updates, one after another"
+msgstr "Mantiq යාවත්කාලීන, එකින් එක"
+
+#: extension/lib/welcome.js:36
+msgid "After a Mantiq update, Settings offers the next one straight away, without logging out."
+msgstr "Mantiq යාවත්කාලීනයකින් පසු, සැකසුම් නික්මීමකින් තොරව වහාම ඊළඟ එක ලබා දෙයි."
+
+#: extension/lib/windows.js:24
+#, stage-format
+msgid "Snap group · {n} window"
+msgid_plural "Snap group · {n} windows"
+msgstr[0] "ස්නැප් කණ්ඩායම · කවුළු {n}"
+msgstr[1] "ස්නැප් කණ්ඩායම · කවුළු {n}"
+
+#. a snap layout (Super+Z): two windows side by side
+#: extension/lib/windows.js:51
+msgid "Halves"
+msgstr "භාග දෙකක්"
+
+#. a snap layout (Super+Z): two windows side by side
+#: extension/lib/windows.js:51 extension/lib/windows.js:60
+msgid "left half"
+msgstr "වම් භාගය"
+
+#. a snap layout (Super+Z): two windows side by side
+#: extension/lib/windows.js:51
+msgid "right half"
+msgstr "දකුණු භාගය"
+
+#. a snap layout (Super+Z): one window two thirds wide, another one third
+#: extension/lib/windows.js:53
+msgid "Two thirds and one third"
+msgstr "තුනෙන් දෙකක් සහ තුනෙන් එකක්"
+
+#: extension/lib/windows.js:54
+msgid "left two thirds"
+msgstr "වම් තුනෙන් දෙක"
+
+#: extension/lib/windows.js:54 extension/lib/windows.js:57
+msgid "right third"
+msgstr "දකුණු තුනෙන් එක"
+
+#. a snap layout (Super+Z): three windows side by side
+#: extension/lib/windows.js:56
+msgid "Thirds"
+msgstr "තුනෙන් කොටස්"
+
+#: extension/lib/windows.js:57
+msgid "left third"
+msgstr "වම් තුනෙන් එක"
+
+#: extension/lib/windows.js:57
+msgid "middle third"
+msgstr "මැද තුනෙන් එක"
+
+#. a snap layout (Super+Z): one big window on the left, two stacked on the right
+#: extension/lib/windows.js:59
+msgid "One big, two stacked"
+msgstr "එක් විශාල එකක්, දෙකක් එකමත එක"
+
+#: extension/lib/windows.js:60 extension/lib/windows.js:63
+msgid "top right"
+msgstr "ඉහළ දකුණ"
+
+#: extension/lib/windows.js:60 extension/lib/windows.js:63
+msgid "bottom right"
+msgstr "පහළ දකුණ"
+
+#. a snap layout (Super+Z): four windows, one in each corner
+#: extension/lib/windows.js:62
+msgid "Quarters"
+msgstr "හතරෙන් කොටස්"
+
+#: extension/lib/windows.js:63
+msgid "top left"
+msgstr "ඉහළ වම"
+
+#: extension/lib/windows.js:63
+msgid "bottom left"
+msgstr "පහළ වම"
+
+#. a snap zone's name: {layout} is the layout (Halves, Thirds, …), {zone} where in it (left half, top right, …)
+#: extension/lib/windows.js:86
+#, stage-format
+msgid "{layout}: {zone}"
+msgstr "{layout}: {zone}"
+
+#: extension/now/apps-volume.js:27
+msgid "APPS PLAYING SOUND"
+msgstr "ශබ්දය වාදනය කරන යෙදුම්"
+
+#. an app's own volume slider in Now, {app} its name
+#: extension/now/apps-volume.js:106
+#, stage-format
+msgid "{app} volume"
+msgstr "{app} ශබ්දය"
+
+#. an app's mute button in Now, {app} its name
+#: extension/now/apps-volume.js:110
+#, stage-format
+msgid "Mute {app}"
+msgstr "{app} නිශ්ශබ්ද කරන්න"
+
+#. the top line of Mantiq's amber banner when it needs the user (Mantiq is a name: keep it)
+#: extension/now/banner.js:62 extension/now/banner.js:258
+msgid "Notification"
+msgstr "දැනුම්දීම"
+
+#. the top line of Mantiq's amber banner when it needs the user (Mantiq is a name: keep it)
+#: extension/now/banner.js:258
+msgid "Mantiq · needs you"
+msgstr "Mantiq · ඔබ අවශ්‍යයි"
+
+#. on the banner: {n} more notifications from the same app are folded into it
+#: extension/now/banner.js:288 extension/now/now.js:901 extension/now/now.js:929
+#, stage-format
+msgid "+{n} more"
+msgid_plural "+{n} more"
+msgstr[0] "+තවත් {n}"
+msgstr[1] "+තවත් {n}"
+
+#: extension/now/banner.js:290
+#, stage-format
+msgid "{n} more from {app}: open the list"
+msgid_plural "{n} more from {app}: open the list"
+msgstr[0] "{app} වෙතින් තවත් {n}: ලැයිස්තුව විවෘත කරන්න"
+msgstr[1] "{app} වෙතින් තවත් {n}: ලැයිස්තුව විවෘත කරන්න"
+
+#: extension/now/banner.js:291
+#, stage-format
+msgid "{n} more from this app: open the list"
+msgid_plural "{n} more from this app: open the list"
+msgstr[0] "මෙම යෙදුමෙන් තවත් {n}: ලැයිස්තුව විවෘත කරන්න"
+msgstr[1] "මෙම යෙදුමෙන් තවත් {n}: ලැයිස්තුව විවෘත කරන්න"
+
+#. on the banner: this is the first of {total} notifications waiting their turn
+#: extension/now/banner.js:295
+#, stage-format
+msgid "1 of {total}"
+msgstr "{total}න් 1"
+
+#: extension/now/calendar.js:40 extension/now/calendar.js:46 extension/now/calendar.js:58
+msgid "Calendar"
+msgstr "දින දර්ශනය"
+
+#: extension/now/calendar.js:78
+msgid "Previous month"
+msgstr "පෙර මාසය"
+
+#: extension/now/calendar.js:81
+msgid "Next month"
+msgstr "ඊළඟ මාසය"
+
+#. the caption over tomorrow's events in the calendar, in capitals where the language has them
+#: extension/now/calendar.js:96
+msgid "TOMORROW"
+msgstr "හෙට"
+
+#: extension/now/calendar.js:102
+msgid "Add Google, Microsoft or Nextcloud in Online Accounts, and their events show here."
+msgstr "මාර්ගගත ගිණුම් තුළ Google, Microsoft හෝ Nextcloud එක් කරන්න, එවිට ඒවායේ සිදුවීම් මෙහි පෙන්වයි."
+
+#. the button that opens GNOME Settings' Online Accounts (GNOME's own name for it)
+#: extension/now/calendar.js:113
+msgid "Online Accounts"
+msgstr "මාර්ගගත ගිණුම්"
+
+#. the month's button over the calendar (a click goes back to today); {month} is like December
+#: extension/now/calendar.js:183
+#, stage-format
+msgid "{month}: back to today"
+msgstr "{month}: අද වෙත ආපසු"
+
+#. a day in the calendar's month, {day} like Tuesday 22 December
+#: extension/now/calendar.js:197
+#, stage-format
+msgid "{day}, has events"
+msgstr "{day}, සිදුවීම් ඇත"
+
+#: extension/now/calendar.js:217
+msgid "Nothing on the calendar"
+msgstr "දින දර්ශනයේ කිසිවක් නැත"
+
+#. an event in the calendar's list that is happening at this moment: {time}, {event} (its title)
+#: extension/now/calendar.js:231
+#, stage-format
+msgid "{time}, {event}, now"
+msgstr "{time}, {event}, දැන්"
+
+#. beside an event in the calendar that is happening at this moment
+#: extension/now/calendar.js:240
+msgctxt "event"
+msgid "now"
+msgstr "දැන්"
+
+#: extension/now/devices.js:24
+msgid "Brightness unavailable: this display does not expose a brightness control"
+msgstr "දීප්තිය නොමැත: මෙම සංදර්ශකය දීප්ති පාලනයක් ලබා නොදේ"
+
+#: extension/now/devices.js:29
+msgid "Brightness unavailable"
+msgstr "දීප්තිය නොමැත"
+
+#. the back button over a quick setting's menu in Now (back to Now's Device section)
+#: extension/now/devices.js:140
+msgid "Device"
+msgstr "උපාංගය"
+
+#: extension/now/devices.js:142
+msgid "Back to device controls"
+msgstr "උපාංග පාලන වෙත ආපසු"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Microphone in use"
+msgstr "මයික්‍රෆෝනය භාවිතයේ"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Camera in use"
+msgstr "කැමරාව භාවිතයේ"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Location in use"
+msgstr "ස්ථානය භාවිතයේ"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Screen"
+msgstr "තිරය"
+
+#. a media player's buttons in Now: the previous track, play, the next track
+#: extension/now/media.js:86
+msgctxt "media"
+msgid "Previous"
+msgstr "පෙර"
+
+#: extension/now/media.js:87 extension/now/media.js:122
+msgid "Play"
+msgstr "ධාවනය කරන්න"
+
+#: extension/now/media.js:89
+msgctxt "media"
+msgid "Next"
+msgstr "ඊළඟ"
+
+#. a media player's line in Now when it names no track and no app
+#: extension/now/media.js:118
+msgid "Playing"
+msgstr "ධාවනය වේ"
+
+#: extension/now/media.js:122
+msgid "Pause"
+msgstr "විරාම කරන්න"
+
+#. the bell on the bar, read out: {n} notifications not yet seen
+#: extension/now/notifications.js:73
+#, stage-format
+msgid "Notifications, {n} new"
+msgid_plural "Notifications, {n} new"
+msgstr[0] "දැනුම්දීම්, නව {n}"
+msgstr[1] "දැනුම්දීම්, නව {n}"
+
+#: extension/now/notifications.js:98 extension/now/notifications.js:108
+msgid "Search notifications"
+msgstr "දැනුම්දීම් සොයන්න"
+
+#: extension/now/notifications.js:103
+msgid "Close notifications"
+msgstr "දැනුම්දීම් වසන්න"
+
+#: extension/now/notifications.js:112
+msgid "Do Not Disturb is on · banners wait here, urgent ones still come"
+msgstr "බාධා නොකරන්න සක්‍රියයි · බැනර් මෙහි රැඳේ, හදිසි ඒවා තවමත් පැමිණේ"
+
+#: extension/now/notifications.js:131
+msgid "All caught up"
+msgstr "සියල්ල බලා අවසන්"
+
+#: extension/now/notifications.js:132
+msgid "New notifications will show up here."
+msgstr "නව දැනුම්දීම් මෙහි පෙන්වයි."
+
+#: extension/now/notifications.js:137
+msgid "Mark all as read"
+msgstr "සියල්ල කියවූ ලෙස සලකුණු කරන්න"
+
+#: extension/now/notifications.js:139
+msgid "Clear all"
+msgstr "සියල්ල මකන්න"
+
+#. beside the Notifications panel's title: {n} not yet seen
+#: extension/now/notifications.js:276
+#, stage-format
+msgid "{n} new"
+msgid_plural "{n} new"
+msgstr[0] "නව {n}"
+msgstr[1] "නව {n}"
+
+#. a section's heading in the Notifications panel, read out: {section} (Today), {n} notifications in it, and what a click does
+#: extension/now/notifications.js:307
+#, stage-format
+msgid "{section}, {n}, fold"
+msgstr "{section}, {n}, හකුළන්න"
+
+#. a section's heading in the Notifications panel, read out: {section} (Today), {n} notifications in it, and what a click does
+#: extension/now/notifications.js:307
+#, stage-format
+msgid "{section}, {n}, unfold"
+msgstr "{section}, {n}, දිග හරින්න"
+
+#. the close button on a row of {n} notifications from {app}, or on one ({name}: its title)
+#: extension/now/notifications.js:357
+#, stage-format
+msgid "Dismiss the {n} notification from {app}"
+msgid_plural "Dismiss the {n} notifications from {app}"
+msgstr[0] "{app} වෙතින් දැනුම්දීම් {n} ඉවතලන්න"
+msgstr[1] "{app} වෙතින් දැනුම්දීම් {n} ඉවතලන්න"
+
+#: extension/now/notifications.js:358
+#, stage-format
+msgid "Dismiss {name}"
+msgstr "{name} ඉවතලන්න"
+
+#: extension/now/now.js:69
+msgid "Now: controls and modes"
+msgstr "Now: පාලන සහ ප්‍රකාර"
+
+#: extension/now/now.js:118
+msgid "Close Now"
+msgstr "Now වසන්න"
+
+#. section captions in Now, in capitals where the language has them
+#: extension/now/now.js:125
+msgid "HAPPENING NOW"
+msgstr "දැන් සිදුවන"
+
+#. a section caption in Now (the focus mode: Normal, Do not disturb, Work, …)
+#: extension/now/now.js:140
+msgid "MODE"
+msgstr "ප්‍රකාරය"
+
+#. a section caption in Now (sound, brightness, Wi-Fi, Bluetooth: this computer's controls)
+#: extension/now/now.js:144
+msgid "DEVICE"
+msgstr "උපාංගය"
+
+#. the focus modes, on chips in Now
+#: extension/now/now.js:192
+msgid "Do not disturb"
+msgstr "බාධා නොකරන්න"
+
+#. a mode's chip in Now, read out: {mode} (Work) and what it does, {description}
+#: extension/now/now.js:197
+#, stage-format
+msgid "Mode: {mode}. {description}"
+msgstr "ප්‍රකාරය: {mode}. {description}"
+
+#. the chip after the modes in Now that shows them all (then Less folds them)
+#: extension/now/now.js:208 extension/now/now.js:234
+msgid "More"
+msgstr "තවත්"
+
+#: extension/now/now.js:209 extension/now/now.js:241
+msgid "More modes"
+msgstr "තවත් ප්‍රකාර"
+
+#: extension/now/now.js:241
+msgid "Fewer modes"
+msgstr "අඩු ප්‍රකාර"
+
+#: extension/now/now.js:318
+msgid "Stage OS Settings"
+msgstr "Stage OS සැකසුම්"
+
+#. over Now's day strip: today's whole-day events, {events} their titles
+#: extension/now/now.js:871
+#, stage-format
+msgid "All day: {events}"
+msgstr "දවස පුරා: {events}"
+
+#. over Now's day strip: today's whole-day events, {events} their titles
+#: extension/now/now.js:871
+msgid "Nothing on the calendar today"
+msgstr "අද දින දර්ශනයේ කිසිවක් නැත"
+
+#. a dot on Now's day strip: {n} notifications came in the hour {hour} (like 09)
+#: extension/now/now.js:891
+#, stage-format
+msgid "{n} notification at {hour}"
+msgid_plural "{n} notifications at {hour}"
+msgstr[0] "{hour}ට දැනුම්දීම් {n}"
+msgstr[1] "{hour}ට දැනුම්දීම් {n}"
+
+#. a download's size in megabytes, e.g. "12.5 MB"
+#: extension/now/update-bar.js:28
+#, stage-format
+msgid "{size} MB"
+msgstr "{size} MB"
+
+#: extension/now/update-bar.js:40
+msgid "Stage OS update"
+msgstr "Stage OS යාවත්කාලීනය"
+
+#. a button on the update bar; it lists what is new in the newer Stage OS
+#: extension/now/update-bar.js:69
+msgid "What's new"
+msgstr "අලුත් මොනවාද"
+
+#. a button on the update bar; it lists what is new in the newer Stage OS
+#: extension/now/update-bar.js:69
+msgid "What's new in this Stage OS"
+msgstr "මෙම Stage OS හි අලුත් මොනවාද"
+
+#. a button on the update bar; it downloads the newer Stage OS
+#: extension/now/update-bar.js:71 extension/world/settings-panel.js:1617 extension/world/settings-panel.js:1649 extension/world/settings-panel.js:1671 extension/world/world.js:1192
+msgid "Download"
+msgstr "බාගන්න"
+
+#. a button on the update bar; it downloads the newer Stage OS
+#: extension/now/update-bar.js:71
+msgid "Download the new Stage OS"
+msgstr "නව Stage OS බාගන්න"
+
+#. a button on the update bar; it stops the download
+#: extension/now/update-bar.js:73 extension/world/settings-panel.js:840 extension/world/settings-panel.js:840 extension/world/settings-panel.js:1393
+msgid "Cancel"
+msgstr "අවලංගු කරන්න"
+
+#. a button on the update bar; it stops the download
+#: extension/now/update-bar.js:73
+msgid "Cancel the download"
+msgstr "බාගැනීම අවලංගු කරන්න"
+
+#. a button on the update bar; it opens the downloaded file to install it
+#: extension/now/update-bar.js:75
+msgid "Open the downloaded Stage OS to install it"
+msgstr "ස්ථාපනයට බාගත් Stage OS විවෘත කරන්න"
+
+#: extension/now/update-bar.js:79 extension/world/settings-panel.js:480 extension/world/settings-panel.js:1583
+msgid "Try again"
+msgstr "නැවත උත්සාහ කරන්න"
+
+#: extension/now/update-bar.js:79
+msgid "Download the new Stage OS again"
+msgstr "නව Stage OS නැවත බාගන්න"
+
+#: extension/now/update-bar.js:80
+msgid "Fold the update bar"
+msgstr "යාවත්කාලීන තීරුව හකුළන්න"
+
+#: extension/now/update-bar.js:89
+msgid "A new Stage OS is ready: open the update bar"
+msgstr "නව Stage OS සූදානම්: යාවත්කාලීන තීරුව විවෘත කරන්න"
+
+#: extension/now/update-bar.js:140
+#, stage-format
+msgid "What's new in Stage OS {version}"
+msgstr "Stage OS {version} හි අලුත් මොනවාද"
+
+#: extension/now/update-bar.js:173
+#, stage-format
+msgid "Stage OS {version} is ready"
+msgstr "Stage OS {version} සූදානම්"
+
+#: extension/now/update-bar.js:190
+#, stage-format
+msgid "Downloading… {got} of {total}"
+msgstr "බාගනිමින්… {total}න් {got}"
+
+#: extension/now/update-bar.js:191
+#, stage-format
+msgid "Downloading… {got}"
+msgstr "බාගනිමින්… {got}"
+
+#: extension/now/update-bar.js:195
+msgid "Downloaded. Open it to install, then log out and back in."
+msgstr "බාගත විය. ස්ථාපනයට එය විවෘත කර, පසුව පිටවී නැවත පිවිසෙන්න."
+
+#: extension/now/update-bar.js:197
+msgid "The download did not finish. Try again."
+msgstr "බාගැනීම අවසන් වූයේ නැත. නැවත උත්සාහ කරන්න."
+
+#: extension/now/update-bar.js:200
+msgid "A newer Stage OS is ready to download."
+msgstr "නව Stage OS එකක් බාගැනීමට සූදානම්."
+
+#. a section caption in Now: the switches that are not as the user usually has them
+#: extension/now/usual.js:86
+msgid "NOT USUAL"
+msgstr "අසාමාන්‍ය"
+
+#: extension/now/usual.js:88
+msgid "Everything as usual."
+msgstr "සියල්ල සුපුරුදු ලෙස."
+
+#. a button in Now's "Not usual": puts the switch back as usual
+#: extension/now/usual.js:131
+msgid "Set back"
+msgstr "ආපසු සකසන්න"
+
+#. {setting} like Wi-Fi, {state} like on
+#: extension/now/usual.js:133
+#, stage-format
+msgid "Set {setting} back to {state}"
+msgstr "{setting} නැවත {state} කරන්න"
+
+#. a button in Now's "Not usual": what the switch is now becomes the usual
+#: extension/now/usual.js:139
+msgid "Keep as usual"
+msgstr "සුපුරුදු ලෙස තබන්න"
+
+#. {setting} like Wi-Fi, {state} like off
+#: extension/now/usual.js:141
+#, stage-format
+msgid "Keep {setting} {state} as usual"
+msgstr "{setting} {state} සුපුරුදු ලෙස තබන්න"
+
+#. the title of the file chooser that picks a file to send to Mantiq
+#: extension/stage/attach.js:93
+msgid "Attach for Mantiq"
+msgstr "Mantiq සඳහා අමුණන්න"
+
+#. Mantiq's install was stopped by the user
+#: extension/stage/installer.js:55 extension/stage/installer.js:285
+msgid "Stopped."
+msgstr "නවත්වන ලදී."
+
+#. Mantiq's install was stopped by the user
+#: extension/stage/installer.js:55
+msgid "The shop is not reached. Check the internet connection and try again."
+msgstr "සාප්පුව වෙත ළඟා විය නොහැක. අන්තර්ජාල සම්බන්ධතාව පරීක්ෂා කර නැවත උත්සාහ කරන්න."
+
+#: extension/stage/installer.js:62
+msgid "The shop's answer could not be used (no signature, or not as expected). Nothing was installed."
+msgstr "සාප්පුවේ පිළිතුර භාවිත කළ නොහැකි විය (අත්සනක් නැත, හෝ බලාපොරොත්තු වූ පරිදි නොවේ). කිසිවක් ස්ථාපනය නොවිණි."
+
+#: extension/stage/installer.js:68
+msgid "The shop address in Stage OS's settings is not allowed."
+msgstr "Stage OS හි සැකසුම්වල සාප්පු ලිපිනයට අවසර නැත."
+
+#: extension/stage/installer.js:80
+msgid "Checking the key…"
+msgstr "යතුර පරීක්ෂා කරමින්…"
+
+#: extension/stage/installer.js:85
+#, stage-format
+msgid "Mantiq {version} is ready to install ({mb} MB)."
+msgstr "Mantiq {version} ස්ථාපනයට සූදානම් ({mb} MB)."
+
+#: extension/stage/installer.js:86
+#, stage-format
+msgid "Mantiq is ready to install ({mb} MB)."
+msgstr "Mantiq ස්ථාපනයට සූදානම් ({mb} MB)."
+
+#: extension/stage/installer.js:90
+msgid "The key could not be checked. Try again."
+msgstr "යතුර පරීක්ෂා කළ නොහැකි විය. නැවත උත්සාහ කරන්න."
+
+#: extension/stage/installer.js:120
+msgid "Asking the shop for Mantiq…"
+msgstr "සාප්පුවෙන් Mantiq ඉල්ලමින්…"
+
+#: extension/stage/installer.js:123
+msgid "Mantiq is on."
+msgstr "Mantiq සක්‍රියයි."
+
+#: extension/stage/installer.js:123
+msgid "Mantiq is installed but has not answered yet. It may need a moment, or a log out and in."
+msgstr "Mantiq ස්ථාපනය වී ඇතත් තවම පිළිතුරු දී නැත. එයට මොහොතක් හෝ පිටවී නැවත පිවිසීමක් අවශ්‍ය විය හැක."
+
+#: extension/stage/installer.js:132
+msgid "Asking Mantiq for the update…"
+msgstr "Mantiq ගෙන් යාවත්කාලීනය ඉල්ලමින්…"
+
+#: extension/stage/installer.js:137
+msgid "Mantiq could not get the update from the shop. Try again later."
+msgstr "Mantiq ට සාප්පුවෙන් යාවත්කාලීනය ලබාගත නොහැකි විය. පසුව නැවත උත්සාහ කරන්න."
+
+#: extension/stage/installer.js:140
+msgid "The update could not be used (no signature, or not as expected). Nothing was changed."
+msgstr "යාවත්කාලීනය භාවිත කළ නොහැකි විය (අත්සනක් නැත, හෝ බලාපොරොත්තු වූ පරිදි නොවේ). කිසිවක් වෙනස් නොවිණි."
+
+#: extension/stage/installer.js:143
+msgid "Mantiq is updated."
+msgstr "Mantiq යාවත්කාලීන විය."
+
+#: extension/stage/installer.js:143
+msgid "Mantiq is updated but has not answered yet. It may need a moment."
+msgstr "Mantiq යාවත්කාලීන වී ඇතත් තවම පිළිතුරු දී නැත. එයට මොහොතක් ගත විය හැක."
+
+#: extension/stage/installer.js:163
+msgid "Unpacking…"
+msgstr "අසුරා හරිමින්…"
+
+#: extension/stage/installer.js:165
+msgid "The package is not as expected: nothing was installed."
+msgstr "පැකේජය බලාපොරොත්තු වූ පරිදි නොවේ: කිසිවක් ස්ථාපනය නොවිණි."
+
+#: extension/stage/installer.js:173
+msgid "Mantiq is updated. Starting it…"
+msgstr "Mantiq යාවත්කාලීන විය. ආරම්භ කරමින්…"
+
+#: extension/stage/installer.js:173
+msgid "Mantiq is installed. Starting it…"
+msgstr "Mantiq ස්ථාපනය විය. ආරම්භ කරමින්…"
+
+#: extension/stage/installer.js:175
+#, stage-format
+msgid "Mantiq is updated to {version}."
+msgstr "Mantiq {version} වෙත යාවත්කාලීන විය."
+
+#: extension/stage/installer.js:181
+msgid "The update stopped. Try again."
+msgstr "යාවත්කාලීනය නතර විය. නැවත උත්සාහ කරන්න."
+
+#: extension/stage/installer.js:181
+msgid "The install stopped. Nothing more was changed. Try again."
+msgstr "ස්ථාපනය නතර විය. වෙන කිසිවක් වෙනස් නොවිණි. නැවත උත්සාහ කරන්න."
+
+#: extension/stage/installer.js:193
+#, stage-format
+msgid "Downloading Mantiq {version}…"
+msgstr "Mantiq {version} බාගනිමින්…"
+
+#: extension/stage/installer.js:193
+msgid "Downloading Mantiq…"
+msgstr "Mantiq බාගනිමින්…"
+
+#: extension/stage/installer.js:199
+msgid "The download did not start. Try again."
+msgstr "බාගැනීම ආරම්භ වූයේ නැත. නැවත උත්සාහ කරන්න."
+
+#: extension/stage/installer.js:202
+msgid "The download link ran out. Try again."
+msgstr "බාගැනීම් සබැඳිය කල් ඉකුත් විය. නැවත උත්සාහ කරන්න."
+
+#: extension/stage/installer.js:202
+#, stage-format
+msgid "The download did not start (HTTP {status}). Try again."
+msgstr "බාගැනීම ආරම්භ වූයේ නැත (HTTP {status}). නැවත උත්සාහ කරන්න."
+
+#: extension/stage/installer.js:212
+msgid "The download is bigger than the shop said: nothing was installed."
+msgstr "බාගැනීම සාප්පුව කී ප්‍රමාණයට වඩා විශාලයි: කිසිවක් ස්ථාපනය නොවිණි."
+
+#: extension/stage/installer.js:218
+#, stage-format
+msgid "Downloading Mantiq… {pct}%"
+msgstr "Mantiq බාගනිමින්… {pct}%"
+
+#: extension/stage/installer.js:225
+msgid "Checking the download…"
+msgstr "බාගැනීම පරීක්ෂා කරමින්…"
+
+#: extension/stage/installer.js:227
+msgid "The download did not match its checksum: nothing was installed. Try again."
+msgstr "බාගැනීම එහි පරීක්ෂා එකතුවට නොගැළපිණි: කිසිවක් ස්ථාපනය නොවිණි. නැවත උත්සාහ කරන්න."
+
+#: extension/stage/installer.js:233
+msgid "Checking Mantiq's signature…"
+msgstr "Mantiq හි අත්සන පරීක්ෂා කරමින්…"
+
+#: extension/stage/installer.js:237
+msgid "Stage OS has no key to check Mantiq's signature: nothing was installed."
+msgstr "Mantiq හි අත්සන පරීක්ෂා කිරීමට Stage OS සතුව යතුරක් නැත: කිසිවක් ස්ථාපනය නොවිණි."
+
+#: extension/stage/installer.js:247
+msgid "Mantiq's signature did not check out: nothing was installed."
+msgstr "Mantiq හි අත්සන නිවැරදි නොවිණි: කිසිවක් ස්ථාපනය නොවිණි."
+
+#: extension/stage/installer.js:252
+msgid "The package has no installer: nothing was installed."
+msgstr "පැකේජයේ ස්ථාපකයක් නැත: කිසිවක් ස්ථාපනය නොවිණි."
+
+#: extension/stage/installer.js:253 extension/stage/installer.js:276
+msgid "Installing Mantiq…"
+msgstr "Mantiq ස්ථාපනය කරමින්…"
+
+#: extension/stage/installer.js:274
+msgid "Mantiq's installer stopped."
+msgstr "Mantiq හි ස්ථාපකය නතර විය."
+
+#: extension/stage/installer.js:285
+msgid "Mantiq's installer stopped before the end. Try again."
+msgstr "Mantiq හි ස්ථාපකය අවසන් වීමට පෙර නතර විය. නැවත උත්සාහ කරන්න."
+
+#: extension/stage/stage-update.js:80
+msgid "The shop did not answer. Try again later."
+msgstr "සාප්පුව පිළිතුරු නොදුන්නේය. පසුව නැවත උත්සාහ කරන්න."
+
+#: extension/stage/stage-update.js:84
+msgid "The shop's answer could not be read. Try again later."
+msgstr "සාප්පුවේ පිළිතුර කියවිය නොහැකි විය. පසුව නැවත උත්සාහ කරන්න."
+
+#: extension/stage/stage-update.js:87
+#, stage-format
+msgid "Stage OS {version} is the newest."
+msgstr "Stage OS {version} අලුත්ම එකයි."
+
+#: extension/stage/stage-update.js:91 extension/stage/stage-update.js:166
+msgid "The shop is not reached. Check the internet connection."
+msgstr "සාප්පුව වෙත ළඟා විය නොහැක. අන්තර්ජාල සම්බන්ධතාව පරීක්ෂා කරන්න."
+
+#: extension/stage/stage-update.js:141
+msgid "The shop did not give the file. Try again later."
+msgstr "සාප්පුව ගොනුව නොදුන්නේය. පසුව නැවත උත්සාහ කරන්න."
+
+#: extension/stage/stage-update.js:158
+msgid "The download was damaged. Try again."
+msgstr "බාගැනීමට හානි වී තිබිණි. නැවත උත්සාහ කරන්න."
+
+#. the system monitor's rows: the processor (CPU), the memory, the disk and the network
+#: extension/sysmon.js:240 extension/sysmon.js:290
+msgid "CPU"
+msgstr "CPU"
+
+#: extension/sysmon.js:244
+msgid "Disk"
+msgstr "තැටිය"
+
+#. the system monitor's network row; Net is its short form on a small card
+#: extension/sysmon.js:248
+msgid "Net"
+msgstr "ජාලය"
+
+#. the system monitor's network row; Net is its short form on a small card
+#: extension/sysmon.js:248
+msgid "Network"
+msgstr "ජාලය"
+
+#. the system monitor's ring on the bar: the memory in use (RAM)
+#: extension/sysmon.js:292
+msgid "RAM"
+msgstr "RAM"
+
+#. the system monitor on the bar, for screen readers; {cpu} and {memory} are percentages
+#: extension/sysmon.js:314
+#, stage-format
+msgid "System: CPU {cpu}%, memory {memory}%. Open for details"
+msgstr "පද්ධතිය: CPU {cpu}%, මතකය {memory}%. විස්තර සඳහා විවෘත කරන්න"
+
+#: extension/takeover/displays.js:43
+msgid "Open apps on this display, or Applications"
+msgstr "මෙම සංදර්ශකයේ විවෘත යෙදුම්, හෝ යෙදුම්"
+
+#: extension/takeover/items.js:62
+msgid "Stage: Applications"
+msgstr "Stage: යෙදුම්"
+
+#. on an app's menu in the bar: closes all its {n} windows here (one window says "Close window")
+#: extension/takeover/items.js:236 extension/takeover/previews.js:155 extension/world/tile.js:59
+msgid "Close window"
+msgstr "කවුළුව වසන්න"
+
+#. on an app's menu in the bar: closes all its {n} windows here (one window says "Close window")
+#: extension/takeover/items.js:236
+#, stage-format
+msgid "Close {n} window"
+msgid_plural "Close {n} windows"
+msgstr[0] "කවුළු {n} වසන්න"
+msgstr[1] "කවුළු {n} වසන්න"
+
+#: extension/takeover/items.js:301
+msgid "Search apps, files, settings, or ask Mantiq"
+msgstr "යෙදුම්, ගොනු, සැකසුම් සොයන්න, නැතහොත් Mantiq ගෙන් අසන්න"
+
+#: extension/takeover/items.js:304
+msgid "Search apps, files, settings"
+msgstr "යෙදුම්, ගොනු, සැකසුම් සොයන්න"
+
+#: extension/takeover/items.js:331 extension/takeover/items.js:344
+msgid "Ask Mantiq, or search apps, files and settings; or just start typing"
+msgstr "Mantiq ගෙන් අසන්න, හෝ යෙදුම්, ගොනු සහ සැකසුම් සොයන්න; නැතහොත් ටයිප් කිරීම අරඹන්න"
+
+#: extension/takeover/items.js:344
+msgid "Search apps, files and settings"
+msgstr "යෙදුම්, ගොනු සහ සැකසුම් සොයන්න"
+
+#: extension/takeover/previews.js:105
+#, stage-format
+msgid "Windows of {app}"
+msgstr "{app} හි කවුළු"
+
+#: extension/takeover/split-bar.js:128
+msgid "Super: Stage home; double click for Applications"
+msgstr "Super: Stage මුල් පිටුව; යෙදුම් සඳහා දෙවරක් ක්ලික් කරන්න"
+
+#: extension/takeover/split-bar.js:230 extension/takeover/split-bar.js:259
+msgid "Other extensions"
+msgstr "වෙනත් දිගු"
+
+#: extension/takeover/split-bar.js:255
+#, stage-format
+msgid "Other extensions: {n}"
+msgstr "වෙනත් දිගු: {n}"
+
+#: extension/takeover/split-bar.js:292
+#, stage-format
+msgid "Unpin {name} from the bar"
+msgstr "{name} තීරුවෙන් ඉවත් කරන්න"
+
+#: extension/takeover/split-bar.js:292
+#, stage-format
+msgid "Pin {name} to the bar"
+msgstr "{name} තීරුවට අමුණන්න"
+
+#: extension/takeover/split-bar.js:339
+#, stage-format
+msgid "{n} pinned to the bar: unpin one to pin another"
+msgid_plural "{n} pinned to the bar: unpin one to pin another"
+msgstr[0] "තීරුවට {n}ක් අමුණා ඇත: තවත් එකක් ඇමිණීමට එකක් ඉවත් කරන්න"
+msgstr[1] "තීරුවට {n}ක් අමුණා ඇත: තවත් එකක් ඇමිණීමට එකක් ඉවත් කරන්න"
+
+#: extension/takeover/split-bar.js:340
+#, stage-format
+msgid "Pin up to {n} to sit in the bar"
+msgid_plural "Pin up to {n} to sit in the bar"
+msgstr[0] "තීරුවේ තැබීමට {n}ක් දක්වා අමුණන්න"
+msgstr[1] "තීරුවේ තැබීමට {n}ක් දක්වා අමුණන්න"
+
+#: extension/takeover/welcome-card.js:44
+#, stage-format
+msgid "What’s new in Stage OS {version}"
+msgstr "Stage OS {version} හි අලුත් දේ"
+
+#. the welcome or what's-new card: the previous slide
+#: extension/takeover/welcome-card.js:68
+msgid "Back"
+msgstr "ආපසු"
+
+#. over the welcome card's picture: which slide this is ("Welcome · 2 of 6"), in capitals as shown
+#: extension/takeover/welcome-card.js:112
+#, stage-format
+msgid "Welcome · {n} of {total}"
+msgstr "සාදරයෙන් පිළිගනිමු · {total} න් {n}"
+
+#. over the what's-new card's picture ("What's new in 1.2.30 · 2 of 4"), in capitals as shown
+#: extension/takeover/welcome-card.js:114
+#, stage-format
+msgid "What’s new in {version} · {n} of {total}"
+msgstr "{version} හි අලුත් · {total} න් {n}"
+
+#. the welcome card's last button (after the first install, after an update): it closes the card for good
+#: extension/takeover/welcome-card.js:121
+msgid "Start using Stage OS"
+msgstr "Stage OS භාවිතය අරඹන්න"
+
+#. the welcome card's last button (after the first install, after an update): it closes the card for good
+#: extension/takeover/welcome-card.js:121
+msgid "Finish"
+msgstr "නිම කරන්න"
+
+#. the welcome card's button to the next slide
+#: extension/takeover/welcome-card.js:123
+msgctxt "button"
+msgid "Next"
+msgstr "ඊළඟ"
+
+#. clipboard-history is the setting's name: keep it as it is
+#: extension/tools/tools.js:118
+msgid "Clipboard history is off (the setting clipboard-history)"
+msgstr "පසුරු පුවරු ඉතිහාසය අක්‍රියයි (clipboard-history සැකසුම)"
+
+#: extension/tools/tools.js:121
+msgid "Nothing copied has those words"
+msgstr "පිටපත් කළ කිසිවක එම වචන නැත"
+
+#: extension/tools/tools.js:121
+msgid "Nothing copied yet. Copy something and it shows here"
+msgstr "තවම කිසිවක් පිටපත් කර නැත. යමක් පිටපත් කළ විට මෙහි පෙන්වයි"
+
+#: extension/tools/tools.js:175
+msgid "No emoji by that name"
+msgstr "එම නමින් ඉමොජියක් නැත"
+
+#: extension/tools/tools.js:175
+#, stage-format
+msgid "No emoji list on this computer ({file})"
+msgstr "මෙම පරිගණකයේ ඉමොජි ලැයිස්තුවක් නැත ({file})"
+
+#: extension/tools/tools.js:189
+msgid "Smileys and people"
+msgstr "සිනා මුහුණු සහ මිනිසුන්"
+
+#: extension/tools/tools.js:230
+msgid "No keys with those words"
+msgstr "එම වචන සහිත යතුරු නැත"
+
+#: extension/tools/tools.js:256
+msgid "Clipboard"
+msgstr "පසුරු පුවරුව"
+
+#: extension/tools/tools.js:256
+msgid "Search what you copied"
+msgstr "ඔබ පිටපත් කළ දේ සොයන්න"
+
+#. the clipboard history's hint: the keys and what they do (Ctrl+P pins the chosen copy)
+#: extension/tools/tools.js:258
+msgid "Enter pastes · Ctrl+P pins · Delete forgets · Esc closes"
+msgstr "Enter අලවයි · Ctrl+P අමුණයි · Delete අමතක කරයි · Esc වසයි"
+
+#. the emoji picker's search field; emoji are found by their English names (Unicode's)
+#: extension/tools/tools.js:262
+msgid "Search emoji: heart, thumbs up, moon"
+msgstr "ඉමොජි සොයන්න: heart, thumbs up, moon"
+
+#. the keys sheet: a list of the keyboard shortcuts
+#: extension/tools/tools.js:265
+msgid "Keys"
+msgstr "යතුරු"
+
+#. the keys sheet: a list of the keyboard shortcuts
+#: extension/tools/tools.js:265
+msgid "Search the keys"
+msgstr "යතුරු සොයන්න"
+
+#. Settings → Keyboard is GNOME Settings' Keyboard page: use GNOME's own words for it
+#: extension/tools/tools.js:267
+msgid "The keys as they are set now; change GNOME's in Settings → Keyboard"
+msgstr "දැන් සකසා ඇති යතුරු; GNOME හි ඒවා සැකසුම් → යතුරුපුවරුව තුළ වෙනස් කරන්න"
+
+#. the names of Stage OS's player window (a video) and of its viewer window (documents, pictures)
+#: extension/viewer/app.js:51 extension/viewer/app.js:54 extension/viewer/app.js:129 extension/windows/application-places.js:32
+msgid "Now playing"
+msgstr "දැන් ධාවනය වේ"
+
+#. the names of Stage OS's player window (a video) and of its viewer window (documents, pictures)
+#: extension/viewer/app.js:51 extension/viewer/app.js:54
+msgid "Stage viewer"
+msgstr "Stage දසුන්කරණය"
+
+#. the player window's title; {title} is the video's title
+#: extension/viewer/app.js:129
+#, stage-format
+msgid "Now playing · {title}"
+msgstr "දැන් ධාවනය වේ · {title}"
+
+#: extension/windows/magnetic.js:234
+msgid "The tiles are still arranging."
+msgstr "ටයිල් තවම පිළිවෙළ වෙමින් පවතී."
+
+#: extension/windows/magnetic.js:236
+msgid "No room for more tiles."
+msgstr "තවත් ටයිල් සඳහා ඉඩ නැත."
+
+#: extension/windows/magnetic.js:237
+msgid "One of those windows is no longer available."
+msgstr "එම කවුළුවලින් එකක් තවදුරටත් නොමැත."
+
+#: extension/windows/magnetic.js:238
+msgid "Separate this window before attaching it elsewhere."
+msgstr "වෙනත් තැනකට ඇමිණීමට පෙර මෙම කවුළුව වෙන් කරන්න."
+
+#: extension/windows/magnetic.js:261
+msgid "The drag was canceled."
+msgstr "ඇදීම අවලංගු විය."
+
+#: extension/windows/magnetic.js:265
+msgid "These apps need more room to tile together."
+msgstr "මෙම යෙදුම් එක්ව ටයිල් කිරීමට තවත් ඉඩ අවශ්‍යයි."
+
+#: extension/windows/magnetic.js:451
+#, stage-format
+msgid "{name} needs more room; its windows were restored"
+msgstr "{name} ට තවත් ඉඩ අවශ්‍යයි; එහි කවුළු යළි පිහිටුවන ලදී"
+
+#: extension/windows/magnetic.js:488
+msgid "Drag tiled apps to another display"
+msgstr "ටයිල් කළ යෙදුම් වෙනත් සංදර්ශකයකට අදින්න"
+
+#: extension/windows/magnetic.js:511
+msgid "Resize columns between tiled apps; use arrow keys"
+msgstr "ටයිල් කළ යෙදුම් අතර තීරු ප්‍රමාණය වෙනස් කරන්න; ඊතල යතුරු භාවිත කරන්න"
+
+#: extension/windows/magnetic.js:511
+msgid "Resize rows between tiled apps; use arrow keys"
+msgstr "ටයිල් කළ යෙදුම් අතර පේළි ප්‍රමාණය වෙනස් කරන්න; ඊතල යතුරු භාවිත කරන්න"
+
+#: extension/windows/magnetic.js:548
+msgid "These apps need more room"
+msgstr "මෙම යෙදුම්වලට තවත් ඉඩ අවශ්‍යයි"
+
+#. stands for a window with no name, in "Snap “this window”"
+#: extension/windows/snap.js:113
+msgid "this window"
+msgstr "මෙම කවුළුව"
+
+#: extension/windows/snap.js:149
+msgid "Focus a window first, then snap it"
+msgstr "පළමුව කවුළුවක් නාභිගත කර, පසුව ස්නැප් කරන්න"
+
+#: extension/windows/snap.js:152
+#, stage-format
+msgid "Snap “{name}”"
+msgstr "“{name}” ස්නැප් කරන්න"
+
+#: extension/windows/snap.js:153
+msgid "Pick where it goes. The other places are filled next."
+msgstr "එය යන තැන තෝරන්න. අනෙක් තැන් ඊළඟට පිරවේ."
+
+#. snap assist's question; {zone} is where the window goes (left half, top right, …)
+#: extension/windows/snap.js:193
+#, stage-format
+msgid "Choose a window for the {zone}"
+msgstr "{zone} සඳහා කවුළුවක් තෝරන්න"
+
+#. snap assist's question; {zone} is where the window goes (left half, top right, …)
+#: extension/windows/snap.js:193
+msgid "Esc leaves it empty"
+msgstr "Esc එය හිස්ව තබයි"
+
+#: extension/windows/views.js:83
+#, stage-format
+msgid "Saved “{name}” · {n} window"
+msgid_plural "Saved “{name}” · {n} windows"
+msgstr[0] "“{name}” සුරැකිණි · කවුළු {n}"
+msgstr[1] "“{name}” සුරැකිණි · කවුළු {n}"
+
+#: extension/windows/views.js:89
+#, stage-format
+msgid "Forgot “{name}”"
+msgstr "“{name}” අමතක කළා"
+
+#. a saved window view being brought back: its name in quotation marks (use your language's own)
+#: extension/windows/views.js:122
+#, stage-format
+msgid "“{name}”"
+msgstr "“{name}”"
+
+#. a card's footer: how long it has waited for the user; {time} is a short time ("2 h")
+#: extension/world/card.js:142
+#, stage-format
+msgid "waiting {time}"
+msgstr "{time} රැඳී සිටී"
+
+#. a card's state, small at its top right: it waits for the user ("needs you") or is only there to read ("reference")
+#: extension/world/card.js:146 extension/world/topbar.js:57
+msgid "needs you"
+msgstr "ඔබ අවශ්‍යයි"
+
+#. a card's state, small at its top right: it waits for the user ("needs you") or is only there to read ("reference")
+#: extension/world/card.js:146
+msgid "reference"
+msgstr "යොමු"
+
+#. a screen reader's name for an item a summary card lists; {item} is its words
+#: extension/world/card.js:190
+#, stage-format
+msgid "Open: {item}"
+msgstr "විවෘත කරන්න: {item}"
+
+#. a card's progress: {done} of its {n} steps are done ("6 / 8 steps")
+#: extension/world/card.js:231
+#, stage-format
+msgid "{done} / {n} steps"
+msgid_plural "{done} / {n} steps"
+msgstr[0] "පියවර {done} / {n}"
+msgstr[1] "පියවර {done} / {n}"
+
+#. a card's current step, under its progress; {step} is the step's words (from Mantiq)
+#: extension/world/card.js:236
+#, stage-format
+msgid "blocked: {step}"
+msgstr "අවහිරයි: {step}"
+
+#. a card's current step, under its progress; {step} is the step's words (from Mantiq)
+#: extension/world/card.js:236
+#, stage-format
+msgid "now: {step}"
+msgstr "දැන්: {step}"
+
+#. a card's button back to the summary card it was opened from; keep the ‹ arrow
+#: extension/world/card.js:264
+msgid "‹  Back"
+msgstr "‹  ආපසු"
+
+#. a card's button once its tap has gone to Mantiq; keep the ✓ at the start
+#: extension/world/card.js:385
+msgid "✓ Sent"
+msgstr "✓ යැවිණි"
+
+#. a screen reader's name for an old card shown as a dot; {title} is the card's title, {age} how old it is; a click grows the dot back into its card
+#: extension/world/card.js:468
+#, stage-format
+msgid "{title}, {age}. Grow it back"
+msgstr "{title}, {age}. නැවත විහිදන්න"
+
+#. a chip at the screen's edge that flies the view to a place; {place} is its name
+#: extension/world/compass.js:38
+#, stage-format
+msgid "Fly to {place}, {n} items"
+msgid_plural "Fly to {place}, {n} items"
+msgstr[0] "{place} වෙත යන්න, අයිතම {n}"
+msgstr[1] "{place} වෙත යන්න, අයිතම {n}"
+
+#: extension/world/compass.js:39
+#, stage-format
+msgid "Fly to {place}"
+msgstr "{place} වෙත යන්න"
+
+#: extension/world/displays.js:192
+msgid "Move to this display"
+msgstr "මෙම සංදර්ශකයට ගෙන යන්න"
+
+#: extension/world/displays.js:192
+#, stage-format
+msgid "Move to display {n}"
+msgstr "සංදර්ශකය {n} වෙත ගෙන යන්න"
+
+#: extension/world/history-panel.js:55 extension/world/history-panel.js:56
+msgid "Search every day"
+msgstr "සෑම දිනකම සොයන්න"
+
+#: extension/world/history-panel.js:64
+msgid "More days above"
+msgstr "ඉහළින් තවත් දින"
+
+#: extension/world/history-panel.js:65
+msgid "More days below"
+msgstr "පහළින් තවත් දින"
+
+#. two lines under History's list of days
+#: extension/world/history-panel.js:68
+msgid ""
+"Kept by Mantiq on this computer\n"
+"Last 14 days"
+msgstr ""
+"Mantiq මෙම පරිගණකයේ තබාගත්\n"
+"පසුගිය දින 14"
+
+#: extension/world/history-panel.js:82 extension/world/history-panel.js:83
+msgid "Find in this day"
+msgstr "මෙම දිනයේ සොයන්න"
+
+#: extension/world/history-panel.js:93
+msgid "Close History"
+msgstr "ඉතිහාසය වසන්න"
+
+#: extension/world/history-panel.js:104
+msgid "Carry on where you left off:"
+msgstr "නතර කළ තැනින් දිගටම කරගෙන යන්න:"
+
+#: extension/world/history-panel.js:105 extension/world/history-panel.js:105
+msgid "Continue in the Ask bar"
+msgstr "ඇසීම් තීරුවේ දිගටම කරගෙන යන්න"
+
+#. History's keys: the arrow keys change the day, Ctrl F finds, Esc closes; keep the key names
+#: extension/world/history-panel.js:108
+msgid "↑ ↓ days · Ctrl F find · Esc close"
+msgstr "↑ ↓ දින · Ctrl F සොයන්න · Esc වසන්න"
+
+#. Search every day found nothing; {words} is what the user typed
+#: extension/world/history-panel.js:170
+msgid "Looking…"
+msgstr "සොයමින්…"
+
+#. Search every day found nothing; {words} is what the user typed
+#: extension/world/history-panel.js:170
+#, stage-format
+msgid "No day has “{words}”."
+msgstr "කිසිදු දිනයක “{words}” නැත."
+
+#. beside a day in History's list while searching every day: how many times the words are in it
+#: extension/world/history-panel.js:181
+#, stage-format
+msgid "{n} found"
+msgid_plural "{n} found"
+msgstr[0] "{n}ක් හමු විය"
+msgstr[1] "{n}ක් හමු විය"
+
+#: extension/world/history-panel.js:205
+msgid "Nothing said on this day."
+msgstr "මෙම දිනයේ කිසිවක් කියා නැත."
+
+#: extension/world/history-panel.js:205
+msgid "Mantiq's Stage is not reached."
+msgstr "Mantiq හි Stage වෙත ළඟා විය නොහැක."
+
+#: extension/world/history-panel.js:208 extension/world/history-panel.js:208
+msgid "Go to Today"
+msgstr "අද වෙත යන්න"
+
+#: extension/world/history-panel.js:237
+#, stage-format
+msgid "Go to the card {title}"
+msgstr "{title} කාඩ්පත වෙත යන්න"
+
+#. a button on a message in History: copy its words
+#: extension/world/history-panel.js:256 extension/world/history-panel.js:263 extension/world/settings-panel.js:864
+msgid "Copy"
+msgstr "පිටපත් කරන්න"
+
+#. the Copy button once the code is on the clipboard
+#: extension/world/history-panel.js:258 extension/world/settings-panel.js:867
+msgid "Copied"
+msgstr "පිටපත් විය"
+
+#: extension/world/history-panel.js:259
+msgid "Copy this message"
+msgstr "මෙම පණිවිඩය පිටපත් කරන්න"
+
+#: extension/world/history-panel.js:261
+msgid "Ask again"
+msgstr "නැවත අසන්න"
+
+#: extension/world/history-panel.js:261
+msgid "Ask this again"
+msgstr "මෙය නැවත අසන්න"
+
+#. the Memory place's heading, in capitals (what Mantiq remembers)
+#: extension/world/memory.js:35
+msgid "MEMORY"
+msgstr "මතකය"
+
+#: extension/world/memory.js:37 extension/world/memory.js:37
+msgid "Search what I remember"
+msgstr "මට මතක දේ තුළ සොයන්න"
+
+#. a button: search Mantiq's memory for the words typed
+#: extension/world/memory.js:47 extension/world/settings-panel.js:1600
+msgid "Search"
+msgstr "සොයන්න"
+
+#: extension/world/memory.js:55
+msgid "Loading memory…"
+msgstr "මතකය පූරණය වේ…"
+
+#: extension/world/memory.js:70
+#, stage-format
+msgid "{n} things remembered"
+msgid_plural "{n} things remembered"
+msgstr[0] "දේවල් {n}ක් මතකයේ"
+msgstr[1] "දේවල් {n}ක් මතකයේ"
+
+#: extension/world/memory.js:70
+msgid "Nothing remembered yet"
+msgstr "තවම කිසිවක් මතකයේ නැත"
+
+#: extension/world/memory.js:75
+msgid "Memory is not reachable. Reopen this place to try again."
+msgstr "මතකය වෙත ළඟා විය නොහැක. නැවත උත්සාහයට මෙම ස්ථානය නැවත විවෘත කරන්න."
+
+#. a heading in the Memory place, in capitals: a small map of what Mantiq remembers
+#: extension/world/memory.js:84
+msgid "THE MAP"
+msgstr "සිතියම"
+
+#. a screen reader's name for an area of the memory map; {zone} is its name
+#: extension/world/memory.js:111
+#, stage-format
+msgid "{zone}: {n} things. Open the map"
+msgid_plural "{zone}: {n} things. Open the map"
+msgstr[0] "{zone}: දේවල් {n}. සිතියම විවෘත කරන්න"
+msgstr[1] "{zone}: දේවල් {n}. සිතියම විවෘත කරන්න"
+
+#. headings in the Memory place, in capitals: what Mantiq learned lately, and the people it knows
+#: extension/world/memory.js:116
+msgid "LEARNED LATELY"
+msgstr "මෑතකදී ඉගෙනගත්"
+
+#. headings in the Memory place, in capitals: what Mantiq learned lately, and the people it knows
+#: extension/world/memory.js:116
+msgid "Nothing dated yet"
+msgstr "තවම දිනයක් සහිත කිසිවක් නැත"
+
+#: extension/world/memory.js:117
+msgid "PEOPLE"
+msgstr "පුද්ගලයන්"
+
+#: extension/world/memory.js:117
+msgid "No people yet"
+msgstr "තවම පුද්ගලයන් නැත"
+
+#: extension/world/memory.js:131
+msgid "Searching…"
+msgstr "සොයමින්…"
+
+#. a heading in capitals over what a memory search found; {words} is what the user typed
+#: extension/world/memory.js:141
+#, stage-format
+msgid "RESULTS · {words}"
+msgstr "ප්‍රතිඵල · {words}"
+
+#: extension/world/memory.js:143
+msgid "Memory search is not reachable"
+msgstr "මතක සෙවුම නොමැත"
+
+#: extension/world/memory.js:143
+msgid "No matching memories"
+msgstr "ගැළපෙන මතක නැත"
+
+#. a small arrow over a list that scrolls (its name for screen readers): more rows above
+#: extension/world/scroll-arrows.js:39
+msgid "More above"
+msgstr "ඉහළින් තවත්"
+
+#. a small arrow over a list that scrolls (its name for screen readers): more rows below
+#: extension/world/scroll-arrows.js:41
+msgid "More below"
+msgstr "පහළින් තවත්"
+
+#. words Settings' search finds the Places section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:76
+msgid "needs you today in motion projects found library memory running apps applications world"
+msgstr "අවශ්‍ය අද ක්‍රියාත්මක ව්‍යාපෘති හමු පුස්තකාලය මතකය ධාවනය යෙදුම් ලෝකය"
+
+#. words Settings' search finds the Look section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:78
+msgid "theme dark light panels transparent solid accent colour color background wallpaper stars drift motion animation app switch fly slide"
+msgstr "තේමාව අඳුරු ලා පුවරු විනිවිද ඝන උද්දීපන වර්ණ පසුබිම බිතුපත තාරකා පාවීම චලනය සජීවිකරණ යෙදුම් මාරු පියාසර ස්ලයිඩ්"
+
+#. words Settings' search finds the Bar and apps section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:80
+msgid "bar layout centred edge system monitor cpu memory app strip dock pinned running side icon size super key home"
+msgstr "තීරුව පිරිසැලසුම මැද දාරය පද්ධති නිරීක්ෂකය cpu මතකය යෙදුම් පටිය ඩොක් ඇමිණූ ධාවනය පැත්ත නිරූපකය ප්‍රමාණය super යතුර මුල්"
+
+#. words Settings' search finds the Touchpad section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:82
+msgid "swipe three fingers gestures"
+msgstr "ස්වයිප් ඇඟිලි තුනක් අභිනය"
+
+#. words Settings' search finds the Displays section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:84
+msgid "monitor screen main second other"
+msgstr "මොනිටරය තිරය ප්‍රධාන දෙවන වෙනත්"
+
+#. words Settings' search finds the Add-ons section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:86
+msgid "add-ons media notifications bell clipboard magnetic tiling weather agenda watchlist"
+msgstr "ඇතුළත් මාධ්‍ය දැනුම්දීම් සීනුව පසුරු පුවරුව චුම්බක ටයිල් කාලගුණය න්‍යාය පත්‍රය නිරීක්ෂණ ලැයිස්තුව"
+
+#. words Settings' search finds the Privacy section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:88
+msgid "updates check download version error reports"
+msgstr "යාවත්කාලීන පරීක්ෂා බාගැනීම අනුවාදය දෝෂ වාර්තා"
+
+#. words Settings' search finds Mantiq's AI engines section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:90
+msgid "ai engines provider model key second engine claude chatgpt ollama"
+msgstr "ai එන්ජින් සපයන්නා ආකෘතිය යතුර දෙවන එන්ජිම claude chatgpt ollama"
+
+#. words Settings' search finds the Get Mantiq section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:92
+msgid "mantiq key install licence get"
+msgstr "mantiq යතුර ස්ථාපනය බලපත්‍රය ලබාගන්න"
+
+#: extension/world/settings-panel.js:97 extension/world/settings-panel.js:98
+msgid "AI engines"
+msgstr "AI එන්ජින්"
+
+#: extension/world/settings-panel.js:97 extension/world/settings-panel.js:99
+msgid "Voice"
+msgstr "හඬ"
+
+#: extension/world/settings-panel.js:97
+msgid "Mail and calendar"
+msgstr "තැපෑල සහ දින දර්ශනය"
+
+#: extension/world/settings-panel.js:97
+msgid "My day"
+msgstr "මගේ දවස"
+
+#: extension/world/settings-panel.js:98
+msgid "Claude, ChatGPT, an API key or a model on this computer."
+msgstr "Claude, ChatGPT, API යතුරක් හෝ මෙම පරිගණකයේ ආකෘතියක්."
+
+#: extension/world/settings-panel.js:99
+msgid "Talk to it; it can speak up when something moves."
+msgstr "එයට කතා කරන්න; යමක් වෙනස් වූ විට එයට හඬින් කිව හැක."
+
+#: extension/world/settings-panel.js:100
+msgid "Mail and accounts"
+msgstr "තැපෑල සහ ගිණුම්"
+
+#: extension/world/settings-panel.js:100
+msgid "It watches your mailboxes and tells you what matters."
+msgstr "එය ඔබගේ තැපැල් පෙට්ටි නිරීක්ෂණය කර වැදගත් දේ කියයි."
+
+#: extension/world/settings-panel.js:101
+msgid "Routines"
+msgstr "චර්යා"
+
+#: extension/world/settings-panel.js:101
+msgid "A morning brief and a weekly review."
+msgstr "උදෑසන සාරාංශයක් සහ සතිපතා සමාලෝචනයක්."
+
+#: extension/world/settings-panel.js:102
+msgid "Places in the world"
+msgstr "ලෝකයේ ස්ථාන"
+
+#: extension/world/settings-panel.js:102
+msgid "Needs you, Today, In motion, Projects, Found, Library, Memory."
+msgstr "ඔබ අවශ්‍යයි, අද, ක්‍රියාත්මක, ව්‍යාපෘති, හමු වූ, පුස්තකාලය, මතකය."
+
+#: extension/world/settings-panel.js:103
+msgid "Asks before acting"
+msgstr "ක්‍රියා කිරීමට පෙර අසයි"
+
+#: extension/world/settings-panel.js:103
+msgid "Nothing happens without your Approve."
+msgstr "ඔබගේ අනුමැතිය නොමැතිව කිසිවක් සිදු නොවේ."
+
+#. a tag on an add-on in Settings: it shows in Now (the quick panel); keep it short
+#: extension/world/settings-panel.js:107
+msgid "NOW"
+msgstr "NOW"
+
+#. a tag on an add-on in Settings: it shows on the bar; keep it short
+#: extension/world/settings-panel.js:109
+msgid "BAR"
+msgstr "තීරුව"
+
+#. a tag on an add-on in Settings: it works with a keyboard shortcut; keep it short
+#: extension/world/settings-panel.js:111
+msgid "KEYS"
+msgstr "යතුරු"
+
+#. a tag on an add-on in Settings: it works in the zoomable world; keep it short
+#: extension/world/settings-panel.js:113
+msgid "WORLD"
+msgstr "ලෝකය"
+
+#. a tag on an add-on in Settings: it is a widget on Home; keep it short
+#: extension/world/settings-panel.js:115
+msgid "WIDGET"
+msgstr "විජට්"
+
+#. a tag on an add-on in Settings: it is a place in the world; keep it short
+#: extension/world/settings-panel.js:117
+msgid "PLACE"
+msgstr "ස්ථානය"
+
+#: extension/world/settings-panel.js:136 extension/world/settings-panel.js:137
+msgid "Search settings"
+msgstr "සැකසුම් සොයන්න"
+
+#: extension/world/settings-panel.js:150
+msgid "More settings above"
+msgstr "ඉහළින් තවත් සැකසුම්"
+
+#: extension/world/settings-panel.js:151
+msgid "More settings below"
+msgstr "පහළින් තවත් සැකසුම්"
+
+#. a heading in Settings' side list, in capitals: Stage OS's own sections (Stage OS is a name)
+#: extension/world/settings-panel.js:159
+msgid "STAGE OS · THE DESKTOP"
+msgstr "STAGE OS · ඩෙස්ක්ටොප්"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1117
+msgid "Places"
+msgstr "ස්ථාන"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1138
+msgid "Look"
+msgstr "පෙනුම"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1211
+msgid "Bar and apps"
+msgstr "තීරුව සහ යෙදුම්"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1689
+msgid "Touchpad"
+msgstr "ස්පර්ශ පුවරුව"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1713
+msgid "Displays"
+msgstr "සංදර්ශක"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1751
+msgid "Add-ons"
+msgstr "ඇතුළත් කිරීම්"
+
+#: extension/world/settings-panel.js:177
+msgid "Made by Invoxity Inc."
+msgstr "Invoxity Inc. විසින් නිපදවන ලදී"
+
+#: extension/world/settings-panel.js:181
+msgid "Stage OS · development copy"
+msgstr "Stage OS · සංවර්ධන පිටපත"
+
+#: extension/world/settings-panel.js:192
+#, stage-format
+msgid "Write to support: {email}"
+msgstr "සහායට ලියන්න: {email}"
+
+#: extension/world/settings-panel.js:193
+msgid "The Invoxity website, opens a page"
+msgstr "Invoxity වෙබ් අඩවිය, පිටුවක් විවෘත කරයි"
+
+#: extension/world/settings-panel.js:221
+msgid "Close Settings"
+msgstr "සැකසුම් වසන්න"
+
+#. a heading in Settings' side list, in capitals: Mantiq's sections (Mantiq is a name)
+#: extension/world/settings-panel.js:297
+msgid "MANTIQ · THE ASSISTANT"
+msgstr "MANTIQ · සහායක"
+
+#: extension/world/settings-panel.js:309 extension/world/settings-panel.js:1277
+msgid "Mantiq and AI"
+msgstr "Mantiq සහ AI"
+
+#: extension/world/settings-panel.js:313 extension/world/settings-panel.js:488 extension/world/world.js:136 extension/world/world.js:140 extension/world/world.js:1035
+msgid "Get Mantiq"
+msgstr "Mantiq ලබාගන්න"
+
+#: extension/world/settings-panel.js:454
+#, stage-format
+msgid "Mantiq {version} is ready"
+msgstr "Mantiq {version} සූදානම්"
+
+#: extension/world/settings-panel.js:455
+#, stage-format
+msgid "You have {version}. Your memory, settings and licence stay."
+msgstr "ඔබ සතුව {version} ඇත. ඔබගේ මතකය, සැකසුම් සහ බලපත්‍රය පවතී."
+
+#: extension/world/settings-panel.js:456
+msgid "Your memory, settings and licence stay."
+msgstr "ඔබගේ මතකය, සැකසුම් සහ බලපත්‍රය පවතී."
+
+#: extension/world/settings-panel.js:457 extension/world/settings-panel.js:457 extension/world/settings-panel.js:481 extension/world/settings-panel.js:481
+#, stage-format
+msgid "Update Mantiq to {version}"
+msgstr "Mantiq {version} වෙත යාවත්කාලීන කරන්න"
+
+#: extension/world/settings-panel.js:467
+#, stage-format
+msgid "Updating Mantiq: {pct}%"
+msgstr "Mantiq යාවත්කාලීන වේ: {pct}%"
+
+#. Mantiq's update is running (a row in Settings)
+#: extension/world/settings-panel.js:477
+msgid "Updating"
+msgstr "යාවත්කාලීන වේ"
+
+#. Mantiq's update is running (a row in Settings)
+#: extension/world/settings-panel.js:477
+msgid "You can close Settings: it goes on."
+msgstr "ඔබට සැකසුම් වැසිය හැක: එය දිගටම සිදු වේ."
+
+#. a button: it stops the update or install
+#: extension/world/settings-panel.js:479
+msgid "Stop updating Mantiq"
+msgstr "Mantiq යාවත්කාලීන කිරීම නවත්වන්න"
+
+#: extension/world/settings-panel.js:489
+msgid "Mantiq isn't answering on this computer. Enter your Mantiq key to reinstall it: your memory, settings and licence stay."
+msgstr "මෙම පරිගණකයේ Mantiq පිළිතුරු දෙන්නේ නැත. එය නැවත ස්ථාපනයට ඔබගේ Mantiq යතුර ඇතුළත් කරන්න: ඔබගේ මතකය, සැකසුම් සහ බලපත්‍රය පවතී."
+
+#: extension/world/settings-panel.js:490
+msgid "Your assistant, on this computer. Stage OS is free and works without it."
+msgstr "මෙම පරිගණකයේ ඔබගේ සහායක. Stage OS නොමිලේ වන අතර එය නොමැතිවද ක්‍රියා කරයි."
+
+#: extension/world/settings-panel.js:502 extension/world/settings-panel.js:511 extension/world/settings-panel.js:511
+msgid "Reinstall Mantiq"
+msgstr "Mantiq නැවත ස්ථාපනය කරන්න"
+
+#: extension/world/settings-panel.js:502
+msgid "Have a Mantiq key?"
+msgstr "Mantiq යතුරක් තිබේද?"
+
+#: extension/world/settings-panel.js:503
+msgid "Enter it and Mantiq installs here: downloaded from account.invoxity.com, checked, and installed for you alone, without an admin password."
+msgstr "එය ඇතුළත් කළ විට Mantiq මෙහි ස්ථාපනය වේ: account.invoxity.com වෙතින් බාගත කර, පරීක්ෂා කර, පරිපාලක මුරපදයකින් තොරව ඔබට පමණක් ස්ථාපනය කෙරේ."
+
+#: extension/world/settings-panel.js:510
+msgid "Downloaded from account.invoxity.com, checked, and installed for you alone, without an admin password."
+msgstr "account.invoxity.com වෙතින් බාගත කර, පරීක්ෂා කර, පරිපාලක මුරපදයකින් තොරව ඔබට පමණක් ස්ථාපනය කෙරේ."
+
+#: extension/world/settings-panel.js:511 extension/world/settings-panel.js:511
+msgid "Install Mantiq"
+msgstr "Mantiq ස්ථාපනය කරන්න"
+
+#: extension/world/settings-panel.js:512
+msgid "Another key"
+msgstr "වෙනත් යතුරක්"
+
+#: extension/world/settings-panel.js:512 extension/world/settings-panel.js:512
+msgid "Use another key"
+msgstr "වෙනත් යතුරක් භාවිත කරන්න"
+
+#: extension/world/settings-panel.js:517
+msgid "Paste your Mantiq key"
+msgstr "ඔබගේ Mantiq යතුර අලවන්න"
+
+#: extension/world/settings-panel.js:517
+msgid "Mantiq key"
+msgstr "Mantiq යතුර"
+
+#. a button beside the Mantiq key: it checks the key with the shop
+#: extension/world/settings-panel.js:525
+msgid "Check"
+msgstr "පරීක්ෂා කරන්න"
+
+#. a button beside the Mantiq key: it checks the key with the shop
+#: extension/world/settings-panel.js:525
+msgid "Check this Mantiq key"
+msgstr "මෙම Mantiq යතුර පරීක්ෂා කරන්න"
+
+#: extension/world/settings-panel.js:526
+msgid "The key is checked with account.invoxity.com. It is not kept or shown here."
+msgstr "යතුර account.invoxity.com සමඟ පරීක්ෂා කෙරේ. එය මෙහි තබා නොගනී, පෙන්වන්නේද නැත."
+
+#: extension/world/settings-panel.js:538
+#, stage-format
+msgid "Installing Mantiq: {pct}%"
+msgstr "Mantiq ස්ථාපනය වේ: {pct}%"
+
+#. Mantiq's install is running (a row in Settings)
+#: extension/world/settings-panel.js:549
+msgid "Installing"
+msgstr "ස්ථාපනය වේ"
+
+#. Mantiq's install is running (a row in Settings)
+#: extension/world/settings-panel.js:549
+msgid "You can close Settings: it goes on, and the world shows how far it is."
+msgstr "ඔබට සැකසුම් වැසිය හැක: එය දිගටම සිදු වන අතර ලෝකය එහි ප්‍රගතිය පෙන්වයි."
+
+#: extension/world/settings-panel.js:550
+msgid "Stop installing Mantiq"
+msgstr "Mantiq ස්ථාපනය නවත්වන්න"
+
+#: extension/world/settings-panel.js:551
+msgid "No key yet?"
+msgstr "තවම යතුරක් නැද්ද?"
+
+#: extension/world/settings-panel.js:551
+msgid "Mantiq keys come from account.invoxity.com."
+msgstr "Mantiq යතුරු account.invoxity.com වෙතින් ලැබේ."
+
+#: extension/world/settings-panel.js:552
+msgid "Get Mantiq ↗"
+msgstr "Mantiq ලබාගන්න ↗"
+
+#: extension/world/settings-panel.js:552
+msgid "Get Mantiq, opens a page"
+msgstr "Mantiq ලබාගන්න, පිටුවක් විවෘත කරයි"
+
+#: extension/world/settings-panel.js:554
+msgid "What Mantiq adds"
+msgstr "Mantiq එක් කරන දේ"
+
+#: extension/world/settings-panel.js:670 extension/world/settings-panel.js:1281
+msgid "Reading the Stage…"
+msgstr "Stage කියවමින්…"
+
+#: extension/world/settings-panel.js:683 extension/world/settings-panel.js:1290
+msgid "Main engine"
+msgstr "ප්‍රධාන එන්ජිම"
+
+#: extension/world/settings-panel.js:683
+msgid "Show the main engine"
+msgstr "ප්‍රධාන එන්ජිම පෙන්වන්න"
+
+#: extension/world/settings-panel.js:683
+msgid "Second engine · on"
+msgstr "දෙවන එන්ජිම · සක්‍රිය"
+
+#: extension/world/settings-panel.js:683
+msgid "Second engine · off"
+msgstr "දෙවන එන්ජිම · අක්‍රිය"
+
+#: extension/world/settings-panel.js:683
+msgid "Show the second engine"
+msgstr "දෙවන එන්ජිම පෙන්වන්න"
+
+#: extension/world/settings-panel.js:751
+msgid "Not saved: a number, please."
+msgstr "සුරැකුණේ නැත: කරුණාකර අංකයක් දෙන්න."
+
+#. the name of the − button beside a number in Settings; {setting} is the setting's name
+#: extension/world/settings-panel.js:758
+#, stage-format
+msgid "{setting}: less"
+msgstr "{setting}: අඩු කරන්න"
+
+#. the name of the + button beside a number in Settings; {setting} is the setting's name
+#: extension/world/settings-panel.js:762
+#, stage-format
+msgid "{setting}: more"
+msgstr "{setting}: වැඩි කරන්න"
+
+#: extension/world/settings-panel.js:773 extension/world/settings-panel.js:967 extension/world/settings-panel.js:989 extension/world/settings-panel.js:1004
+#, stage-format
+msgid "Not saved: {reason}"
+msgstr "සුරැකුණේ නැත: {reason}"
+
+#: extension/world/settings-panel.js:773
+msgid "Not saved: not in the right form."
+msgstr "සුරැකුණේ නැත: නිවැරදි ආකාරයෙන් නොවේ."
+
+#. the hint in a time field: hours and minutes, typed as digits like 07:30
+#: extension/world/settings-panel.js:788
+msgid "HH:MM"
+msgstr "HH:MM"
+
+#: extension/world/settings-panel.js:793
+msgid "Not saved: a time as HH:MM, like 07:30."
+msgstr "සුරැකුණේ නැත: වේලාව HH:MM ලෙස, උදා. 07:30."
+
+#: extension/world/settings-panel.js:806
+msgid "Saved. Paste a new one to replace it"
+msgstr "සුරැකිණි. ප්‍රතිස්ථාපනයට අලුත් එකක් අලවන්න"
+
+#: extension/world/settings-panel.js:806
+msgid "Paste it here"
+msgstr "මෙහි අලවන්න"
+
+#: extension/world/settings-panel.js:809 extension/world/settings-panel.js:1514
+#, stage-format
+msgid "Save the {name}"
+msgstr "{name} සුරකින්න"
+
+#: extension/world/settings-panel.js:815
+#, stage-format
+msgid "{name}, opens a page"
+msgstr "{name}, පිටුවක් විවෘත කරයි"
+
+#. the name of the button that confirms an action in Settings; {action} is the action's name (Remove, Pause…)
+#: extension/world/settings-panel.js:839
+#, stage-format
+msgid "{action}: yes"
+msgstr "{action}: ඔව්"
+
+#: extension/world/settings-panel.js:868
+#, stage-format
+msgid "Copy {code}"
+msgstr "{code} පිටපත් කරන්න"
+
+#: extension/world/settings-panel.js:879 extension/world/settings-panel.js:1020
+msgid "Working…"
+msgstr "වැඩ කරමින්…"
+
+#: extension/world/settings-panel.js:882 extension/world/settings-panel.js:1025
+msgid "Did not work."
+msgstr "අසාර්ථක විය."
+
+#: extension/world/settings-panel.js:882 extension/world/settings-panel.js:1025
+msgid "Done."
+msgstr "හරි."
+
+#: extension/world/settings-panel.js:884 extension/world/settings-panel.js:1032 extension/world/settings-panel.js:1437
+#, stage-format
+msgid "Did not work: {reason}"
+msgstr "අසාර්ථක විය: {reason}"
+
+#: extension/world/settings-panel.js:951
+#, stage-format
+msgid "{field}: a time as HH:MM, like 07:30."
+msgstr "{field}: වේලාව HH:MM ලෙස, උදා. 07:30."
+
+#: extension/world/settings-panel.js:952
+#, stage-format
+msgid "{field}: not in the right form."
+msgstr "{field}: නිවැරදි ආකාරයෙන් නොවේ."
+
+#: extension/world/settings-panel.js:952
+#, stage-format
+msgid "{field}: please fill it in."
+msgstr "{field}: කරුණාකර පුරවන්න."
+
+#: extension/world/settings-panel.js:960 extension/world/settings-panel.js:997
+msgid "Checking…"
+msgstr "පරීක්ෂා කරමින්…"
+
+#: extension/world/settings-panel.js:965 extension/world/settings-panel.js:1001
+msgid "Saved."
+msgstr "සුරැකිණි."
+
+#: extension/world/settings-panel.js:1117
+msgid "What the world shows. Switch off what you don't use; nothing is deleted."
+msgstr "ලෝකය පෙන්වන දේ. ඔබ භාවිත නොකරන දේ අක්‍රිය කරන්න; කිසිවක් මැකෙන්නේ නැත."
+
+#. tags on a place in Settings, in capitals: it needs Mantiq / it cannot be switched off
+#: extension/world/settings-panel.js:1125
+msgid "WITH MANTIQ"
+msgstr "MANTIQ සමඟ"
+
+#. tags on a place in Settings, in capitals: it needs Mantiq / it cannot be switched off
+#: extension/world/settings-panel.js:1125
+msgid "ALWAYS ON"
+msgstr "නිතර සක්‍රිය"
+
+#: extension/world/settings-panel.js:1126
+#, stage-format
+msgid "Show {place}"
+msgstr "{place} පෙන්වන්න"
+
+#: extension/world/settings-panel.js:1131
+msgid "Always there"
+msgstr "නිතර ඇත"
+
+#: extension/world/settings-panel.js:1133
+msgid "From Mantiq"
+msgstr "Mantiq වෙතින්"
+
+#: extension/world/settings-panel.js:1138
+msgid "How Stage OS looks. Dark Style in Now switches it too."
+msgstr "Stage OS පෙනෙන අයුරු. Now හි අඳුරු විලාසයද එය මාරු කරයි."
+
+#: extension/world/settings-panel.js:1140
+msgid "Theme"
+msgstr "තේමාව"
+
+#. the theme's choices; Dark Style is GNOME's own switch of that name
+#: extension/world/settings-panel.js:1144
+msgid "Follow Dark Style"
+msgstr "අඳුරු විලාසය අනුගමනය"
+
+#. the theme's choices; Dark Style is GNOME's own switch of that name
+#: extension/world/settings-panel.js:1144
+msgid "Light"
+msgstr "ලා"
+
+#. the theme's choices; Dark Style is GNOME's own switch of that name
+#: extension/world/settings-panel.js:1144
+msgid "Dark"
+msgstr "අඳුරු"
+
+#: extension/world/settings-panel.js:1145
+#, stage-format
+msgid "Theme: {name}"
+msgstr "තේමාව: {name}"
+
+#. a card in Settings › Look: the panels' surfaces (solid or transparent)
+#: extension/world/settings-panel.js:1164
+msgid "Surfaces"
+msgstr "මතුපිට"
+
+#: extension/world/settings-panel.js:1165
+msgid "Panels"
+msgstr "පුවරු"
+
+#: extension/world/settings-panel.js:1165
+msgid "Transparent: the bar, cards, Now and menus let the background show through."
+msgstr "විනිවිද: තීරුව, කාඩ්පත්, Now සහ මෙනු හරහා පසුබිම පෙනේ."
+
+#: extension/world/settings-panel.js:1166
+msgid "Solid"
+msgstr "ඝන"
+
+#: extension/world/settings-panel.js:1166
+msgid "Transparent"
+msgstr "විනිවිද"
+
+#. a card in Settings › Look: the accent colour
+#: extension/world/settings-panel.js:1169
+msgid "Accent"
+msgstr "උද්දීපන වර්ණය"
+
+#: extension/world/settings-panel.js:1172
+#, stage-format
+msgid "Accent: {name}"
+msgstr "උද්දීපන වර්ණය: {name}"
+
+#: extension/world/settings-panel.js:1182
+msgid "What the accent colours"
+msgstr "උද්දීපන වර්ණය යෙදෙන දේ"
+
+#: extension/world/settings-panel.js:1182
+msgid "What needs you, Approve and the counts. Everything else stays grey."
+msgstr "ඔබ අවශ්‍ය දේ, අනුමත කරන්න සහ ගණන්. අනෙක් සියල්ල අළු පැහැයෙන් පවතී."
+
+#: extension/world/settings-panel.js:1183
+msgid "Background"
+msgstr "පසුබිම"
+
+#: extension/world/settings-panel.js:1187
+#, stage-format
+msgid "Background: {name}"
+msgstr "පසුබිම: {name}"
+
+#: extension/world/settings-panel.js:1199
+msgid "Drifts with the world"
+msgstr "ලෝකය සමඟ පාවේ"
+
+#: extension/world/settings-panel.js:1199
+msgid "It moves a little as you pan and zoom."
+msgstr "ඔබ ගෙනයන විට සහ විශාලනය කරන විට එය මඳක් චලනය වේ."
+
+#: extension/world/settings-panel.js:1200
+msgid "Background drifts"
+msgstr "පසුබිම පාවේ"
+
+#. a card in Settings › Look: animations
+#: extension/world/settings-panel.js:1202
+msgid "Motion"
+msgstr "චලනය"
+
+#: extension/world/settings-panel.js:1203 extension/world/settings-panel.js:1204
+msgid "Smooth motion"
+msgstr "සුමට චලනය"
+
+#: extension/world/settings-panel.js:1203
+msgid "Off: the world jumps instead of flying."
+msgstr "අක්‍රිය: ලෝකය පියාසර නොකර පනියි."
+
+#: extension/world/settings-panel.js:1205
+msgid "App switch"
+msgstr "යෙදුම් මාරුව"
+
+#: extension/world/settings-panel.js:1205
+msgid "How the camera goes from one app to the next: flies, glides sideways, or the app comes at once."
+msgstr "කැමරාව එක් යෙදුමකින් ඊළඟට යන අයුරු: පියාසර කරයි, පැත්තට ලිස්සා යයි, හෝ යෙදුම එකවර පැමිණේ."
+
+#. how the camera moves to the next app: it flies, it slides sideways, or it is there at once
+#: extension/world/settings-panel.js:1207
+msgid "Fly"
+msgstr "පියාසර"
+
+#. how the camera moves to the next app: it flies, it slides sideways, or it is there at once
+#: extension/world/settings-panel.js:1207
+msgid "Slide"
+msgstr "ලිස්සීම"
+
+#. how the camera moves to the next app: it flies, it slides sideways, or it is there at once
+#: extension/world/settings-panel.js:1207
+msgid "Instant"
+msgstr "ක්ෂණික"
+
+#: extension/world/settings-panel.js:1211
+msgid "The bar at the bottom and the app strip."
+msgstr "පහළ තීරුව සහ යෙදුම් පටිය."
+
+#: extension/world/settings-panel.js:1212
+msgid "The bar"
+msgstr "තීරුව"
+
+#: extension/world/settings-panel.js:1213
+msgid "Layout"
+msgstr "පිරිසැලසුම"
+
+#: extension/world/settings-panel.js:1213
+msgid "Centred floats in the middle; edge to edge runs along the whole bottom, the ask field in its middle."
+msgstr "මැද: මැදින් පාවේ; දාරයෙන් දාරයට: මුළු පහළ දිගේ යයි, මැද ඇසීම් ක්ෂේත්‍රය සමඟ."
+
+#: extension/world/settings-panel.js:1214
+msgid "Centred"
+msgstr "මැද"
+
+#: extension/world/settings-panel.js:1214
+msgid "Edge to edge"
+msgstr "දාරයෙන් දාරයට"
+
+#: extension/world/settings-panel.js:1215
+msgid "CPU, memory, disk and network: on the bar beside the battery (a click shows the rest), or as a live card in This laptop."
+msgstr "CPU, මතකය, තැටිය සහ ජාලය: බැටරිය අසල තීරුවේ (ක්ලික් කළ විට ඉතිරිය), නැතහොත් මෙම ලැප්ටොප් තුළ සජීවී කාඩ්පතක් ලෙස."
+
+#. where the system monitor shows: nowhere, on the bar, or as a card
+#: extension/world/settings-panel.js:1217
+msgid "On the bar"
+msgstr "තීරුවේ"
+
+#. where the system monitor shows: nowhere, on the bar, or as a card
+#: extension/world/settings-panel.js:1217
+msgid "A card"
+msgstr "කාඩ්පතක්"
+
+#. a row in Settings › Bar and apps: which apps the app strip shows
+#: extension/world/settings-panel.js:1220
+msgid "Shows"
+msgstr "පෙන්වන්නේ"
+
+#. a row in Settings › Bar and apps: which apps the app strip shows
+#: extension/world/settings-panel.js:1220
+msgid "Pinned apps stay even when closed; a mark shows which are open."
+msgstr "ඇමිණූ යෙදුම් වසා ඇති විටද පවතී; විවෘත ඒවා ලකුණකින් පෙන්වයි."
+
+#: extension/world/settings-panel.js:1221
+msgid "Pinned and running"
+msgstr "ඇමිණූ සහ ධාවනය වන"
+
+#: extension/world/settings-panel.js:1221
+msgid "Running only"
+msgstr "ධාවනය වන ඒවා පමණි"
+
+#. a row in Settings › Bar and apps: where the app strip is
+#: extension/world/settings-panel.js:1223
+msgid "Where"
+msgstr "කොහිද"
+
+#. a row in Settings › Bar and apps: where the app strip is
+#: extension/world/settings-panel.js:1223
+msgid "A strip at the left or right edge of the screen, or in the bar after the mark, with Ask in its middle."
+msgstr "තිරයේ වම් හෝ දකුණු දාරයේ පටියක්, නැතහොත් ලකුණට පසු තීරුවේ, මැද Ask සමඟ."
+
+#: extension/world/settings-panel.js:1224
+msgid "Left edge"
+msgstr "වම් දාරය"
+
+#: extension/world/settings-panel.js:1224
+msgid "Right edge"
+msgstr "දකුණු දාරය"
+
+#: extension/world/settings-panel.js:1224
+msgid "In the bar"
+msgstr "තීරුවේ"
+
+#: extension/world/settings-panel.js:1225
+msgid "Icon size"
+msgstr "නිරූපක ප්‍රමාණය"
+
+#: extension/world/settings-panel.js:1225
+msgid "In the strip and in Applications (in the bar, at most medium)."
+msgstr "පටියේ සහ යෙදුම්වල (තීරුවේ, වැඩිම වශයෙන් මධ්‍යම)."
+
+#: extension/world/settings-panel.js:1226
+msgid "Small"
+msgstr "කුඩා"
+
+#: extension/world/settings-panel.js:1226
+msgid "Large"
+msgstr "විශාල"
+
+#: extension/world/settings-panel.js:1227
+msgid "Super key"
+msgstr "Super යතුර"
+
+#: extension/world/settings-panel.js:1228
+msgid "Home while apps are open"
+msgstr "යෙදුම් විවෘතව ඇති විට මුල් පිටුව"
+
+#: extension/world/settings-panel.js:1228
+msgid "Where Super goes, and where the world comes back after anything closes. A second Super goes to the other."
+msgstr "Super යන තැන, සහ යමක් වැසූ පසු ලෝකය නැවත එන තැන. දෙවන Super අනෙක වෙත යයි."
+
+#: extension/world/settings-panel.js:1229
+msgid "Stage home"
+msgstr "Stage මුල් පිටුව"
+
+#: extension/world/settings-panel.js:1277
+msgid "Which engine answers you, and the one that answers when it can't."
+msgstr "ඔබට පිළිතුරු දෙන එන්ජිම, සහ එයට නොහැකි විට පිළිතුරු දෙන එක."
+
+#: extension/world/settings-panel.js:1282
+msgid "Mantiq's Stage has not loaded its engines yet: it shows them after its next restart."
+msgstr "Mantiq හි Stage තවම එහි එන්ජින් පූරණය කර නැත: ඊළඟ නැවත ඇරඹීමෙන් පසු ඒවා පෙන්වයි."
+
+#: extension/world/settings-panel.js:1283
+#, stage-format
+msgid "The Stage is not reached: {reason}"
+msgstr "Stage වෙත ළඟා විය නොහැක: {reason}"
+
+#: extension/world/settings-panel.js:1290
+msgid "Second engine"
+msgstr "දෙවන එන්ජිම"
+
+#: extension/world/settings-panel.js:1309
+msgid "Answers at once when the main engine can't: its usage limit, a sign-in that ran out, or the local model not running. It answers without tools, mail or files, and says so."
+msgstr "ප්‍රධාන එන්ජිමට නොහැකි විට වහාම පිළිතුරු දෙයි: එහි භාවිත සීමාව, කල් ඉකුත් වූ පිවිසුමක්, හෝ ධාවනය නොවන දේශීය ආකෘතියක්. එය මෙවලම්, තැපෑල හෝ ගොනු නොමැතිව පිළිතුරු දෙන අතර එය පවසයි."
+
+#: extension/world/settings-panel.js:1319
+#, stage-format
+msgid "→ Using {engine} ({model}), falling back to {second}."
+msgstr "→ {engine} ({model}) භාවිතයේ, විකල්පය {second}."
+
+#: extension/world/settings-panel.js:1319
+#, stage-format
+msgid "→ Using {engine} ({model}), with no fallback (the second engine is off)."
+msgstr "→ {engine} ({model}) භාවිතයේ, විකල්පයක් නැත (දෙවන එන්ජිම අක්‍රියයි)."
+
+#: extension/world/settings-panel.js:1320
+#, stage-format
+msgid "→ Using {engine}, falling back to {second}."
+msgstr "→ {engine} භාවිතයේ, විකල්පය {second}."
+
+#: extension/world/settings-panel.js:1320
+#, stage-format
+msgid "→ Using {engine}, with no fallback (the second engine is off)."
+msgstr "→ {engine} භාවිතයේ, විකල්පයක් නැත (දෙවන එන්ජිම අක්‍රියයි)."
+
+#: extension/world/settings-panel.js:1327
+#, stage-format
+msgid "Mantiq is restarting to switch to {engine}…"
+msgstr "{engine} වෙත මාරු වීමට Mantiq නැවත ඇරඹෙමින්…"
+
+#: extension/world/settings-panel.js:1329
+#, stage-format
+msgid "Not switched yet: {reason}."
+msgstr "තවම මාරු වී නැත: {reason}."
+
+#: extension/world/settings-panel.js:1331
+#, stage-format
+msgid "{engine} is at its usage limit until {until}. The second engine is answering for now."
+msgstr "{engine} {until} තෙක් එහි භාවිත සීමාවේ පවතී. දැනට දෙවන එන්ජිම පිළිතුරු දෙයි."
+
+#: extension/world/settings-panel.js:1332
+#, stage-format
+msgid "{engine} is at its usage limit until {until}. Messages wait until then."
+msgstr "{engine} {until} තෙක් එහි භාවිත සීමාවේ පවතී. එතෙක් පණිවිඩ රැඳී සිටී."
+
+#: extension/world/settings-panel.js:1335
+#, stage-format
+msgid "{engine}: its sign-in ran out. The second engine is answering for now."
+msgstr "{engine}: එහි පිවිසුම කල් ඉකුත් විය. දැනට දෙවන එන්ජිම පිළිතුරු දෙයි."
+
+#: extension/world/settings-panel.js:1336
+#, stage-format
+msgid "{engine}: its sign-in ran out. Messages wait for a sign-in."
+msgstr "{engine}: එහි පිවිසුම කල් ඉකුත් විය. පණිවිඩ පිවිසුමක් තෙක් රැඳී සිටී."
+
+#: extension/world/settings-panel.js:1338
+#, stage-format
+msgid "{engine} is answering."
+msgstr "{engine} පිළිතුරු දෙයි."
+
+#: extension/world/settings-panel.js:1346
+msgid "This Stage can't switch its main engine yet: it can after its next restart."
+msgstr "මෙම Stage ට තවම ප්‍රධාන එන්ජිම මාරු කළ නොහැක: ඊළඟ නැවත ඇරඹීමෙන් පසු හැකිය."
+
+#: extension/world/settings-panel.js:1347
+msgid "This Stage can't choose the second engine this way yet: it can after its next restart."
+msgstr "මෙම Stage ට තවම දෙවන එන්ජිම මෙසේ තේරිය නොහැක: ඊළඟ නැවත ඇරඹීමෙන් පසු හැකිය."
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/world/settings-panel.js:1354
+msgid "API key"
+msgstr "API යතුර"
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/world/settings-panel.js:1354
+msgid "Custom endpoint"
+msgstr "අභිරුචි අන්ත ලක්ෂ්‍යය"
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/world/settings-panel.js:1354
+msgid "Local model"
+msgstr "දේශීය ආකෘතිය"
+
+#: extension/world/settings-panel.js:1363
+msgid "The second engine is off"
+msgstr "දෙවන එන්ජිම අක්‍රියයි"
+
+#: extension/world/settings-panel.js:1363
+msgid "A message waits for the main engine when it can't answer."
+msgstr "ප්‍රධාන එන්ජිමට පිළිතුරු දිය නොහැකි විට පණිවිඩයක් එය තෙක් රැඳී සිටී."
+
+#: extension/world/settings-panel.js:1369
+msgid "This is the main engine too: it can't stand in for itself. Choose another one."
+msgstr "මෙයම ප්‍රධාන එන්ජිමයි: එයට තමාගේම විකල්පය විය නොහැක. වෙනත් එකක් තෝරන්න."
+
+#: extension/world/settings-panel.js:1375
+msgid "Signed in with your plan"
+msgstr "ඔබගේ සැලසුමෙන් පිවිසී ඇත"
+
+#: extension/world/settings-panel.js:1375
+#, stage-format
+msgid "Signed in with {method}"
+msgstr "{method} මගින් පිවිසී ඇත"
+
+#: extension/world/settings-panel.js:1376
+msgid "Not signed in"
+msgstr "පිවිසී නැත"
+
+#: extension/world/settings-panel.js:1376
+msgid "Sign-in not known"
+msgstr "පිවිසුම නොදනී"
+
+#. a tag, in capitals: this engine or model is the one in use
+#: extension/world/settings-panel.js:1379 extension/world/settings-panel.js:1419 extension/world/settings-panel.js:1435 extension/world/settings-panel.js:1569
+msgid "IN USE"
+msgstr "භාවිතයේ"
+
+#. a button: use this engine or model
+#: extension/world/settings-panel.js:1381 extension/world/settings-panel.js:1419 extension/world/settings-panel.js:1435 extension/world/settings-panel.js:1571
+msgid "Use"
+msgstr "භාවිත කරන්න"
+
+#. a button: use this engine or model
+#: extension/world/settings-panel.js:1381 extension/world/settings-panel.js:1417 extension/world/settings-panel.js:1419 extension/world/settings-panel.js:1571
+#, stage-format
+msgid "Use {name}"
+msgstr "{name} භාවිත කරන්න"
+
+#: extension/world/settings-panel.js:1383
+msgid "Sign in"
+msgstr "පිවිසෙන්න"
+
+#: extension/world/settings-panel.js:1384
+#, stage-format
+msgid "Sign in to {name}"
+msgstr "{name} වෙත පිවිසෙන්න"
+
+#. a button: it opens the Codex sign-in page
+#: extension/world/settings-panel.js:1392
+msgid "Open the Codex sign-in page"
+msgstr "Codex පිවිසුම් පිටුව විවෘත කරන්න"
+
+#. {code} is a code to type on the sign-in page at {url}
+#: extension/world/settings-panel.js:1395
+#, stage-format
+msgid "Codex sign-in: enter {code}"
+msgstr "Codex පිවිසුම: {code} ඇතුළත් කරන්න"
+
+#. {code} is a code to type on the sign-in page at {url}
+#: extension/world/settings-panel.js:1395
+#, stage-format
+msgid "at {url}"
+msgstr "{url} හිදී"
+
+#: extension/world/settings-panel.js:1397
+#, stage-format
+msgid "Codex sign-in did not work: {reason}"
+msgstr "Codex පිවිසුම අසාර්ථක විය: {reason}"
+
+#. a heading, in capitals: the AI model to use
+#: extension/world/settings-panel.js:1401 extension/world/settings-panel.js:1412
+msgid "MODEL"
+msgstr "ආකෘතිය"
+
+#. a heading, in capitals: the API providers to choose from and how many there are
+#: extension/world/settings-panel.js:1407
+#, stage-format
+msgid "PROVIDER · {n} AVAILABLE"
+msgid_plural "PROVIDER · {n} AVAILABLE"
+msgstr[0] "සපයන්නා · {n}ක් ඇත"
+msgstr[1] "සපයන්නා · {n}ක් ඇත"
+
+#. a note beside an API provider: its API key is saved on this computer
+#: extension/world/settings-panel.js:1409
+msgid "key saved"
+msgstr "යතුර සුරැකි"
+
+#. a note beside an API provider: its API key is saved on this computer
+#: extension/world/settings-panel.js:1409
+msgid "Provider"
+msgstr "සපයන්නා"
+
+#: extension/world/settings-panel.js:1411
+#, stage-format
+msgid "{provider} API key"
+msgstr "{provider} API යතුර"
+
+#: extension/world/settings-panel.js:1416
+#, stage-format
+msgid "Mantiq answers through {provider}"
+msgstr "Mantiq {provider} හරහා පිළිතුරු දෙයි"
+
+#: extension/world/settings-panel.js:1417
+#, stage-format
+msgid "Use {name} · {model}"
+msgstr "{name} · {model} භාවිත කරන්න"
+
+#: extension/world/settings-panel.js:1418
+msgid "Save the key first."
+msgstr "පළමුව යතුර සුරකින්න."
+
+#: extension/world/settings-panel.js:1418
+msgid "Choose a model first."
+msgstr "පළමුව ආකෘතියක් තෝරන්න."
+
+#: extension/world/settings-panel.js:1418 extension/world/settings-panel.js:1434
+msgid "Mantiq switches now; the conversation starts fresh."
+msgstr "Mantiq දැන් මාරු වේ; සංවාදය අලුතින් ඇරඹේ."
+
+#. a heading, in capitals: a custom AI endpoint's address
+#: extension/world/settings-panel.js:1425
+msgid "ENDPOINT"
+msgstr "අන්ත ලක්ෂ්‍යය"
+
+#. the hint in the endpoint address field; keep the two addresses as they are
+#: extension/world/settings-panel.js:1427
+msgid "https://…/v1  (or http://127.0.0.1:… on this laptop)"
+msgstr "https://…/v1  (හෝ මෙම ලැප්ටොප් හි http://127.0.0.1:…)"
+
+#. the hint in the endpoint address field; keep the two addresses as they are
+#: extension/world/settings-panel.js:1427
+msgid "Endpoint address"
+msgstr "අන්ත ලක්ෂ්‍ය ලිපිනය"
+
+#. a row: which API the custom endpoint speaks (Anthropic's or OpenAI Responses)
+#: extension/world/settings-panel.js:1429
+msgid "It speaks"
+msgstr "එය කතා කරන්නේ"
+
+#. a row: which API the custom endpoint speaks (Anthropic's or OpenAI Responses)
+#: extension/world/settings-panel.js:1429
+msgid "Claude Code runs an Anthropic-style endpoint; Codex runs an OpenAI Responses one."
+msgstr "Claude Code Anthropic විලාසයේ අන්ත ලක්ෂ්‍යයක් ධාවනය කරයි; Codex OpenAI Responses එකක්."
+
+#: extension/world/settings-panel.js:1431
+msgid "Model name, e.g. qwen3-coder"
+msgstr "ආකෘති නම, උදා. qwen3-coder"
+
+#: extension/world/settings-panel.js:1431 extension/world/settings-panel.js:1522 extension/world/settings-panel.js:1522
+msgid "Model name"
+msgstr "ආකෘති නම"
+
+#: extension/world/settings-panel.js:1432
+msgid "Endpoint key (if it needs one)"
+msgstr "අන්ත ලක්ෂ්‍ය යතුර (අවශ්‍ය නම්)"
+
+#: extension/world/settings-panel.js:1434
+msgid "Mantiq answers through this endpoint"
+msgstr "Mantiq මෙම අන්ත ලක්ෂ්‍යය හරහා පිළිතුරු දෙයි"
+
+#: extension/world/settings-panel.js:1434 extension/world/settings-panel.js:1435
+msgid "Use this endpoint"
+msgstr "මෙම අන්ත ලක්ෂ්‍යය භාවිත කරන්න"
+
+#: extension/world/settings-panel.js:1508
+msgid "Saved. Paste a new key to replace it"
+msgstr "සුරැකිණි. ප්‍රතිස්ථාපනයට නව යතුරක් අලවන්න"
+
+#: extension/world/settings-panel.js:1508
+msgid "Paste the key"
+msgstr "යතුර අලවන්න"
+
+#: extension/world/settings-panel.js:1515
+#, stage-format
+msgid "Remove the {name}"
+msgstr "{name} ඉවත් කරන්න"
+
+#: extension/world/settings-panel.js:1516
+msgid "Stored on this laptop only. Billed per token by the provider."
+msgstr "මෙම ලැප්ටොප් හි පමණක් ගබඩා වේ. සපයන්නා ටෝකන අනුව අය කරයි."
+
+#: extension/world/settings-panel.js:1532
+#, stage-format
+msgid "Asking {provider} for its models…"
+msgstr "{provider} ගෙන් එහි ආකෘති ඉල්ලමින්…"
+
+#. a model's size in gigabytes, e.g. "4.7 GB"
+#: extension/world/settings-panel.js:1552
+#, stage-format
+msgid "{size} GB"
+msgstr "{size} GB"
+
+#: extension/world/settings-panel.js:1553
+msgid "Runs on this laptop through Ollama: nothing leaves it. A small model is slower and less sure than a plan or a provider."
+msgstr "Ollama හරහා මෙම ලැප්ටොප් හි ධාවනය වේ: කිසිවක් පිටතට නොයයි. කුඩා ආකෘතියක් සැලසුමකට හෝ සපයන්නෙකුට වඩා මන්දගාමී සහ අඩු විශ්වාසනීයයි."
+
+#: extension/world/settings-panel.js:1561
+msgid "MODELS ON THIS LAPTOP"
+msgstr "මෙම ලැප්ටොප් හි ආකෘති"
+
+#. keep the command (systemctl --user start ollama) as it is
+#: extension/world/settings-panel.js:1564
+msgid "Ollama is not running"
+msgstr "Ollama ධාවනය නොවේ"
+
+#. keep the command (systemctl --user start ollama) as it is
+#: extension/world/settings-panel.js:1564
+msgid "It runs as your user: systemctl --user start ollama"
+msgstr "එය ඔබගේ පරිශීලකයා ලෙස ධාවනය වේ: systemctl --user start ollama"
+
+#: extension/world/settings-panel.js:1566
+msgid "No model yet"
+msgstr "තවම ආකෘතියක් නැත"
+
+#: extension/world/settings-panel.js:1566
+msgid "Find one below and download it."
+msgstr "පහතින් එකක් සොයා බාගන්න."
+
+#: extension/world/settings-panel.js:1580
+#, stage-format
+msgid "Downloading {name}"
+msgstr "{name} බාගනිමින්"
+
+#: extension/world/settings-panel.js:1580
+#, stage-format
+msgid "Failed: {reason}"
+msgstr "අසාර්ථක විය: {reason}"
+
+#. a model's download; {status} is Ollama's own word for the step
+#: extension/world/settings-panel.js:1582
+#, stage-format
+msgid "{status} · {pct}% of {size}"
+msgstr "{status} · {size}න් {pct}%"
+
+#: extension/world/settings-panel.js:1593
+msgid "FIND A MODEL"
+msgstr "ආකෘතියක් සොයන්න"
+
+#: extension/world/settings-panel.js:1595
+msgid "Search models, e.g. qwen, llama, gemma"
+msgstr "ආකෘති සොයන්න, උදා. qwen, llama, gemma"
+
+#: extension/world/settings-panel.js:1603
+msgid "Searching ollama.com…"
+msgstr "ollama.com හි සොයමින්…"
+
+#: extension/world/settings-panel.js:1604
+#, stage-format
+msgid "Search did not work: {reason}"
+msgstr "සෙවුම අසාර්ථක විය: {reason}"
+
+#: extension/world/settings-panel.js:1605
+msgid "Nothing found."
+msgstr "කිසිවක් හමු නොවිණි."
+
+#. tags on a model found on ollama.com: no size of it fits this laptop / it comes in one size only
+#: extension/world/settings-panel.js:1610
+msgid "too big for this laptop"
+msgstr "මෙම ලැප්ටොප් සඳහා ඉතා විශාලයි"
+
+#. tags on a model found on ollama.com: no size of it fits this laptop / it comes in one size only
+#: extension/world/settings-panel.js:1610
+msgid "one size"
+msgstr "එක් ප්‍රමාණයක්"
+
+#: extension/world/settings-panel.js:1613 extension/world/settings-panel.js:1617
+#, stage-format
+msgid "Download {name}"
+msgstr "{name} බාගන්න"
+
+#: extension/world/settings-panel.js:1642
+msgid "Up to date."
+msgstr "යාවත්කාලීනයි."
+
+#. a card for a newer Stage OS; {version} is its number ("1.2.31")
+#: extension/world/settings-panel.js:1646 extension/world/settings-panel.js:1668 extension/world/world.js:1188
+#, stage-format
+msgid "Stage OS {version} is available"
+msgstr "Stage OS {version} ලබාගත හැක"
+
+#: extension/world/settings-panel.js:1649 extension/world/settings-panel.js:1671
+#, stage-format
+msgid "Download Stage OS {version}"
+msgstr "Stage OS {version} බාගන්න"
+
+#: extension/world/settings-panel.js:1652
+msgid "Open the downloaded file to install it, then log out and back in."
+msgstr "ස්ථාපනයට බාගත් ගොනුව විවෘත කර, පසුව පිටවී නැවත පිවිසෙන්න."
+
+#: extension/world/settings-panel.js:1660
+msgid "What Stage OS sends from this computer. Nothing, unless you turn it on here."
+msgstr "Stage OS මෙම පරිගණකයෙන් යවන දේ. ඔබ මෙහි සක්‍රිය කළහොත් මිස කිසිවක් නැත."
+
+#: extension/world/settings-panel.js:1662
+msgid "Updates"
+msgstr "යාවත්කාලීන"
+
+#: extension/world/settings-panel.js:1663 extension/world/settings-panel.js:1665
+msgid "Check for Stage OS updates"
+msgstr "Stage OS යාවත්කාලීන පරීක්ෂා කරන්න"
+
+#: extension/world/settings-panel.js:1664
+msgid "Once a day, ask account.invoxity.com for the newest Stage OS version number. Nothing about you is sent. Stage OS never installs anything by itself."
+msgstr "දිනකට වරක් account.invoxity.com වෙතින් අලුත්ම Stage OS අනුවාද අංකය අසන්න. ඔබ ගැන කිසිවක් නොයැවේ. Stage OS කිසිවිටෙක තනිවම කිසිවක් ස්ථාපනය නොකරයි."
+
+#: extension/world/settings-panel.js:1668
+msgid "Stage OS updates"
+msgstr "Stage OS යාවත්කාලීන"
+
+#: extension/world/settings-panel.js:1669
+msgid "Download it, open the downloaded file to install it, then log out and back in."
+msgstr "එය බාගෙන, ස්ථාපනයට බාගත් ගොනුව විවෘත කර, පසුව පිටවී නැවත පිවිසෙන්න."
+
+#: extension/world/settings-panel.js:1670
+#, stage-format
+msgid "This is Stage OS {version}."
+msgstr "මෙය Stage OS {version} ය."
+
+#: extension/world/settings-panel.js:1670
+msgid "This is Stage OS."
+msgstr "මෙය Stage OS ය."
+
+#. a button in Settings › Privacy: ask now whether a newer Stage OS is out
+#: extension/world/settings-panel.js:1674
+msgid "Check now"
+msgstr "දැන් පරීක්ෂා කරන්න"
+
+#. a button in Settings › Privacy: ask now whether a newer Stage OS is out
+#: extension/world/settings-panel.js:1674
+msgid "Check for a newer Stage OS now"
+msgstr "නව Stage OS එකක් දැන් පරීක්ෂා කරන්න"
+
+#: extension/world/settings-panel.js:1679 extension/world/settings-panel.js:1681
+msgid "Beta testing"
+msgstr "බීටා පරීක්ෂණ"
+
+#: extension/world/settings-panel.js:1680
+msgid "Get new Stage OS versions before everyone else. They may have bugs. Turn it off to go back to the releases with the next update."
+msgstr "නව Stage OS අනුවාද අන් අයට පෙර ලබාගන්න. ඒවායේ දෝෂ තිබිය හැක. ඊළඟ යාවත්කාලීනයෙන් නිකුතු වෙත ආපසු යාමට අක්‍රිය කරන්න."
+
+#: extension/world/settings-panel.js:1682
+msgid "Errors"
+msgstr "දෝෂ"
+
+#: extension/world/settings-panel.js:1683 extension/world/settings-panel.js:1685
+msgid "Send error reports"
+msgstr "දෝෂ වාර්තා යවන්න"
+
+#: extension/world/settings-panel.js:1684
+msgid "When Stage OS fails, send the kind of error and where in Stage OS's own code it happened, and once per version which version runs here. No files, messages or names."
+msgstr "Stage OS අසාර්ථක වූ විට, දෝෂ වර්ගය සහ Stage OS හි කේතයේ එය සිදු වූ තැනත්, අනුවාදයකට වරක් මෙහි ධාවනය වන අනුවාදයත් යවන්න. ගොනු, පණිවිඩ හෝ නම් නැත."
+
+#: extension/world/settings-panel.js:1689
+msgid "Three fingers. Off, GNOME's own swipes come back."
+msgstr "ඇඟිලි තුනක්. අක්‍රිය කළ විට GNOME හි ස්වයිප් නැවත එයි."
+
+#: extension/world/settings-panel.js:1692 extension/world/settings-panel.js:1693
+msgid "Three-finger swipes"
+msgstr "ඇඟිලි තුනේ ස්වයිප්"
+
+#: extension/world/settings-panel.js:1692
+msgid "Stage OS reads them, on the desktop and in the world."
+msgstr "Stage OS ඒවා කියවයි, ඩෙස්ක්ටොප් මත සහ ලෝකය තුළ."
+
+#: extension/world/settings-panel.js:1695
+msgid "Each swipe"
+msgstr "සෑම ස්වයිප් එකක්ම"
+
+#: extension/world/settings-panel.js:1713
+msgid "The Stage lives on the main display. Others hold their own apps."
+msgstr "Stage ප්‍රධාන සංදර්ශකයේ පවතී. අනෙක් ඒවා තමන්ගේම යෙදුම් තබාගනී."
+
+#: extension/world/settings-panel.js:1716
+msgid "Your displays"
+msgstr "ඔබගේ සංදර්ශක"
+
+#. a display's number on the drawing of the displays; main: the main display
+#: extension/world/settings-panel.js:1727
+#, stage-format
+msgid "{n} · main"
+msgstr "{n} · ප්‍රධාන"
+
+#. tags under a display, in capitals: it holds the Stage and apps / only apps
+#: extension/world/settings-panel.js:1732 extension/world/settings-panel.js:1740
+msgid "STAGE + APPS"
+msgstr "STAGE + යෙදුම්"
+
+#. tags under a display, in capitals: it holds the Stage and apps / only apps
+#: extension/world/settings-panel.js:1732 extension/world/settings-panel.js:1740
+msgid "APPS"
+msgstr "යෙදුම්"
+
+#: extension/world/settings-panel.js:1740
+#, stage-format
+msgid "Display {n} · main"
+msgstr "සංදර්ශකය {n} · ප්‍රධාන"
+
+#. a tag on a window shown from another screen; {n} is the screen's number
+#: extension/world/settings-panel.js:1740 extension/world/world.js:850
+#, stage-format
+msgid "Display {n}"
+msgstr "සංදර්ශකය {n}"
+
+#: extension/world/settings-panel.js:1742
+msgid "Main display"
+msgstr "ප්‍රධාන සංදර්ශකය"
+
+#: extension/world/settings-panel.js:1742
+msgid "Choose it in GNOME Settings › Displays."
+msgstr "එය GNOME සැකසුම් › සංදර්ශක තුළ තෝරන්න."
+
+#: extension/world/settings-panel.js:1744
+msgid "Other displays"
+msgstr "වෙනත් සංදර්ශක"
+
+#. ALWAYS is a tag, in capitals: the other displays always have this bar
+#: extension/world/settings-panel.js:1746
+msgid "Their bar"
+msgstr "ඒවායේ තීරුව"
+
+#. ALWAYS is a tag, in capitals: the other displays always have this bar
+#: extension/world/settings-panel.js:1746
+msgid "One bar at the bottom centre: Applications, then the apps open there."
+msgstr "පහළ මැද එක් තීරුවක්: යෙදුම්, ඉන්පසු එහි විවෘත යෙදුම්."
+
+#. ALWAYS is a tag, in capitals: the other displays always have this bar
+#: extension/world/settings-panel.js:1746
+msgid "ALWAYS"
+msgstr "නිතර"
+
+#: extension/world/settings-panel.js:1751
+msgid "An add-on brings a place to the world, a widget on Home, or a row in Now."
+msgstr "ඇතුළත් කිරීමක් ලෝකයට ස්ථානයක්, මුල් පිටුවට විජට් එකක්, හෝ Now හි පේළියක් ගෙනෙයි."
+
+#. a card in Settings › Add-ons: the add-ons that work now
+#: extension/world/settings-panel.js:1754
+msgid "Ready"
+msgstr "සූදානම්"
+
+#: extension/world/settings-panel.js:1760
+msgid "Coming later"
+msgstr "පසුව පැමිණේ"
+
+#. a tag, in capitals: this add-on comes in a later version
+#: extension/world/settings-panel.js:1763
+msgid "LATER"
+msgstr "පසුව"
+
+#. beside the Stage's three numbers over the world (3 needs you · 2 in motion · 5 done today)
+#: extension/world/topbar.js:57
+msgid "in motion"
+msgstr "ක්‍රියාත්මක"
+
+#. beside the Stage's three numbers over the world (3 needs you · 2 in motion · 5 done today)
+#: extension/world/topbar.js:57
+msgid "done today"
+msgstr "අද අවසන්"
+
+#. starts a new conversation with Mantiq (the cards stay)
+#: extension/world/topbar.js:74 extension/world/topbar.js:283 extension/world/topbar.js:289
+msgid "New conversation"
+msgstr "නව සංවාදයක්"
+
+#. one of the Stage's three numbers over the world, read out; a click flies there
+#: extension/world/topbar.js:226
+#, stage-format
+msgid "{n} need you. Go there"
+msgid_plural "{n} need you. Go there"
+msgstr[0] "{n}කට ඔබ අවශ්‍යයි. එහි යන්න"
+msgstr[1] "{n}කට ඔබ අවශ්‍යයි. එහි යන්න"
+
+#: extension/world/topbar.js:227
+#, stage-format
+msgid "{n} in motion. Go there"
+msgid_plural "{n} in motion. Go there"
+msgstr[0] "{n}ක් ක්‍රියාත්මකයි. එහි යන්න"
+msgstr[1] "{n}ක් ක්‍රියාත්මකයි. එහි යන්න"
+
+#: extension/world/topbar.js:228
+#, stage-format
+msgid "{n} done today. Go there"
+msgid_plural "{n} done today. Go there"
+msgstr[0] "අද {n}ක් අවසන්. එහි යන්න"
+msgstr[1] "අද {n}ක් අවසන්. එහි යන්න"
+
+#: extension/world/topbar.js:279
+msgid "Click again to start fresh"
+msgstr "අලුතින් ඇරඹීමට නැවත ක්ලික් කරන්න"
+
+#. sections of Mantiq's panel (Mantiq is a name: keep it)
+#: extension/world/topbar.js:336
+msgid "Promises"
+msgstr "පොරොන්දු"
+
+#: extension/world/topbar.js:337
+msgid "Nothing promised right now."
+msgstr "දැනට කිසිවක් පොරොන්දු වී නැත."
+
+#. under a promise in Mantiq's panel that waits on the user, not on Mantiq
+#: extension/world/topbar.js:346
+msgid "waits on you"
+msgstr "ඔබ තෙක් රැඳී"
+
+#: extension/world/topbar.js:350
+msgid "How Mantiq is doing · measured"
+msgstr "Mantiq කරන අයුරු · මැනූ"
+
+#: extension/world/topbar.js:351
+msgid "Not measured yet."
+msgstr "තවම මැන නැත."
+
+#: extension/world/topbar.js:367
+msgid "Learned about you"
+msgstr "ඔබ ගැන ඉගෙනගත් දේ"
+
+#: extension/world/topbar.js:368
+msgid "Not enough yet."
+msgstr "තවම ප්‍රමාණවත් නැත."
+
+#. buttons under what Mantiq learned about the user: it is right, or correct it
+#: extension/world/topbar.js:375
+msgid "That's right"
+msgstr "එය නිවැරදියි"
+
+#: extension/world/topbar.js:380
+msgid "Correct it"
+msgstr "නිවැරදි කරන්න"
+
+#: extension/world/world.js:96
+msgid "Say or type anything."
+msgstr "ඕනෑම දෙයක් කියන්න හෝ ටයිප් කරන්න."
+
+#: extension/world/world.js:103
+msgid "Stage: return Home"
+msgstr "Stage: මුල් පිටුවට ආපසු"
+
+#. where the view is, after "Stage ›" at the top left: Stage's home view
+#: extension/world/world.js:109 extension/world/world.js:318
+msgid "Home"
+msgstr "මුල් පිටුව"
+
+#. a chip at the top: the whole world (every place) at once
+#: extension/world/world.js:112 extension/world/world.js:251 extension/world/world.js:318
+msgid "World"
+msgstr "ලෝකය"
+
+#. a card in Needs you: an app's window asks for attention; {app} is the app's name
+#: extension/world/world.js:715
+#, stage-format
+msgid "{app} needs you"
+msgstr "{app} ට ඔබ අවශ්‍යයි"
+
+#: extension/world/world.js:716
+msgid "Open its place to see the window asking for you."
+msgstr "ඔබෙන් විමසන කවුළුව බැලීමට එහි ස්ථානය විවෘත කරන්න."
+
+#. a place in the world for this computer (its system monitor card); the card's title
+#: extension/world/world.js:749 extension/world/world.js:756
+msgid "This laptop"
+msgstr "මෙම ලැප්ටොප්"
+
+#. the system monitor card's state, small at its top right: its numbers are live
+#: extension/world/world.js:751
+msgid "live"
+msgstr "සජීවී"
+
+#: extension/world/world.js:1034
+msgid "Enter licence key"
+msgstr "බලපත්‍ර යතුර ඇතුළත් කරන්න"
+
+#: extension/world/world.js:1035
+msgid "Enter Mantiq key"
+msgstr "Mantiq යතුර ඇතුළත් කරන්න"
+
+#. a line at the top of the screen; {reason} says why (from the system); Stage OS tries again by itself
+#: extension/world/world.js:1056
+#, stage-format
+msgid "Mantiq's Stage is not reached: {reason} · tried again by itself"
+msgstr "Mantiq හි Stage වෙත ළඟා විය නොහැක: {reason} · ස්වයංක්‍රීයව නැවත උත්සාහ කෙරේ"
+
+#: extension/world/world.js:1057
+msgid "Mantiq's Stage is not reached · tried again by itself"
+msgstr "Mantiq හි Stage වෙත ළඟා විය නොහැක · ස්වයංක්‍රීයව නැවත උත්සාහ කෙරේ"
+
+#. the user's question over Mantiq's answer, in quotation marks; use the language's own marks
+#: extension/world/world.js:1086
+#, stage-format
+msgid "“{words}”"
+msgstr "“{words}”"
+
+#: extension/world/world.js:1088
+msgid "Mantiq is thinking…"
+msgstr "Mantiq කල්පනා කරමින්…"
+
+#. under Mantiq's answer: what it checked for it ({what}: a list), and the time ({time}) it answered
+#: extension/world/world.js:1107
+#, stage-format
+msgid "Checked: {what} · {time}"
+msgstr "පරීක්ෂා කළේ: {what} · {time}"
+
+#. under Mantiq's answer: the time ({time}) it answered
+#: extension/world/world.js:1109
+#, stage-format
+msgid "Said {time}"
+msgstr "{time}ට කීවේය"
+
+#. buttons under Mantiq's answer: keep it as a card in the world; show more or less of it
+#: extension/world/world.js:1122
+msgid "Keep on stage"
+msgstr "Stage මත තබන්න"
+
+#: extension/world/world.js:1126
+msgid "Read all"
+msgstr "සියල්ල කියවන්න"
+
+#. the state of the card for a newer Stage OS, small at its top right
+#: extension/world/world.js:1190
+msgid "update"
+msgstr "යාවත්කාලීනය"
+
+#: extension/world/world.js:1191
+msgid "Open the downloaded file to install it."
+msgstr "ස්ථාපනයට බාගත් ගොනුව විවෘත කරන්න."
+
+#: extension/world/world.js:1191
+msgid "Then log out and back in."
+msgstr "පසුව පිටවී නැවත පිවිසෙන්න."
+
+#: extension/world/world.js:1477
+msgid "Loading project…"
+msgstr "ව්‍යාපෘතිය පූරණය වේ…"
+
+#. lines in a project's card: an email ({subject}), a card ({title}) and a promise ({words}) of it
+#: extension/world/world.js:1483
+#, stage-format
+msgid "Mail: {subject}"
+msgstr "තැපෑල: {subject}"
+
+#: extension/world/world.js:1484
+#, stage-format
+msgid "Card: {title}"
+msgstr "කාඩ්පත: {title}"
+
+#: extension/world/world.js:1484
+#, stage-format
+msgid "Promise: {words}"
+msgstr "පොරොන්දුව: {words}"
+
+#: extension/world/world.js:1490
+msgid "Project details are not reachable right now."
+msgstr "ව්‍යාපෘති විස්තර දැනට ලබාගත නොහැක."

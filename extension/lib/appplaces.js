@@ -1,6 +1,8 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 // Copyright (C) 2026 Invoxity Inc.
 // Applications own their places; windows and dialogs never change application identity when focus/age changes.
+import {_} from './i18n.js';
+
 export const applicationRegion = id => `app:${encodeURIComponent(String(id))}`;
 export const isApplicationRegion = id => typeof id === 'string' && id.startsWith('app:');
 
@@ -8,7 +10,8 @@ export function applicationPlaces(windows, {now = Date.now(), dotMs = 10800e3, g
     const groups = new Map(), positions = new Map(order.map((id, i) => [id, i]));
     for (const w of [...windows].sort((a,b) => a.seq - b.seq)) {
         const app = w.app || `window:${w.id}`;
-        if (!groups.has(app)) groups.set(app, {id: applicationRegion(app), app, title: w.appName || w.title || 'Application',
+        // Translators: the name of an app's place in the world when neither the app nor its window has a name
+        if (!groups.has(app)) groups.set(app, {id: applicationRegion(app), app, title: w.appName || w.title || _('Application'),
             application: true, kind: 'application', amber: false, windows: [], dots: [], order: positions.get(app) ?? positions.size});
         if (!positions.has(app)) positions.set(app, positions.size);
         const g = groups.get(app);

@@ -3,21 +3,25 @@
 // Now's plain logic (no GNOME imports, so the unit tests can run it): the time strip (day and week), the header
 // line, and when the battery shows in the bar's pill.
 
-const WEEKDAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
-const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October',
-    'November', 'December'];
+import {_, dateText, fmt, monthName, weekdayName} from './i18n.js';
 
 const HOUR = 3600e3, DAY = 24 * HOUR;
 
 export function timeText(d, format = '24h') {
     const mm = String(d.getMinutes()).padStart(2, '0');
-    if (format === '12h') return `${d.getHours() % 12 || 12}:${mm} ${d.getHours() < 12 ? 'AM' : 'PM'}`;
+    if (format === '12h') {
+        const time = `${d.getHours() % 12 || 12}:${mm}`;
+        // Translators: a time on the 12-hour clock (GNOME's clock set to AM/PM), {time} is like 9:30
+        return d.getHours() < 12 ? fmt(_('{time} AM'), {time}) : fmt(_('{time} PM'), {time});
+    }
     return `${String(d.getHours()).padStart(2, '0')}:${mm}`;
 }
 
 // "Wednesday 2 December · 14:05", the line at the top of Now
 export function nowTitle(d, format = '24h') {
-    return `${WEEKDAYS[d.getDay()]} ${d.getDate()} ${MONTHS[d.getMonth()]} · ${timeText(d, format)}`;
+    const date = dateText(d, {weekday: 'long', day: 'numeric', month: 'long'},
+        x => `${weekdayName(x)} ${x.getDate()} ${monthName(x)}`);
+    return `${date} · ${timeText(d, format)}`;
 }
 
 export function startOfDay(d) {
@@ -106,10 +110,12 @@ export function weekDays({now, events = [], firstDay = 1, format = '24h'}) {
                 +new Date(ev.date) === +b && +new Date(ev.end) === +b)
             .sort((p, q) => new Date(p.date) - new Date(q.date))
             .map(ev => ({
-                time: isAllDay(ev) || new Date(ev.date) < b ? 'all day' : timeText(new Date(ev.date), format),
+                // Translators: in Now's week, instead of a time beside an event that lasts the whole day
+                time: isAllDay(ev) || new Date(ev.date) < b ? _('all day') : timeText(new Date(ev.date), format),
                 summary: ev.summary ?? '',
             }));
-        days.push({date: b, label: `${WEEKDAYS[b.getDay()].slice(0, 3)} ${b.getDate()}`, today: +b === +d0,
+        const label = dateText(b, {weekday: 'short', day: 'numeric'}, x => `${weekdayName(x, 'short')} ${x.getDate()}`);
+        days.push({date: b, label, today: +b === +d0,
             past: e <= d0, events: list});
     }
     return days;

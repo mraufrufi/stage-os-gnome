@@ -3,15 +3,21 @@
 // Three fingers on the touchpad (11 Dec, the user: "left to right or right to left change apps, bottom to up show
 // stage"): which way a swipe went, from the fingers' motion. Pure: tested in test/unit.
 
+// the names and labels are shown with _(…) (Settings)
+import {N_} from './i18n.js';
+
 export const DIRECTIONS = [
-    {key: 'swipe-right', name: 'Left to right'},
-    {key: 'swipe-left', name: 'Right to left'},
-    {key: 'swipe-up', name: 'Bottom to top'},
-    {key: 'swipe-down', name: 'Top to bottom'},
+    // Translators: Settings: which way three fingers swipe on the touchpad
+    {key: 'swipe-right', name: N_('Left to right')},
+    {key: 'swipe-left', name: N_('Right to left')},
+    {key: 'swipe-up', name: N_('Bottom to top')},
+    {key: 'swipe-down', name: N_('Top to bottom')},
 ];
 export const ACTIONS = [
-    ['previous-app', 'Previous app'], ['next-app', 'Next app'], ['stage', 'Show the Stage'], ['back', 'Back to the app'],
-    ['applications', 'Applications'], ['now', 'Now'], ['notifications', 'Notifications'], ['nothing', 'Nothing'],
+    // Translators: Settings: what a three-finger swipe does
+    ['previous-app', N_('Previous app')], ['next-app', N_('Next app')], ['stage', N_('Show the Stage')], ['back', N_('Back to the app')],
+    // Translators: Settings: what a three-finger swipe does: open Applications, Now (Stage OS's panel), the notifications, or nothing
+    ['applications', N_('Applications')], ['now', N_('Now')], ['notifications', N_('Notifications')], ['nothing', N_('Nothing')],
 ];
 // how far the fingers must travel (libinput's unaccelerated units, about a finger's width)
 export const THRESHOLD = 50;

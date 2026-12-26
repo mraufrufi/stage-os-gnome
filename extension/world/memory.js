@@ -9,6 +9,7 @@ import {VERTICAL} from '../compat.js';
 import {memorySummary} from '../lib/lens.js';
 import {ZoomLabel} from './zoom-label.js';
 import {guard} from '../lib/guard.js';
+import {_, ngettext, fmt} from '../lib/i18n.js';
 
 const label = (text, cls = 'stage-memory-note') => {
     const l = new ZoomLabel({text, style_class: cls});
@@ -30,9 +31,10 @@ class StageMemoryPlace extends St.BoxLayout {
         this._opts = opts;
         this._generation = 0;
         this._searchGeneration = 0;
-        this.add_child(label('MEMORY', 'stage-memory-heading'));
+        // Translators: the Memory place's heading, in capitals (what Mantiq remembers)
+        this.add_child(label(_('MEMORY'), 'stage-memory-heading'));
         const form = new St.BoxLayout({style_class: 'stage-memory-form'});
-        this.entry = new St.Entry({hint_text: 'Search what I remember', accessible_name: 'Search what I remember',
+        this.entry = new St.Entry({hint_text: _('Search what I remember'), accessible_name: _('Search what I remember'),
             can_focus: true, x_expand: true, style_class: 'stage-memory-search'});
         this.entry.clutter_text.connect('activate', guard('world/memory', () => this.search(this.entry.get_text())));
         // Keep typing in Memory; do not send the same keystrokes into the world's composer.
@@ -41,7 +43,8 @@ class StageMemoryPlace extends St.BoxLayout {
             return Clutter.EVENT_STOP;
         }));
         form.add_child(this.entry);
-        form.add_child(button('Search', () => this.search(this.entry.get_text()), 'stage-memory-go'));
+        // Translators: a button: search Mantiq's memory for the words typed
+        form.add_child(button(_('Search'), () => this.search(this.entry.get_text()), 'stage-memory-go'));
         this.add_child(form);
         this.results = new St.BoxLayout({...VERTICAL, style_class: 'stage-memory-results'});
         this.add_child(this.results);
@@ -49,7 +52,7 @@ class StageMemoryPlace extends St.BoxLayout {
         this.map = new St.BoxLayout({...VERTICAL, style_class: 'stage-memory-zones', x_expand: true});
         this.lists = new St.BoxLayout({...VERTICAL, style_class: 'stage-memory-lists', x_expand: true});
         body.add_child(this.map); body.add_child(this.lists); this.add_child(body);
-        this.status = label('Loading memory…'); this.add_child(this.status);
+        this.status = label(_('Loading memory…')); this.add_child(this.status);
         this.connect('destroy', guard('world/memory', () => {this._gone = true; this._generation++; this._searchGeneration++;}));
         this.summary = memorySummary();
         this._paint();
@@ -63,12 +66,13 @@ class StageMemoryPlace extends St.BoxLayout {
             if (this._gone || gen !== this._generation) return;
             this.summary = memorySummary(graph);
             this.mind = mind;
-            this.status.text = graph.note || (this.summary.nodes.length ? `${this.summary.nodes.length} things remembered` : 'Nothing remembered yet');
+            const n = this.summary.nodes.length;
+            this.status.text = graph.note || (n ? fmt(ngettext('{n} things remembered', '{n} things remembered', n), {n}) : _('Nothing remembered yet'));
             this._paint();
         } catch {
             if (this._gone || gen !== this._generation) return;
             this.summary = memorySummary();
-            this.status.text = 'Memory is not reachable. Reopen this place to try again.';
+            this.status.text = _('Memory is not reachable. Reopen this place to try again.');
             this._paint();
         }
         this._changed();
@@ -76,7 +80,8 @@ class StageMemoryPlace extends St.BoxLayout {
 
     _paint() {
         this.map.destroy_all_children(); this.lists.destroy_all_children();
-        this.map.add_child(label('THE MAP', 'stage-memory-heading'));
+        // Translators: a heading in the Memory place, in capitals: a small map of what Mantiq remembers
+        this.map.add_child(label(_('THE MAP'), 'stage-memory-heading'));
         const mini = new St.Widget({width: 360, height: 390, style_class: 'stage-memory-mini'});
         const at = {mind: [90, 60], work: [270, 60], docs: [90, 200], archive: [270, 200], talk: [180, 330]};
         const lines = new St.DrawingArea({width: 360, height: 390});
@@ -102,13 +107,16 @@ class StageMemoryPlace extends St.BoxLayout {
             const name = label(z.label, 'stage-memory-zone-name');
             name.clutter_text.line_wrap = true; name.clutter_text.ellipsize = Pango.EllipsizeMode.NONE;
             box.add_child(count); box.add_child(name); b.set_child(box); b.set_position(x - 80, y - 32);
-            b.accessible_name = `${z.label}: ${z.count} things. Open the map`;
+            // Translators: a screen reader's name for an area of the memory map; {zone} is its name
+            b.accessible_name = fmt(ngettext('{zone}: {n} things. Open the map', '{zone}: {n} things. Open the map', z.count), {zone: z.label, n: z.count});
             mini.add_child(b); this.zoneButtons.set(z.id, b);
         }
         this.map.add_child(mini);
-        for (const [name, nodes] of [['LEARNED LATELY', this.summary.learned], ['PEOPLE', this.summary.people]]) {
+        // Translators: headings in the Memory place, in capitals: what Mantiq learned lately, and the people it knows
+        for (const [name, nodes, none] of [[_('LEARNED LATELY'), this.summary.learned, _('Nothing dated yet')],
+            [_('PEOPLE'), this.summary.people, _('No people yet')]]) {
             this.lists.add_child(label(name, 'stage-memory-heading'));
-            if (!nodes.length) this.lists.add_child(label(name === 'PEOPLE' ? 'No people yet' : 'Nothing dated yet'));
+            if (!nodes.length) this.lists.add_child(label(none));
             for (const n of nodes) this.lists.add_child(button(`${n.label}  ·  ${n.date || n.cat}`,
                 () => this._opts.open({words: n.label})));
         }
@@ -120,7 +128,7 @@ class StageMemoryPlace extends St.BoxLayout {
         const q = String(words).trim(), gen = ++this._searchGeneration;
         this.results.destroy_all_children();
         if (!q) {this._changed(); return;}
-        this.results.add_child(label('Searching…'));
+        this.results.add_child(label(_('Searching…')));
         let best = null, failed = false;
         try {best = await this._opts.read(`/api/memory/find?q=${encodeURIComponent(q)}`);} catch {failed = true;}
         if (this._gone || gen !== this._searchGeneration) return;
@@ -129,9 +137,10 @@ class StageMemoryPlace extends St.BoxLayout {
         const first = this.summary.nodes.find(n => n.id === id || (best?.src && n.src === best.src && String(n.loc) === String(best.loc)));
         const nodes = [...(first ? [first] : []), ...local.filter(n => n !== first)].slice(0, 8);
         this.results.destroy_all_children();
-        this.results.add_child(label(`RESULTS · ${q}`, 'stage-memory-heading'));
+        // Translators: a heading in capitals over what a memory search found; {words} is what the user typed
+        this.results.add_child(label(fmt(_('RESULTS · {words}'), {words: q}), 'stage-memory-heading'));
         for (const n of nodes) this.results.add_child(button(String(n.label), () => this._opts.open({words: n.label})));
-        if (!nodes.length) this.results.add_child(label(failed ? 'Memory search is not reachable' : 'No matching memories'));
+        if (!nodes.length) this.results.add_child(label(failed ? _('Memory search is not reachable') : _('No matching memories')));
         this._changed();
     }
 

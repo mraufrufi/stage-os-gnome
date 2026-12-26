@@ -19,6 +19,7 @@ import {cardTools} from '../lib/cardtools.js';
 import {SystemDetails} from '../sysmon.js';
 import {ZoomLabel} from './zoom-label.js';
 import {guard} from '../lib/guard.js';
+import {_, ngettext, fmt} from '../lib/i18n.js';
 
 export const CARD_W = 560, CARD_H = 300;   // world units (a window's tile is about 580 by 410)
 
@@ -137,9 +138,12 @@ class StageCard extends St.BoxLayout {
         const eyeRow = this._eye.get_parent();
         if (eyeRow) eyeRow.visible = !member;
         this._eye.text = [data.source??data.eye,data.age].filter(Boolean).join(' · ');
-        this._age.text = data.waiting?'waiting '+data.waiting:'';
+        // Translators: a card's footer: how long it has waited for the user; {time} is a short time ("2 h")
+        this._age.text = data.waiting?fmt(_('waiting {time}'),{time:data.waiting}):'';
         const state=data.state??(data.amber?'needs':'reference');
-        this._status.text=data.stateLabel??(data.amber?'needs you':data.status||'reference');
+        // Translators: a card's state, small at its top right: it waits for the user ("needs you") or is only there
+        // to read ("reference")
+        this._status.text=data.stateLabel??(data.amber?_('needs you'):data.status||_('reference'));
         this._status.style_class='stage-card-status '+state;
         this._status.visible=!member&&data.kind!=='hub';
         this._title.text = member ? `○  ${data.title}` : data.title;
@@ -182,7 +186,8 @@ class StageCard extends St.BoxLayout {
                 more.y_align = Clutter.ActorAlign.CENTER;
                 box.add_child(more);
                 const b = new St.Button({style_class: 'stage-card-item', child: box, x_expand: true, can_focus: true,
-                    reactive: true, accessible_name: `Open: ${itemText(row)}`});
+                    // Translators: a screen reader's name for an item a summary card lists; {item} is its words
+                    reactive: true, accessible_name: fmt(_('Open: {item}'), {item: itemText(row)})});
                 b.stageOwnInput = true;
                 b.connect('clicked', guard('world/card', () => this.onItem?.(index)));
                 this._content.add_child(b);
@@ -222,11 +227,13 @@ class StageCard extends St.BoxLayout {
             });
             // as v4's .cx-frac: "6 / 8 steps" strong, then "now: <the current step>" small and muted
             const summary=new St.BoxLayout({style_class:'stage-step-frac'});
-            const frac=label('stage-step-summary');frac.text=`${steps.filter(s=>s.state==='done').length} / ${steps.length} steps`;
+            // Translators: a card's progress: {done} of its {n} steps are done ("6 / 8 steps")
+            const frac=label('stage-step-summary');frac.text=fmt(ngettext('{done} / {n} steps','{done} / {n} steps',steps.length),{done:steps.filter(s=>s.state==='done').length,n:steps.length});
             summary.add_child(frac);
             const current=steps.find(s=>s.state==='now'||s.state==='blocked');
             if(current){const now=label(`stage-step-now${current.state==='blocked'?' warn':''}`);now.clutter_text.ellipsize=Pango.EllipsizeMode.END;
-                now.text=`${current.state==='blocked'?'blocked':'now'}: ${current.label}`;now.y_align=Clutter.ActorAlign.END;summary.add_child(now);}
+                // Translators: a card's current step, under its progress; {step} is the step's words (from Mantiq)
+                now.text=current.state==='blocked'?fmt(_('blocked: {step}'),{step:current.label}):fmt(_('now: {step}'),{step:current.label});now.y_align=Clutter.ActorAlign.END;summary.add_child(now);}
             summary.text=frac.text+(current?`  ·  ${current.label}`:'');   // the words, for the tests
             this._steps.add_child(rail);this._steps.add_child(summary);
         }
@@ -253,7 +260,8 @@ class StageCard extends St.BoxLayout {
         this._tools.destroy_all_children();
         // (a member of a Library, Found or project hub gets its tools once it is opened)
         const tools = this._drill
-            ? [{id: 'back', label: '‹  Back'}, ...cardTools(data, {expanded: true, app: data.appLink ?? null}).filter(t => t.id !== 'less')]
+            // Translators: a card's button back to the summary card it was opened from; keep the ‹ arrow
+            ? [{id: 'back', label: _('‹  Back')}, ...cardTools(data, {expanded: true, app: data.appLink ?? null}).filter(t => t.id !== 'less')]
             : cardTools({...data, member}, {expanded: !!this.expanded, app: data.appLink ?? null});
         this.tools = tools.map(t => {
             const b = new St.Button({style_class: `stage-card-tool ${t.id}`, child: new ZoomLabel({text: t.id === 'remove' ? '×' : t.label}),
@@ -269,7 +277,8 @@ class StageCard extends St.BoxLayout {
         this._open.visible = !!data.open || member;
         if (member) this._open.text = data.age || '';
         else if (data.open) this._open.text = `${data.open}  ›`;
-        const what = data.open ?? (this.buttons.length ? this.buttons.map(b => b.label).join(', ') : 'Open');
+        // Translators: a screen reader's last word for a card: what a click does (opens it)
+        const what = data.open ?? (this.buttons.length ? this.buttons.map(b => b.label).join(', ') : _('Open'));
         this.accessible_name = `${data.eye}: ${data.title}. ${what}`;
         const graph=(data.kind==='hub'||data.member)&&!this.expanded;
         this._graphView.visible=graph;
@@ -372,7 +381,8 @@ class StageCard extends St.BoxLayout {
         b.reactive = false;
         b.add_style_class_name('sent');
         const label = b.get_child();
-        if (label && 'text' in label && !String(label.text).startsWith('✓')) label.text = `✓ Sent`;
+        // Translators: a card's button once its tap has gone to Mantiq; keep the ✓ at the start
+        if (label && 'text' in label && !String(label.text).startsWith('✓')) label.text = _('✓ Sent');
     }
 
     setGeometry(g, ms = 0) {
@@ -453,7 +463,9 @@ class StageCardDot extends St.BoxLayout {
         const accent = ACCENTS.find(a => Main.layoutManager.uiGroup.has_style_class_name(`stage-accent-${a.id}`)) ?? ACCENTS[0];
         const colour = data.orbit ? accent.main : DOT_CATS[data.cat] ?? '#8A8F99';
         this._ball.style = `background-color: ${colour};`;
-        this.accessible_name = `${data.title}, ${data.age}. Grow it back`;
+        // Translators: a screen reader's name for an old card shown as a dot; {title} is the card's title, {age} how old
+        // it is; a click grows the dot back into its card
+        this.accessible_name = fmt(_('{title}, {age}. Grow it back'), {title: data.title, age: data.age});
     }
 
     setGeometry(g, w, ms = 0) {

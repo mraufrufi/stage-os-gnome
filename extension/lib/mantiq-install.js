@@ -10,6 +10,8 @@
 //   the url (on the shop, 15 minutes) gives one .tar.gz with one folder mantiq/; mantiq/install.sh runs without sudo
 //   and prints one JSON line per step: {step, progress, line}; the last is {step: 'done'} or {step: 'failed', line}.
 
+import {_, fmt} from './i18n.js';
+
 export const SHOP = 'https://account.invoxity.com';
 export const MAX_BYTES = 2 * 1024 ** 3;   // a package bigger than this is not Mantiq's
 
@@ -41,9 +43,9 @@ export function readPackage(data, base) {
 export function refusalLine(status, data) {
     const line = typeof data?.line === 'string' ? data.line.trim().slice(0, 240) : '';
     if (line) return line;
-    if (status === 403) return 'This key is not valid for Mantiq.';
-    if (status === 404) return 'Mantiq is not ready to download yet. Try again later.';
-    return `The shop did not answer as expected (HTTP ${status}). Try again later.`;
+    if (status === 403) return _('This key is not valid for Mantiq.');
+    if (status === 404) return _('Mantiq is not ready to download yet. Try again later.');
+    return fmt(_('The shop did not answer as expected (HTTP {status}). Try again later.'), {status});
 }
 
 // The package's file names (tar -tzf): only inside mantiq/, never above it or absolute

@@ -4,6 +4,7 @@ import GObject from 'gi://GObject';
 import St from 'gi://St';
 import {compassItems} from '../lib/lens.js';
 import {guard} from '../lib/guard.js';
+import {_, ngettext, fmt} from '../lib/i18n.js';
 
 export const Compass = GObject.registerClass(
 class StageCompass extends St.Widget {
@@ -33,7 +34,9 @@ class StageCompass extends St.Widget {
                 this.chips.set(it.id, b);
             }
             b.get_child().text = `${it.arrow} ${it.title}${it.count ? ` · ${it.count}` : ''}`;
-            b.accessible_name = `Fly to ${it.title}${it.count ? `, ${it.count} items` : ''}`;
+            // Translators: a chip at the screen's edge that flies the view to a place; {place} is its name
+            b.accessible_name = it.count ? fmt(ngettext('Fly to {place}, {n} items', 'Fly to {place}, {n} items', it.count), {place: it.title, n: it.count})
+                : fmt(_('Fly to {place}'), {place: it.title});
             if (it.amber) b.add_style_class_name('amber'); else b.remove_style_class_name('amber');
             b._bottom = it.bottom;
             b._arrow = it.arrow;

@@ -4,6 +4,7 @@
 // any screen. The Stage keeps one marker for every screen (awaySeen): GET /away without since reads after it, and
 // "Got it" here (POST /away/seen) clears it on the page too; a `seen` event from another screen clears it here.
 // Pure: tested in test/unit.
+import {_, ngettext, fmt} from './i18n.js';
 
 export const AWAY_MAX = 8;   // as the page: the last eight
 
@@ -25,9 +26,11 @@ export function awayCard(items, now = Date.now()) {
     if (!items?.length) return null;
     const last = items.slice(-AWAY_MAX);
     const n = items.length;
-    return {id: '@away', kind: 'away', title: 'While you were away',
-        eye: `${n} thing${n === 1 ? '' : 's'} happened`, lines: last.map(it => `${hhmm(it.at)}  ${it.text.trim().slice(0, 160)}`),
+    // Translators: the card on Home with what happened while the user was away (the items come from Mantiq)
+    return {id: '@away', kind: 'away', title: _('While you were away'),
+        eye: fmt(ngettext('{n} thing happened', '{n} things happened', n), {n}), lines: last.map(it => `${hhmm(it.at)}  ${it.text.trim().slice(0, 160)}`),
         state: 'done', stateLabel: '', source: 'Mantiq', amber: false, at: last[last.length - 1].at, age: '',
         importance: null, impLabel: '', progress: null, steps: [], region: 'today', size: {w: 560, h: 340},
-        upTo: items[items.length - 1].at, actions: [{label: 'Got it', away: true}]};
+        // Translators: the button on the "While you were away" card: the user has seen it
+        upTo: items[items.length - 1].at, actions: [{label: _('Got it'), away: true}]};
 }

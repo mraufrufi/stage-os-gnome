@@ -1,0 +1,5169 @@
+# Stage OS in mi.
+# Copyright (C) 2026 Invoxity Inc.
+# This file is distributed under the same licence as Stage OS (GPL-3.0-or-later).
+msgid ""
+msgstr ""
+"Project-Id-Version: stage-world\n"
+"Language: mi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: extension/apps/corner.js:40
+msgid "Stage: the world"
+msgstr "Stage: te ao"
+
+#: extension/apps/devices.js:52
+#, stage-format
+msgid "Eject {name} safely"
+msgstr "Tangohia haumarutia {name}"
+
+#: extension/apps/devices.js:67
+#, stage-format
+msgid "Open {name} in Files"
+msgstr "Huakina {name} i Kōnae"
+
+#: extension/apps/devices.js:74 extension/apps/devices.js:79
+msgid "Drives"
+msgstr "Puku kōpae"
+
+#: extension/apps/devices.js:83
+msgid "Click a drive to open it in Files"
+msgstr "Pāwhiritia tētahi puku kōpae hei huaki i Kōnae"
+
+#: extension/apps/devices.js:158
+#, stage-format
+msgid "Drives: {names}"
+msgstr "Ngā puku kōpae: {names}"
+
+#: extension/apps/devices.js:179
+#, stage-format
+msgid "{size} free"
+msgstr "{size} wātea"
+
+#: extension/apps/devices.js:196
+#, stage-format
+msgid "{name} can be unplugged"
+msgstr "Ka taea te unu a {name}"
+
+#: extension/apps/devices.js:200
+#, stage-format
+msgid "{name} is still in use: {reason}"
+msgstr "Kei te whakamahia tonutia a {name}: {reason}"
+
+#: extension/apps/devices.js:201
+#, stage-format
+msgid "{name} was not ejected"
+msgstr "Kīhai a {name} i tangohia"
+
+#. Settings: what a three-finger swipe does: open Applications, Now (Stage OS's panel), the notifications, or nothing
+#: extension/apps/library.js:31 extension/lib/gestures.js:20 extension/lib/settings.js:17 extension/lib/tools.js:113 extension/world/world.js:319 extension/world/world.js:778
+msgid "Applications"
+msgstr "Taupānga"
+
+#: extension/apps/library.js:33
+msgid "Find an app, a file or a setting"
+msgstr "Kimihia he taupānga, he kōnae, he tautuhinga rānei"
+
+#. the hint at the foot of Applications; Enter is the key on the keyboard
+#: extension/apps/library.js:51
+msgid "Type to search · Enter to open"
+msgstr "Patopato hei rapu · Tāuru hei huaki"
+
+#: extension/apps/library.js:106
+#, stage-format
+msgid "{n} application"
+msgid_plural "{n} applications"
+msgstr[0] "{n} taupānga"
+msgstr[1] "{n} taupānga"
+
+#: extension/apps/library.js:149
+#, stage-format
+msgid "Category: {name}"
+msgstr "Kāwai: {name}"
+
+#: extension/apps/library.js:181
+#, stage-format
+msgid "Options for {app}"
+msgstr "Kōwhiringa mō {app}"
+
+#: extension/apps/library.js:203
+msgid "Grid view"
+msgstr "Tirohanga tukutuku"
+
+#: extension/apps/library.js:203
+msgid "List view"
+msgstr "Tirohanga rārangi"
+
+#: extension/apps/library.js:209
+msgid "No apps here yet."
+msgstr "Kāore anō he taupānga i konei."
+
+#. a heading in Applications: the apps that have windows open now
+#: extension/apps/library.js:231 extension/lib/app-library.js:20
+msgid "Running"
+msgstr "E rere ana"
+
+#. under Running in Applications: "3 apps · 5 windows"; {apps} and {windows} are the two counts
+#: extension/apps/library.js:234
+#, stage-format
+msgid "{apps} · {windows}"
+msgstr "{apps} · {windows}"
+
+#. under Running in Applications: "3 apps · 5 windows"; {apps} and {windows} are the two counts
+#: extension/apps/library.js:234 extension/windows/magnetic.js:248 extension/windows/magnetic.js:339 extension/windows/magnetic.js:424
+#, stage-format
+msgid "{n} app"
+msgid_plural "{n} apps"
+msgstr[0] "{n} taupānga"
+msgstr[1] "{n} taupānga"
+
+#: extension/apps/library.js:235
+#, stage-format
+msgid "{n} window"
+msgid_plural "{n} windows"
+msgstr[0] "{n} matapihi"
+msgstr[1] "{n} matapihi"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18 extension/lib/composer.js:212 extension/world/settings-panel.js:1218
+msgid "Apps"
+msgstr "Taupānga"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18 extension/lib/composer.js:214
+msgid "Files"
+msgstr "Kōnae"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18 extension/lib/apps.js:23 extension/lib/composer.js:214 extension/now/notifications.js:142 extension/world/settings-panel.js:134 extension/world/topbar.js:77
+msgid "Settings"
+msgstr "Tautuhinga"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18
+msgid "Ask Mantiq"
+msgstr "Pātai ki a Mantiq"
+
+#. under an app found in Applications; {when} is "today 14:05", "Monday 14:05", "5 Nov"
+#: extension/apps/search.js:115
+#, stage-format
+msgid "last opened {when}"
+msgstr "i huaki whakamutunga {when}"
+
+#: extension/apps/search.js:122
+msgid "opens GNOME Settings at that page"
+msgstr "ka huaki i ngā Tautuhinga GNOME ki taua whārangi"
+
+#. the last search result in Applications: {words} are the words typed, sent to Mantiq
+#: extension/apps/search.js:127
+#, stage-format
+msgid "“{words}” → ask Mantiq"
+msgstr "“{words}” → pātai ki a Mantiq"
+
+#: extension/apps/search.js:128
+msgid "for anything that is not an app, a file or a setting"
+msgstr "mō ngā mea ehara i te taupānga, te kōnae, te tautuhinga rānei"
+
+#: extension/apps/widgets.js:118
+#, stage-format
+msgid "{group}: {name}"
+msgstr "{group}: {name}"
+
+#. keys on the keyboard, shown on the chosen search result (Tab asks Mantiq, Enter opens)
+#: extension/apps/widgets.js:140
+msgid "Tab"
+msgstr "Tab"
+
+#. keys on the keyboard, shown on the chosen search result (Tab asks Mantiq, Enter opens)
+#: extension/apps/widgets.js:140 extension/composer/composer.js:40 extension/composer/composer.js:40 extension/composer/composer.js:915
+msgid "Enter"
+msgstr "Tāuru"
+
+#. a menu item on an app: open it (a verb)
+#: extension/apps/widgets.js:205 extension/lib/cardtools.js:74 extension/now/update-bar.js:75 extension/world/card.js:281 extension/world/settings-panel.js:1392
+msgid "Open"
+msgstr "Huaki"
+
+#: extension/apps/widgets.js:206
+msgid "Open a new window"
+msgstr "Huakina he matapihi hou"
+
+#. menu items on an app: take it off the bar, put it on the bar (verbs)
+#: extension/apps/widgets.js:208 extension/takeover/items.js:230
+msgid "Unpin"
+msgstr "Wetekina"
+
+#. menu items on an app: take it off the bar, put it on the bar (verbs)
+#: extension/apps/widgets.js:208 extension/takeover/items.js:230
+msgid "Pin"
+msgstr "Titia"
+
+#: extension/apps/widgets.js:209
+msgid "Move to another group"
+msgstr "Neke ki tētahi atu rōpū"
+
+#: extension/apps/widgets.js:216
+msgid "Remove…"
+msgstr "Tango…"
+
+#: extension/apps/widgets.js:230
+msgid "Stage OS never removes software itself. App Center opens on its page, where Ubuntu asks for your password."
+msgstr "Kāore a Stage OS e tango i te pūmanawa i a ia anō. Ka huaki te App Center ki tōna whārangi, ā, reira a Ubuntu tono ai i tō kupuhipa."
+
+#: extension/apps/widgets.js:231
+msgid "Stage OS never removes software itself. Its own uninstaller opens."
+msgstr "Kāore a Stage OS e tango i te pūmanawa i a ia anō. Ka huaki tōna ake taputapu wetetāuta."
+
+#: extension/apps/widgets.js:232
+msgid "Stage OS never removes software itself. It is your own entry: Files opens its folder, so you can remove it there."
+msgstr "Kāore a Stage OS e tango i te pūmanawa i a ia anō. Nāu ake tēnei tāurunga: ka huaki a Kōnae i tōna kōpaki, kia taea ai e koe te tango i reira."
+
+#: extension/apps/widgets.js:233
+#, stage-format
+msgid "Remove {app}?"
+msgstr "Tango i a {app}?"
+
+#. a decision's button: not yet (the decision waits)
+#: extension/apps/widgets.js:236 extension/lib/decisions.js:25 extension/lib/stagecards.js:225 extension/world/world.js:1192
+msgid "Not now"
+msgstr "Kaua ināianei"
+
+#: extension/apps/widgets.js:237
+msgid "Open App Center"
+msgstr "Huakina te App Center"
+
+#: extension/apps/widgets.js:237
+msgid "Open its uninstaller"
+msgstr "Huakina tōna wetetāuta"
+
+#: extension/apps/widgets.js:238
+msgid "Show in Files"
+msgstr "Whakaatu i Kōnae"
+
+#. shown on hover over the hand in the top bar: how many things wait for the user
+#: extension/chip.js:138
+#, stage-format
+msgid "{n} needs you"
+msgid_plural "{n} need you"
+msgstr[0] "{n} e hiahia ana ki a koe"
+msgstr[1] "{n} e hiahia ana ki a koe"
+
+#. the Mantiq chip for screen readers; {name} is "Mantiq" or what Mantiq is doing, {n} how many things wait for the user (English says "need you" for one too)
+#: extension/chip.js:143
+#, stage-format
+msgid "{name}, {n} need you. Open the Stage"
+msgid_plural "{name}, {n} need you. Open the Stage"
+msgstr[0] "{name}, {n} e hiahia ana ki a koe. Huakina te Stage"
+msgstr[1] "{name}, {n} e hiahia ana ki a koe. Huakina te Stage"
+
+#: extension/chip.js:144
+#, stage-format
+msgid "{name}. Open the Stage"
+msgstr "{name}. Huakina te Stage"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "send"
+msgstr "tuku"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "Shift"
+msgstr "Shift"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "new line"
+msgstr "rārangi hou"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40 extension/lib/tools.js:114
+msgid "Esc"
+msgstr "Esc"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "back out"
+msgstr "hoki whakamuri"
+
+#. the key hints under Mantiq's panel: drag or scroll (with the mouse) moves the panel's words
+#: extension/composer/composer.js:42
+msgid "drag"
+msgstr "tō"
+
+#. the key hints under Mantiq's panel: drag or scroll (with the mouse) moves the panel's words
+#: extension/composer/composer.js:42
+msgid "scroll"
+msgstr "panuku"
+
+#. the key hints under Mantiq's panel: drag or scroll (with the mouse) moves the panel's words
+#: extension/composer/composer.js:42
+msgid "move"
+msgstr "neke"
+
+#: extension/composer/composer.js:189 extension/composer/composer.js:369 extension/takeover/items.js:333
+msgid "Attach a picture or file for Mantiq"
+msgstr "Tāpiri pikitia, kōnae rānei mā Mantiq"
+
+#: extension/composer/composer.js:190 extension/composer/composer.js:371 extension/takeover/items.js:334
+msgid "Talk to Mantiq"
+msgstr "Kōrero ki a Mantiq"
+
+#: extension/composer/composer.js:220
+msgid "Cancel: nothing is sent"
+msgstr "Whakakore: kāore he mea e tukuna"
+
+#. the button that ends the recording and sends what was heard to Mantiq
+#: extension/composer/composer.js:226
+msgid "Done"
+msgstr "Kua oti"
+
+#: extension/composer/composer.js:228
+msgid "Done: send what was heard to Mantiq"
+msgstr "Kua oti: tukuna ki a Mantiq ngā mea i rangona"
+
+#: extension/composer/composer.js:239
+msgid "Listening…"
+msgstr "E whakarongo ana…"
+
+#. the button that stops the microphone
+#: extension/composer/composer.js:353 extension/lib/focus.js:139 extension/world/settings-panel.js:479 extension/world/settings-panel.js:550
+msgid "Stop"
+msgstr "Kāti"
+
+#: extension/composer/composer.js:354
+msgid "Stop listening"
+msgstr "Kāti te whakarongo"
+
+#. the button that sends the words to Mantiq
+#: extension/composer/composer.js:389
+msgid "Send"
+msgstr "Tukuna"
+
+#: extension/composer/composer.js:443
+msgid "I did not hear anything. Tap the mic and try again."
+msgstr "Kāore au i rongo i tētahi mea. Pātohia te hopuoro ka ngana anō."
+
+#. Mantiq's panel while the microphone is on
+#: extension/composer/composer.js:479
+msgid "Listening"
+msgstr "E whakarongo ana"
+
+#: extension/composer/composer.js:480
+msgid "Mantiq is writing down what you say"
+msgstr "Kei te tuhi a Mantiq i ō kōrero"
+
+#: extension/composer/composer.js:481
+msgid "The Stage is not reached: your words wait here"
+msgstr "Kāore e taea te Stage: kei konei ō kupu e tatari ana"
+
+#: extension/composer/composer.js:482
+msgid "Enter sends it to Mantiq"
+msgstr "Mā Tāuru e tuku ki a Mantiq"
+
+#: extension/composer/composer.js:482
+msgid "ready · type, or tap the mic"
+msgstr "kua rite · patopato, pātohia rānei te hopuoro"
+
+#. a heading over the questions asked before (shown in capitals)
+#: extension/composer/composer.js:502 extension/lib/notifications.js:14 extension/lib/topbar.js:89
+msgid "Earlier"
+msgstr "Nō mua"
+
+#: extension/composer/composer.js:508
+#, stage-format
+msgid "Earlier: {question}"
+msgstr "Nō mua: {question}"
+
+#: extension/composer/composer.js:686
+msgid "Type anywhere, or tap the mic"
+msgstr "Patopato ki hea noa, pātohia rānei te hopuoro"
+
+#. a result's name for screen readers: its group (Apps, Files, …) and its words
+#: extension/composer/composer.js:901
+#, stage-format
+msgid "{group}: {label}"
+msgstr "{group}: {label}"
+
+#: extension/composer/composer.js:989 extension/world/settings-panel.js:1572
+#, stage-format
+msgid "Remove {name}"
+msgstr "Tango i a {name}"
+
+#: extension/composer/composer.js:996
+msgid "Say something about it, or press Enter to send"
+msgstr "Kōrerohia tētahi mea, pēhia rānei Tāuru hei tuku"
+
+#. a message on screen: {value} (a calculator's answer) is on the clipboard
+#: extension/composer/composer.js:1096
+#, stage-format
+msgid "Copied {value}"
+msgstr "Kua tāruatia {value}"
+
+#: extension/composer/composer.js:1103
+msgid "Your question is copied: paste it in the Stage"
+msgstr "Kua tāruatia tō pātai: whakapiria ki te Stage"
+
+#: extension/composer/composer.js:1173 extension/takeover/items.js:326 extension/takeover/items.js:343
+msgid "Ask Mantiq, or search apps and files"
+msgstr "Pātai ki a Mantiq, kimi taupānga, kōnae rānei"
+
+#: extension/composer/composer.js:1173 extension/takeover/items.js:343
+msgid "Search apps and files"
+msgstr "Kimi taupānga me ngā kōnae"
+
+#. the hint in the search field; typing ? shows the help
+#: extension/composer/composer.js:1178
+msgid "Search apps, files, settings, or ask Mantiq  ( ? for help )"
+msgstr "Kimi taupānga, kōnae, tautuhinga, pātai rānei ki a Mantiq  ( ? mō te āwhina )"
+
+#. the hint in the search field; typing ? shows the help
+#: extension/composer/composer.js:1178
+msgid "Search apps, files and settings  ( ? for help )"
+msgstr "Kimi taupānga, kōnae, tautuhinga  ( ? mō te āwhina )"
+
+#. the title of a reminder's notification when the reminder has none of its own
+#: extension/extension.js:110 extension/extension.js:688 extension/lib/stagecards.js:130
+msgid "Reminder"
+msgstr "Whakamaumahara"
+
+#: extension/extension.js:210
+#, stage-format
+msgid "Updating Mantiq · {progress}%"
+msgstr "Kei te whakahou i a Mantiq · {progress}%"
+
+#: extension/extension.js:210
+#, stage-format
+msgid "Installing Mantiq · {progress}%"
+msgstr "Kei te tāuta i a Mantiq · {progress}%"
+
+#: extension/extension.js:584
+msgid "Mantiq did not take that answer. Try again on its page."
+msgstr "Kāore a Mantiq i whakaae ki taua whakautu. Ngana anō i tōna whārangi."
+
+#: extension/extension.js:584 extension/extension.js:593
+msgid "Mantiq's Stage is not reached. Try again in a moment."
+msgstr "Kāore e taea te Stage o Mantiq. Ngana anō ā tētahi wā poto."
+
+#: extension/extension.js:593
+msgid "Mantiq did not take that. Try again on its page."
+msgstr "Kāore a Mantiq i whakaae ki tērā. Ngana anō i tōna whārangi."
+
+#: extension/extension.js:661
+#, stage-format
+msgid "Could not open: {reason}"
+msgstr "Kāore i taea te huaki: {reason}"
+
+#. stands for a card with no title, in "Removed “the card”"
+#: extension/extension.js:669
+msgid "the card"
+msgstr "te kāri"
+
+#: extension/extension.js:672
+#, stage-format
+msgid "Removed “{title}”"
+msgstr "Kua tangohia “{title}”"
+
+#: extension/extension.js:672
+msgid "Undo"
+msgstr "Wetekina"
+
+#: extension/extension.js:676 extension/extension.js:843
+msgid "The Stage did not take it. Try again in a moment."
+msgstr "Kāore te Stage i whakaae. Ngana anō ā tētahi wā poto."
+
+#: extension/extension.js:829
+#, stage-format
+msgid "Not sent: Mantiq's Stage is not reached ({reason}). It is tried again by itself."
+msgstr "Kāore i tukuna: kāore e taea te Stage o Mantiq ({reason}). Ka ngana anō aunoa."
+
+#: extension/extension.js:829
+msgid "no answer"
+msgstr "kāore he whakautu"
+
+#: extension/extension.js:884
+msgid "Mantiq answered"
+msgstr "Kua whakautu a Mantiq"
+
+#: extension/extension.js:898
+msgid "Listening… press the mic again to send"
+msgstr "E whakarongo ana… pēhia anō te hopuoro hei tuku"
+
+#: extension/extension.js:913
+msgid "I did not hear anything."
+msgstr "Kāore au i rongo i tētahi mea."
+
+#. the focus chip's name for screen readers: {mode} is the mode, {n} the notifications held back
+#: extension/focus/focus.js:45
+#, stage-format
+msgid "{mode}: {n} held back. Click to end"
+msgid_plural "{mode}: {n} held back. Click to end"
+msgstr[0] "{mode}: {n} e puritia ana. Pāwhiri hei whakamutu"
+msgstr[1] "{mode}: {n} e puritia ana. Pāwhiri hei whakamutu"
+
+#: extension/focus/focus.js:46
+#, stage-format
+msgid "{mode}. Click to end"
+msgstr "{mode}. Pāwhiri hei whakamutu"
+
+#: extension/focus/focus.js:288 extension/focus/privacy.js:31 extension/lib/sound.js:19
+msgid "An app"
+msgstr "He taupānga"
+
+#. the name focus modes' notifications come from
+#: extension/focus/focus.js:295
+msgid "Focus"
+msgstr "Arotahi"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/focus/privacy.js:76 extension/world/settings-panel.js:162 extension/world/settings-panel.js:1660
+msgid "Privacy"
+msgstr "Tūmataitinga"
+
+#. the privacy lights' name for screen readers: {uses} is "Microphone, Firefox; Camera, In use"
+#: extension/focus/privacy.js:96
+#, stage-format
+msgid "In use: {uses}"
+msgstr "E whakamahia ana: {uses}"
+
+#: extension/focus/privacy.js:119
+msgid "In use now"
+msgstr "E whakamahia ana ināianei"
+
+#. a Stop button in Now's Happening now, read out: {action} (Stop) and {what} (Camera in use)
+#: extension/focus/privacy.js:133 extension/now/inuse.js:64
+#, stage-format
+msgid "{action}: {what}"
+msgstr "{action}: {what}"
+
+#: extension/focus/privacy.js:141
+msgid "Close the app to stop"
+msgstr "Katia te taupānga kia mutu"
+
+#. the mode selector's name for no focus mode (banners as usual)
+#: extension/focus/row.js:16 extension/focus/row.js:29 extension/now/now.js:192
+msgid "Normal"
+msgstr "Māori noa"
+
+#: extension/focus/row.js:40
+msgid "Choose a mode"
+msgstr "Kōwhiria he aratau"
+
+#: extension/focus/row.js:52
+#, stage-format
+msgid "Mode: {mode}. {detail}"
+msgstr "Aratau: {mode}. {detail}"
+
+#: extension/focus/row.js:68
+#, stage-format
+msgid "Current mode: {mode}. Choose a mode"
+msgstr "Aratau o nāianei: {mode}. Kōwhiria he aratau"
+
+#: extension/lib/accent.js:11
+msgid "Amber"
+msgstr "Pākākā-kōwhai"
+
+#: extension/lib/accent.js:12
+msgid "Blue"
+msgstr "Kikorangi"
+
+#: extension/lib/accent.js:13
+msgid "Green"
+msgstr "Kākāriki"
+
+#: extension/lib/accent.js:14
+msgid "Violet"
+msgstr "Waiporoporo"
+
+#: extension/lib/accent.js:15
+msgid "Pink"
+msgstr "Māwhero"
+
+#: extension/lib/accent.js:16
+msgid "Teal"
+msgstr "Kikorangi-kākāriki"
+
+#. groups of apps in Applications: apps for work (office, development), and pictures, sound and video
+#: extension/lib/app-library.js:8 extension/lib/focus.js:20 extension/now/now.js:192
+msgid "Work"
+msgstr "Mahi"
+
+#. groups of apps in Applications: apps for work (office, development), and pictures, sound and video
+#: extension/lib/app-library.js:8
+msgid "Media"
+msgstr "Pāpāho"
+
+#: extension/lib/app-library.js:16 extension/lib/tools.js:138
+msgid "All apps"
+msgstr "Ngā taupānga katoa"
+
+#. a group in Applications: the apps pinned to the bar
+#: extension/lib/app-library.js:18 extension/lib/app-library.js:41
+msgid "Pinned"
+msgstr "Kua titia"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "For now"
+msgstr "Mō ināianei"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "Most used this week"
+msgstr "Ngā mea tino whakamahia i tēnei wiki"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "New today"
+msgstr "Hou i tēnei rā"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "Quiet"
+msgstr "Kua noho puku"
+
+#. in Applications, the heading over the apps that are not pinned
+#: extension/lib/app-library.js:44
+msgid "More apps"
+msgstr "Ētahi atu taupānga"
+
+#. the name of an app's place in the world when neither the app nor its window has a name
+#: extension/lib/appplaces.js:14 extension/windows/application-places.js:35 extension/world/world.js:715
+msgid "Application"
+msgstr "Taupānga"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Development"
+msgstr "Whanaketanga"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Internet"
+msgstr "Ipurangi"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Trading"
+msgstr "Hokohoko"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Office"
+msgstr "Tari"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Graphics"
+msgstr "Kauwhata"
+
+#: extension/lib/apps.js:23
+msgid "Sound & Video"
+msgstr "Oro me te Ataata"
+
+#: extension/lib/apps.js:23
+msgid "Games"
+msgstr "Kēmu"
+
+#: extension/lib/apps.js:23
+msgid "Education"
+msgstr "Mātauranga"
+
+#: extension/lib/apps.js:23
+msgid "Utilities"
+msgstr "Taputapu"
+
+#. a place in the world for this computer (its system monitor card); the card's title
+#: extension/lib/apps.js:23 extension/lib/focus.js:114 extension/lib/tools.js:138 extension/lib/tools.js:139 extension/lib/tools.js:140 extension/lib/tools.js:141 extension/lib/tools.js:142 extension/lib/tools.js:143 extension/world/world.js:749
+msgid "System"
+msgstr "Pūnaha"
+
+#: extension/lib/apps.js:23
+msgid "Other"
+msgstr "Ētahi atu"
+
+#: extension/lib/apps.js:202
+msgid "Opened lately"
+msgstr "Kua huakina inātata nei"
+
+#: extension/lib/apps.js:203
+msgid "Not opened yet"
+msgstr "Kāore anō kia huakina"
+
+#. how the apps in Applications are sorted: by name (A to Z), by kind, by when they were last opened
+#: extension/lib/apps.js:208
+msgid "A–Z"
+msgstr "A–Z"
+
+#. how the apps in Applications are sorted: by name (A to Z), by kind, by when they were last opened
+#: extension/lib/apps.js:208
+msgid "By kind"
+msgstr "Mā te momo"
+
+#. how the apps in Applications are sorted: by name (A to Z), by kind, by when they were last opened
+#: extension/lib/apps.js:208 extension/tools/tools.js:187
+msgid "Recent"
+msgstr "Inātata nei"
+
+#. when an app was last opened ("last opened today 14:05"); {time} is the time of day
+#: extension/lib/apps.js:235
+#, stage-format
+msgid "today {time}"
+msgstr "i tēnei rā {time}"
+
+#. when an app was last opened ("last opened yesterday 14:05"); {time} is the time of day
+#: extension/lib/apps.js:237
+#, stage-format
+msgid "yesterday {time}"
+msgstr "inanahi {time}"
+
+#. when an app was last opened ("last opened Monday 14:05"); {weekday} is a day's name
+#: extension/lib/apps.js:239
+#, stage-format
+msgid "{weekday} {time}"
+msgstr "{weekday} {time}"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat night")
+#: extension/lib/apps.js:249
+#, stage-format
+msgid "{day} night"
+msgstr "{day} pō"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat morning")
+#: extension/lib/apps.js:251
+#, stage-format
+msgid "{day} morning"
+msgstr "{day} ata"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat afternoon")
+#: extension/lib/apps.js:253
+#, stage-format
+msgid "{day} afternoon"
+msgstr "{day} ahiahi"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat evening")
+#: extension/lib/apps.js:255
+#, stage-format
+msgid "{day} evening"
+msgstr "{day} ahiahi pō"
+
+#. the card on Home with what happened while the user was away (the items come from Mantiq)
+#: extension/lib/away.js:30
+msgid "While you were away"
+msgstr "I a koe e ngaro ana"
+
+#: extension/lib/away.js:31
+#, stage-format
+msgid "{n} thing happened"
+msgid_plural "{n} things happened"
+msgstr[0] "{n} mea i puta"
+msgstr[1] "{n} mea i puta"
+
+#. the button on the "While you were away" card: the user has seen it
+#: extension/lib/away.js:35
+msgid "Got it"
+msgstr "Kua mārama"
+
+#. on a notification banner's top line: it came just now
+#: extension/lib/banner.js:58 extension/lib/stage.js:133
+msgid "now"
+msgstr "ināianei"
+
+#. on a notification banner's top line: it came {n} minutes ago (short)
+#: extension/lib/banner.js:60 extension/lib/focus.js:86 extension/lib/stage.js:135
+#, stage-format
+msgid "{n} min"
+msgid_plural "{n} min"
+msgstr[0] "{n} meneti"
+msgstr[1] "{n} meneti"
+
+#. a time on the 12-hour clock (GNOME's clock set to AM/PM), {time} is like 9:30
+#: extension/lib/bar.js:46 extension/lib/now.js:15
+#, stage-format
+msgid "{time} AM"
+msgstr "{time} i te ata"
+
+#. a time on the 12-hour clock (GNOME's clock set to AM/PM), {time} is like 9:30
+#: extension/lib/bar.js:46 extension/lib/now.js:15
+#, stage-format
+msgid "{time} PM"
+msgstr "{time} i te ahiahi"
+
+#. the Notifications panel's sections
+#: extension/lib/calendar.js:58 extension/lib/notifications.js:14 extension/lib/settings.js:10 extension/lib/topbar.js:85 extension/lib/topbar.js:97 extension/world/world.js:733
+msgid "Today"
+msgstr "I tēnei rā"
+
+#: extension/lib/calendar.js:59
+msgid "Tomorrow"
+msgstr "Āpōpō"
+
+#. in the calendar's list of a day's events, instead of a time
+#: extension/lib/calendar.js:76
+msgid "All day"
+msgstr "Rā katoa"
+
+#. an event that began on an earlier day and ends at {time} (a time like 10:00)
+#: extension/lib/calendar.js:78
+#, stage-format
+msgid "until {time}"
+msgstr "tae noa ki {time}"
+
+#. an event that begins at {time} (a time like 22:00) and ends on a later day
+#: extension/lib/calendar.js:80
+#, stage-format
+msgid "from {time}"
+msgstr "mai i {time}"
+
+#. an event's start and end times, like 09:30 – 10:00
+#: extension/lib/calendar.js:83
+#, stage-format
+msgid "{start} – {end}"
+msgstr "{start} – {end}"
+
+#: extension/lib/calendar.js:84
+msgid "Untitled event"
+msgstr "Takahanga kāore he taitara"
+
+#: extension/lib/cardtools.js:18 extension/lib/cardtools.js:59
+msgid "Open Gmail"
+msgstr "Huakina a Gmail"
+
+#: extension/lib/cardtools.js:19
+msgid "Open GitHub"
+msgstr "Huakina a GitHub"
+
+#: extension/lib/cardtools.js:20
+msgid "Open YouTube"
+msgstr "Huakina a YouTube"
+
+#: extension/lib/cardtools.js:21 extension/now/calendar.js:109
+msgid "Open Calendar"
+msgstr "Huakina te Maramataka"
+
+#. a card's button that opens a web site; {site} is its address, e.g. bbc.co.uk
+#: extension/lib/cardtools.js:25
+#, stage-format
+msgid "Open {site}"
+msgstr "Huakina a {site}"
+
+#: extension/lib/cardtools.js:52
+msgid "Open link"
+msgstr "Huakina te hononga"
+
+#. a card's button that opens the mail app
+#: extension/lib/cardtools.js:62
+msgid "Open mail"
+msgstr "Huakina te īmēra"
+
+#. a notification card's buttons: open it, or let it go
+#: extension/lib/cardtools.js:74 extension/world/world.js:1128
+msgid "Dismiss"
+msgstr "Whakakore"
+
+#. a card's buttons: Less folds its details back; Ask asks Mantiq about the card
+#: extension/lib/cardtools.js:76 extension/lib/cardtools.js:78 extension/now/now.js:234 extension/world/world.js:1126
+msgid "Less"
+msgstr "Iti iho"
+
+#. a card's buttons: Less folds its details back; Ask asks Mantiq about the card
+#: extension/lib/cardtools.js:76 extension/lib/cardtools.js:78
+msgid "Ask"
+msgstr "Pātai"
+
+#. a card's buttons: Details opens its full content, Less folds it back; Ask asks Mantiq about it
+#: extension/lib/cardtools.js:78
+msgid "Details"
+msgstr "Taipitopito"
+
+#. a card's button: the card leaves the Stage (Undo brings it back)
+#: extension/lib/cardtools.js:82 extension/world/settings-panel.js:1515
+msgid "Remove"
+msgstr "Tango"
+
+#. quick actions in the composer (Stage OS's search); short, as a menu item
+#: extension/lib/composer.js:139 extension/lib/tools.js:139
+msgid "Lock the screen"
+msgstr "Rakaina te mata"
+
+#: extension/lib/composer.js:140
+msgid "Suspend"
+msgstr "Whakamoe"
+
+#: extension/lib/composer.js:141
+msgid "Restart…"
+msgstr "Tīmata anō…"
+
+#: extension/lib/composer.js:142
+msgid "Power off…"
+msgstr "Whakawetoa…"
+
+#: extension/lib/composer.js:143
+msgid "Log out…"
+msgstr "Takiputa…"
+
+#: extension/lib/composer.js:144
+msgid "Turn off dark style"
+msgstr "Whakawetoa te āhua pōuri"
+
+#: extension/lib/composer.js:144
+msgid "Turn on dark style"
+msgstr "Whakakāngia te āhua pōuri"
+
+#: extension/lib/composer.js:145
+msgid "Turn off Wi-Fi"
+msgstr "Whakawetoa te Wi-Fi"
+
+#: extension/lib/composer.js:145
+msgid "Turn on Wi-Fi"
+msgstr "Whakakāngia te Wi-Fi"
+
+#: extension/lib/composer.js:146
+msgid "Turn off Do Not Disturb"
+msgstr "Whakawetoa Kaua e Whakararu"
+
+#: extension/lib/composer.js:146
+msgid "Turn on Do Not Disturb"
+msgstr "Whakakāngia Kaua e Whakararu"
+
+#: extension/lib/composer.js:148
+msgid "Turn off night light"
+msgstr "Whakawetoa te rama pō"
+
+#: extension/lib/composer.js:148
+msgid "Turn on night light"
+msgstr "Whakakāngia te rama pō"
+
+#: extension/lib/composer.js:149 extension/lib/composer.js:196
+msgid "Take a screenshot"
+msgstr "Tango whakaahua mata"
+
+#. a quick action: opens Now (Stage OS's panel of notifications, calendar and controls)
+#: extension/lib/composer.js:151
+msgid "Open Now"
+msgstr "Huakina a Now"
+
+#. a quick action: shows the world (Stage OS's zoomable view of everything)
+#: extension/lib/composer.js:153
+msgid "Show the world"
+msgstr "Whakaatu te ao"
+
+#: extension/lib/composer.js:154
+msgid "Show all apps"
+msgstr "Whakaatu ngā taupānga katoa"
+
+#. quick actions that turn on a focus mode
+#: extension/lib/composer.js:157
+msgid "Focus: Work"
+msgstr "Arotahi: Mahi"
+
+#: extension/lib/composer.js:158
+msgid "Focus: Sleep"
+msgstr "Arotahi: Moe"
+
+#: extension/lib/composer.js:159
+msgid "Focus: Meeting (1 hour)"
+msgstr "Arotahi: Hui (1 haora)"
+
+#: extension/lib/composer.js:160
+msgid "Focus: Presenting"
+msgstr "Arotahi: Whakaaturanga"
+
+#: extension/lib/composer.js:161
+msgid "Mode: Travel (power saver)"
+msgstr "Aratau: Haerenga (tiaki pūhiko)"
+
+#: extension/lib/composer.js:162
+msgid "Focus: Prayer (20 min)"
+msgstr "Arotahi: Karakia (20 meneti)"
+
+#. a quick action that ends the focus mode; {focus} is its name (Work, Sleep, …) or the word "focus"
+#: extension/lib/composer.js:164
+#, stage-format
+msgid "End {focus}"
+msgstr "Whakamutua {focus}"
+
+#. a quick action that ends the focus mode; {focus} is its name (Work, Sleep, …) or the word "focus"
+#: extension/lib/composer.js:164
+msgid "focus"
+msgstr "arotahi"
+
+#: extension/lib/composer.js:166 extension/lib/settings.js:27 extension/lib/tools.js:117
+msgid "Clipboard history"
+msgstr "Hītori papatopenga"
+
+#: extension/lib/composer.js:167 extension/lib/tools.js:118 extension/tools/tools.js:260
+msgid "Emoji"
+msgstr "Emoji"
+
+#: extension/lib/composer.js:168
+msgid "Keys: every shortcut"
+msgstr "Pātuhi: ngā pokatata katoa"
+
+#: extension/lib/composer.js:170
+msgid "Attach the last screenshot (for Mantiq)"
+msgstr "Tāpiri te whakaahua mata whakamutunga (mā Mantiq)"
+
+#. the composer's help (typing ? shows it): what each example does
+#: extension/lib/composer.js:189
+msgid "Open an app by a few of its letters"
+msgstr "Huakina he taupānga mā ētahi o ōna reta"
+
+#: extension/lib/composer.js:190
+msgid "Files, settings and open windows by name"
+msgstr "Kōnae, tautuhinga me ngā matapihi tuwhera mā te ingoa"
+
+#: extension/lib/composer.js:191
+msgid "Light or dark style"
+msgstr "Āhua mārama, pōuri rānei"
+
+#: extension/lib/composer.js:192
+msgid "Wi-Fi, night light, Do Not Disturb"
+msgstr "Wi-Fi, rama pō, Kaua e Whakararu"
+
+#: extension/lib/composer.js:193
+msgid "A calculator (Enter copies the answer)"
+msgstr "He tātaitai (ka tārua a Tāuru i te whakautu)"
+
+#: extension/lib/composer.js:194
+msgid "Unit conversion"
+msgstr "Whakawhiti waeine"
+
+#: extension/lib/composer.js:195
+msgid "Lock, suspend, restart, power off (restart and power off ask first)"
+msgstr "Raka, whakamoe, tīmata anō, whakaweto (ka pātai tuatahi te tīmata anō me te whakaweto)"
+
+#: extension/lib/composer.js:197
+msgid "Keep where every window is, by name; type the name to bring it back"
+msgstr "Puritia te wāhi o ia matapihi, mā tētahi ingoa; patopato te ingoa hei whakahoki"
+
+#. headings of the composer's (Stage OS's search) groups of results
+#: extension/lib/composer.js:212
+msgid "Calculator"
+msgstr "Tātaitai"
+
+#. headings of the composer's (Stage OS's search) groups of results
+#: extension/lib/composer.js:212
+msgid "Top hit"
+msgstr "Hua matua"
+
+#. headings of the composer's (Stage OS's search) groups of results
+#: extension/lib/composer.js:212 extension/lib/tools.js:121 extension/lib/tools.js:122 extension/lib/tools.js:123 extension/lib/tools.js:124 extension/lib/tools.js:125 extension/lib/tools.js:126 extension/lib/tools.js:128 extension/lib/tools.js:129 extension/lib/tools.js:130 extension/lib/tools.js:131 extension/lib/tools.js:132 extension/world/world.js:666
+msgid "Windows"
+msgstr "Matapihi"
+
+#. headings of the composer's groups of results: files, GNOME Settings, quick actions, the web, help
+#: extension/lib/composer.js:214
+msgid "Actions"
+msgstr "Mahi"
+
+#. headings of the composer's groups of results: files, GNOME Settings, quick actions, the web, help
+#: extension/lib/composer.js:214
+msgid "Web"
+msgstr "Tukutuku"
+
+#. headings of the composer's groups of results: files, GNOME Settings, quick actions, the web, help
+#: extension/lib/composer.js:214
+msgid "Help"
+msgstr "Āwhina"
+
+#. under a calculator's answer in the composer; {sum} is what was typed
+#: extension/lib/composer.js:239 extension/lib/composer.js:244
+#, stage-format
+msgid "{sum} · Enter copies it"
+msgstr "{sum} · ka tāruatia e Tāuru"
+
+#. under an app's name in the composer's results
+#: extension/lib/composer.js:256 extension/lib/notifications.js:54 extension/now/notifications.js:186
+msgid "App"
+msgstr "Taupānga"
+
+#. under a window's title in the composer's results; {app} is the app's name
+#: extension/lib/composer.js:259
+#, stage-format
+msgid "{app} · open window"
+msgstr "{app} · matapihi tuwhera"
+
+#. under a window's title in the composer's results; {app} is the app's name
+#: extension/lib/composer.js:259
+msgid "Open window"
+msgstr "Matapihi tuwhera"
+
+#. under a quick action in the composer's results
+#: extension/lib/composer.js:270
+msgid "Action"
+msgstr "Mahi"
+
+#. a composer row: keeps where every window is, under the name the user typed ({name})
+#: extension/lib/composer.js:277
+#, stage-format
+msgid "Save these windows as “{name}”"
+msgstr "Tiakina ēnei matapihi hei “{name}”"
+
+#: extension/lib/composer.js:278
+msgid "Named view · replaces the one kept before"
+msgstr "Tirohanga whai ingoa · ka whakakapi i te mea o mua"
+
+#: extension/lib/composer.js:278
+msgid "Named view · where every window is now"
+msgstr "Tirohanga whai ingoa · kei hea ia matapihi ināianei"
+
+#: extension/lib/composer.js:281
+#, stage-format
+msgid "Forget the view “{name}”"
+msgstr "Warewaretia te tirohanga “{name}”"
+
+#: extension/lib/composer.js:282
+msgid "Named view · the windows stay where they are"
+msgstr "Tirohanga whai ingoa · ka noho ngā matapihi ki ō rātou wāhi"
+
+#: extension/lib/composer.js:284
+#, stage-format
+msgid "Bring back “{name}”"
+msgstr "Whakahokia “{name}”"
+
+#: extension/lib/composer.js:285
+#, stage-format
+msgid "Named view · {n} window"
+msgid_plural "Named view · {n} windows"
+msgstr[0] "Tirohanga whai ingoa · {n} matapihi"
+msgstr[1] "Tirohanga whai ingoa · {n} matapihi"
+
+#: extension/lib/composer.js:289
+#, stage-format
+msgid "Search the web for “{words}”"
+msgstr "Rapua “{words}” i te tukutuku"
+
+#: extension/lib/composer.js:290
+msgid "Opens your browser · nothing is sent before you choose this"
+msgstr "Ka huaki i tō pūtirotiro · kāore he mea e tukuna i mua i tō kōwhiri"
+
+#. the composer's row that sends the typed words ({words}) to Mantiq
+#: extension/lib/composer.js:293
+#, stage-format
+msgid "Ask Mantiq: {words}"
+msgstr "Pātai ki a Mantiq: {words}"
+
+#: extension/lib/composer.js:294
+msgid "Mantiq answers here, in the world"
+msgstr "Ka whakautu a Mantiq ki konei, i te ao"
+
+#: extension/lib/decisions.js:27
+msgid "Open on the Stage"
+msgstr "Huakina i te Stage"
+
+#: extension/lib/decisions.js:33 extension/lib/stagecards.js:224
+msgid "Install"
+msgstr "Tāuta"
+
+#: extension/lib/decisions.js:33 extension/lib/decisions.js:45 extension/lib/stagecards.js:224
+msgid "Approve"
+msgstr "Whakaae"
+
+#: extension/lib/decisions.js:38
+msgid "I have a question"
+msgstr "He pātai tāku"
+
+#. a decision's button: Mantiq explains the decision before the user decides
+#: extension/lib/decisions.js:42
+msgid "Read why"
+msgstr "Pānuitia te take"
+
+#. a decision's button: Mantiq explains the decision before the user decides
+#: extension/lib/decisions.js:42
+msgid "Explain"
+msgstr "Whakamārama"
+
+#: extension/lib/decisions.js:44
+msgid "See the plan"
+msgstr "Tirohia te mahere"
+
+#: extension/lib/decisions.js:47
+msgid "Explain more"
+msgstr "Whakamārama atu anō"
+
+#. the steps of a decision, in a row on its card: Explanation, Plan, Decide (step 1)
+#: extension/lib/decisions.js:50
+msgid "Mantiq is explaining"
+msgstr "Kei te whakamārama a Mantiq"
+
+#. the steps of a decision, in a row on its card: Explanation, Plan, Decide (step 1)
+#: extension/lib/decisions.js:50
+msgid "Explanation"
+msgstr "Whakamāramatanga"
+
+#. a decision's step 2, the plan (a noun)
+#: extension/lib/decisions.js:52
+msgid "Plan"
+msgstr "Mahere"
+
+#. a decision's step 3, where the user decides (a verb)
+#: extension/lib/decisions.js:54
+msgid "Decide"
+msgstr "Whakatau"
+
+#. a focus mode: none is on (banners show as usual)
+#: extension/lib/focus.js:17 extension/world/settings-panel.js:1217 extension/world/settings-panel.js:1290 extension/world/settings-panel.js:1355
+msgid "Off"
+msgstr "Kua weto"
+
+#. a focus mode: none is on (banners show as usual)
+#: extension/lib/focus.js:17
+msgid "Banners show as usual"
+msgstr "Ka puta ngā pānui pērā i te tikanga"
+
+#. GNOME's Do Not Disturb (its own name for it)
+#: extension/lib/focus.js:18 extension/now/notifications.js:101
+msgid "Do Not Disturb"
+msgstr "Kaua e Whakararu"
+
+#: extension/lib/focus.js:18
+msgid "No banners; critical ones still come through"
+msgstr "Kāore he pānui; ka tae tonu ngā mea whakahirahira"
+
+#. a focus mode's name: working (only the work apps' banners come through)
+#: extension/lib/focus.js:20
+msgid "Only the apps on the work list"
+msgstr "Ko ngā taupānga anake i te rārangi mahi"
+
+#. a focus mode's name: in a meeting
+#: extension/lib/focus.js:22 extension/now/now.js:192
+msgid "Meeting"
+msgstr "Hui"
+
+#. a focus mode's name: in a meeting
+#: extension/lib/focus.js:22
+msgid "No banners for an hour; microphone and sound on, sound at 50 %"
+msgstr "Kāore he pānui mō te haora; kua kā te hopuoro me te oro, oro ki te 50 %"
+
+#. a focus mode's name: showing the screen to others
+#: extension/lib/focus.js:25 extension/now/now.js:192
+msgid "Presenting"
+msgstr "Whakaaturanga"
+
+#. a focus mode's name: showing the screen to others
+#: extension/lib/focus.js:25
+msgid "Nothing pops up; the screen stays on, full bright, night light off"
+msgstr "Kāore he mea e pahū ake; ka kā tonu te mata, tino kanapa, kua weto te rama pō"
+
+#. a focus mode's name: travelling (saves battery)
+#: extension/lib/focus.js:28 extension/now/now.js:193
+msgid "Travel"
+msgstr "Haerenga"
+
+#. a focus mode's name: travelling (saves battery)
+#: extension/lib/focus.js:28
+msgid "Saves battery: Power Saver, dimmer, Bluetooth off; banners as usual"
+msgstr "Ka tiaki pūhiko: Tiaki Pūngao, ka iti te mārama, kua weto a Bluetooth; pānui pērā i te tikanga"
+
+#. a focus mode's name: sleeping (nothing comes through)
+#: extension/lib/focus.js:31 extension/now/now.js:193
+msgid "Sleep"
+msgstr "Moe"
+
+#. a focus mode's name: sleeping (nothing comes through)
+#: extension/lib/focus.js:31
+msgid "Nothing until you end it; dark, warm, quiet"
+msgstr "Kāore he mea kia whakamutua rā e koe; pōuri, mahana, mārire"
+
+#. a focus mode's name: praying (20 minutes without notifications)
+#: extension/lib/focus.js:34 extension/now/now.js:193
+msgid "Prayer"
+msgstr "Karakia"
+
+#. a focus mode's name: praying (20 minutes without notifications)
+#: extension/lib/focus.js:34
+msgid "Nothing for 20 minutes, then it ends by itself"
+msgstr "Kāore he mea mō te 20 meneti, ā, ka mutu aunoa"
+
+#. who sent notifications during a focus mode: {apps} are up to three app names, {n} how many more
+#: extension/lib/focus.js:100
+#, stage-format
+msgid "{apps} and {n} more"
+msgid_plural "{apps} and {n} more"
+msgstr[0] "{apps} me {n} anō"
+msgstr[1] "{apps} me {n} anō"
+
+#. a notification when a focus mode ends: {mode} is the mode's name, {n} how many notifications came
+#: extension/lib/focus.js:102
+#, stage-format
+msgid "While you were in {mode}: {n}"
+msgstr "I a koe i te {mode}: {n}"
+
+#. a notification when a focus mode ends: {mode} is the mode's name, {n} how many notifications came
+#: extension/lib/focus.js:102 extension/lib/gestures.js:20 extension/lib/settings.js:26 extension/now/notifications.js:41 extension/now/notifications.js:44 extension/now/notifications.js:73 extension/now/notifications.js:80 extension/now/notifications.js:94
+msgid "Notifications"
+msgstr "Pānui"
+
+#. a critical notification shown as a card in Needs you: its title when it has none, and the line above it ("Critical · Battery"); {app} is who sent it, System when nobody is named
+#: extension/lib/focus.js:113
+msgid "Critical"
+msgstr "Whakahirahira"
+
+#: extension/lib/focus.js:114
+#, stage-format
+msgid "Critical · {app}"
+msgstr "Whakahirahira · {app}"
+
+#: extension/lib/focus.js:115
+msgid "Open the notification"
+msgstr "Huakina te pānui"
+
+#. a privacy light's list: the microphone, camera or location is in use, by an app not named
+#: extension/lib/focus.js:129 extension/now/inuse.js:58
+msgid "In use"
+msgstr "E whakamahia ana"
+
+#. a privacy light's button: mute the microphone (a verb)
+#: extension/lib/focus.js:132 extension/lib/usual.js:19
+msgid "Microphone"
+msgstr "Hopuoro"
+
+#. a privacy light's button: mute the microphone (a verb)
+#: extension/lib/focus.js:132
+msgid "Mute"
+msgstr "Whakangū"
+
+#: extension/lib/focus.js:133
+msgid "Camera"
+msgstr "Kāmera"
+
+#. a privacy light's button: turn location services off
+#: extension/lib/focus.js:135
+msgid "Location"
+msgstr "Tauwāhi"
+
+#. a privacy light's button: turn location services off
+#: extension/lib/focus.js:135
+msgid "Turn off"
+msgstr "Whakawetoa"
+
+#: extension/lib/focus.js:136 extension/lib/tools.js:141
+msgid "Screen recording"
+msgstr "Hopu mata"
+
+#: extension/lib/focus.js:136
+msgid "Screen sharing"
+msgstr "Tiritiri mata"
+
+#: extension/lib/focus.js:137 extension/now/inuse.js:53
+msgid "Recording the screen"
+msgstr "Kei te hopu i te mata"
+
+#: extension/lib/focus.js:137 extension/now/inuse.js:53
+msgid "Sharing the screen"
+msgstr "Kei te tiritiri i te mata"
+
+#. Settings: which way three fingers swipe on the touchpad
+#: extension/lib/gestures.js:11
+msgid "Left to right"
+msgstr "Mauī ki matau"
+
+#: extension/lib/gestures.js:12
+msgid "Right to left"
+msgstr "Matau ki mauī"
+
+#: extension/lib/gestures.js:13
+msgid "Bottom to top"
+msgstr "Raro ki runga"
+
+#: extension/lib/gestures.js:14
+msgid "Top to bottom"
+msgstr "Runga ki raro"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Previous app"
+msgstr "Taupānga o mua"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Next app"
+msgstr "Taupānga e whai ake"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Show the Stage"
+msgstr "Whakaatu te Stage"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Back to the app"
+msgstr "Hoki ki te taupānga"
+
+#. Settings: what a three-finger swipe does: open Applications, Now (Stage OS's panel), the notifications, or nothing
+#: extension/lib/gestures.js:20 extension/lib/topbar.js:52 extension/lib/welcome.js:18 extension/now/now.js:67 extension/now/now.js:111 extension/now/now.js:116 extension/world/topbar.js:236
+msgid "Now"
+msgstr "Now"
+
+#. Settings: what a three-finger swipe does: open Applications, Now (Stage OS's panel), the notifications, or nothing
+#: extension/lib/gestures.js:20
+msgid "Nothing"
+msgstr "Kore"
+
+#: extension/lib/grounds.js:10
+msgid "Stars"
+msgstr "Whetū"
+
+#: extension/lib/grounds.js:10
+msgid "Today's ground; they drift a little with the lens."
+msgstr "Te papa o tēnei rā; ka rere iti me te arotahi."
+
+#: extension/lib/grounds.js:11
+msgid "Plain"
+msgstr "Māmā"
+
+#: extension/lib/grounds.js:11
+msgid "Nothing but the ground colour."
+msgstr "Ko te tae papa anake."
+
+#: extension/lib/grounds.js:12
+msgid "Dot grid"
+msgstr "Tukutuku ira"
+
+#: extension/lib/grounds.js:12
+msgid "A quiet grid, like a cutting mat."
+msgstr "He tukutuku mārire, pērā i te papa tapahi."
+
+#: extension/lib/grounds.js:13
+msgid "Graph paper"
+msgstr "Pepa kauwhata"
+
+#: extension/lib/grounds.js:13
+msgid "Fine lines, a stronger one every fifth."
+msgstr "He rārangi angiangi, he mea kaha ake ia tuarima."
+
+#: extension/lib/grounds.js:14
+msgid "Dusk"
+msgstr "Kākarauri"
+
+#: extension/lib/grounds.js:14
+msgid "A cool sky fading into the ground."
+msgstr "He rangi mātao e memeha ana ki te papa."
+
+#: extension/lib/grounds.js:15
+msgid "Contours"
+msgstr "Rārangi teitei"
+
+#: extension/lib/grounds.js:15
+msgid "Height lines, as on a map."
+msgstr "He rārangi teitei, pērā i runga mahere."
+
+#: extension/lib/grounds.js:16
+msgid "Horizon"
+msgstr "Pae rangi"
+
+#: extension/lib/grounds.js:16
+msgid "A soft light under the bar."
+msgstr "He rama ngāwari i raro i te pae."
+
+#: extension/lib/grounds.js:17
+msgid "Your wallpaper"
+msgstr "Tō pikitia papamahi"
+
+#: extension/lib/grounds.js:17
+msgid "GNOME's picture, blurred and dimmed."
+msgstr "Te pikitia a GNOME, kua kōrehurehu, kua pōuriuri."
+
+#: extension/lib/grounds.js:19
+msgid "Aurora"
+msgstr "Tahu-nui-ā-rangi"
+
+#: extension/lib/grounds.js:19
+msgid "Soft glows of indigo, teal and a little warmth."
+msgstr "He muramura ngāwari o te poroporo, te kikorangi-kākāriki me te mahana iti."
+
+#: extension/lib/grounds.js:20
+msgid "Misty ridges"
+msgstr "Ngā hiwi kohukohu"
+
+#: extension/lib/grounds.js:20
+msgid "Blue mountains fading into fog, a pale moon."
+msgstr "He maunga kikorangi e ngaro ana i te kohu, he marama tea."
+
+#: extension/lib/grounds.js:21
+msgid "Northern lights"
+msgstr "Ngā rama o te raki"
+
+#: extension/lib/grounds.js:21
+msgid "Bands of green and violet light over a dark ridge."
+msgstr "He kāhui rama kākāriki, waiporoporo i runga i te hiwi pōuri."
+
+#: extension/lib/grounds.js:22
+msgid "Deep ocean"
+msgstr "Moana hōhonu"
+
+#: extension/lib/grounds.js:22
+msgid "Teal depth with soft rays from above."
+msgstr "He hōhonu kikorangi-kākāriki me ngā hihi ngāwari i runga."
+
+#: extension/lib/grounds.js:23
+msgid "Night forest"
+msgstr "Ngahere pō"
+
+#: extension/lib/grounds.js:23
+msgid "Rows of pines, mist between them, a moon glow."
+msgstr "He rārangi paina, he kohu ki waenga, he ata marama."
+
+#: extension/lib/grounds.js:24
+msgid "Dunes"
+msgstr "Ngā tāhuahua"
+
+#: extension/lib/grounds.js:24
+msgid "Sand curves in layers under the sky."
+msgstr "He onepū e kōpiko ana i raro i te rangi."
+
+#: extension/lib/grounds.js:25
+msgid "Moonlit lake"
+msgstr "Roto i te mārama"
+
+#: extension/lib/grounds.js:25
+msgid "Still water, a low shore, the moon's line on it."
+msgstr "He wai mārire, he tahatika raro, te ara o te marama i runga."
+
+#: extension/lib/grounds.js:26
+msgid "Morning mist"
+msgstr "Kohu o te ata"
+
+#: extension/lib/grounds.js:26
+msgid "Pale ridges in fog and a low warm sun."
+msgstr "He hiwi tea i te kohu me te rā mahana e iti ana."
+
+#: extension/lib/grounds.js:27
+msgid "Sand"
+msgstr "Onepū"
+
+#: extension/lib/grounds.js:27
+msgid "Soft dune layers in warm beige."
+msgstr "He paparanga tāhuahua ngāwari, he parauri-kōwhai mahana."
+
+#: extension/lib/grounds.js:28
+msgid "Glacier"
+msgstr "Awa kōpaka"
+
+#: extension/lib/grounds.js:28
+msgid "Ice blue peaks and snow."
+msgstr "He tihi kikorangi kōpaka me te hukarere."
+
+#. the name shown for another extension's icon when it gives no name at all
+#: extension/lib/indicators.js:17
+msgid "Extension"
+msgstr "Toronga"
+
+#: extension/lib/lens.js:14 extension/lib/stagecards.js:139
+msgid "Untitled"
+msgstr "Kāore he taitara"
+
+#. a group of cards in the world (Library, Found for you), by what they are
+#: extension/lib/lens.js:19 extension/lib/lens.js:19
+msgid "Documents"
+msgstr "Tuhinga"
+
+#. a group of cards in the world (Library, Found for you), by what they are
+#: extension/lib/lens.js:19 extension/lib/lens.js:19
+msgid "Pictures"
+msgstr "Pikitia"
+
+#. a group of cards in the world (Library, Found for you), by what they are
+#: extension/lib/lens.js:19
+msgid "Videos"
+msgstr "Ataata"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Notes"
+msgstr "Tuhipoka"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Tables"
+msgstr "Ripanga"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Comparisons"
+msgstr "Whakataurite"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Connections"
+msgstr "Hononga"
+
+#. a group of cards in the world: what fits no other group
+#: extension/lib/lens.js:23
+msgid "Reference"
+msgstr "Tohutoro"
+
+#. a card's earlier values, oldest first: 'History: 3 → 5 → 4'
+#: extension/lib/lens.js:34
+#, stage-format
+msgid "History: {values}"
+msgstr "Hītori: {values}"
+
+#. a line between two linked cards on the Map, when the link has no name of its own
+#: extension/lib/lens.js:69
+msgid "linked"
+msgstr "kua hono"
+
+#: extension/lib/lens.js:98
+#, stage-format
+msgid "{n} item"
+msgid_plural "{n} items"
+msgstr[0] "{n} tūemi"
+msgstr[1] "{n} tūemi"
+
+#: extension/lib/lens.js:136
+msgid "Project"
+msgstr "Kaupapa"
+
+#: extension/lib/lens.js:137
+#, stage-format
+msgid "{n} related card"
+msgid_plural "{n} related cards"
+msgstr[0] "{n} kāri pānga"
+msgstr[1] "{n} kāri pānga"
+
+#: extension/lib/lens.js:145
+msgid "Product"
+msgstr "Hua"
+
+#: extension/lib/lens.js:146
+#, stage-format
+msgid "Last commit: {when}"
+msgstr "Tāpaetanga whakamutunga: {when}"
+
+#: extension/lib/lens.js:153
+msgid "Completed"
+msgstr "Kua oti"
+
+#: extension/lib/lens.js:352 extension/lib/settings.js:16 extension/world/settings-panel.js:1229 extension/world/world.js:319
+msgid "Running apps"
+msgstr "Taupānga e rere ana"
+
+#. the parts of Mantiq's memory, as the Memory place shows them
+#: extension/lib/lens.js:375
+msgid "Mantiq's mind"
+msgstr "Te hinengaro o Mantiq"
+
+#. the parts of Mantiq's memory, as the Memory place shows them
+#: extension/lib/lens.js:375
+msgid "Work and projects"
+msgstr "Mahi me ngā kaupapa"
+
+#. the parts of Mantiq's memory: the user's documents, the archive, conversations with Mantiq
+#: extension/lib/lens.js:377
+msgid "Your documents"
+msgstr "Ō tuhinga"
+
+#. the parts of Mantiq's memory: the user's documents, the archive, conversations with Mantiq
+#: extension/lib/lens.js:377
+msgid "Archive"
+msgstr "Pūranga"
+
+#. the parts of Mantiq's memory: the user's documents, the archive, conversations with Mantiq
+#: extension/lib/lens.js:377
+msgid "Conversations"
+msgstr "Ngā kōrerorero"
+
+#: extension/lib/licence.js:67
+msgid "Mantiq isn't set up on this computer"
+msgstr "Kāore a Mantiq i whakaritea i tēnei rorohiko"
+
+#: extension/lib/licence.js:68
+msgid "Mantiq isn't set up on this computer."
+msgstr "Kāore a Mantiq i whakaritea i tēnei rorohiko."
+
+#: extension/lib/licence.js:70
+msgid "Mantiq needs its licence key"
+msgstr "Me whai kī raihana a Mantiq"
+
+#: extension/lib/licence.js:71
+msgid "Mantiq needs its licence key: enter it in Settings › Licence."
+msgstr "Me whai kī raihana a Mantiq: tāurutia i Tautuhinga › Raihana."
+
+#: extension/lib/licence.js:73
+msgid "Mantiq is newer than this Stage OS · update needed"
+msgstr "He hou ake a Mantiq i tēnei Stage OS · me whakahou"
+
+#: extension/lib/licence.js:74
+msgid "Mantiq is newer than this Stage OS: update Stage OS to answer here."
+msgstr "He hou ake a Mantiq i tēnei Stage OS: whakahouhia a Stage OS kia whakautu ai ki konei."
+
+#: extension/lib/mantiq-install.js:46
+msgid "This key is not valid for Mantiq."
+msgstr "Kāore tēnei kī e whaimana mō Mantiq."
+
+#: extension/lib/mantiq-install.js:47
+msgid "Mantiq is not ready to download yet. Try again later."
+msgstr "Kāore anō a Mantiq kia rite hei tikiake. Ngana anō ā muri ake."
+
+#: extension/lib/mantiq-install.js:48
+#, stage-format
+msgid "The shop did not answer as expected (HTTP {status}). Try again later."
+msgstr "Kīhai te toa i whakautu pērā i te tūmanako (HTTP {status}). Ngana anō ā muri ake."
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113
+msgid "Low"
+msgstr "Iti"
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113 extension/world/settings-panel.js:1226
+msgid "Medium"
+msgstr "Waenga"
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113
+msgid "High"
+msgstr "Teitei"
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113
+msgid "Urgent"
+msgstr "Kōhukihuki"
+
+#. the Notifications panel's sections
+#: extension/lib/notifications.js:14
+msgid "Needs attention"
+msgstr "Me aro atu"
+
+#. the Notifications panel's sections
+#: extension/lib/notifications.js:14 extension/lib/topbar.js:85 extension/lib/topbar.js:86 extension/lib/topbar.js:87
+msgid "This week"
+msgstr "Tēnei wiki"
+
+#. the first filter in the Notifications panel: every app's notifications
+#: extension/lib/notifications.js:60
+msgid "All"
+msgstr "Katoa"
+
+#. under a row of several notifications from one app folded into one
+#: extension/lib/notifications.js:80
+#, stage-format
+msgid "{app} · {n} more"
+msgid_plural "{app} · {n} more"
+msgstr[0] "{app} · {n} anō"
+msgstr[1] "{app} · {n} anō"
+
+#. in Now's week, instead of a time beside an event that lasts the whole day
+#: extension/lib/now.js:114
+msgid "all day"
+msgstr "rā katoa"
+
+#. a place in the world: windows asking for the user's attention
+#: extension/lib/places.js:107 extension/lib/settings.js:9 extension/lib/stage.js:150 extension/lib/stage.js:152 extension/lib/stagecards.js:130 extension/world/world.js:719 extension/world/world.js:740
+msgid "Needs you"
+msgstr "E hiahia ana ki a koe"
+
+#. a place in the world: windows used in the last hour
+#: extension/lib/places.js:109 extension/lib/settings.js:11 extension/world/world.js:732
+msgid "In motion"
+msgstr "E neke ana"
+
+#. a place in the world: windows not used for a while
+#: extension/lib/places.js:113
+msgid "Resting"
+msgstr "E okioki ana"
+
+#: extension/lib/settings-schema.js:87 extension/world/settings-panel.js:809 extension/world/settings-panel.js:1514
+msgid "Save"
+msgstr "Tiaki"
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/lib/settings-schema.js:160 extension/world/settings-panel.js:1354
+msgid "Subscription"
+msgstr "Ohaurunga"
+
+#: extension/lib/settings-schema.js:160
+msgid "API"
+msgstr "API"
+
+#: extension/lib/settings-schema.js:160
+msgid "Custom API"
+msgstr "API ritenga"
+
+#: extension/lib/settings-schema.js:160
+msgid "This computer"
+msgstr "Tēnei rorohiko"
+
+#: extension/lib/settings.js:9
+msgid "Mantiq asks before acting: approvals and questions."
+msgstr "Ka pātai a Mantiq i mua i te mahi: whakaaetanga me ngā pātai."
+
+#: extension/lib/settings.js:10
+msgid "What is due today and what got done."
+msgstr "Ngā mea mō tēnei rā me ngā mea kua oti."
+
+#: extension/lib/settings.js:11
+msgid "What Mantiq is working on now."
+msgstr "Ngā mahi a Mantiq i tēnei wā."
+
+#: extension/lib/settings.js:12 extension/world/world.js:736
+msgid "Projects"
+msgstr "Ngā kaupapa"
+
+#: extension/lib/settings.js:12
+msgid "One hub per project and product."
+msgstr "Kotahi pokapū mō ia kaupapa me ia hua."
+
+#: extension/lib/settings.js:13 extension/world/world.js:734
+msgid "Found for you"
+msgstr "Kua kitea māu"
+
+#: extension/lib/settings.js:13
+msgid "New things from the last day."
+msgstr "Ngā mea hou o te rā kua hipa."
+
+#: extension/lib/settings.js:14 extension/world/world.js:735
+msgid "Library"
+msgstr "Whare pukapuka"
+
+#: extension/lib/settings.js:14
+msgid "Everything kept, by topic."
+msgstr "Ngā mea katoa kua puritia, ā-kaupapa."
+
+#. a place in the world: what Mantiq remembers
+#: extension/lib/settings.js:15 extension/sysmon.js:242 extension/world/world.js:769
+msgid "Memory"
+msgstr "Mahara"
+
+#: extension/lib/settings.js:15
+msgid "The memory map and its search."
+msgstr "Te mahere mahara me tōna rapunga."
+
+#: extension/lib/settings.js:16
+msgid "Your open apps, side by side."
+msgstr "Ō taupānga tuwhera, i te taha o tētahi atu."
+
+#: extension/lib/settings.js:17
+msgid "Every app, pinned first."
+msgstr "Ngā taupānga katoa, ko ngā titia i mua."
+
+#: extension/lib/settings.js:25
+msgid "Media controls"
+msgstr "Mana pāpāho"
+
+#: extension/lib/settings.js:25
+msgid "Play, pause and skip in Now."
+msgstr "Purei, whakatā, peke hoki i Now."
+
+#: extension/lib/settings.js:26
+msgid "The bell and its panel."
+msgstr "Te pere me tōna papa."
+
+#: extension/lib/settings.js:27
+msgid "Copied things kept for Super+V."
+msgstr "Ngā mea kua tāruatia, puritia mō Super+V."
+
+#: extension/lib/settings.js:28
+msgid "Magnetic tiling"
+msgstr "Whakatakoto autō"
+
+#: extension/lib/settings.js:28
+msgid "Drop an app on another to tile them."
+msgstr "Tukua tētahi taupānga ki runga ki tētahi atu hei whakatakoto."
+
+#: extension/lib/settings.js:29
+msgid "Weather"
+msgstr "Huarere"
+
+#: extension/lib/settings.js:29
+msgid "Today and tomorrow on Home."
+msgstr "I tēnei rā me āpōpō i te Kāinga."
+
+#: extension/lib/settings.js:30
+msgid "Agenda"
+msgstr "Rārangi mahi"
+
+#: extension/lib/settings.js:30
+msgid "Your calendar as a place."
+msgstr "Tō maramataka hei wāhi."
+
+#: extension/lib/settings.js:31 extension/sysmon.js:285 extension/world/settings-panel.js:1215
+msgid "System monitor"
+msgstr "Aroturuki pūnaha"
+
+#: extension/lib/settings.js:31
+msgid "CPU, memory and battery."
+msgstr "CPU, mahara me te pūhiko."
+
+#: extension/lib/settings.js:32
+msgid "Watchlist"
+msgstr "Rārangi mātakitaki"
+
+#: extension/lib/settings.js:32
+msgid "Prices you follow, as a place."
+msgstr "Ngā utu e whai ana koe, hei wāhi."
+
+#. the Mantiq chip in the top bar while Mantiq works
+#: extension/lib/stage.js:109
+msgid "Mantiq · working"
+msgstr "Mantiq · e mahi ana"
+
+#. how long ago, on a card: hours (short)
+#: extension/lib/stage.js:138
+#, stage-format
+msgid "{n} h"
+msgid_plural "{n} h"
+msgstr[0] "{n} haora"
+msgstr[1] "{n} haora"
+
+#. how long ago, on a card: days (short)
+#: extension/lib/stage.js:140
+#, stage-format
+msgid "{n} d"
+msgid_plural "{n} d"
+msgstr[0] "{n} rā"
+msgstr[1] "{n} rā"
+
+#: extension/lib/stage.js:152
+msgid "Needs you · important"
+msgstr "E hiahia ana ki a koe · hira"
+
+#: extension/lib/stage.js:158 extension/lib/stagecards.js:193
+msgid "A decision"
+msgstr "He whakataunga"
+
+#: extension/lib/stage.js:160
+msgid "Decision"
+msgstr "Whakataunga"
+
+#. a card's state, in small letters on the card (Needs you, working, waiting, done, reference)
+#: extension/lib/stagecards.js:118
+msgctxt "card state"
+msgid "needs you"
+msgstr "e hiahia ana ki a koe"
+
+#: extension/lib/stagecards.js:119
+msgctxt "card state"
+msgid "working"
+msgstr "e mahi ana"
+
+#: extension/lib/stagecards.js:120
+msgctxt "card state"
+msgid "waiting"
+msgstr "e tatari ana"
+
+#: extension/lib/stagecards.js:121
+msgctxt "card state"
+msgid "done"
+msgstr "kua oti"
+
+#: extension/lib/stagecards.js:122
+msgctxt "card state"
+msgid "reference"
+msgstr "tohutoro"
+
+#. the small line above a card's title: a reminder that has rung, or a card that needs the user
+#: extension/lib/stagecards.js:130
+msgid "Card"
+msgstr "Kāri"
+
+#. where a card comes from, on the card: the user's own files (Mantiq's memory)
+#: extension/lib/stagecards.js:137
+msgid "your files"
+msgstr "ō kōnae"
+
+#: extension/lib/stagecards.js:195
+msgid "Decision · needs you"
+msgstr "Whakataunga · e hiahia ana ki a koe"
+
+#. the system monitor: the free space on the disk; {size} is a number ("20.1"), GB gigabytes
+#: extension/lib/sysmon.js:91
+#, stage-format
+msgid "{size} GB left"
+msgstr "{size} GB e toe ana"
+
+#: extension/lib/tools.js:88
+msgctxt "keyboard label"
+msgid "Ctrl"
+msgstr "Ctrl"
+
+#: extension/lib/tools.js:88
+msgctxt "keyboard label"
+msgid "Super"
+msgstr "Super"
+
+#: extension/lib/tools.js:91
+msgctxt "keyboard label"
+msgid "Shift"
+msgstr "Shift"
+
+#: extension/lib/tools.js:92
+msgctxt "keyboard label"
+msgid "Alt"
+msgstr "Alt"
+
+#: extension/lib/tools.js:96
+msgctxt "keyboard label"
+msgid "Space"
+msgstr "Mokowā"
+
+#: extension/lib/tools.js:96
+msgctxt "keyboard label"
+msgid "Enter"
+msgstr "Tāuru"
+
+#: extension/lib/tools.js:97
+msgctxt "keyboard label"
+msgid "Esc"
+msgstr "Esc"
+
+#: extension/lib/tools.js:97
+msgctxt "keyboard label"
+msgid "Print"
+msgstr "Tā"
+
+#: extension/lib/tools.js:98
+msgctxt "keyboard label"
+msgid "Page Up"
+msgstr "Whārangi Runga"
+
+#: extension/lib/tools.js:98
+msgctxt "keyboard label"
+msgid "Page Down"
+msgstr "Whārangi Raro"
+
+#: extension/lib/tools.js:99
+msgctxt "keyboard label"
+msgid "Tab"
+msgstr "Tab"
+
+#: extension/lib/tools.js:100
+msgctxt "keyboard label"
+msgid "Backspace"
+msgstr "Hokimuri"
+
+#: extension/lib/tools.js:100
+msgctxt "keyboard label"
+msgid "Delete"
+msgstr "Muku"
+
+#: extension/lib/tools.js:101
+msgctxt "keyboard label"
+msgid "Home"
+msgstr "Kāinga"
+
+#: extension/lib/tools.js:101
+msgctxt "keyboard label"
+msgid "End"
+msgstr "Mutunga"
+
+#. the keys sheet: what a key does, and the key (Super is the key with the logo on it)
+#: extension/lib/tools.js:111
+msgid "Return to Stage home"
+msgstr "Hoki ki te kāinga o Stage"
+
+#. the keys sheet: what a key does, and the key (Super is the key with the logo on it)
+#: extension/lib/tools.js:111
+msgid "Super"
+msgstr "Super"
+
+#. the keys sheet: press Super twice
+#: extension/lib/tools.js:113
+msgid "Super, Super"
+msgstr "Super, Super"
+
+#: extension/lib/tools.js:114
+msgid "Back from a card or place; home / whole canvas"
+msgstr "Hoki mai i te kāri, wāhi rānei; kāinga / papa katoa"
+
+#: extension/lib/tools.js:115
+msgid "Now: notifications, controls, time"
+msgstr "Now: pānui, mana, wā"
+
+#: extension/lib/tools.js:116
+msgid "Search: type in the world, or click the bar's field"
+msgstr "Rapu: patopato i te ao, pāwhiri rānei i te āpure o te pae"
+
+#: extension/lib/tools.js:116
+msgid "type anything in the world"
+msgstr "patopato i tētahi mea i te ao"
+
+#: extension/lib/tools.js:119
+msgid "This sheet"
+msgstr "Tēnei whārangi"
+
+#. the keys sheet: a group of keys for the windows on the screen (not Microsoft Windows)
+#: extension/lib/tools.js:121
+msgid "Window switcher (hold Alt)"
+msgstr "Whakawhiti matapihi (puritia Alt)"
+
+#: extension/lib/tools.js:122
+msgid "Switch apps"
+msgstr "Whakawhiti taupānga"
+
+#: extension/lib/tools.js:123
+msgid "Snap layouts"
+msgstr "Ngā takotoranga kapohanga"
+
+#: extension/lib/tools.js:124
+msgid "Maximise"
+msgstr "Whakarahia rawa"
+
+#: extension/lib/tools.js:125
+msgid "Restore"
+msgstr "Whakaora"
+
+#: extension/lib/tools.js:126
+msgid "Minimise"
+msgstr "Whakaitihia"
+
+#. the keys sheet: close the window (a verb)
+#: extension/lib/tools.js:128 extension/now/banner.js:85 extension/world/topbar.js:131
+msgid "Close"
+msgstr "Kati"
+
+#: extension/lib/tools.js:129
+msgid "Full screen"
+msgstr "Mata kī"
+
+#: extension/lib/tools.js:130
+msgid "Window menu"
+msgstr "Tahua matapihi"
+
+#: extension/lib/tools.js:131
+msgid "Left half"
+msgstr "Haurua mauī"
+
+#: extension/lib/tools.js:132
+msgid "Right half"
+msgstr "Haurua matau"
+
+#. the keys sheet: keys used in Stage OS's zoomable world (the tiles, the cards)
+#: extension/lib/tools.js:134 extension/lib/tools.js:135 extension/lib/tools.js:137
+msgid "In the world"
+msgstr "I te ao"
+
+#. the keys sheet: keys used in Stage OS's zoomable world (the tiles, the cards)
+#: extension/lib/tools.js:134
+msgid "Step through tiles"
+msgstr "Haere i ngā taera"
+
+#. the keys sheet: keys used in Stage OS's zoomable world (the tiles, the cards)
+#: extension/lib/tools.js:134
+msgid "Tab · Shift+Tab · F6"
+msgstr "Tab · Shift+Tab · F6"
+
+#: extension/lib/tools.js:135
+msgid "Move, open"
+msgstr "Neke, huaki"
+
+#: extension/lib/tools.js:135
+msgid "Arrows · Enter"
+msgstr "Pere · Tāuru"
+
+#. the keys sheet: + zooms in, − zooms out, 0 goes back home
+#: extension/lib/tools.js:137
+msgid "Zoom"
+msgstr "Topa"
+
+#. the keys sheet: + zooms in, − zooms out, 0 goes back home
+#: extension/lib/tools.js:137
+msgid "+ · − · 0 for home"
+msgstr "+ · − · 0 mō te kāinga"
+
+#: extension/lib/tools.js:140
+msgid "Screenshot"
+msgstr "Whakaahua mata"
+
+#: extension/lib/tools.js:142
+msgid "Run a command"
+msgstr "Whakahaere whakahau"
+
+#: extension/lib/tools.js:143
+msgid "Next input source"
+msgstr "Puna tāuru e whai ake"
+
+#. the Stage's strip over the world: what Mantiq runs now, or what comes next
+#: extension/lib/topbar.js:52
+msgid "Next"
+msgstr "E whai ake"
+
+#. on the Mantiq chip over the world: how many promises Mantiq has open
+#: extension/lib/topbar.js:60
+#, stage-format
+msgid "{n} promise"
+msgid_plural "{n} promises"
+msgstr[0] "{n} oati"
+msgstr[1] "{n} oati"
+
+#: extension/lib/topbar.js:86 extension/lib/topbar.js:97
+msgid "Yesterday"
+msgstr "Inanahi"
+
+#. the History window's title: the conversations with Mantiq, day by day
+#: extension/lib/topbar.js:94 extension/world/history-panel.js:54 extension/world/history-panel.js:77 extension/world/topbar.js:75
+msgid "History"
+msgstr "Hītori"
+
+#. under History's title: how many messages that day's conversation has
+#: extension/lib/topbar.js:99
+#, stage-format
+msgid "{n} message"
+msgid_plural "{n} messages"
+msgstr[0] "{n} karere"
+msgstr[1] "{n} karere"
+
+#. under History's title: how many messages that day's conversation has
+#: extension/lib/topbar.js:99
+msgid "Nothing said"
+msgstr "Kāore he kōrero"
+
+#. who said it, over a message in History (You · 12:00; Mantiq · 12:01)
+#: extension/lib/topbar.js:123
+#, stage-format
+msgid "You · {time}"
+msgstr "Ko koe · {time}"
+
+#. a switch's state in Now's "Not usual" (Wi-Fi off · usually on)
+#: extension/lib/usual.js:11 extension/lib/usual.js:13
+msgctxt "switch"
+msgid "on"
+msgstr "kā"
+
+#. a switch's state in Now's "Not usual" (Wi-Fi off · usually on)
+#: extension/lib/usual.js:11
+msgctxt "switch"
+msgid "off"
+msgstr "weto"
+
+#. the sound's or the microphone's state in Now's "Not usual" (Sound muted · usually on)
+#: extension/lib/usual.js:13
+msgctxt "switch"
+msgid "muted"
+msgstr "kua ngū"
+
+#: extension/lib/usual.js:15
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: extension/lib/usual.js:16
+msgid "Airplane mode"
+msgstr "Aratau rererangi"
+
+#: extension/lib/usual.js:17
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+#: extension/lib/usual.js:18
+msgid "Sound"
+msgstr "Oro"
+
+#. GNOME's power modes, as GNOME's quick settings name them
+#: extension/lib/usual.js:21
+msgid "Power mode"
+msgstr "Aratau pūngao"
+
+#. GNOME's power modes, as GNOME's quick settings name them
+#: extension/lib/usual.js:21
+msgid "Power Saver"
+msgstr "Tiaki Pūngao"
+
+#. GNOME's power modes, as GNOME's quick settings name them
+#: extension/lib/usual.js:21
+msgid "Balanced"
+msgstr "Taurite"
+
+#: extension/lib/usual.js:22
+msgid "Performance"
+msgstr "Mahinga tere"
+
+#: extension/lib/usual.js:23
+msgid "Night Light"
+msgstr "Rama Pō"
+
+#: extension/lib/usual.js:24
+msgid "Dark style"
+msgstr "Āhua pōuri"
+
+#. a row in Now's "Not usual": {setting} (Night Light) is {state} (off) though the mode on, {mode} (Sleep), has it {wanted} (on)
+#: extension/lib/usual.js:66
+#, stage-format
+msgid "{setting} {state} · {mode} has it {wanted}"
+msgstr "{setting} {state} · ki tā {mode} he {wanted}"
+
+#. a row in Now's "Not usual": {setting} (Night Light) is {state} (off) though the mode on, {mode} (Sleep), has it {wanted} (on)
+#: extension/lib/usual.js:66
+msgid "the mode"
+msgstr "te aratau"
+
+#. a row in Now's "Not usual": {setting} (Wi-Fi) is {state} (off), and usually {wanted} (on)
+#: extension/lib/usual.js:68
+#, stage-format
+msgid "{setting} {state} · usually {wanted}"
+msgstr "{setting} {state} · i te nuinga o te wā {wanted}"
+
+#. Settings › About: a test build of Stage OS; {n} is its number, {date} when it was built, {commit} its git commit
+#: extension/lib/version.js:15
+#, stage-format
+msgid "Build {n} · {date} · {commit}"
+msgstr "Hanganga {n} · {date} · {commit}"
+
+#: extension/lib/welcome.js:12 extension/takeover/welcome-card.js:44
+msgid "Welcome to Stage OS"
+msgstr "Nau mai ki Stage OS"
+
+#: extension/lib/welcome.js:13
+msgid "Your whole desktop as one world: your apps, your files and what Mantiq is working on, each in its own place. Zoom out to see everything, zoom in to work."
+msgstr "Tō papamahi katoa hei ao kotahi: ō taupānga, ō kōnae me ngā mahi a Mantiq, kei tōna wāhi anō ia mea. Topa atu kia kite i ngā mea katoa, topa mai kia mahi."
+
+#: extension/lib/welcome.js:14
+msgid "One bar for everything"
+msgstr "Kotahi te pae mō ngā mea katoa"
+
+#: extension/lib/welcome.js:15
+msgid "Type to search apps, files and settings, or ask Mantiq. Your open apps sit beside it; right-click one to pin or close it. The time and Now are at its end."
+msgstr "Patohia hei rapu taupānga, kōnae me ngā tautuhinga, pātai rānei ki a Mantiq. Kei tōna taha ō taupānga tuwhera; pāwhiri-matau i tētahi hei titi, hei kati rānei. Kei tōna pito te wā me Now."
+
+#: extension/lib/welcome.js:16
+msgid "The world is home"
+msgstr "Ko te ao te kāinga"
+
+#: extension/lib/welcome.js:17
+msgid "Press Super to fly home. Running apps, Applications, Memory and Projects each have a place around it; scroll or pinch to move between them."
+msgstr "Pēhia te Super kia rere ki te kāinga. He wāhi tō Taupānga e rere ana, Taupānga, Mahara me Ngā kaupapa i tōna taha; panuku, kōwiri rānei kia neke i waenga i a rātou."
+
+#: extension/lib/welcome.js:19
+msgid "Wi-Fi, sound, brightness, focus modes and notifications in one panel. Choose Work or Do not disturb when you need quiet."
+msgstr "Wi-Fi, oro, pīataata, ngā aratau arotahi me ngā pānui i te paewhiri kotahi. Kōwhiria a Mahi, a Kaua e whakararu rānei ina hiahia koe ki te mārie."
+
+#: extension/lib/welcome.js:20
+msgid "Mantiq, when you want it"
+msgstr "Mantiq, ina hiahia koe"
+
+#: extension/lib/welcome.js:21
+msgid "Stage OS is free and works on its own. With a Mantiq key your assistant joins in: enter it in Settings › Mantiq."
+msgstr "He kore utu a Stage OS, ā, ka mahi ko ia anake. Mā tētahi kī Mantiq ka uru mai tō kaiāwhina: tāurutia ki Tautuhinga › Mantiq."
+
+#: extension/lib/welcome.js:22
+msgid "GNOME is one switch away"
+msgstr "Kotahi noa te pana ki GNOME"
+
+#: extension/lib/welcome.js:23
+msgid "Turn Stage OS off in Extensions and GNOME comes back exactly as it was, at once. Turn it on again whenever you like."
+msgstr "Whakawetohia a Stage OS i Toronga, ā, ka hoki tonu mai a GNOME pērā i a ia i mua. Whakakāhia anō i te wā e hiahia ana koe."
+
+#: extension/lib/welcome.js:29
+msgid "Drives, as an icon"
+msgstr "Puku kōpae, hei ata"
+
+#: extension/lib/welcome.js:30
+msgid "A drive now shows as one icon in the bar, without its long name. Click it for the Drives panel: open a drive in Files, or eject it safely."
+msgstr "Ināianei ka puta te puku kōpae hei ata kotahi i te pae, kāore tōna ingoa roa. Pāwhiritia mō te paewhiri Puku kōpae: whakatuwheratia tētahi puku kōpae i Kōnae, tangohia haumarutia rānei."
+
+#: extension/lib/welcome.js:31
+msgid "Stage OS speaks your language"
+msgstr "Ka kōrero a Stage OS i tō reo"
+
+#: extension/lib/welcome.js:32
+msgid "Stage OS follows GNOME’s language: 95 languages, with dates and day names to match. Urdu, Arabic, Persian and Hebrew turn the layout right to left."
+msgstr "Ka whai a Stage OS i te reo o GNOME: 95 ngā reo, me ngā rā me ngā ingoa rā e hāngai ana. Ka huri te Ūrutu, te Ārapi, te Pāhia me te Hīperu i te tahora mai i te matau ki te mauī."
+
+#: extension/lib/welcome.js:33
+msgid "Every window, at a glance"
+msgstr "Ia matapihi, i te titiro kotahi"
+
+#: extension/lib/welcome.js:34
+msgid "Rest the pointer on an app with several windows to see them all; click the one you want. Right-click an app to pin it, unpin it or close its windows."
+msgstr "Waiho te pehu ki runga i tētahi taupānga he maha ōna matapihi kia kite i ngā mea katoa; pāwhiritia te mea e hiahia ana koe. Pāwhiri-matau i tētahi taupānga hei titi, hei wetekina, hei kati rānei i ōna matapihi."
+
+#: extension/lib/welcome.js:35
+msgid "Mantiq updates, one after another"
+msgstr "Ngā whakahōunga Mantiq, tētahi i muri i tētahi"
+
+#: extension/lib/welcome.js:36
+msgid "After a Mantiq update, Settings offers the next one straight away, without logging out."
+msgstr "Whai muri i te whakahōunga Mantiq, ka tuku tonu a Tautuhinga i te mea e whai ake ana, me te kore e takiputa."
+
+#: extension/lib/windows.js:24
+#, stage-format
+msgid "Snap group · {n} window"
+msgid_plural "Snap group · {n} windows"
+msgstr[0] "Rōpū kapohanga · {n} matapihi"
+msgstr[1] "Rōpū kapohanga · {n} matapihi"
+
+#. a snap layout (Super+Z): two windows side by side
+#: extension/lib/windows.js:51
+msgid "Halves"
+msgstr "Ngā haurua"
+
+#. a snap layout (Super+Z): two windows side by side
+#: extension/lib/windows.js:51 extension/lib/windows.js:60
+msgid "left half"
+msgstr "haurua mauī"
+
+#. a snap layout (Super+Z): two windows side by side
+#: extension/lib/windows.js:51
+msgid "right half"
+msgstr "haurua matau"
+
+#. a snap layout (Super+Z): one window two thirds wide, another one third
+#: extension/lib/windows.js:53
+msgid "Two thirds and one third"
+msgstr "E rua hautoru me tētahi hautoru"
+
+#: extension/lib/windows.js:54
+msgid "left two thirds"
+msgstr "e rua hautoru mauī"
+
+#: extension/lib/windows.js:54 extension/lib/windows.js:57
+msgid "right third"
+msgstr "hautoru matau"
+
+#. a snap layout (Super+Z): three windows side by side
+#: extension/lib/windows.js:56
+msgid "Thirds"
+msgstr "Ngā hautoru"
+
+#: extension/lib/windows.js:57
+msgid "left third"
+msgstr "hautoru mauī"
+
+#: extension/lib/windows.js:57
+msgid "middle third"
+msgstr "hautoru waenga"
+
+#. a snap layout (Super+Z): one big window on the left, two stacked on the right
+#: extension/lib/windows.js:59
+msgid "One big, two stacked"
+msgstr "Kotahi nui, e rua whakaapu"
+
+#: extension/lib/windows.js:60 extension/lib/windows.js:63
+msgid "top right"
+msgstr "runga matau"
+
+#: extension/lib/windows.js:60 extension/lib/windows.js:63
+msgid "bottom right"
+msgstr "raro matau"
+
+#. a snap layout (Super+Z): four windows, one in each corner
+#: extension/lib/windows.js:62
+msgid "Quarters"
+msgstr "Ngā hauwhā"
+
+#: extension/lib/windows.js:63
+msgid "top left"
+msgstr "runga mauī"
+
+#: extension/lib/windows.js:63
+msgid "bottom left"
+msgstr "raro mauī"
+
+#. a snap zone's name: {layout} is the layout (Halves, Thirds, …), {zone} where in it (left half, top right, …)
+#: extension/lib/windows.js:86
+#, stage-format
+msgid "{layout}: {zone}"
+msgstr "{layout}: {zone}"
+
+#: extension/now/apps-volume.js:27
+msgid "APPS PLAYING SOUND"
+msgstr "TAUPĀNGA E WHAKATANGI ANA"
+
+#. an app's own volume slider in Now, {app} its name
+#: extension/now/apps-volume.js:106
+#, stage-format
+msgid "{app} volume"
+msgstr "Kaha oro o {app}"
+
+#. an app's mute button in Now, {app} its name
+#: extension/now/apps-volume.js:110
+#, stage-format
+msgid "Mute {app}"
+msgstr "Whakangū {app}"
+
+#. the top line of Mantiq's amber banner when it needs the user (Mantiq is a name: keep it)
+#: extension/now/banner.js:62 extension/now/banner.js:258
+msgid "Notification"
+msgstr "Pānui"
+
+#. the top line of Mantiq's amber banner when it needs the user (Mantiq is a name: keep it)
+#: extension/now/banner.js:258
+msgid "Mantiq · needs you"
+msgstr "Mantiq · e hiahia ana ki a koe"
+
+#. on the banner: {n} more notifications from the same app are folded into it
+#: extension/now/banner.js:288 extension/now/now.js:901 extension/now/now.js:929
+#, stage-format
+msgid "+{n} more"
+msgid_plural "+{n} more"
+msgstr[0] "+{n} anō"
+msgstr[1] "+{n} anō"
+
+#: extension/now/banner.js:290
+#, stage-format
+msgid "{n} more from {app}: open the list"
+msgid_plural "{n} more from {app}: open the list"
+msgstr[0] "{n} anō mai i {app}: huakina te rārangi"
+msgstr[1] "{n} anō mai i {app}: huakina te rārangi"
+
+#: extension/now/banner.js:291
+#, stage-format
+msgid "{n} more from this app: open the list"
+msgid_plural "{n} more from this app: open the list"
+msgstr[0] "{n} anō mai i tēnei taupānga: huakina te rārangi"
+msgstr[1] "{n} anō mai i tēnei taupānga: huakina te rārangi"
+
+#. on the banner: this is the first of {total} notifications waiting their turn
+#: extension/now/banner.js:295
+#, stage-format
+msgid "1 of {total}"
+msgstr "1 o {total}"
+
+#: extension/now/calendar.js:40 extension/now/calendar.js:46 extension/now/calendar.js:58
+msgid "Calendar"
+msgstr "Maramataka"
+
+#: extension/now/calendar.js:78
+msgid "Previous month"
+msgstr "Marama o mua"
+
+#: extension/now/calendar.js:81
+msgid "Next month"
+msgstr "Marama e whai ake"
+
+#. the caption over tomorrow's events in the calendar, in capitals where the language has them
+#: extension/now/calendar.js:96
+msgid "TOMORROW"
+msgstr "ĀPŌPŌ"
+
+#: extension/now/calendar.js:102
+msgid "Add Google, Microsoft or Nextcloud in Online Accounts, and their events show here."
+msgstr "Tāpirihia a Google, Microsoft, Nextcloud rānei i Ngā Pūkete Tuihono, ā, ka puta ā rātou takahanga ki konei."
+
+#. the button that opens GNOME Settings' Online Accounts (GNOME's own name for it)
+#: extension/now/calendar.js:113
+msgid "Online Accounts"
+msgstr "Ngā Pūkete Tuihono"
+
+#. the month's button over the calendar (a click goes back to today); {month} is like December
+#: extension/now/calendar.js:183
+#, stage-format
+msgid "{month}: back to today"
+msgstr "{month}: hoki ki tēnei rā"
+
+#. a day in the calendar's month, {day} like Tuesday 22 December
+#: extension/now/calendar.js:197
+#, stage-format
+msgid "{day}, has events"
+msgstr "{day}, he takahanga"
+
+#: extension/now/calendar.js:217
+msgid "Nothing on the calendar"
+msgstr "Kāore he mea i te maramataka"
+
+#. an event in the calendar's list that is happening at this moment: {time}, {event} (its title)
+#: extension/now/calendar.js:231
+#, stage-format
+msgid "{time}, {event}, now"
+msgstr "{time}, {event}, ināianei"
+
+#. beside an event in the calendar that is happening at this moment
+#: extension/now/calendar.js:240
+msgctxt "event"
+msgid "now"
+msgstr "ināianei"
+
+#: extension/now/devices.js:24
+msgid "Brightness unavailable: this display does not expose a brightness control"
+msgstr "Kāore te kanapatanga e wātea: kāore he mana kanapatanga o tēnei mata"
+
+#: extension/now/devices.js:29
+msgid "Brightness unavailable"
+msgstr "Kāore te kanapatanga e wātea"
+
+#. the back button over a quick setting's menu in Now (back to Now's Device section)
+#: extension/now/devices.js:140
+msgid "Device"
+msgstr "Pūrere"
+
+#: extension/now/devices.js:142
+msgid "Back to device controls"
+msgstr "Hoki ki ngā mana pūrere"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Microphone in use"
+msgstr "E whakamahia ana te hopuoro"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Camera in use"
+msgstr "E whakamahia ana te kāmera"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Location in use"
+msgstr "E whakamahia ana te tauwāhi"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Screen"
+msgstr "Mata"
+
+#. a media player's buttons in Now: the previous track, play, the next track
+#: extension/now/media.js:86
+msgctxt "media"
+msgid "Previous"
+msgstr "O mua"
+
+#: extension/now/media.js:87 extension/now/media.js:122
+msgid "Play"
+msgstr "Purei"
+
+#: extension/now/media.js:89
+msgctxt "media"
+msgid "Next"
+msgstr "E whai ake"
+
+#. a media player's line in Now when it names no track and no app
+#: extension/now/media.js:118
+msgid "Playing"
+msgstr "E purei ana"
+
+#: extension/now/media.js:122
+msgid "Pause"
+msgstr "Whakatā"
+
+#. the bell on the bar, read out: {n} notifications not yet seen
+#: extension/now/notifications.js:73
+#, stage-format
+msgid "Notifications, {n} new"
+msgid_plural "Notifications, {n} new"
+msgstr[0] "Pānui, {n} hou"
+msgstr[1] "Pānui, {n} hou"
+
+#: extension/now/notifications.js:98 extension/now/notifications.js:108
+msgid "Search notifications"
+msgstr "Rapu pānui"
+
+#: extension/now/notifications.js:103
+msgid "Close notifications"
+msgstr "Katia ngā pānui"
+
+#: extension/now/notifications.js:112
+msgid "Do Not Disturb is on · banners wait here, urgent ones still come"
+msgstr "Kua kā a Kaua e Whakararu · ka tatari ngā pānui ki konei, ka tae tonu ngā mea kōhukihuki"
+
+#: extension/now/notifications.js:131
+msgid "All caught up"
+msgstr "Kua oti katoa"
+
+#: extension/now/notifications.js:132
+msgid "New notifications will show up here."
+msgstr "Ka puta ngā pānui hou ki konei."
+
+#: extension/now/notifications.js:137
+msgid "Mark all as read"
+msgstr "Tohua katoatia kua pānuitia"
+
+#: extension/now/notifications.js:139
+msgid "Clear all"
+msgstr "Ūkuia katoatia"
+
+#. beside the Notifications panel's title: {n} not yet seen
+#: extension/now/notifications.js:276
+#, stage-format
+msgid "{n} new"
+msgid_plural "{n} new"
+msgstr[0] "{n} hou"
+msgstr[1] "{n} hou"
+
+#. a section's heading in the Notifications panel, read out: {section} (Today), {n} notifications in it, and what a click does
+#: extension/now/notifications.js:307
+#, stage-format
+msgid "{section}, {n}, fold"
+msgstr "{section}, {n}, whakakopa"
+
+#. a section's heading in the Notifications panel, read out: {section} (Today), {n} notifications in it, and what a click does
+#: extension/now/notifications.js:307
+#, stage-format
+msgid "{section}, {n}, unfold"
+msgstr "{section}, {n}, whakawhānui"
+
+#. the close button on a row of {n} notifications from {app}, or on one ({name}: its title)
+#: extension/now/notifications.js:357
+#, stage-format
+msgid "Dismiss the {n} notification from {app}"
+msgid_plural "Dismiss the {n} notifications from {app}"
+msgstr[0] "Whakakorea te {n} pānui mai i {app}"
+msgstr[1] "Whakakorea ngā pānui {n} mai i {app}"
+
+#: extension/now/notifications.js:358
+#, stage-format
+msgid "Dismiss {name}"
+msgstr "Whakakorea {name}"
+
+#: extension/now/now.js:69
+msgid "Now: controls and modes"
+msgstr "Now: mana me ngā aratau"
+
+#: extension/now/now.js:118
+msgid "Close Now"
+msgstr "Katia a Now"
+
+#. section captions in Now, in capitals where the language has them
+#: extension/now/now.js:125
+msgid "HAPPENING NOW"
+msgstr "E PUTA ANA INĀIANEI"
+
+#. a section caption in Now (the focus mode: Normal, Do not disturb, Work, …)
+#: extension/now/now.js:140
+msgid "MODE"
+msgstr "ARATAU"
+
+#. a section caption in Now (sound, brightness, Wi-Fi, Bluetooth: this computer's controls)
+#: extension/now/now.js:144
+msgid "DEVICE"
+msgstr "PŪRERE"
+
+#. the focus modes, on chips in Now
+#: extension/now/now.js:192
+msgid "Do not disturb"
+msgstr "Kaua e whakararu"
+
+#. a mode's chip in Now, read out: {mode} (Work) and what it does, {description}
+#: extension/now/now.js:197
+#, stage-format
+msgid "Mode: {mode}. {description}"
+msgstr "Aratau: {mode}. {description}"
+
+#. the chip after the modes in Now that shows them all (then Less folds them)
+#: extension/now/now.js:208 extension/now/now.js:234
+msgid "More"
+msgstr "Ētahi atu"
+
+#: extension/now/now.js:209 extension/now/now.js:241
+msgid "More modes"
+msgstr "Ētahi atu aratau"
+
+#: extension/now/now.js:241
+msgid "Fewer modes"
+msgstr "He iti iho ngā aratau"
+
+#: extension/now/now.js:318
+msgid "Stage OS Settings"
+msgstr "Tautuhinga Stage OS"
+
+#. over Now's day strip: today's whole-day events, {events} their titles
+#: extension/now/now.js:871
+#, stage-format
+msgid "All day: {events}"
+msgstr "Rā katoa: {events}"
+
+#. over Now's day strip: today's whole-day events, {events} their titles
+#: extension/now/now.js:871
+msgid "Nothing on the calendar today"
+msgstr "Kāore he mea i te maramataka i tēnei rā"
+
+#. a dot on Now's day strip: {n} notifications came in the hour {hour} (like 09)
+#: extension/now/now.js:891
+#, stage-format
+msgid "{n} notification at {hour}"
+msgid_plural "{n} notifications at {hour}"
+msgstr[0] "{n} pānui i te {hour}"
+msgstr[1] "{n} pānui i te {hour}"
+
+#. a download's size in megabytes, e.g. "12.5 MB"
+#: extension/now/update-bar.js:28
+#, stage-format
+msgid "{size} MB"
+msgstr "{size} MB"
+
+#: extension/now/update-bar.js:40
+msgid "Stage OS update"
+msgstr "Whakahounga Stage OS"
+
+#. a button on the update bar; it lists what is new in the newer Stage OS
+#: extension/now/update-bar.js:69
+msgid "What's new"
+msgstr "He aha ngā mea hou"
+
+#. a button on the update bar; it lists what is new in the newer Stage OS
+#: extension/now/update-bar.js:69
+msgid "What's new in this Stage OS"
+msgstr "Ngā mea hou o tēnei Stage OS"
+
+#. a button on the update bar; it downloads the newer Stage OS
+#: extension/now/update-bar.js:71 extension/world/settings-panel.js:1617 extension/world/settings-panel.js:1649 extension/world/settings-panel.js:1671 extension/world/world.js:1192
+msgid "Download"
+msgstr "Tikiake"
+
+#. a button on the update bar; it downloads the newer Stage OS
+#: extension/now/update-bar.js:71
+msgid "Download the new Stage OS"
+msgstr "Tikiake te Stage OS hou"
+
+#. a button on the update bar; it stops the download
+#: extension/now/update-bar.js:73 extension/world/settings-panel.js:840 extension/world/settings-panel.js:840 extension/world/settings-panel.js:1393
+msgid "Cancel"
+msgstr "Whakakore"
+
+#. a button on the update bar; it stops the download
+#: extension/now/update-bar.js:73
+msgid "Cancel the download"
+msgstr "Whakakore i te tikiake"
+
+#. a button on the update bar; it opens the downloaded file to install it
+#: extension/now/update-bar.js:75
+msgid "Open the downloaded Stage OS to install it"
+msgstr "Huakina te Stage OS kua tikina hei tāuta"
+
+#: extension/now/update-bar.js:79 extension/world/settings-panel.js:480 extension/world/settings-panel.js:1583
+msgid "Try again"
+msgstr "Ngana anō"
+
+#: extension/now/update-bar.js:79
+msgid "Download the new Stage OS again"
+msgstr "Tikiake anō te Stage OS hou"
+
+#: extension/now/update-bar.js:80
+msgid "Fold the update bar"
+msgstr "Whakakopaina te pae whakahou"
+
+#: extension/now/update-bar.js:89
+msgid "A new Stage OS is ready: open the update bar"
+msgstr "Kua rite tētahi Stage OS hou: huakina te pae whakahou"
+
+#: extension/now/update-bar.js:140
+#, stage-format
+msgid "What's new in Stage OS {version}"
+msgstr "Ngā mea hou o Stage OS {version}"
+
+#: extension/now/update-bar.js:173
+#, stage-format
+msgid "Stage OS {version} is ready"
+msgstr "Kua rite a Stage OS {version}"
+
+#: extension/now/update-bar.js:190
+#, stage-format
+msgid "Downloading… {got} of {total}"
+msgstr "Kei te tikiake… {got} o {total}"
+
+#: extension/now/update-bar.js:191
+#, stage-format
+msgid "Downloading… {got}"
+msgstr "Kei te tikiake… {got}"
+
+#: extension/now/update-bar.js:195
+msgid "Downloaded. Open it to install, then log out and back in."
+msgstr "Kua tikina. Huakina hei tāuta, kātahi ka takiputa, ka takiuru anō."
+
+#: extension/now/update-bar.js:197
+msgid "The download did not finish. Try again."
+msgstr "Kīhai te tikiake i oti. Ngana anō."
+
+#: extension/now/update-bar.js:200
+msgid "A newer Stage OS is ready to download."
+msgstr "Kua wātea tētahi Stage OS hou ake hei tikiake."
+
+#. a section caption in Now: the switches that are not as the user usually has them
+#: extension/now/usual.js:86
+msgid "NOT USUAL"
+msgstr "RERE KĒ"
+
+#: extension/now/usual.js:88
+msgid "Everything as usual."
+msgstr "Kei te pērā katoa i te tikanga."
+
+#. a button in Now's "Not usual": puts the switch back as usual
+#: extension/now/usual.js:131
+msgid "Set back"
+msgstr "Whakahoki"
+
+#. {setting} like Wi-Fi, {state} like on
+#: extension/now/usual.js:133
+#, stage-format
+msgid "Set {setting} back to {state}"
+msgstr "Whakahokia a {setting} ki {state}"
+
+#. a button in Now's "Not usual": what the switch is now becomes the usual
+#: extension/now/usual.js:139
+msgid "Keep as usual"
+msgstr "Puritia hei tikanga"
+
+#. {setting} like Wi-Fi, {state} like off
+#: extension/now/usual.js:141
+#, stage-format
+msgid "Keep {setting} {state} as usual"
+msgstr "Puritia a {setting} {state} hei tikanga"
+
+#. the title of the file chooser that picks a file to send to Mantiq
+#: extension/stage/attach.js:93
+msgid "Attach for Mantiq"
+msgstr "Tāpiri mā Mantiq"
+
+#. Mantiq's install was stopped by the user
+#: extension/stage/installer.js:55 extension/stage/installer.js:285
+msgid "Stopped."
+msgstr "Kua kāti."
+
+#. Mantiq's install was stopped by the user
+#: extension/stage/installer.js:55
+msgid "The shop is not reached. Check the internet connection and try again."
+msgstr "Kāore e taea te toa. Tirohia te hononga ipurangi ka ngana anō."
+
+#: extension/stage/installer.js:62
+msgid "The shop's answer could not be used (no signature, or not as expected). Nothing was installed."
+msgstr "Kāore i taea te whakamahi i te whakautu a te toa (kāore he waitohu, he rerekē rānei). Kāore he mea i tāutaina."
+
+#: extension/stage/installer.js:68
+msgid "The shop address in Stage OS's settings is not allowed."
+msgstr "Kāore te wāhitau toa i ngā tautuhinga a Stage OS e whakaaetia."
+
+#: extension/stage/installer.js:80
+msgid "Checking the key…"
+msgstr "Kei te arowhai i te kī…"
+
+#: extension/stage/installer.js:85
+#, stage-format
+msgid "Mantiq {version} is ready to install ({mb} MB)."
+msgstr "Kua rite a Mantiq {version} hei tāuta ({mb} MB)."
+
+#: extension/stage/installer.js:86
+#, stage-format
+msgid "Mantiq is ready to install ({mb} MB)."
+msgstr "Kua rite a Mantiq hei tāuta ({mb} MB)."
+
+#: extension/stage/installer.js:90
+msgid "The key could not be checked. Try again."
+msgstr "Kāore i taea te arowhai i te kī. Ngana anō."
+
+#: extension/stage/installer.js:120
+msgid "Asking the shop for Mantiq…"
+msgstr "Kei te tono i a Mantiq i te toa…"
+
+#: extension/stage/installer.js:123
+msgid "Mantiq is on."
+msgstr "Kua kā a Mantiq."
+
+#: extension/stage/installer.js:123
+msgid "Mantiq is installed but has not answered yet. It may need a moment, or a log out and in."
+msgstr "Kua tāutaina a Mantiq engari kāore anō kia whakautu. Tērā pea me tatari, me takiputa rānei ka takiuru anō."
+
+#: extension/stage/installer.js:132
+msgid "Asking Mantiq for the update…"
+msgstr "Kei te tono i te whakahounga ki a Mantiq…"
+
+#: extension/stage/installer.js:137
+msgid "Mantiq could not get the update from the shop. Try again later."
+msgstr "Kīhai a Mantiq i taea te tiki i te whakahounga i te toa. Ngana anō ā muri ake."
+
+#: extension/stage/installer.js:140
+msgid "The update could not be used (no signature, or not as expected). Nothing was changed."
+msgstr "Kāore i taea te whakamahi i te whakahounga (kāore he waitohu, he rerekē rānei). Kāore he mea i hurihia."
+
+#: extension/stage/installer.js:143
+msgid "Mantiq is updated."
+msgstr "Kua whakahoutia a Mantiq."
+
+#: extension/stage/installer.js:143
+msgid "Mantiq is updated but has not answered yet. It may need a moment."
+msgstr "Kua whakahoutia a Mantiq engari kāore anō kia whakautu. Tērā pea me tatari."
+
+#: extension/stage/installer.js:163
+msgid "Unpacking…"
+msgstr "Kei te wetewete i te mōkī…"
+
+#: extension/stage/installer.js:165
+msgid "The package is not as expected: nothing was installed."
+msgstr "Kāore te mōkī i pērā i te tūmanako: kāore he mea i tāutaina."
+
+#: extension/stage/installer.js:173
+msgid "Mantiq is updated. Starting it…"
+msgstr "Kua whakahoutia a Mantiq. Kei te tīmata…"
+
+#: extension/stage/installer.js:173
+msgid "Mantiq is installed. Starting it…"
+msgstr "Kua tāutaina a Mantiq. Kei te tīmata…"
+
+#: extension/stage/installer.js:175
+#, stage-format
+msgid "Mantiq is updated to {version}."
+msgstr "Kua whakahoutia a Mantiq ki {version}."
+
+#: extension/stage/installer.js:181
+msgid "The update stopped. Try again."
+msgstr "Kua mutu te whakahounga. Ngana anō."
+
+#: extension/stage/installer.js:181
+msgid "The install stopped. Nothing more was changed. Try again."
+msgstr "Kua mutu te tāuta. Kāore he mea anō i hurihia. Ngana anō."
+
+#: extension/stage/installer.js:193
+#, stage-format
+msgid "Downloading Mantiq {version}…"
+msgstr "Kei te tikiake i a Mantiq {version}…"
+
+#: extension/stage/installer.js:193
+msgid "Downloading Mantiq…"
+msgstr "Kei te tikiake i a Mantiq…"
+
+#: extension/stage/installer.js:199
+msgid "The download did not start. Try again."
+msgstr "Kīhai te tikiake i tīmata. Ngana anō."
+
+#: extension/stage/installer.js:202
+msgid "The download link ran out. Try again."
+msgstr "Kua pau te wā o te hononga tikiake. Ngana anō."
+
+#: extension/stage/installer.js:202
+#, stage-format
+msgid "The download did not start (HTTP {status}). Try again."
+msgstr "Kīhai te tikiake i tīmata (HTTP {status}). Ngana anō."
+
+#: extension/stage/installer.js:212
+msgid "The download is bigger than the shop said: nothing was installed."
+msgstr "He nui ake te tikiake i tā te toa i kī ai: kāore he mea i tāutaina."
+
+#: extension/stage/installer.js:218
+#, stage-format
+msgid "Downloading Mantiq… {pct}%"
+msgstr "Kei te tikiake i a Mantiq… {pct}%"
+
+#: extension/stage/installer.js:225
+msgid "Checking the download…"
+msgstr "Kei te arowhai i te tikiake…"
+
+#: extension/stage/installer.js:227
+msgid "The download did not match its checksum: nothing was installed. Try again."
+msgstr "Kāore te tikiake i ōrite ki tōna tapeke arowhai: kāore he mea i tāutaina. Ngana anō."
+
+#: extension/stage/installer.js:233
+msgid "Checking Mantiq's signature…"
+msgstr "Kei te arowhai i te waitohu o Mantiq…"
+
+#: extension/stage/installer.js:237
+msgid "Stage OS has no key to check Mantiq's signature: nothing was installed."
+msgstr "Kāore he kī a Stage OS hei arowhai i te waitohu o Mantiq: kāore he mea i tāutaina."
+
+#: extension/stage/installer.js:247
+msgid "Mantiq's signature did not check out: nothing was installed."
+msgstr "Kīhai te waitohu o Mantiq i tika: kāore he mea i tāutaina."
+
+#: extension/stage/installer.js:252
+msgid "The package has no installer: nothing was installed."
+msgstr "Kāore he taputapu tāuta i te mōkī: kāore he mea i tāutaina."
+
+#: extension/stage/installer.js:253 extension/stage/installer.js:276
+msgid "Installing Mantiq…"
+msgstr "Kei te tāuta i a Mantiq…"
+
+#: extension/stage/installer.js:274
+msgid "Mantiq's installer stopped."
+msgstr "Kua mutu te taputapu tāuta a Mantiq."
+
+#: extension/stage/installer.js:285
+msgid "Mantiq's installer stopped before the end. Try again."
+msgstr "Kua mutu te taputapu tāuta a Mantiq i mua i te mutunga. Ngana anō."
+
+#: extension/stage/stage-update.js:80
+msgid "The shop did not answer. Try again later."
+msgstr "Kīhai te toa i whakautu. Ngana anō ā muri ake."
+
+#: extension/stage/stage-update.js:84
+msgid "The shop's answer could not be read. Try again later."
+msgstr "Kāore i taea te pānui i te whakautu a te toa. Ngana anō ā muri ake."
+
+#: extension/stage/stage-update.js:87
+#, stage-format
+msgid "Stage OS {version} is the newest."
+msgstr "Ko Stage OS {version} te mea hou rawa."
+
+#: extension/stage/stage-update.js:91 extension/stage/stage-update.js:166
+msgid "The shop is not reached. Check the internet connection."
+msgstr "Kāore e taea te toa. Tirohia te hononga ipurangi."
+
+#: extension/stage/stage-update.js:141
+msgid "The shop did not give the file. Try again later."
+msgstr "Kīhai te toa i hōmai i te kōnae. Ngana anō ā muri ake."
+
+#: extension/stage/stage-update.js:158
+msgid "The download was damaged. Try again."
+msgstr "Kua pakaru te tikiake. Ngana anō."
+
+#. the system monitor's rows: the processor (CPU), the memory, the disk and the network
+#: extension/sysmon.js:240 extension/sysmon.js:290
+msgid "CPU"
+msgstr "CPU"
+
+#: extension/sysmon.js:244
+msgid "Disk"
+msgstr "Kōpae"
+
+#. the system monitor's network row; Net is its short form on a small card
+#: extension/sysmon.js:248
+msgid "Net"
+msgstr "Kupenga"
+
+#. the system monitor's network row; Net is its short form on a small card
+#: extension/sysmon.js:248
+msgid "Network"
+msgstr "Whatunga"
+
+#. the system monitor's ring on the bar: the memory in use (RAM)
+#: extension/sysmon.js:292
+msgid "RAM"
+msgstr "RAM"
+
+#. the system monitor on the bar, for screen readers; {cpu} and {memory} are percentages
+#: extension/sysmon.js:314
+#, stage-format
+msgid "System: CPU {cpu}%, memory {memory}%. Open for details"
+msgstr "Pūnaha: CPU {cpu}%, mahara {memory}%. Huakina mō ngā taipitopito"
+
+#: extension/takeover/displays.js:43
+msgid "Open apps on this display, or Applications"
+msgstr "Taupānga tuwhera i tēnei mata, Taupānga rānei"
+
+#: extension/takeover/items.js:62
+msgid "Stage: Applications"
+msgstr "Stage: Taupānga"
+
+#. on an app's menu in the bar: closes all its {n} windows here (one window says "Close window")
+#: extension/takeover/items.js:236 extension/takeover/previews.js:155 extension/world/tile.js:59
+msgid "Close window"
+msgstr "Katia te matapihi"
+
+#. on an app's menu in the bar: closes all its {n} windows here (one window says "Close window")
+#: extension/takeover/items.js:236
+#, stage-format
+msgid "Close {n} window"
+msgid_plural "Close {n} windows"
+msgstr[0] "Katia te matapihi kotahi"
+msgstr[1] "Katia ngā matapihi e {n}"
+
+#: extension/takeover/items.js:301
+msgid "Search apps, files, settings, or ask Mantiq"
+msgstr "Kimi taupānga, kōnae, tautuhinga, pātai rānei ki a Mantiq"
+
+#: extension/takeover/items.js:304
+msgid "Search apps, files, settings"
+msgstr "Kimi taupānga, kōnae, tautuhinga"
+
+#: extension/takeover/items.js:331 extension/takeover/items.js:344
+msgid "Ask Mantiq, or search apps, files and settings; or just start typing"
+msgstr "Pātai ki a Mantiq, kimi taupānga, kōnae, tautuhinga rānei; tīmata rānei te patopato"
+
+#: extension/takeover/items.js:344
+msgid "Search apps, files and settings"
+msgstr "Kimi taupānga, kōnae me ngā tautuhinga"
+
+#: extension/takeover/previews.js:105
+#, stage-format
+msgid "Windows of {app}"
+msgstr "Ngā matapihi o {app}"
+
+#: extension/takeover/split-bar.js:128
+msgid "Super: Stage home; double click for Applications"
+msgstr "Super: kāinga o Stage; pāwhiri rua mō Taupānga"
+
+#: extension/takeover/split-bar.js:230 extension/takeover/split-bar.js:259
+msgid "Other extensions"
+msgstr "Ētahi atu toronga"
+
+#: extension/takeover/split-bar.js:255
+#, stage-format
+msgid "Other extensions: {n}"
+msgstr "Ētahi atu toronga: {n}"
+
+#: extension/takeover/split-bar.js:292
+#, stage-format
+msgid "Unpin {name} from the bar"
+msgstr "Wetekina {name} i te pae"
+
+#: extension/takeover/split-bar.js:292
+#, stage-format
+msgid "Pin {name} to the bar"
+msgstr "Titia {name} ki te pae"
+
+#: extension/takeover/split-bar.js:339
+#, stage-format
+msgid "{n} pinned to the bar: unpin one to pin another"
+msgid_plural "{n} pinned to the bar: unpin one to pin another"
+msgstr[0] "{n} kua titia ki te pae: wetekina tētahi kia titia ai tētahi atu"
+msgstr[1] "{n} kua titia ki te pae: wetekina tētahi kia titia ai tētahi atu"
+
+#: extension/takeover/split-bar.js:340
+#, stage-format
+msgid "Pin up to {n} to sit in the bar"
+msgid_plural "Pin up to {n} to sit in the bar"
+msgstr[0] "Titia tae atu ki te {n} kia noho ki te pae"
+msgstr[1] "Titia tae atu ki te {n} kia noho ki te pae"
+
+#: extension/takeover/welcome-card.js:44
+#, stage-format
+msgid "What’s new in Stage OS {version}"
+msgstr "He aha te hou i Stage OS {version}"
+
+#. the welcome or what's-new card: the previous slide
+#: extension/takeover/welcome-card.js:68
+msgid "Back"
+msgstr "Hoki"
+
+#. over the welcome card's picture: which slide this is ("Welcome · 2 of 6"), in capitals as shown
+#: extension/takeover/welcome-card.js:112
+#, stage-format
+msgid "Welcome · {n} of {total}"
+msgstr "Nau mai · {n} o {total}"
+
+#. over the what's-new card's picture ("What's new in 1.2.30 · 2 of 4"), in capitals as shown
+#: extension/takeover/welcome-card.js:114
+#, stage-format
+msgid "What’s new in {version} · {n} of {total}"
+msgstr "Hou i {version} · {n} o {total}"
+
+#. the welcome card's last button (after the first install, after an update): it closes the card for good
+#: extension/takeover/welcome-card.js:121
+msgid "Start using Stage OS"
+msgstr "Tīmata ki te whakamahi i Stage OS"
+
+#. the welcome card's last button (after the first install, after an update): it closes the card for good
+#: extension/takeover/welcome-card.js:121
+msgid "Finish"
+msgstr "Whakaoti"
+
+#. the welcome card's button to the next slide
+#: extension/takeover/welcome-card.js:123
+msgctxt "button"
+msgid "Next"
+msgstr "Haere tonu"
+
+#. clipboard-history is the setting's name: keep it as it is
+#: extension/tools/tools.js:118
+msgid "Clipboard history is off (the setting clipboard-history)"
+msgstr "Kua weto te hītori papatopenga (te tautuhinga clipboard-history)"
+
+#: extension/tools/tools.js:121
+msgid "Nothing copied has those words"
+msgstr "Kāore he mea tāruatia whai i aua kupu"
+
+#: extension/tools/tools.js:121
+msgid "Nothing copied yet. Copy something and it shows here"
+msgstr "Kāore anō he mea kia tāruatia. Tāruatia tētahi mea, ka puta ki konei"
+
+#: extension/tools/tools.js:175
+msgid "No emoji by that name"
+msgstr "Kāore he emoji whai i taua ingoa"
+
+#: extension/tools/tools.js:175
+#, stage-format
+msgid "No emoji list on this computer ({file})"
+msgstr "Kāore he rārangi emoji i tēnei rorohiko ({file})"
+
+#: extension/tools/tools.js:189
+msgid "Smileys and people"
+msgstr "Kata me ngā tāngata"
+
+#: extension/tools/tools.js:230
+msgid "No keys with those words"
+msgstr "Kāore he pātuhi whai i aua kupu"
+
+#: extension/tools/tools.js:256
+msgid "Clipboard"
+msgstr "Papatopenga"
+
+#: extension/tools/tools.js:256
+msgid "Search what you copied"
+msgstr "Rapua ngā mea i tāruatia e koe"
+
+#. the clipboard history's hint: the keys and what they do (Ctrl+P pins the chosen copy)
+#: extension/tools/tools.js:258
+msgid "Enter pastes · Ctrl+P pins · Delete forgets · Esc closes"
+msgstr "Mā Tāuru e whakapiri · Ctrl+P e titi · Muku e wareware · Esc e kati"
+
+#. the emoji picker's search field; emoji are found by their English names (Unicode's)
+#: extension/tools/tools.js:262
+msgid "Search emoji: heart, thumbs up, moon"
+msgstr "Kimi emoji: manawa, kōnui ki runga, marama"
+
+#. the keys sheet: a list of the keyboard shortcuts
+#: extension/tools/tools.js:265
+msgid "Keys"
+msgstr "Pātuhi"
+
+#. the keys sheet: a list of the keyboard shortcuts
+#: extension/tools/tools.js:265
+msgid "Search the keys"
+msgstr "Rapu pātuhi"
+
+#. Settings → Keyboard is GNOME Settings' Keyboard page: use GNOME's own words for it
+#: extension/tools/tools.js:267
+msgid "The keys as they are set now; change GNOME's in Settings → Keyboard"
+msgstr "Ngā pātuhi i tēnei wā; hurihia ā GNOME i Tautuhinga → Papa pātuhi"
+
+#. the names of Stage OS's player window (a video) and of its viewer window (documents, pictures)
+#: extension/viewer/app.js:51 extension/viewer/app.js:54 extension/viewer/app.js:129 extension/windows/application-places.js:32
+msgid "Now playing"
+msgstr "E purei ana ināianei"
+
+#. the names of Stage OS's player window (a video) and of its viewer window (documents, pictures)
+#: extension/viewer/app.js:51 extension/viewer/app.js:54
+msgid "Stage viewer"
+msgstr "Mātakitaki Stage"
+
+#. the player window's title; {title} is the video's title
+#: extension/viewer/app.js:129
+#, stage-format
+msgid "Now playing · {title}"
+msgstr "E purei ana · {title}"
+
+#: extension/windows/magnetic.js:234
+msgid "The tiles are still arranging."
+msgstr "Kei te whakaraupapa tonu ngā taera."
+
+#: extension/windows/magnetic.js:236
+msgid "No room for more tiles."
+msgstr "Kāore he wāhi mō ētahi atu taera."
+
+#: extension/windows/magnetic.js:237
+msgid "One of those windows is no longer available."
+msgstr "Kāore tētahi o aua matapihi e wātea ana."
+
+#: extension/windows/magnetic.js:238
+msgid "Separate this window before attaching it elsewhere."
+msgstr "Wehea tēnei matapihi i mua i te hono ki wāhi kē."
+
+#: extension/windows/magnetic.js:261
+msgid "The drag was canceled."
+msgstr "Kua whakakorea te tōanga."
+
+#: extension/windows/magnetic.js:265
+msgid "These apps need more room to tile together."
+msgstr "Me nui ake te wāhi mō ēnei taupānga kia takoto tahi ai."
+
+#: extension/windows/magnetic.js:451
+#, stage-format
+msgid "{name} needs more room; its windows were restored"
+msgstr "Me nui ake te wāhi mō {name}; kua whakaorangia ōna matapihi"
+
+#: extension/windows/magnetic.js:488
+msgid "Drag tiled apps to another display"
+msgstr "Tōia ngā taupānga takotoranga ki mata kē"
+
+#: extension/windows/magnetic.js:511
+msgid "Resize columns between tiled apps; use arrow keys"
+msgstr "Whakarerekē i te whānui o ngā pou i waenga i ngā taupānga; whakamahia ngā pātuhi pere"
+
+#: extension/windows/magnetic.js:511
+msgid "Resize rows between tiled apps; use arrow keys"
+msgstr "Whakarerekē i te teitei o ngā rārangi i waenga i ngā taupānga; whakamahia ngā pātuhi pere"
+
+#: extension/windows/magnetic.js:548
+msgid "These apps need more room"
+msgstr "Me nui ake te wāhi mō ēnei taupānga"
+
+#. stands for a window with no name, in "Snap “this window”"
+#: extension/windows/snap.js:113
+msgid "this window"
+msgstr "tēnei matapihi"
+
+#: extension/windows/snap.js:149
+msgid "Focus a window first, then snap it"
+msgstr "Arotahi ki tētahi matapihi i te tuatahi, kātahi ka kapo"
+
+#: extension/windows/snap.js:152
+#, stage-format
+msgid "Snap “{name}”"
+msgstr "Kapohia a “{name}”"
+
+#: extension/windows/snap.js:153
+msgid "Pick where it goes. The other places are filled next."
+msgstr "Kōwhiria te wāhi. Ka whakakīia ērā atu wāhi i muri."
+
+#. snap assist's question; {zone} is where the window goes (left half, top right, …)
+#: extension/windows/snap.js:193
+#, stage-format
+msgid "Choose a window for the {zone}"
+msgstr "Kōwhiria he matapihi mō {zone}"
+
+#. snap assist's question; {zone} is where the window goes (left half, top right, …)
+#: extension/windows/snap.js:193
+msgid "Esc leaves it empty"
+msgstr "Ka waiho a Esc kia piako"
+
+#: extension/windows/views.js:83
+#, stage-format
+msgid "Saved “{name}” · {n} window"
+msgid_plural "Saved “{name}” · {n} windows"
+msgstr[0] "Kua tiakina “{name}” · {n} matapihi"
+msgstr[1] "Kua tiakina “{name}” · {n} matapihi"
+
+#: extension/windows/views.js:89
+#, stage-format
+msgid "Forgot “{name}”"
+msgstr "Kua warewaretia “{name}”"
+
+#. a saved window view being brought back: its name in quotation marks (use your language's own)
+#: extension/windows/views.js:122
+#, stage-format
+msgid "“{name}”"
+msgstr "“{name}”"
+
+#. a card's footer: how long it has waited for the user; {time} is a short time ("2 h")
+#: extension/world/card.js:142
+#, stage-format
+msgid "waiting {time}"
+msgstr "e tatari ana {time}"
+
+#. a card's state, small at its top right: it waits for the user ("needs you") or is only there to read ("reference")
+#: extension/world/card.js:146 extension/world/topbar.js:57
+msgid "needs you"
+msgstr "e hiahia ana ki a koe"
+
+#. a card's state, small at its top right: it waits for the user ("needs you") or is only there to read ("reference")
+#: extension/world/card.js:146
+msgid "reference"
+msgstr "tohutoro"
+
+#. a screen reader's name for an item a summary card lists; {item} is its words
+#: extension/world/card.js:190
+#, stage-format
+msgid "Open: {item}"
+msgstr "Huakina: {item}"
+
+#. a card's progress: {done} of its {n} steps are done ("6 / 8 steps")
+#: extension/world/card.js:231
+#, stage-format
+msgid "{done} / {n} steps"
+msgid_plural "{done} / {n} steps"
+msgstr[0] "{done} / {n} hipanga"
+msgstr[1] "{done} / {n} hipanga"
+
+#. a card's current step, under its progress; {step} is the step's words (from Mantiq)
+#: extension/world/card.js:236
+#, stage-format
+msgid "blocked: {step}"
+msgstr "kua aukatia: {step}"
+
+#. a card's current step, under its progress; {step} is the step's words (from Mantiq)
+#: extension/world/card.js:236
+#, stage-format
+msgid "now: {step}"
+msgstr "ināianei: {step}"
+
+#. a card's button back to the summary card it was opened from; keep the ‹ arrow
+#: extension/world/card.js:264
+msgid "‹  Back"
+msgstr "‹  Hoki"
+
+#. a card's button once its tap has gone to Mantiq; keep the ✓ at the start
+#: extension/world/card.js:385
+msgid "✓ Sent"
+msgstr "✓ Kua tukuna"
+
+#. a screen reader's name for an old card shown as a dot; {title} is the card's title, {age} how old it is; a click grows the dot back into its card
+#: extension/world/card.js:468
+#, stage-format
+msgid "{title}, {age}. Grow it back"
+msgstr "{title}, {age}. Whakatipuhia anō"
+
+#. a chip at the screen's edge that flies the view to a place; {place} is its name
+#: extension/world/compass.js:38
+#, stage-format
+msgid "Fly to {place}, {n} items"
+msgid_plural "Fly to {place}, {n} items"
+msgstr[0] "Rere ki {place}, {n} tūemi"
+msgstr[1] "Rere ki {place}, {n} tūemi"
+
+#: extension/world/compass.js:39
+#, stage-format
+msgid "Fly to {place}"
+msgstr "Rere ki {place}"
+
+#: extension/world/displays.js:192
+msgid "Move to this display"
+msgstr "Neke ki tēnei mata"
+
+#: extension/world/displays.js:192
+#, stage-format
+msgid "Move to display {n}"
+msgstr "Neke ki te mata {n}"
+
+#: extension/world/history-panel.js:55 extension/world/history-panel.js:56
+msgid "Search every day"
+msgstr "Rapu i ngā rā katoa"
+
+#: extension/world/history-panel.js:64
+msgid "More days above"
+msgstr "He rā anō i runga"
+
+#: extension/world/history-panel.js:65
+msgid "More days below"
+msgstr "He rā anō i raro"
+
+#. two lines under History's list of days
+#: extension/world/history-panel.js:68
+msgid ""
+"Kept by Mantiq on this computer\n"
+"Last 14 days"
+msgstr ""
+"Puritia e Mantiq i tēnei rorohiko\n"
+"Ngā rā 14 kua hipa"
+
+#: extension/world/history-panel.js:82 extension/world/history-panel.js:83
+msgid "Find in this day"
+msgstr "Kimi i tēnei rā"
+
+#: extension/world/history-panel.js:93
+msgid "Close History"
+msgstr "Katia te hītori"
+
+#: extension/world/history-panel.js:104
+msgid "Carry on where you left off:"
+msgstr "Haere tonu mai i te wāhi i waiho ai e koe:"
+
+#: extension/world/history-panel.js:105 extension/world/history-panel.js:105
+msgid "Continue in the Ask bar"
+msgstr "Haere tonu i te pae pātai"
+
+#. History's keys: the arrow keys change the day, Ctrl F finds, Esc closes; keep the key names
+#: extension/world/history-panel.js:108
+msgid "↑ ↓ days · Ctrl F find · Esc close"
+msgstr "↑ ↓ rā · Ctrl F kimi · Esc kati"
+
+#. Search every day found nothing; {words} is what the user typed
+#: extension/world/history-panel.js:170
+msgid "Looking…"
+msgstr "Kei te titiro…"
+
+#. Search every day found nothing; {words} is what the user typed
+#: extension/world/history-panel.js:170
+#, stage-format
+msgid "No day has “{words}”."
+msgstr "Kāore he rā whai i “{words}”."
+
+#. beside a day in History's list while searching every day: how many times the words are in it
+#: extension/world/history-panel.js:181
+#, stage-format
+msgid "{n} found"
+msgid_plural "{n} found"
+msgstr[0] "{n} kua kitea"
+msgstr[1] "{n} kua kitea"
+
+#: extension/world/history-panel.js:205
+msgid "Nothing said on this day."
+msgstr "Kāore he kōrero i tēnei rā."
+
+#: extension/world/history-panel.js:205
+msgid "Mantiq's Stage is not reached."
+msgstr "Kāore e taea te Stage o Mantiq."
+
+#: extension/world/history-panel.js:208 extension/world/history-panel.js:208
+msgid "Go to Today"
+msgstr "Haere ki I tēnei rā"
+
+#: extension/world/history-panel.js:237
+#, stage-format
+msgid "Go to the card {title}"
+msgstr "Haere ki te kāri {title}"
+
+#. a button on a message in History: copy its words
+#: extension/world/history-panel.js:256 extension/world/history-panel.js:263 extension/world/settings-panel.js:864
+msgid "Copy"
+msgstr "Tārua"
+
+#. the Copy button once the code is on the clipboard
+#: extension/world/history-panel.js:258 extension/world/settings-panel.js:867
+msgid "Copied"
+msgstr "Kua tāruatia"
+
+#: extension/world/history-panel.js:259
+msgid "Copy this message"
+msgstr "Tārua tēnei karere"
+
+#: extension/world/history-panel.js:261
+msgid "Ask again"
+msgstr "Pātai anō"
+
+#: extension/world/history-panel.js:261
+msgid "Ask this again"
+msgstr "Pātai anō i tēnei"
+
+#. the Memory place's heading, in capitals (what Mantiq remembers)
+#: extension/world/memory.js:35
+msgid "MEMORY"
+msgstr "MAHARA"
+
+#: extension/world/memory.js:37 extension/world/memory.js:37
+msgid "Search what I remember"
+msgstr "Rapua ngā mea e mahara ana au"
+
+#. a button: search Mantiq's memory for the words typed
+#: extension/world/memory.js:47 extension/world/settings-panel.js:1600
+msgid "Search"
+msgstr "Rapu"
+
+#: extension/world/memory.js:55
+msgid "Loading memory…"
+msgstr "Kei te uta i te mahara…"
+
+#: extension/world/memory.js:70
+#, stage-format
+msgid "{n} things remembered"
+msgid_plural "{n} things remembered"
+msgstr[0] "{n} mea kua maumaharatia"
+msgstr[1] "{n} mea kua maumaharatia"
+
+#: extension/world/memory.js:70
+msgid "Nothing remembered yet"
+msgstr "Kāore anō he mea kia maumaharatia"
+
+#: extension/world/memory.js:75
+msgid "Memory is not reachable. Reopen this place to try again."
+msgstr "Kāore e taea te mahara. Huakina anō tēnei wāhi ki te ngana anō."
+
+#. a heading in the Memory place, in capitals: a small map of what Mantiq remembers
+#: extension/world/memory.js:84
+msgid "THE MAP"
+msgstr "TE MAHERE"
+
+#. a screen reader's name for an area of the memory map; {zone} is its name
+#: extension/world/memory.js:111
+#, stage-format
+msgid "{zone}: {n} things. Open the map"
+msgid_plural "{zone}: {n} things. Open the map"
+msgstr[0] "{zone}: {n} mea. Huakina te mahere"
+msgstr[1] "{zone}: {n} mea. Huakina te mahere"
+
+#. headings in the Memory place, in capitals: what Mantiq learned lately, and the people it knows
+#: extension/world/memory.js:116
+msgid "LEARNED LATELY"
+msgstr "AKO INĀTATA NEI"
+
+#. headings in the Memory place, in capitals: what Mantiq learned lately, and the people it knows
+#: extension/world/memory.js:116
+msgid "Nothing dated yet"
+msgstr "Kāore anō he mea whai rā"
+
+#: extension/world/memory.js:117
+msgid "PEOPLE"
+msgstr "TĀNGATA"
+
+#: extension/world/memory.js:117
+msgid "No people yet"
+msgstr "Kāore anō he tāngata"
+
+#: extension/world/memory.js:131
+msgid "Searching…"
+msgstr "Kei te rapu…"
+
+#. a heading in capitals over what a memory search found; {words} is what the user typed
+#: extension/world/memory.js:141
+#, stage-format
+msgid "RESULTS · {words}"
+msgstr "NGĀ HUA · {words}"
+
+#: extension/world/memory.js:143
+msgid "Memory search is not reachable"
+msgstr "Kāore e taea te rapu mahara"
+
+#: extension/world/memory.js:143
+msgid "No matching memories"
+msgstr "Kāore he maharatanga e hāngai ana"
+
+#. a small arrow over a list that scrolls (its name for screen readers): more rows above
+#: extension/world/scroll-arrows.js:39
+msgid "More above"
+msgstr "He mea anō i runga"
+
+#. a small arrow over a list that scrolls (its name for screen readers): more rows below
+#: extension/world/scroll-arrows.js:41
+msgid "More below"
+msgstr "He mea anō i raro"
+
+#. words Settings' search finds the Places section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:76
+msgid "needs you today in motion projects found library memory running apps applications world"
+msgstr "hiahia i tēnei rā neke kaupapa kitea whare pukapuka mahara rere taupānga ao"
+
+#. words Settings' search finds the Look section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:78
+msgid "theme dark light panels transparent solid accent colour color background wallpaper stars drift motion animation app switch fly slide"
+msgstr "kaupapa pōuri mārama papa puataata mārō tae papamahi whetū nekehanga hākoritanga whakawhiti taupānga rere reti"
+
+#. words Settings' search finds the Bar and apps section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:80
+msgid "bar layout centred edge system monitor cpu memory app strip dock pinned running side icon size super key home"
+msgstr "pae takotoranga waenga tapa aroturuki pūnaha cpu mahara taupānga titia rere taha rahi ata super pātuhi kāinga"
+
+#. words Settings' search finds the Touchpad section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:82
+msgid "swipe three fingers gestures"
+msgstr "tōtō toru matimati tohu"
+
+#. words Settings' search finds the Displays section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:84
+msgid "monitor screen main second other"
+msgstr "aroturuki mata matua tuarua tētahi atu"
+
+#. words Settings' search finds the Add-ons section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:86
+msgid "add-ons media notifications bell clipboard magnetic tiling weather agenda watchlist"
+msgstr "tāpiritanga pāpāho pānui pere papatopenga autō huarere mahere rārangi mātakitaki"
+
+#. words Settings' search finds the Privacy section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:88
+msgid "updates check download version error reports"
+msgstr "whakahounga arowhai tikiake putanga pūrongo hapa"
+
+#. words Settings' search finds Mantiq's AI engines section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:90
+msgid "ai engines provider model key second engine claude chatgpt ollama"
+msgstr "ai pūkaha kaiwhakarato tauira kī pūkaha tuarua claude chatgpt ollama"
+
+#. words Settings' search finds the Get Mantiq section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:92
+msgid "mantiq key install licence get"
+msgstr "mantiq kī tāuta raihana tiki"
+
+#: extension/world/settings-panel.js:97 extension/world/settings-panel.js:98
+msgid "AI engines"
+msgstr "Pūkaha AI"
+
+#: extension/world/settings-panel.js:97 extension/world/settings-panel.js:99
+msgid "Voice"
+msgstr "Reo"
+
+#: extension/world/settings-panel.js:97
+msgid "Mail and calendar"
+msgstr "Īmēra me te maramataka"
+
+#: extension/world/settings-panel.js:97
+msgid "My day"
+msgstr "Taku rā"
+
+#: extension/world/settings-panel.js:98
+msgid "Claude, ChatGPT, an API key or a model on this computer."
+msgstr "Ko Claude, ko ChatGPT, he kī API, he tauira rānei i tēnei rorohiko."
+
+#: extension/world/settings-panel.js:99
+msgid "Talk to it; it can speak up when something moves."
+msgstr "Kōrero atu; ka taea e ia te kōrero mai ina neke tētahi mea."
+
+#: extension/world/settings-panel.js:100
+msgid "Mail and accounts"
+msgstr "Īmēra me ngā pūkete"
+
+#: extension/world/settings-panel.js:100
+msgid "It watches your mailboxes and tells you what matters."
+msgstr "Ka mātakitaki i ō pouaka īmēra, ka kōrero i ngā mea hira."
+
+#: extension/world/settings-panel.js:101
+msgid "Routines"
+msgstr "Mahinga auau"
+
+#: extension/world/settings-panel.js:101
+msgid "A morning brief and a weekly review."
+msgstr "He whakarāpopoto ata me te arotake ā-wiki."
+
+#: extension/world/settings-panel.js:102
+msgid "Places in the world"
+msgstr "Ngā wāhi i te ao"
+
+#: extension/world/settings-panel.js:102
+msgid "Needs you, Today, In motion, Projects, Found, Library, Memory."
+msgstr "E hiahia ana ki a koe, I tēnei rā, E neke ana, Ngā kaupapa, Kua kitea, Whare pukapuka, Mahara."
+
+#: extension/world/settings-panel.js:103
+msgid "Asks before acting"
+msgstr "Ka pātai i mua i te mahi"
+
+#: extension/world/settings-panel.js:103
+msgid "Nothing happens without your Approve."
+msgstr "Kāore he mea e puta ki te kore tō Whakaae."
+
+#. a tag on an add-on in Settings: it shows in Now (the quick panel); keep it short
+#: extension/world/settings-panel.js:107
+msgid "NOW"
+msgstr "INĀIANEI"
+
+#. a tag on an add-on in Settings: it shows on the bar; keep it short
+#: extension/world/settings-panel.js:109
+msgid "BAR"
+msgstr "PAE"
+
+#. a tag on an add-on in Settings: it works with a keyboard shortcut; keep it short
+#: extension/world/settings-panel.js:111
+msgid "KEYS"
+msgstr "PĀTUHI"
+
+#. a tag on an add-on in Settings: it works in the zoomable world; keep it short
+#: extension/world/settings-panel.js:113
+msgid "WORLD"
+msgstr "AO"
+
+#. a tag on an add-on in Settings: it is a widget on Home; keep it short
+#: extension/world/settings-panel.js:115
+msgid "WIDGET"
+msgstr "WIDGET"
+
+#. a tag on an add-on in Settings: it is a place in the world; keep it short
+#: extension/world/settings-panel.js:117
+msgid "PLACE"
+msgstr "WĀHI"
+
+#: extension/world/settings-panel.js:136 extension/world/settings-panel.js:137
+msgid "Search settings"
+msgstr "Rapu tautuhinga"
+
+#: extension/world/settings-panel.js:150
+msgid "More settings above"
+msgstr "He tautuhinga anō i runga"
+
+#: extension/world/settings-panel.js:151
+msgid "More settings below"
+msgstr "He tautuhinga anō i raro"
+
+#. a heading in Settings' side list, in capitals: Stage OS's own sections (Stage OS is a name)
+#: extension/world/settings-panel.js:159
+msgid "STAGE OS · THE DESKTOP"
+msgstr "STAGE OS · TE PAPAMAHI"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1117
+msgid "Places"
+msgstr "Ngā wāhi"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1138
+msgid "Look"
+msgstr "Āhua"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1211
+msgid "Bar and apps"
+msgstr "Pae me ngā taupānga"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1689
+msgid "Touchpad"
+msgstr "Papa pā"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1713
+msgid "Displays"
+msgstr "Ngā mata"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1751
+msgid "Add-ons"
+msgstr "Tāpiritanga"
+
+#: extension/world/settings-panel.js:177
+msgid "Made by Invoxity Inc."
+msgstr "Nā Invoxity Inc. i hanga"
+
+#: extension/world/settings-panel.js:181
+msgid "Stage OS · development copy"
+msgstr "Stage OS · kape whanaketanga"
+
+#: extension/world/settings-panel.js:192
+#, stage-format
+msgid "Write to support: {email}"
+msgstr "Tuhia ki te tautoko: {email}"
+
+#: extension/world/settings-panel.js:193
+msgid "The Invoxity website, opens a page"
+msgstr "Te pae tukutuku o Invoxity, ka huaki whārangi"
+
+#: extension/world/settings-panel.js:221
+msgid "Close Settings"
+msgstr "Katia Tautuhinga"
+
+#. a heading in Settings' side list, in capitals: Mantiq's sections (Mantiq is a name)
+#: extension/world/settings-panel.js:297
+msgid "MANTIQ · THE ASSISTANT"
+msgstr "MANTIQ · TE KAIĀWHINA"
+
+#: extension/world/settings-panel.js:309 extension/world/settings-panel.js:1277
+msgid "Mantiq and AI"
+msgstr "Mantiq me te AI"
+
+#: extension/world/settings-panel.js:313 extension/world/settings-panel.js:488 extension/world/world.js:136 extension/world/world.js:140 extension/world/world.js:1035
+msgid "Get Mantiq"
+msgstr "Tikina a Mantiq"
+
+#: extension/world/settings-panel.js:454
+#, stage-format
+msgid "Mantiq {version} is ready"
+msgstr "Kua rite a Mantiq {version}"
+
+#: extension/world/settings-panel.js:455
+#, stage-format
+msgid "You have {version}. Your memory, settings and licence stay."
+msgstr "Kei a koe te {version}. Ka noho tō mahara, ō tautuhinga me tō raihana."
+
+#: extension/world/settings-panel.js:456
+msgid "Your memory, settings and licence stay."
+msgstr "Ka noho tō mahara, ō tautuhinga me tō raihana."
+
+#: extension/world/settings-panel.js:457 extension/world/settings-panel.js:457 extension/world/settings-panel.js:481 extension/world/settings-panel.js:481
+#, stage-format
+msgid "Update Mantiq to {version}"
+msgstr "Whakahoutia a Mantiq ki {version}"
+
+#: extension/world/settings-panel.js:467
+#, stage-format
+msgid "Updating Mantiq: {pct}%"
+msgstr "Kei te whakahou i a Mantiq: {pct}%"
+
+#. Mantiq's update is running (a row in Settings)
+#: extension/world/settings-panel.js:477
+msgid "Updating"
+msgstr "Kei te whakahou"
+
+#. Mantiq's update is running (a row in Settings)
+#: extension/world/settings-panel.js:477
+msgid "You can close Settings: it goes on."
+msgstr "Ka taea e koe te kati i Tautuhinga: ka haere tonu."
+
+#. a button: it stops the update or install
+#: extension/world/settings-panel.js:479
+msgid "Stop updating Mantiq"
+msgstr "Kāti te whakahou i a Mantiq"
+
+#: extension/world/settings-panel.js:489
+msgid "Mantiq isn't answering on this computer. Enter your Mantiq key to reinstall it: your memory, settings and licence stay."
+msgstr "Kāore a Mantiq e whakautu ana i tēnei rorohiko. Tāurutia tō kī Mantiq hei tāuta anō: ka noho tō mahara, ō tautuhinga me tō raihana."
+
+#: extension/world/settings-panel.js:490
+msgid "Your assistant, on this computer. Stage OS is free and works without it."
+msgstr "Tō kaiāwhina, i tēnei rorohiko. He utu kore a Stage OS, ā, ka mahi me te kore ia."
+
+#: extension/world/settings-panel.js:502 extension/world/settings-panel.js:511 extension/world/settings-panel.js:511
+msgid "Reinstall Mantiq"
+msgstr "Tāuta anō i a Mantiq"
+
+#: extension/world/settings-panel.js:502
+msgid "Have a Mantiq key?"
+msgstr "He kī Mantiq tāu?"
+
+#: extension/world/settings-panel.js:503
+msgid "Enter it and Mantiq installs here: downloaded from account.invoxity.com, checked, and installed for you alone, without an admin password."
+msgstr "Tāurutia, ka tāutaina a Mantiq ki konei: ka tikina mai i account.invoxity.com, ka arowhaitia, ka tāutaina māu anake, kāore he kupuhipa kaiwhakahaere."
+
+#: extension/world/settings-panel.js:510
+msgid "Downloaded from account.invoxity.com, checked, and installed for you alone, without an admin password."
+msgstr "Ka tikina mai i account.invoxity.com, ka arowhaitia, ka tāutaina māu anake, kāore he kupuhipa kaiwhakahaere."
+
+#: extension/world/settings-panel.js:511 extension/world/settings-panel.js:511
+msgid "Install Mantiq"
+msgstr "Tāuta i a Mantiq"
+
+#: extension/world/settings-panel.js:512
+msgid "Another key"
+msgstr "He kī kē"
+
+#: extension/world/settings-panel.js:512 extension/world/settings-panel.js:512
+msgid "Use another key"
+msgstr "Whakamahia tētahi kī kē"
+
+#: extension/world/settings-panel.js:517
+msgid "Paste your Mantiq key"
+msgstr "Whakapiria tō kī Mantiq"
+
+#: extension/world/settings-panel.js:517
+msgid "Mantiq key"
+msgstr "Kī Mantiq"
+
+#. a button beside the Mantiq key: it checks the key with the shop
+#: extension/world/settings-panel.js:525
+msgid "Check"
+msgstr "Arowhai"
+
+#. a button beside the Mantiq key: it checks the key with the shop
+#: extension/world/settings-panel.js:525
+msgid "Check this Mantiq key"
+msgstr "Arowhaia tēnei kī Mantiq"
+
+#: extension/world/settings-panel.js:526
+msgid "The key is checked with account.invoxity.com. It is not kept or shown here."
+msgstr "Ka arowhaitia te kī ki account.invoxity.com. Kāore e puritia, e whakaaturia rānei ki konei."
+
+#: extension/world/settings-panel.js:538
+#, stage-format
+msgid "Installing Mantiq: {pct}%"
+msgstr "Kei te tāuta i a Mantiq: {pct}%"
+
+#. Mantiq's install is running (a row in Settings)
+#: extension/world/settings-panel.js:549
+msgid "Installing"
+msgstr "Kei te tāuta"
+
+#. Mantiq's install is running (a row in Settings)
+#: extension/world/settings-panel.js:549
+msgid "You can close Settings: it goes on, and the world shows how far it is."
+msgstr "Ka taea e koe te kati i Tautuhinga: ka haere tonu, ā, ka whakaatu te ao i te tawhiti."
+
+#: extension/world/settings-panel.js:550
+msgid "Stop installing Mantiq"
+msgstr "Kāti te tāuta i a Mantiq"
+
+#: extension/world/settings-panel.js:551
+msgid "No key yet?"
+msgstr "Kāore anō he kī?"
+
+#: extension/world/settings-panel.js:551
+msgid "Mantiq keys come from account.invoxity.com."
+msgstr "Ka takea mai ngā kī Mantiq i account.invoxity.com."
+
+#: extension/world/settings-panel.js:552
+msgid "Get Mantiq ↗"
+msgstr "Tikina a Mantiq ↗"
+
+#: extension/world/settings-panel.js:552
+msgid "Get Mantiq, opens a page"
+msgstr "Tikina a Mantiq, ka huaki whārangi"
+
+#: extension/world/settings-panel.js:554
+msgid "What Mantiq adds"
+msgstr "Ngā mea ka tāpiria e Mantiq"
+
+#: extension/world/settings-panel.js:670 extension/world/settings-panel.js:1281
+msgid "Reading the Stage…"
+msgstr "Kei te pānui i te Stage…"
+
+#: extension/world/settings-panel.js:683 extension/world/settings-panel.js:1290
+msgid "Main engine"
+msgstr "Pūkaha matua"
+
+#: extension/world/settings-panel.js:683
+msgid "Show the main engine"
+msgstr "Whakaatu te pūkaha matua"
+
+#: extension/world/settings-panel.js:683
+msgid "Second engine · on"
+msgstr "Pūkaha tuarua · kua kā"
+
+#: extension/world/settings-panel.js:683
+msgid "Second engine · off"
+msgstr "Pūkaha tuarua · kua weto"
+
+#: extension/world/settings-panel.js:683
+msgid "Show the second engine"
+msgstr "Whakaatu te pūkaha tuarua"
+
+#: extension/world/settings-panel.js:751
+msgid "Not saved: a number, please."
+msgstr "Kāore i tiakina: tētahi tau koa."
+
+#. the name of the − button beside a number in Settings; {setting} is the setting's name
+#: extension/world/settings-panel.js:758
+#, stage-format
+msgid "{setting}: less"
+msgstr "{setting}: iti iho"
+
+#. the name of the + button beside a number in Settings; {setting} is the setting's name
+#: extension/world/settings-panel.js:762
+#, stage-format
+msgid "{setting}: more"
+msgstr "{setting}: nui ake"
+
+#: extension/world/settings-panel.js:773 extension/world/settings-panel.js:967 extension/world/settings-panel.js:989 extension/world/settings-panel.js:1004
+#, stage-format
+msgid "Not saved: {reason}"
+msgstr "Kāore i tiakina: {reason}"
+
+#: extension/world/settings-panel.js:773
+msgid "Not saved: not in the right form."
+msgstr "Kāore i tiakina: kāore i te hōputu tika."
+
+#. the hint in a time field: hours and minutes, typed as digits like 07:30
+#: extension/world/settings-panel.js:788
+msgid "HH:MM"
+msgstr "HH:MM"
+
+#: extension/world/settings-panel.js:793
+msgid "Not saved: a time as HH:MM, like 07:30."
+msgstr "Kāore i tiakina: he wā pēnei HH:MM, pērā i te 07:30."
+
+#: extension/world/settings-panel.js:806
+msgid "Saved. Paste a new one to replace it"
+msgstr "Kua tiakina. Whakapiria he mea hou hei whakakapi"
+
+#: extension/world/settings-panel.js:806
+msgid "Paste it here"
+msgstr "Whakapiria ki konei"
+
+#: extension/world/settings-panel.js:809 extension/world/settings-panel.js:1514
+#, stage-format
+msgid "Save the {name}"
+msgstr "Tiakina te {name}"
+
+#: extension/world/settings-panel.js:815
+#, stage-format
+msgid "{name}, opens a page"
+msgstr "{name}, ka huaki whārangi"
+
+#. the name of the button that confirms an action in Settings; {action} is the action's name (Remove, Pause…)
+#: extension/world/settings-panel.js:839
+#, stage-format
+msgid "{action}: yes"
+msgstr "{action}: āe"
+
+#: extension/world/settings-panel.js:868
+#, stage-format
+msgid "Copy {code}"
+msgstr "Tāruatia a {code}"
+
+#: extension/world/settings-panel.js:879 extension/world/settings-panel.js:1020
+msgid "Working…"
+msgstr "Kei te mahi…"
+
+#: extension/world/settings-panel.js:882 extension/world/settings-panel.js:1025
+msgid "Did not work."
+msgstr "Kīhai i mahi."
+
+#: extension/world/settings-panel.js:882 extension/world/settings-panel.js:1025
+msgid "Done."
+msgstr "Kua oti."
+
+#: extension/world/settings-panel.js:884 extension/world/settings-panel.js:1032 extension/world/settings-panel.js:1437
+#, stage-format
+msgid "Did not work: {reason}"
+msgstr "Kīhai i mahi: {reason}"
+
+#: extension/world/settings-panel.js:951
+#, stage-format
+msgid "{field}: a time as HH:MM, like 07:30."
+msgstr "{field}: he wā pēnei HH:MM, pērā i te 07:30."
+
+#: extension/world/settings-panel.js:952
+#, stage-format
+msgid "{field}: not in the right form."
+msgstr "{field}: kāore i te hōputu tika."
+
+#: extension/world/settings-panel.js:952
+#, stage-format
+msgid "{field}: please fill it in."
+msgstr "{field}: whakakīia koa."
+
+#: extension/world/settings-panel.js:960 extension/world/settings-panel.js:997
+msgid "Checking…"
+msgstr "Kei te arowhai…"
+
+#: extension/world/settings-panel.js:965 extension/world/settings-panel.js:1001
+msgid "Saved."
+msgstr "Kua tiakina."
+
+#: extension/world/settings-panel.js:1117
+msgid "What the world shows. Switch off what you don't use; nothing is deleted."
+msgstr "Ngā mea e whakaatu ana te ao. Whakawetoa ngā mea kāore e whakamahia e koe; kāore he mea e tangohia."
+
+#. tags on a place in Settings, in capitals: it needs Mantiq / it cannot be switched off
+#: extension/world/settings-panel.js:1125
+msgid "WITH MANTIQ"
+msgstr "ME MANTIQ"
+
+#. tags on a place in Settings, in capitals: it needs Mantiq / it cannot be switched off
+#: extension/world/settings-panel.js:1125
+msgid "ALWAYS ON"
+msgstr "KUA KĀ TONU"
+
+#: extension/world/settings-panel.js:1126
+#, stage-format
+msgid "Show {place}"
+msgstr "Whakaatu {place}"
+
+#: extension/world/settings-panel.js:1131
+msgid "Always there"
+msgstr "Kei reira tonu"
+
+#: extension/world/settings-panel.js:1133
+msgid "From Mantiq"
+msgstr "Nā Mantiq"
+
+#: extension/world/settings-panel.js:1138
+msgid "How Stage OS looks. Dark Style in Now switches it too."
+msgstr "Te āhua o Stage OS. Ka huri hoki i te Āhua pōuri i Now."
+
+#: extension/world/settings-panel.js:1140
+msgid "Theme"
+msgstr "Kaupapa"
+
+#. the theme's choices; Dark Style is GNOME's own switch of that name
+#: extension/world/settings-panel.js:1144
+msgid "Follow Dark Style"
+msgstr "Whai i te Āhua pōuri"
+
+#. the theme's choices; Dark Style is GNOME's own switch of that name
+#: extension/world/settings-panel.js:1144
+msgid "Light"
+msgstr "Mārama"
+
+#. the theme's choices; Dark Style is GNOME's own switch of that name
+#: extension/world/settings-panel.js:1144
+msgid "Dark"
+msgstr "Pōuri"
+
+#: extension/world/settings-panel.js:1145
+#, stage-format
+msgid "Theme: {name}"
+msgstr "Kaupapa: {name}"
+
+#. a card in Settings › Look: the panels' surfaces (solid or transparent)
+#: extension/world/settings-panel.js:1164
+msgid "Surfaces"
+msgstr "Ngā mata papa"
+
+#: extension/world/settings-panel.js:1165
+msgid "Panels"
+msgstr "Ngā papa"
+
+#: extension/world/settings-panel.js:1165
+msgid "Transparent: the bar, cards, Now and menus let the background show through."
+msgstr "Puataata: ka kitea te papa i te pae, ngā kāri, a Now me ngā tahua."
+
+#: extension/world/settings-panel.js:1166
+msgid "Solid"
+msgstr "Mārō"
+
+#: extension/world/settings-panel.js:1166
+msgid "Transparent"
+msgstr "Puataata"
+
+#. a card in Settings › Look: the accent colour
+#: extension/world/settings-panel.js:1169
+msgid "Accent"
+msgstr "Tae whakakaha"
+
+#: extension/world/settings-panel.js:1172
+#, stage-format
+msgid "Accent: {name}"
+msgstr "Tae whakakaha: {name}"
+
+#: extension/world/settings-panel.js:1182
+msgid "What the accent colours"
+msgstr "Ngā mea e tae ana te tae whakakaha"
+
+#: extension/world/settings-panel.js:1182
+msgid "What needs you, Approve and the counts. Everything else stays grey."
+msgstr "Ko ngā mea e hiahia ana ki a koe, Whakaae me ngā tatau. Ko te toenga he hina tonu."
+
+#: extension/world/settings-panel.js:1183
+msgid "Background"
+msgstr "Papamuri"
+
+#: extension/world/settings-panel.js:1187
+#, stage-format
+msgid "Background: {name}"
+msgstr "Papamuri: {name}"
+
+#: extension/world/settings-panel.js:1199
+msgid "Drifts with the world"
+msgstr "Ka neke tahi me te ao"
+
+#: extension/world/settings-panel.js:1199
+msgid "It moves a little as you pan and zoom."
+msgstr "Ka neke iti i a koe e panuku, e topa ana."
+
+#: extension/world/settings-panel.js:1200
+msgid "Background drifts"
+msgstr "Ka neke te papamuri"
+
+#. a card in Settings › Look: animations
+#: extension/world/settings-panel.js:1202
+msgid "Motion"
+msgstr "Nekehanga"
+
+#: extension/world/settings-panel.js:1203 extension/world/settings-panel.js:1204
+msgid "Smooth motion"
+msgstr "Nekehanga māeneene"
+
+#: extension/world/settings-panel.js:1203
+msgid "Off: the world jumps instead of flying."
+msgstr "Kua weto: ka peke te ao, kaua e rere."
+
+#: extension/world/settings-panel.js:1205
+msgid "App switch"
+msgstr "Whakawhiti taupānga"
+
+#: extension/world/settings-panel.js:1205
+msgid "How the camera goes from one app to the next: flies, glides sideways, or the app comes at once."
+msgstr "Me pēhea te kāmera e neke ai i tētahi taupānga ki tētahi: ka rere, ka paheke ki te taha, ka puta tonu rānei te taupānga."
+
+#. how the camera moves to the next app: it flies, it slides sideways, or it is there at once
+#: extension/world/settings-panel.js:1207
+msgid "Fly"
+msgstr "Rere"
+
+#. how the camera moves to the next app: it flies, it slides sideways, or it is there at once
+#: extension/world/settings-panel.js:1207
+msgid "Slide"
+msgstr "Paheke"
+
+#. how the camera moves to the next app: it flies, it slides sideways, or it is there at once
+#: extension/world/settings-panel.js:1207
+msgid "Instant"
+msgstr "Tere tonu"
+
+#: extension/world/settings-panel.js:1211
+msgid "The bar at the bottom and the app strip."
+msgstr "Te pae i raro me te rārangi taupānga."
+
+#: extension/world/settings-panel.js:1212
+msgid "The bar"
+msgstr "Te pae"
+
+#: extension/world/settings-panel.js:1213
+msgid "Layout"
+msgstr "Takotoranga"
+
+#: extension/world/settings-panel.js:1213
+msgid "Centred floats in the middle; edge to edge runs along the whole bottom, the ask field in its middle."
+msgstr "Ka rewa te mea waenga; ko te tapa ki te tapa ka toro puta noa i raro, ko te āpure pātai kei waenga."
+
+#: extension/world/settings-panel.js:1214
+msgid "Centred"
+msgstr "Waenga"
+
+#: extension/world/settings-panel.js:1214
+msgid "Edge to edge"
+msgstr "Tapa ki te tapa"
+
+#: extension/world/settings-panel.js:1215
+msgid "CPU, memory, disk and network: on the bar beside the battery (a click shows the rest), or as a live card in This laptop."
+msgstr "CPU, mahara, kōpae me te whatunga: i runga i te pae i te taha o te pūhiko (ka whakaatu te pāwhiri i te toenga), hei kāri ora rānei i Tēnei pona."
+
+#. where the system monitor shows: nowhere, on the bar, or as a card
+#: extension/world/settings-panel.js:1217
+msgid "On the bar"
+msgstr "I runga i te pae"
+
+#. where the system monitor shows: nowhere, on the bar, or as a card
+#: extension/world/settings-panel.js:1217
+msgid "A card"
+msgstr "He kāri"
+
+#. a row in Settings › Bar and apps: which apps the app strip shows
+#: extension/world/settings-panel.js:1220
+msgid "Shows"
+msgstr "Ka whakaatu"
+
+#. a row in Settings › Bar and apps: which apps the app strip shows
+#: extension/world/settings-panel.js:1220
+msgid "Pinned apps stay even when closed; a mark shows which are open."
+msgstr "Ka noho ngā taupānga titia ahakoa kua kati; ka tohu tētahi tohu i ngā mea tuwhera."
+
+#: extension/world/settings-panel.js:1221
+msgid "Pinned and running"
+msgstr "Titia me te rere"
+
+#: extension/world/settings-panel.js:1221
+msgid "Running only"
+msgstr "Ngā mea e rere ana anake"
+
+#. a row in Settings › Bar and apps: where the app strip is
+#: extension/world/settings-panel.js:1223
+msgid "Where"
+msgstr "Kei hea"
+
+#. a row in Settings › Bar and apps: where the app strip is
+#: extension/world/settings-panel.js:1223
+msgid "A strip at the left or right edge of the screen, or in the bar after the mark, with Ask in its middle."
+msgstr "He rārangi i te tapa mauī, matau rānei o te mata, i te pae rānei i muri i te tohu, ko te Pātai kei waenga."
+
+#: extension/world/settings-panel.js:1224
+msgid "Left edge"
+msgstr "Tapa mauī"
+
+#: extension/world/settings-panel.js:1224
+msgid "Right edge"
+msgstr "Tapa matau"
+
+#: extension/world/settings-panel.js:1224
+msgid "In the bar"
+msgstr "I te pae"
+
+#: extension/world/settings-panel.js:1225
+msgid "Icon size"
+msgstr "Rahi ata"
+
+#: extension/world/settings-panel.js:1225
+msgid "In the strip and in Applications (in the bar, at most medium)."
+msgstr "I te rārangi me Taupānga (i te pae, ko te waenga te mea nui rawa)."
+
+#: extension/world/settings-panel.js:1226
+msgid "Small"
+msgstr "Iti"
+
+#: extension/world/settings-panel.js:1226
+msgid "Large"
+msgstr "Nui"
+
+#: extension/world/settings-panel.js:1227
+msgid "Super key"
+msgstr "Pātuhi Super"
+
+#: extension/world/settings-panel.js:1228
+msgid "Home while apps are open"
+msgstr "Kāinga i te wā e tuwhera ana ngā taupānga"
+
+#: extension/world/settings-panel.js:1228
+msgid "Where Super goes, and where the world comes back after anything closes. A second Super goes to the other."
+msgstr "Te wāhi e haere ai a Super, me te wāhi e hoki mai ai te ao ina kati tētahi mea. Ka haere te Super tuarua ki tērā atu."
+
+#: extension/world/settings-panel.js:1229
+msgid "Stage home"
+msgstr "Kāinga o Stage"
+
+#: extension/world/settings-panel.js:1277
+msgid "Which engine answers you, and the one that answers when it can't."
+msgstr "Ko tēhea pūkaha e whakautu ana ki a koe, me te mea e whakautu ana ina kore e taea."
+
+#: extension/world/settings-panel.js:1282
+msgid "Mantiq's Stage has not loaded its engines yet: it shows them after its next restart."
+msgstr "Kāore anō te Stage o Mantiq kia uta i āna pūkaha: ka whakaatuhia i muri i te tīmatanga anō e whai ake."
+
+#: extension/world/settings-panel.js:1283
+#, stage-format
+msgid "The Stage is not reached: {reason}"
+msgstr "Kāore e taea te Stage: {reason}"
+
+#: extension/world/settings-panel.js:1290
+msgid "Second engine"
+msgstr "Pūkaha tuarua"
+
+#: extension/world/settings-panel.js:1309
+msgid "Answers at once when the main engine can't: its usage limit, a sign-in that ran out, or the local model not running. It answers without tools, mail or files, and says so."
+msgstr "Ka whakautu tonu ina kore e taea e te pūkaha matua: te tepenga whakamahi, he takiuru kua pau, te tauira ā-rohe rānei kāore e rere. Ka whakautu kāore he taputapu, īmēra, kōnae rānei, ā, ka kī atu."
+
+#: extension/world/settings-panel.js:1319
+#, stage-format
+msgid "→ Using {engine} ({model}), falling back to {second}."
+msgstr "→ E whakamahi ana i a {engine} ({model}), ka hoki ki {second}."
+
+#: extension/world/settings-panel.js:1319
+#, stage-format
+msgid "→ Using {engine} ({model}), with no fallback (the second engine is off)."
+msgstr "→ E whakamahi ana i a {engine} ({model}), kāore he hokinga (kua weto te pūkaha tuarua)."
+
+#: extension/world/settings-panel.js:1320
+#, stage-format
+msgid "→ Using {engine}, falling back to {second}."
+msgstr "→ E whakamahi ana i a {engine}, ka hoki ki {second}."
+
+#: extension/world/settings-panel.js:1320
+#, stage-format
+msgid "→ Using {engine}, with no fallback (the second engine is off)."
+msgstr "→ E whakamahi ana i a {engine}, kāore he hokinga (kua weto te pūkaha tuarua)."
+
+#: extension/world/settings-panel.js:1327
+#, stage-format
+msgid "Mantiq is restarting to switch to {engine}…"
+msgstr "Kei te tīmata anō a Mantiq kia whakawhiti ki {engine}…"
+
+#: extension/world/settings-panel.js:1329
+#, stage-format
+msgid "Not switched yet: {reason}."
+msgstr "Kāore anō kia whakawhitia: {reason}."
+
+#: extension/world/settings-panel.js:1331
+#, stage-format
+msgid "{engine} is at its usage limit until {until}. The second engine is answering for now."
+msgstr "Kua eke a {engine} ki tōna tepenga whakamahi tae noa ki {until}. Ko te pūkaha tuarua e whakautu ana ināianei."
+
+#: extension/world/settings-panel.js:1332
+#, stage-format
+msgid "{engine} is at its usage limit until {until}. Messages wait until then."
+msgstr "Kua eke a {engine} ki tōna tepenga whakamahi tae noa ki {until}. Ka tatari ngā karere tae noa ki reira."
+
+#: extension/world/settings-panel.js:1335
+#, stage-format
+msgid "{engine}: its sign-in ran out. The second engine is answering for now."
+msgstr "{engine}: kua pau tōna takiuru. Ko te pūkaha tuarua e whakautu ana ināianei."
+
+#: extension/world/settings-panel.js:1336
+#, stage-format
+msgid "{engine}: its sign-in ran out. Messages wait for a sign-in."
+msgstr "{engine}: kua pau tōna takiuru. Ka tatari ngā karere ki tētahi takiuru."
+
+#: extension/world/settings-panel.js:1338
+#, stage-format
+msgid "{engine} is answering."
+msgstr "Kei te whakautu a {engine}."
+
+#: extension/world/settings-panel.js:1346
+msgid "This Stage can't switch its main engine yet: it can after its next restart."
+msgstr "Kāore anō tēnei Stage e taea te huri i tōna pūkaha matua: ka taea i muri i te tīmatanga anō e whai ake."
+
+#: extension/world/settings-panel.js:1347
+msgid "This Stage can't choose the second engine this way yet: it can after its next restart."
+msgstr "Kāore anō tēnei Stage e taea te kōwhiri i te pūkaha tuarua pēnei: ka taea i muri i te tīmatanga anō e whai ake."
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/world/settings-panel.js:1354
+msgid "API key"
+msgstr "Kī API"
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/world/settings-panel.js:1354
+msgid "Custom endpoint"
+msgstr "Pito whakamutunga ritenga"
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/world/settings-panel.js:1354
+msgid "Local model"
+msgstr "Tauira ā-rohe"
+
+#: extension/world/settings-panel.js:1363
+msgid "The second engine is off"
+msgstr "Kua weto te pūkaha tuarua"
+
+#: extension/world/settings-panel.js:1363
+msgid "A message waits for the main engine when it can't answer."
+msgstr "Ka tatari tētahi karere ki te pūkaha matua ina kore e taea te whakautu."
+
+#: extension/world/settings-panel.js:1369
+msgid "This is the main engine too: it can't stand in for itself. Choose another one."
+msgstr "Ko te pūkaha matua anō tēnei: kāore e taea te whakakapi i a ia anō. Kōwhiria tētahi atu."
+
+#: extension/world/settings-panel.js:1375
+msgid "Signed in with your plan"
+msgstr "Kua takiuru me tō mahere"
+
+#: extension/world/settings-panel.js:1375
+#, stage-format
+msgid "Signed in with {method}"
+msgstr "Kua takiuru mā {method}"
+
+#: extension/world/settings-panel.js:1376
+msgid "Not signed in"
+msgstr "Kāore i takiuru"
+
+#: extension/world/settings-panel.js:1376
+msgid "Sign-in not known"
+msgstr "Kāore i mōhiotia te takiuru"
+
+#. a tag, in capitals: this engine or model is the one in use
+#: extension/world/settings-panel.js:1379 extension/world/settings-panel.js:1419 extension/world/settings-panel.js:1435 extension/world/settings-panel.js:1569
+msgid "IN USE"
+msgstr "E WHAKAMAHIA ANA"
+
+#. a button: use this engine or model
+#: extension/world/settings-panel.js:1381 extension/world/settings-panel.js:1419 extension/world/settings-panel.js:1435 extension/world/settings-panel.js:1571
+msgid "Use"
+msgstr "Whakamahia"
+
+#. a button: use this engine or model
+#: extension/world/settings-panel.js:1381 extension/world/settings-panel.js:1417 extension/world/settings-panel.js:1419 extension/world/settings-panel.js:1571
+#, stage-format
+msgid "Use {name}"
+msgstr "Whakamahia a {name}"
+
+#: extension/world/settings-panel.js:1383
+msgid "Sign in"
+msgstr "Takiuru"
+
+#: extension/world/settings-panel.js:1384
+#, stage-format
+msgid "Sign in to {name}"
+msgstr "Takiuru ki {name}"
+
+#. a button: it opens the Codex sign-in page
+#: extension/world/settings-panel.js:1392
+msgid "Open the Codex sign-in page"
+msgstr "Huakina te whārangi takiuru o Codex"
+
+#. {code} is a code to type on the sign-in page at {url}
+#: extension/world/settings-panel.js:1395
+#, stage-format
+msgid "Codex sign-in: enter {code}"
+msgstr "Takiuru Codex: tāurutia {code}"
+
+#. {code} is a code to type on the sign-in page at {url}
+#: extension/world/settings-panel.js:1395
+#, stage-format
+msgid "at {url}"
+msgstr "i {url}"
+
+#: extension/world/settings-panel.js:1397
+#, stage-format
+msgid "Codex sign-in did not work: {reason}"
+msgstr "Kīhai te takiuru Codex i mahi: {reason}"
+
+#. a heading, in capitals: the AI model to use
+#: extension/world/settings-panel.js:1401 extension/world/settings-panel.js:1412
+msgid "MODEL"
+msgstr "TAUIRA"
+
+#. a heading, in capitals: the API providers to choose from and how many there are
+#: extension/world/settings-panel.js:1407
+#, stage-format
+msgid "PROVIDER · {n} AVAILABLE"
+msgid_plural "PROVIDER · {n} AVAILABLE"
+msgstr[0] "KAIWHAKARATO · {n} E WĀTEA ANA"
+msgstr[1] "KAIWHAKARATO · {n} E WĀTEA ANA"
+
+#. a note beside an API provider: its API key is saved on this computer
+#: extension/world/settings-panel.js:1409
+msgid "key saved"
+msgstr "kua tiakina te kī"
+
+#. a note beside an API provider: its API key is saved on this computer
+#: extension/world/settings-panel.js:1409
+msgid "Provider"
+msgstr "Kaiwhakarato"
+
+#: extension/world/settings-panel.js:1411
+#, stage-format
+msgid "{provider} API key"
+msgstr "Kī API o {provider}"
+
+#: extension/world/settings-panel.js:1416
+#, stage-format
+msgid "Mantiq answers through {provider}"
+msgstr "Ka whakautu a Mantiq mā {provider}"
+
+#: extension/world/settings-panel.js:1417
+#, stage-format
+msgid "Use {name} · {model}"
+msgstr "Whakamahia a {name} · {model}"
+
+#: extension/world/settings-panel.js:1418
+msgid "Save the key first."
+msgstr "Tiakina te kī i te tuatahi."
+
+#: extension/world/settings-panel.js:1418
+msgid "Choose a model first."
+msgstr "Kōwhiria he tauira i te tuatahi."
+
+#: extension/world/settings-panel.js:1418 extension/world/settings-panel.js:1434
+msgid "Mantiq switches now; the conversation starts fresh."
+msgstr "Ka huri a Mantiq ināianei; ka tīmata hou te kōrerorero."
+
+#. a heading, in capitals: a custom AI endpoint's address
+#: extension/world/settings-panel.js:1425
+msgid "ENDPOINT"
+msgstr "PITO MUTUNGA"
+
+#. the hint in the endpoint address field; keep the two addresses as they are
+#: extension/world/settings-panel.js:1427
+msgid "https://…/v1  (or http://127.0.0.1:… on this laptop)"
+msgstr "https://…/v1  (http://127.0.0.1:… rānei i tēnei pona)"
+
+#. the hint in the endpoint address field; keep the two addresses as they are
+#: extension/world/settings-panel.js:1427
+msgid "Endpoint address"
+msgstr "Wāhitau pito mutunga"
+
+#. a row: which API the custom endpoint speaks (Anthropic's or OpenAI Responses)
+#: extension/world/settings-panel.js:1429
+msgid "It speaks"
+msgstr "Ka kōrero"
+
+#. a row: which API the custom endpoint speaks (Anthropic's or OpenAI Responses)
+#: extension/world/settings-panel.js:1429
+msgid "Claude Code runs an Anthropic-style endpoint; Codex runs an OpenAI Responses one."
+msgstr "Ka whakahaere a Claude Code i te pito mutunga momo Anthropic; ka whakahaere a Codex i te OpenAI Responses."
+
+#: extension/world/settings-panel.js:1431
+msgid "Model name, e.g. qwen3-coder"
+msgstr "Ingoa tauira, hei tauira qwen3-coder"
+
+#: extension/world/settings-panel.js:1431 extension/world/settings-panel.js:1522 extension/world/settings-panel.js:1522
+msgid "Model name"
+msgstr "Ingoa tauira"
+
+#: extension/world/settings-panel.js:1432
+msgid "Endpoint key (if it needs one)"
+msgstr "Kī pito mutunga (mēnā e hiahiatia)"
+
+#: extension/world/settings-panel.js:1434
+msgid "Mantiq answers through this endpoint"
+msgstr "Ka whakautu a Mantiq mā tēnei pito mutunga"
+
+#: extension/world/settings-panel.js:1434 extension/world/settings-panel.js:1435
+msgid "Use this endpoint"
+msgstr "Whakamahia tēnei pito mutunga"
+
+#: extension/world/settings-panel.js:1508
+msgid "Saved. Paste a new key to replace it"
+msgstr "Kua tiakina. Whakapiria he kī hou hei whakakapi"
+
+#: extension/world/settings-panel.js:1508
+msgid "Paste the key"
+msgstr "Whakapiria te kī"
+
+#: extension/world/settings-panel.js:1515
+#, stage-format
+msgid "Remove the {name}"
+msgstr "Tangohia te {name}"
+
+#: extension/world/settings-panel.js:1516
+msgid "Stored on this laptop only. Billed per token by the provider."
+msgstr "Ka puritia ki tēnei pona anake. Ka utua ā-tohu e te kaiwhakarato."
+
+#: extension/world/settings-panel.js:1532
+#, stage-format
+msgid "Asking {provider} for its models…"
+msgstr "Kei te tono i ngā tauira a {provider}…"
+
+#. a model's size in gigabytes, e.g. "4.7 GB"
+#: extension/world/settings-panel.js:1552
+#, stage-format
+msgid "{size} GB"
+msgstr "{size} GB"
+
+#: extension/world/settings-panel.js:1553
+msgid "Runs on this laptop through Ollama: nothing leaves it. A small model is slower and less sure than a plan or a provider."
+msgstr "Ka rere i tēnei pona mā Ollama: kāore he mea e puta atu. He pōturi, he iti ake te pono o te tauira iti i te mahere, i te kaiwhakarato rānei."
+
+#: extension/world/settings-panel.js:1561
+msgid "MODELS ON THIS LAPTOP"
+msgstr "NGĀ TAUIRA I TĒNEI PONA"
+
+#. keep the command (systemctl --user start ollama) as it is
+#: extension/world/settings-panel.js:1564
+msgid "Ollama is not running"
+msgstr "Kāore a Ollama e rere ana"
+
+#. keep the command (systemctl --user start ollama) as it is
+#: extension/world/settings-panel.js:1564
+msgid "It runs as your user: systemctl --user start ollama"
+msgstr "Ka rere hei kaiwhakamahi: systemctl --user start ollama"
+
+#: extension/world/settings-panel.js:1566
+msgid "No model yet"
+msgstr "Kāore anō he tauira"
+
+#: extension/world/settings-panel.js:1566
+msgid "Find one below and download it."
+msgstr "Rapua tētahi i raro, ā, tikiake."
+
+#: extension/world/settings-panel.js:1580
+#, stage-format
+msgid "Downloading {name}"
+msgstr "Kei te tikiake i {name}"
+
+#: extension/world/settings-panel.js:1580
+#, stage-format
+msgid "Failed: {reason}"
+msgstr "I rahua: {reason}"
+
+#. a model's download; {status} is Ollama's own word for the step
+#: extension/world/settings-panel.js:1582
+#, stage-format
+msgid "{status} · {pct}% of {size}"
+msgstr "{status} · {pct}% o {size}"
+
+#: extension/world/settings-panel.js:1593
+msgid "FIND A MODEL"
+msgstr "KIMIHIA HE TAUIRA"
+
+#: extension/world/settings-panel.js:1595
+msgid "Search models, e.g. qwen, llama, gemma"
+msgstr "Rapua ngā tauira, hei tauira qwen, llama, gemma"
+
+#: extension/world/settings-panel.js:1603
+msgid "Searching ollama.com…"
+msgstr "Kei te rapu i ollama.com…"
+
+#: extension/world/settings-panel.js:1604
+#, stage-format
+msgid "Search did not work: {reason}"
+msgstr "Kīhai te rapu i mahi: {reason}"
+
+#: extension/world/settings-panel.js:1605
+msgid "Nothing found."
+msgstr "Kāore he mea i kitea."
+
+#. tags on a model found on ollama.com: no size of it fits this laptop / it comes in one size only
+#: extension/world/settings-panel.js:1610
+msgid "too big for this laptop"
+msgstr "he nui rawa mō tēnei pona"
+
+#. tags on a model found on ollama.com: no size of it fits this laptop / it comes in one size only
+#: extension/world/settings-panel.js:1610
+msgid "one size"
+msgstr "kotahi rahi"
+
+#: extension/world/settings-panel.js:1613 extension/world/settings-panel.js:1617
+#, stage-format
+msgid "Download {name}"
+msgstr "Tikiake {name}"
+
+#: extension/world/settings-panel.js:1642
+msgid "Up to date."
+msgstr "Kua hou katoa."
+
+#. a card for a newer Stage OS; {version} is its number ("1.2.31")
+#: extension/world/settings-panel.js:1646 extension/world/settings-panel.js:1668 extension/world/world.js:1188
+#, stage-format
+msgid "Stage OS {version} is available"
+msgstr "E wātea ana a Stage OS {version}"
+
+#: extension/world/settings-panel.js:1649 extension/world/settings-panel.js:1671
+#, stage-format
+msgid "Download Stage OS {version}"
+msgstr "Tikiake Stage OS {version}"
+
+#: extension/world/settings-panel.js:1652
+msgid "Open the downloaded file to install it, then log out and back in."
+msgstr "Huakina te kōnae kua tikina hei tāuta, kātahi ka takiputa, ka takiuru anō."
+
+#: extension/world/settings-panel.js:1660
+msgid "What Stage OS sends from this computer. Nothing, unless you turn it on here."
+msgstr "Ngā mea e tukuna ana e Stage OS mai i tēnei rorohiko. Kāore he mea, ki te kore e whakakāngia e koe i konei."
+
+#: extension/world/settings-panel.js:1662
+msgid "Updates"
+msgstr "Whakahounga"
+
+#: extension/world/settings-panel.js:1663 extension/world/settings-panel.js:1665
+msgid "Check for Stage OS updates"
+msgstr "Arowhaia ngā whakahounga Stage OS"
+
+#: extension/world/settings-panel.js:1664
+msgid "Once a day, ask account.invoxity.com for the newest Stage OS version number. Nothing about you is sent. Stage OS never installs anything by itself."
+msgstr "Kotahi i te rā, ka pātai ki account.invoxity.com mō te tau putanga hou rawa o Stage OS. Kāore he mea mōu e tukuna. Kāore a Stage OS e tāuta aunoa i tētahi mea."
+
+#: extension/world/settings-panel.js:1668
+msgid "Stage OS updates"
+msgstr "Ngā whakahounga Stage OS"
+
+#: extension/world/settings-panel.js:1669
+msgid "Download it, open the downloaded file to install it, then log out and back in."
+msgstr "Tikiake, huakina te kōnae kua tikina hei tāuta, kātahi ka takiputa, ka takiuru anō."
+
+#: extension/world/settings-panel.js:1670
+#, stage-format
+msgid "This is Stage OS {version}."
+msgstr "Ko Stage OS {version} tēnei."
+
+#: extension/world/settings-panel.js:1670
+msgid "This is Stage OS."
+msgstr "Ko Stage OS tēnei."
+
+#. a button in Settings › Privacy: ask now whether a newer Stage OS is out
+#: extension/world/settings-panel.js:1674
+msgid "Check now"
+msgstr "Arowhaia ināianei"
+
+#. a button in Settings › Privacy: ask now whether a newer Stage OS is out
+#: extension/world/settings-panel.js:1674
+msgid "Check for a newer Stage OS now"
+msgstr "Arowhaia ināianei mēnā he Stage OS hou ake"
+
+#: extension/world/settings-panel.js:1679 extension/world/settings-panel.js:1681
+msgid "Beta testing"
+msgstr "Whakamātautau beta"
+
+#: extension/world/settings-panel.js:1680
+msgid "Get new Stage OS versions before everyone else. They may have bugs. Turn it off to go back to the releases with the next update."
+msgstr "Tikina ngā putanga hou o Stage OS i mua i ētahi atu. Tērā pea he hapa. Whakawetoa hei hoki ki ngā tukunga me te whakahounga e whai ake."
+
+#: extension/world/settings-panel.js:1682
+msgid "Errors"
+msgstr "Ngā hapa"
+
+#: extension/world/settings-panel.js:1683 extension/world/settings-panel.js:1685
+msgid "Send error reports"
+msgstr "Tukuna ngā pūrongo hapa"
+
+#: extension/world/settings-panel.js:1684
+msgid "When Stage OS fails, send the kind of error and where in Stage OS's own code it happened, and once per version which version runs here. No files, messages or names."
+msgstr "Ina hapa a Stage OS, tukuna te momo hapa me te wāhi o te waehere a Stage OS ake i pā ai, ā, kotahi i ia putanga te putanga e rere ana i konei. Kāore he kōnae, karere, ingoa rānei."
+
+#: extension/world/settings-panel.js:1689
+msgid "Three fingers. Off, GNOME's own swipes come back."
+msgstr "E toru matimati. Mēnā kua weto, ka hoki mai ngā tohu a GNOME."
+
+#: extension/world/settings-panel.js:1692 extension/world/settings-panel.js:1693
+msgid "Three-finger swipes"
+msgstr "Tōtō toru matimati"
+
+#: extension/world/settings-panel.js:1692
+msgid "Stage OS reads them, on the desktop and in the world."
+msgstr "Ka pānuihia e Stage OS, i te papamahi me te ao."
+
+#: extension/world/settings-panel.js:1695
+msgid "Each swipe"
+msgstr "Ia tōtō"
+
+#: extension/world/settings-panel.js:1713
+msgid "The Stage lives on the main display. Others hold their own apps."
+msgstr "Ka noho te Stage ki te mata matua. Ka puritia e ērā atu ā rātou ake taupānga."
+
+#: extension/world/settings-panel.js:1716
+msgid "Your displays"
+msgstr "Ō mata"
+
+#. a display's number on the drawing of the displays; main: the main display
+#: extension/world/settings-panel.js:1727
+#, stage-format
+msgid "{n} · main"
+msgstr "{n} · matua"
+
+#. tags under a display, in capitals: it holds the Stage and apps / only apps
+#: extension/world/settings-panel.js:1732 extension/world/settings-panel.js:1740
+msgid "STAGE + APPS"
+msgstr "STAGE + TAUPĀNGA"
+
+#. tags under a display, in capitals: it holds the Stage and apps / only apps
+#: extension/world/settings-panel.js:1732 extension/world/settings-panel.js:1740
+msgid "APPS"
+msgstr "TAUPĀNGA"
+
+#: extension/world/settings-panel.js:1740
+#, stage-format
+msgid "Display {n} · main"
+msgstr "Mata {n} · matua"
+
+#. a tag on a window shown from another screen; {n} is the screen's number
+#: extension/world/settings-panel.js:1740 extension/world/world.js:850
+#, stage-format
+msgid "Display {n}"
+msgstr "Mata {n}"
+
+#: extension/world/settings-panel.js:1742
+msgid "Main display"
+msgstr "Mata matua"
+
+#: extension/world/settings-panel.js:1742
+msgid "Choose it in GNOME Settings › Displays."
+msgstr "Kōwhiria i Tautuhinga GNOME › Ngā mata."
+
+#: extension/world/settings-panel.js:1744
+msgid "Other displays"
+msgstr "Ētahi atu mata"
+
+#. ALWAYS is a tag, in capitals: the other displays always have this bar
+#: extension/world/settings-panel.js:1746
+msgid "Their bar"
+msgstr "Ō rātou pae"
+
+#. ALWAYS is a tag, in capitals: the other displays always have this bar
+#: extension/world/settings-panel.js:1746
+msgid "One bar at the bottom centre: Applications, then the apps open there."
+msgstr "Kotahi te pae i raro i waenga: Taupānga, kātahi ngā taupānga tuwhera i reira."
+
+#. ALWAYS is a tag, in capitals: the other displays always have this bar
+#: extension/world/settings-panel.js:1746
+msgid "ALWAYS"
+msgstr "I NGĀ WĀ KATOA"
+
+#: extension/world/settings-panel.js:1751
+msgid "An add-on brings a place to the world, a widget on Home, or a row in Now."
+msgstr "Ka kawe mai tētahi tāpiritanga i tētahi wāhi ki te ao, he widget ki te Kāinga, he rārangi rānei ki Now."
+
+#. a card in Settings › Add-ons: the add-ons that work now
+#: extension/world/settings-panel.js:1754
+msgid "Ready"
+msgstr "Kua rite"
+
+#: extension/world/settings-panel.js:1760
+msgid "Coming later"
+msgstr "E haere mai ana"
+
+#. a tag, in capitals: this add-on comes in a later version
+#: extension/world/settings-panel.js:1763
+msgid "LATER"
+msgstr "Ā MURI AKE"
+
+#. beside the Stage's three numbers over the world (3 needs you · 2 in motion · 5 done today)
+#: extension/world/topbar.js:57
+msgid "in motion"
+msgstr "e neke ana"
+
+#. beside the Stage's three numbers over the world (3 needs you · 2 in motion · 5 done today)
+#: extension/world/topbar.js:57
+msgid "done today"
+msgstr "kua oti i tēnei rā"
+
+#. starts a new conversation with Mantiq (the cards stay)
+#: extension/world/topbar.js:74 extension/world/topbar.js:283 extension/world/topbar.js:289
+msgid "New conversation"
+msgstr "Kōrerorero hou"
+
+#. one of the Stage's three numbers over the world, read out; a click flies there
+#: extension/world/topbar.js:226
+#, stage-format
+msgid "{n} need you. Go there"
+msgid_plural "{n} need you. Go there"
+msgstr[0] "{n} e hiahia ana ki a koe. Haere ki reira"
+msgstr[1] "{n} e hiahia ana ki a koe. Haere ki reira"
+
+#: extension/world/topbar.js:227
+#, stage-format
+msgid "{n} in motion. Go there"
+msgid_plural "{n} in motion. Go there"
+msgstr[0] "{n} e neke ana. Haere ki reira"
+msgstr[1] "{n} e neke ana. Haere ki reira"
+
+#: extension/world/topbar.js:228
+#, stage-format
+msgid "{n} done today. Go there"
+msgid_plural "{n} done today. Go there"
+msgstr[0] "{n} kua oti i tēnei rā. Haere ki reira"
+msgstr[1] "{n} kua oti i tēnei rā. Haere ki reira"
+
+#: extension/world/topbar.js:279
+msgid "Click again to start fresh"
+msgstr "Pāwhiri anō kia tīmata hou"
+
+#. sections of Mantiq's panel (Mantiq is a name: keep it)
+#: extension/world/topbar.js:336
+msgid "Promises"
+msgstr "Ngā oati"
+
+#: extension/world/topbar.js:337
+msgid "Nothing promised right now."
+msgstr "Kāore he mea kua oatitia i tēnei wā."
+
+#. under a promise in Mantiq's panel that waits on the user, not on Mantiq
+#: extension/world/topbar.js:346
+msgid "waits on you"
+msgstr "e tatari ana ki a koe"
+
+#: extension/world/topbar.js:350
+msgid "How Mantiq is doing · measured"
+msgstr "Te āhua o Mantiq · kua ine"
+
+#: extension/world/topbar.js:351
+msgid "Not measured yet."
+msgstr "Kāore anō kia ine."
+
+#: extension/world/topbar.js:367
+msgid "Learned about you"
+msgstr "Ngā mea i akona mōu"
+
+#: extension/world/topbar.js:368
+msgid "Not enough yet."
+msgstr "Kāore anō kia rawaka."
+
+#. buttons under what Mantiq learned about the user: it is right, or correct it
+#: extension/world/topbar.js:375
+msgid "That's right"
+msgstr "Kei te tika"
+
+#: extension/world/topbar.js:380
+msgid "Correct it"
+msgstr "Whakatikahia"
+
+#: extension/world/world.js:96
+msgid "Say or type anything."
+msgstr "Kōrero, patopato rānei i tētahi mea."
+
+#: extension/world/world.js:103
+msgid "Stage: return Home"
+msgstr "Stage: hoki ki te Kāinga"
+
+#. where the view is, after "Stage ›" at the top left: Stage's home view
+#: extension/world/world.js:109 extension/world/world.js:318
+msgid "Home"
+msgstr "Kāinga"
+
+#. a chip at the top: the whole world (every place) at once
+#: extension/world/world.js:112 extension/world/world.js:251 extension/world/world.js:318
+msgid "World"
+msgstr "Ao"
+
+#. a card in Needs you: an app's window asks for attention; {app} is the app's name
+#: extension/world/world.js:715
+#, stage-format
+msgid "{app} needs you"
+msgstr "E hiahia ana a {app} ki a koe"
+
+#: extension/world/world.js:716
+msgid "Open its place to see the window asking for you."
+msgstr "Huakina tōna wāhi kia kite i te matapihi e tono ana ki a koe."
+
+#. a place in the world for this computer (its system monitor card); the card's title
+#: extension/world/world.js:749 extension/world/world.js:756
+msgid "This laptop"
+msgstr "Tēnei pona"
+
+#. the system monitor card's state, small at its top right: its numbers are live
+#: extension/world/world.js:751
+msgid "live"
+msgstr "ora"
+
+#: extension/world/world.js:1034
+msgid "Enter licence key"
+msgstr "Tāurutia te kī raihana"
+
+#: extension/world/world.js:1035
+msgid "Enter Mantiq key"
+msgstr "Tāurutia te kī Mantiq"
+
+#. a line at the top of the screen; {reason} says why (from the system); Stage OS tries again by itself
+#: extension/world/world.js:1056
+#, stage-format
+msgid "Mantiq's Stage is not reached: {reason} · tried again by itself"
+msgstr "Kāore e taea te Stage o Mantiq: {reason} · ka ngana anō aunoa"
+
+#: extension/world/world.js:1057
+msgid "Mantiq's Stage is not reached · tried again by itself"
+msgstr "Kāore e taea te Stage o Mantiq · ka ngana anō aunoa"
+
+#. the user's question over Mantiq's answer, in quotation marks; use the language's own marks
+#: extension/world/world.js:1086
+#, stage-format
+msgid "“{words}”"
+msgstr "“{words}”"
+
+#: extension/world/world.js:1088
+msgid "Mantiq is thinking…"
+msgstr "Kei te whakaaro a Mantiq…"
+
+#. under Mantiq's answer: what it checked for it ({what}: a list), and the time ({time}) it answered
+#: extension/world/world.js:1107
+#, stage-format
+msgid "Checked: {what} · {time}"
+msgstr "Kua arowhaitia: {what} · {time}"
+
+#. under Mantiq's answer: the time ({time}) it answered
+#: extension/world/world.js:1109
+#, stage-format
+msgid "Said {time}"
+msgstr "I kīia {time}"
+
+#. buttons under Mantiq's answer: keep it as a card in the world; show more or less of it
+#: extension/world/world.js:1122
+msgid "Keep on stage"
+msgstr "Puritia ki te atamira"
+
+#: extension/world/world.js:1126
+msgid "Read all"
+msgstr "Pānuitia katoa"
+
+#. the state of the card for a newer Stage OS, small at its top right
+#: extension/world/world.js:1190
+msgid "update"
+msgstr "whakahounga"
+
+#: extension/world/world.js:1191
+msgid "Open the downloaded file to install it."
+msgstr "Huakina te kōnae kua tikina hei tāuta."
+
+#: extension/world/world.js:1191
+msgid "Then log out and back in."
+msgstr "Kātahi ka takiputa, ka takiuru anō."
+
+#: extension/world/world.js:1477
+msgid "Loading project…"
+msgstr "Kei te uta i te kaupapa…"
+
+#. lines in a project's card: an email ({subject}), a card ({title}) and a promise ({words}) of it
+#: extension/world/world.js:1483
+#, stage-format
+msgid "Mail: {subject}"
+msgstr "Īmēra: {subject}"
+
+#: extension/world/world.js:1484
+#, stage-format
+msgid "Card: {title}"
+msgstr "Kāri: {title}"
+
+#: extension/world/world.js:1484
+#, stage-format
+msgid "Promise: {words}"
+msgstr "Oati: {words}"
+
+#: extension/world/world.js:1490
+msgid "Project details are not reachable right now."
+msgstr "Kāore e taea ngā taipitopito kaupapa ināianei."

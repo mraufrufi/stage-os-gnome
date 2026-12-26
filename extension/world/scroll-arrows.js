@@ -8,6 +8,7 @@ import Clutter from 'gi://Clutter';
 import St from 'gi://St';
 
 import {guard} from '../lib/guard.js';
+import {_} from '../lib/i18n.js';
 
 // scroll: an St.ScrollView. Returns {wrap, up, down}: wrap takes the scroll view's place in the layout
 export function withArrows(scroll, where = 'world/scroll-arrows') {
@@ -34,8 +35,10 @@ export function withArrows(scroll, where = 'world/scroll-arrows') {
         wrap.add_child(fade);
         return {fade, b};
     };
-    const up = arrow('up', 'pan-up-symbolic', 'More above');
-    const down = arrow('down', 'pan-down-symbolic', 'More below');
+    // Translators: a small arrow over a list that scrolls (its name for screen readers): more rows above
+    const up = arrow('up', 'pan-up-symbolic', _('More above'));
+    // Translators: a small arrow over a list that scrolls (its name for screen readers): more rows below
+    const down = arrow('down', 'pan-down-symbolic', _('More below'));
     const sync = guard(where, () => {
         up.fade.visible = adj.value > adj.lower + 1;
         down.fade.visible = adj.value + adj.page_size < adj.upper - 1;

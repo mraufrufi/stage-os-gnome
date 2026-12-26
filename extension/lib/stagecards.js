@@ -8,6 +8,7 @@
 // cards' project names. Old cards shrink to dots; pinned ones become headings.
 import {ago, shorten} from './stage.js';
 import {decisionFace} from './decisions.js';
+import {_, N_, pgettext} from './i18n.js';
 
 export const FOUND_KINDS = new Set(['gallery', 'video', 'image', 'pdf', 'doc', 'note', 'table', 'compare']);
 const IMP_RANK = {urgent: 0, high: 1, medium: 2, low: 3};
@@ -108,25 +109,39 @@ export function cardSize(c) {
     return {w: 560, h: Math.min(h, 820)};
 }
 
-const IMP_LABEL = {urgent: 'Urgent', high: 'High', medium: 'Medium', low: 'Low'};
+// Translators: a card's importance
+const IMP_LABEL = {urgent: N_('Urgent'), high: N_('High'), medium: N_('Medium'), low: N_('Low')};
+// a card's state, in small letters on the card
+function stateLabel(state) {
+    switch (state) {
+    // Translators: a card's state, in small letters on the card (Needs you, working, waiting, done, reference)
+    case 'needs': return pgettext('card state', 'needs you');
+    case 'working': return pgettext('card state', 'working');
+    case 'waiting': return pgettext('card state', 'waiting');
+    case 'done': return pgettext('card state', 'done');
+    default: return pgettext('card state', 'reference');
+    }
+}
 
 // What a card shows: eye (kind or status, project, importance), title, lines, steps, progress, buttons.
 export function cardView(c, now = Date.now()) {
     const needs = needsYou(c);
-    const eye = [needs ? (c.kind === 'reminder' && c.fired ? 'Reminder' : 'Needs you') : (c.status || c.kind || 'Card'),
+    // Translators: the small line above a card's title: a reminder that has rung, or a card that needs the user
+    const eye = [needs ? (c.kind === 'reminder' && c.fired ? _('Reminder') : _('Needs you')) : (c.status || c.kind || _('Card')),
         c.project].filter(Boolean).join(' · ');
     const at = c.updatedAt || c.createdAt || 0;
     const state=needs?'needs':['working','running'].includes(c.status)?'working':
         ['waiting','paused','blocked'].includes(c.status)?'waiting':c.status==='done'?'done':'reference';
     const source=typeof c.source==='string'&&c.source.trim()?c.source.trim().slice(0,40):
-        /^mail-/.test(String(c.id))?'Gmail':/^mem-/.test(String(c.id))?'your files':c.project||'Mantiq';
+        // Translators: where a card comes from, on the card: the user's own files (Mantiq's memory)
+        /^mail-/.test(String(c.id))?'Gmail':/^mem-/.test(String(c.id))?_('your files'):c.project||'Mantiq';
     return {
-        id: String(c.id), kind: c.kind || 'card', title: shorten(c.title || 'Untitled', 120),
+        id: String(c.id), kind: c.kind || 'card', title: shorten(c.title || _('Untitled'), 120),
         lines: (Array.isArray(c.lines) ? c.lines : []).map(asText).filter(Boolean).slice(-6).map(l => shorten(l, 200)),
         eye, at, age: ago(at, now), amber: needs, done: c.status === 'done',
-        state,source,stateLabel:{needs:'needs you',working:'working',waiting:'waiting',done:'done',reference:'reference'}[state],
+        state,source,stateLabel:stateLabel(state),
         waiting:needs?ago(c.needsSince||at,now):null,
-        importance: IMP_LABEL[c.importance] ? c.importance : null, impLabel: IMP_LABEL[c.importance] ?? '',
+        importance: IMP_LABEL[c.importance] ? c.importance : null, impLabel: IMP_LABEL[c.importance] ? _(IMP_LABEL[c.importance]) : '',
         progress: Number.isFinite(c.progress) ? Math.max(0, Math.min(100, c.progress)) : null,
         steps: (Array.isArray(c.steps) ? c.steps : []).slice(0, 12).map(s => ({label: String(s.label ?? ''), state: s.state || 'next'})),
         actions: (Array.isArray(c.actions) ? c.actions : []).filter(a => a && a.label && (a.say || a.open)).slice(0, 3)
@@ -175,10 +190,10 @@ export function stagePlaces(snapshot, {now = Date.now(), dotHours = 24, grown = 
         const face = decisionFace(d, {cards: stageCards ?? snapshot?.cards ?? [], shared: shared ?? snapshot?.shared ?? null, lang,
             detail: [asText(d.detail)].filter(Boolean).map(l => shorten(l, 200))});
         return {
-            id: `dec/${d.id}`, decision: String(d.id), kind: 'decision', title: shorten(d.title || 'A decision', 120),
+            id: `dec/${d.id}`, decision: String(d.id), kind: 'decision', title: shorten(d.title || _('A decision'), 120),
             lines: face.lines.map(l => shorten(l, 200)),
-            eye: ['Decision · needs you', d.source === 'invoverse' ? 'Invoverse' : d.source === 'install' ? 'Mantiq' : ''].filter(Boolean).join(' · '),
-            state:'needs',stateLabel:'needs you',source:d.source==='invoverse'?'Invoverse':'Mantiq',
+            eye: [_('Decision · needs you'), d.source === 'invoverse' ? 'Invoverse' : d.source === 'install' ? 'Mantiq' : ''].filter(Boolean).join(' · '),
+            state:'needs',stateLabel:stateLabel('needs'),source:d.source==='invoverse'?'Invoverse':'Mantiq',
             amber: true, at: d.at || 0, age: ago(d.at || 0, now), importance: null, impLabel: '', progress: null,
             steps: face.steps, fullSteps: face.steps, ready: face.ready,
             actions: face.actions, region: 'needs', size: {w: 560, h: 340},
@@ -206,8 +221,8 @@ export function decisionActions(d) {
     const id = String(d.id), out = [];
     const options = Array.isArray(d.options) ? d.options.filter(o => typeof o === 'string' && o) : [];
     if (d.source === 'invoverse' && options.length) options.forEach(o => out.push({label: o, decision: {id, choice: o}}));
-    else out.push({label: d.source === 'install' ? 'Install' : 'Approve', decision: {id, approve: true}});
-    out.push({label: 'Not now', decision: {id, approve: false}});
+    else out.push({label: d.source === 'install' ? _('Install') : _('Approve'), decision: {id, approve: true}});
+    out.push({label: _('Not now'), decision: {id, approve: false}});
     return out;
 }
 

@@ -11,6 +11,7 @@ import Soup from 'gi://Soup';
 import {fileName, latestUrl, readLatest, updateToShow} from '../lib/stage-update.js';
 import {shopBase} from '../lib/mantiq-install.js';
 import {guard} from '../lib/guard.js';
+import {_, fmt} from '../lib/i18n.js';
 
 Gio._promisify(Soup.Session.prototype, 'send_and_read_async');
 Gio._promisify(Soup.Session.prototype, 'send_async');
@@ -76,18 +77,18 @@ export class StageUpdate {
         try {
             const msg = Soup.Message.new('GET', latestUrl(base, this._settings.get_string('update-channel')));
             const bytes = await this._session.send_and_read_async(msg, GLib.PRIORITY_LOW, null);
-            if (msg.get_status() !== 200) {this.line = 'The shop did not answer. Try again later.'; return this.available;}
+            if (msg.get_status() !== 200) {this.line = _('The shop did not answer. Try again later.'); return this.available;}
             let data = null;
             try {data = JSON.parse(new TextDecoder().decode(bytes.get_data() ?? new Uint8Array()));} catch {}
             const latest = readLatest(data, base);
-            if (!latest) {this.line = 'The shop\'s answer could not be read. Try again later.'; return this.available;}
+            if (!latest) {this.line = _('The shop\'s answer could not be read. Try again later.'); return this.available;}
             this._latest = latest;
             this._recompute();
-            this.line = this.available ? null : `Stage OS ${this.running} is the newest.`;
+            this.line = this.available ? null : fmt(_('Stage OS {version} is the newest.'), {version: this.running});
             this.upToDate = !this.available;
             return this.available;
         } catch {
-            this.line = 'The shop is not reached. Check the internet connection.';
+            this.line = _('The shop is not reached. Check the internet connection.');
             return this.available;
         } finally {
             this._busy = false;
@@ -137,7 +138,7 @@ export class StageUpdate {
         try {
             const msg = Soup.Message.new('GET', a.url);
             const input = await this._session.send_async(msg, GLib.PRIORITY_LOW, cancel);
-            if (msg.get_status() !== 200) throw new Error('The shop did not give the file. Try again later.');
+            if (msg.get_status() !== 200) throw new Error(_('The shop did not give the file. Try again later.'));
             dl.total = Math.max(0, msg.get_response_headers().get_content_length());
             out = await part.replace_async(null, false, Gio.FileCreateFlags.REPLACE_DESTINATION, GLib.PRIORITY_LOW, cancel);
             const sum = new GLib.Checksum(GLib.ChecksumType.SHA256);
@@ -154,7 +155,7 @@ export class StageUpdate {
             }
             await out.close_async(GLib.PRIORITY_LOW, null);
             out = null;
-            if (a.sha256 && sum.get_string() !== a.sha256) throw new Error('The download was damaged. Try again.');
+            if (a.sha256 && sum.get_string() !== a.sha256) throw new Error(_('The download was damaged. Try again.'));
             part.move(dest, Gio.FileCopyFlags.OVERWRITE, null, null);
             dl.state = 'done';
         } catch (e) {
@@ -162,7 +163,7 @@ export class StageUpdate {
             try {part.delete(null);} catch {}
             if (this.dl !== dl) return;
             if (cancel.is_cancelled()) this.dl = null;
-            else {dl.state = 'failed'; dl.why = e instanceof GLib.Error ? 'The shop is not reached. Check the internet connection.' : e.message;}
+            else {dl.state = 'failed'; dl.why = e instanceof GLib.Error ? _('The shop is not reached. Check the internet connection.') : e.message;}
         } finally {
             if (this._dlCancel === cancel) this._dlCancel = null;
             this._dlChanged();

@@ -19,6 +19,7 @@ import * as MessageTray from 'resource:///org/gnome/shell/ui/messageTray.js';
 import {VERTICAL} from '../compat.js';
 import {SHOW_MS, enqueue, placeBanner, staysOpen, wantsBanner, whenLabel} from '../lib/banner.js';
 import {guard} from '../lib/guard.js';
+import {_, fmt, ngettext} from '../lib/i18n.js';
 
 const G = 'now/banner';
 const IN_MS = 220, OUT_MS = 200, NEXT_MS = 350;
@@ -58,7 +59,7 @@ export class Banner {
 
         // the frame: the card and its little point (on the bell)
         this.actor = new St.Widget({style_class: 'stage-banner-frame', reactive: true, track_hover: true, visible: false,
-            accessible_name: 'Notification'});
+            accessible_name: _('Notification')});
         this.card = new St.BoxLayout({style_class: 'stage-banner', ...VERTICAL});
         this.point = new St.Widget({style_class: 'stage-banner-point', width: 14, height: 14, rotation_angle_z: 45});
         this.point.set_pivot_point(0.5, 0.5);
@@ -81,7 +82,7 @@ export class Banner {
         this.place = label('', 'stage-banner-place');
         this.place.x_expand = false;
         this.place.y_align = Clutter.ActorAlign.CENTER;
-        const close = new St.Button({style_class: 'stage-banner-close', can_focus: true, accessible_name: 'Close',
+        const close = new St.Button({style_class: 'stage-banner-close', can_focus: true, accessible_name: _('Close'),
             child: new St.Icon({icon_name: 'window-close-symbolic', icon_size: 14}), x_expand: true, x_align: Clutter.ActorAlign.END});
         close.connect('clicked', guard(G, () => this.close()));
         this.closeButton = close;
@@ -253,14 +254,15 @@ export class Banner {
         this.point.set_style_class_name(needs ? 'stage-banner-point needs' : 'stage-banner-point');
         this.icon.gicon = n.gicon ?? n.source?.icon ?? null;
         if (!this.icon.gicon) this.icon.icon_name = 'preferences-system-notifications-symbolic';
-        const app = needs ? 'Mantiq · needs you' : (n.source?.title || 'Notification');
+        // Translators: the top line of Mantiq's amber banner when it needs the user (Mantiq is a name: keep it)
+        const app = needs ? _('Mantiq · needs you') : (n.source?.title || _('Notification'));
         const at = n.datetime ? n.datetime.to_unix() * 1000 : Date.now();
         this.app.text = `${app} · ${whenLabel(at)}`.toUpperCase();
         this.title.text = plain(n.title) || app;
         const body = plain(n.body);
         this.body.text = body;
         this.body.visible = !!body;
-        this.actor.accessible_name = `${n.source?.title || 'Notification'}: ${this.title.text}`;
+        this.actor.accessible_name = `${n.source?.title || _('Notification')}: ${this.title.text}`;
 
         this.acts.destroy_all_children();
         const acts = (n.actions ?? []).slice(0, 3);
@@ -282,11 +284,15 @@ export class Banner {
     // "+2 more" (folded from the same app) and "1 of 3" (others waiting)
     _sync() {
         const more = this._folded.length;
-        this.more.label = `+${more} more`;
-        this.more.accessible_name = `${more} more from ${this.shown?.source?.title ?? 'this app'}: open the list`;
+        // Translators: on the banner: {n} more notifications from the same app are folded into it
+        this.more.label = fmt(ngettext('+{n} more', '+{n} more', more), {n: more});
+        const from = this.shown?.source?.title;
+        this.more.accessible_name = from != null ? fmt(ngettext('{n} more from {app}: open the list', '{n} more from {app}: open the list', more), {n: more, app: from})
+            : fmt(ngettext('{n} more from this app: open the list', '{n} more from this app: open the list', more), {n: more});
         this.more.visible = more > 0;
         const waiting = this._queue.length;
-        this.place.text = waiting ? `1 of ${waiting + 1}` : '';
+        // Translators: on the banner: this is the first of {total} notifications waiting their turn
+        this.place.text = waiting ? fmt(_('1 of {total}'), {total: waiting + 1}) : '';
         this.place.visible = waiting > 0;
     }
 

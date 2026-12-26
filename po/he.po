@@ -1,0 +1,5169 @@
+# Stage OS in he.
+# Copyright (C) 2026 Invoxity Inc.
+# This file is distributed under the same licence as Stage OS (GPL-3.0-or-later).
+msgid ""
+msgstr ""
+"Project-Id-Version: stage-world\n"
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: extension/apps/corner.js:40
+msgid "Stage: the world"
+msgstr "Stage: העולם"
+
+#: extension/apps/devices.js:52
+#, stage-format
+msgid "Eject {name} safely"
+msgstr "שליפת {name} בבטחה"
+
+#: extension/apps/devices.js:67
+#, stage-format
+msgid "Open {name} in Files"
+msgstr "פתיחת {name} ב־קבצים"
+
+#: extension/apps/devices.js:74 extension/apps/devices.js:79
+msgid "Drives"
+msgstr "כוננים"
+
+#: extension/apps/devices.js:83
+msgid "Click a drive to open it in Files"
+msgstr "יש ללחוץ על כונן כדי לפתוח אותו ב־קבצים"
+
+#: extension/apps/devices.js:158
+#, stage-format
+msgid "Drives: {names}"
+msgstr "כוננים: {names}"
+
+#: extension/apps/devices.js:179
+#, stage-format
+msgid "{size} free"
+msgstr "{size} פנויים"
+
+#: extension/apps/devices.js:196
+#, stage-format
+msgid "{name} can be unplugged"
+msgstr "אפשר לנתק את {name}"
+
+#: extension/apps/devices.js:200
+#, stage-format
+msgid "{name} is still in use: {reason}"
+msgstr "{name} עדיין בשימוש: {reason}"
+
+#: extension/apps/devices.js:201
+#, stage-format
+msgid "{name} was not ejected"
+msgstr "{name} לא נשלף"
+
+#. Settings: what a three-finger swipe does: open Applications, Now (Stage OS's panel), the notifications, or nothing
+#: extension/apps/library.js:31 extension/lib/gestures.js:20 extension/lib/settings.js:17 extension/lib/tools.js:113 extension/world/world.js:319 extension/world/world.js:778
+msgid "Applications"
+msgstr "יישומים"
+
+#: extension/apps/library.js:33
+msgid "Find an app, a file or a setting"
+msgstr "חיפוש יישום, קובץ או הגדרה"
+
+#. the hint at the foot of Applications; Enter is the key on the keyboard
+#: extension/apps/library.js:51
+msgid "Type to search · Enter to open"
+msgstr "יש להקליד כדי לחפש · Enter לפתיחה"
+
+#: extension/apps/library.js:106
+#, stage-format
+msgid "{n} application"
+msgid_plural "{n} applications"
+msgstr[0] "יישום {n}"
+msgstr[1] "{n} יישומים"
+
+#: extension/apps/library.js:149
+#, stage-format
+msgid "Category: {name}"
+msgstr "קטגוריה: {name}"
+
+#: extension/apps/library.js:181
+#, stage-format
+msgid "Options for {app}"
+msgstr "אפשרויות עבור {app}"
+
+#: extension/apps/library.js:203
+msgid "Grid view"
+msgstr "תצוגת רשת"
+
+#: extension/apps/library.js:203
+msgid "List view"
+msgstr "תצוגת רשימה"
+
+#: extension/apps/library.js:209
+msgid "No apps here yet."
+msgstr "אין כאן יישומים עדיין."
+
+#. a heading in Applications: the apps that have windows open now
+#: extension/apps/library.js:231 extension/lib/app-library.js:20
+msgid "Running"
+msgstr "פועלים"
+
+#. under Running in Applications: "3 apps · 5 windows"; {apps} and {windows} are the two counts
+#: extension/apps/library.js:234
+#, stage-format
+msgid "{apps} · {windows}"
+msgstr "{apps} · {windows}"
+
+#. under Running in Applications: "3 apps · 5 windows"; {apps} and {windows} are the two counts
+#: extension/apps/library.js:234 extension/windows/magnetic.js:248 extension/windows/magnetic.js:339 extension/windows/magnetic.js:424
+#, stage-format
+msgid "{n} app"
+msgid_plural "{n} apps"
+msgstr[0] "יישום {n}"
+msgstr[1] "{n} יישומים"
+
+#: extension/apps/library.js:235
+#, stage-format
+msgid "{n} window"
+msgid_plural "{n} windows"
+msgstr[0] "חלון {n}"
+msgstr[1] "{n} חלונות"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18 extension/lib/composer.js:212 extension/world/settings-panel.js:1218
+msgid "Apps"
+msgstr "יישומים"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18 extension/lib/composer.js:214
+msgid "Files"
+msgstr "קבצים"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18 extension/lib/apps.js:23 extension/lib/composer.js:214 extension/now/notifications.js:142 extension/world/settings-panel.js:134 extension/world/topbar.js:77
+msgid "Settings"
+msgstr "הגדרות"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18
+msgid "Ask Mantiq"
+msgstr "לשאול את Mantiq"
+
+#. under an app found in Applications; {when} is "today 14:05", "Monday 14:05", "5 Nov"
+#: extension/apps/search.js:115
+#, stage-format
+msgid "last opened {when}"
+msgstr "נפתח לאחרונה {when}"
+
+#: extension/apps/search.js:122
+msgid "opens GNOME Settings at that page"
+msgstr "פותח את ההגדרות של GNOME בעמוד הזה"
+
+#. the last search result in Applications: {words} are the words typed, sent to Mantiq
+#: extension/apps/search.js:127
+#, stage-format
+msgid "“{words}” → ask Mantiq"
+msgstr "„{words}” ← לשאול את Mantiq"
+
+#: extension/apps/search.js:128
+msgid "for anything that is not an app, a file or a setting"
+msgstr "לכל מה שאינו יישום, קובץ או הגדרה"
+
+#: extension/apps/widgets.js:118
+#, stage-format
+msgid "{group}: {name}"
+msgstr "{group}: {name}"
+
+#. keys on the keyboard, shown on the chosen search result (Tab asks Mantiq, Enter opens)
+#: extension/apps/widgets.js:140
+msgid "Tab"
+msgstr "Tab"
+
+#. keys on the keyboard, shown on the chosen search result (Tab asks Mantiq, Enter opens)
+#: extension/apps/widgets.js:140 extension/composer/composer.js:40 extension/composer/composer.js:40 extension/composer/composer.js:915
+msgid "Enter"
+msgstr "Enter"
+
+#. a menu item on an app: open it (a verb)
+#: extension/apps/widgets.js:205 extension/lib/cardtools.js:74 extension/now/update-bar.js:75 extension/world/card.js:281 extension/world/settings-panel.js:1392
+msgid "Open"
+msgstr "פתיחה"
+
+#: extension/apps/widgets.js:206
+msgid "Open a new window"
+msgstr "פתיחת חלון חדש"
+
+#. menu items on an app: take it off the bar, put it on the bar (verbs)
+#: extension/apps/widgets.js:208 extension/takeover/items.js:230
+msgid "Unpin"
+msgstr "ביטול הצמדה"
+
+#. menu items on an app: take it off the bar, put it on the bar (verbs)
+#: extension/apps/widgets.js:208 extension/takeover/items.js:230
+msgid "Pin"
+msgstr "הצמדה"
+
+#: extension/apps/widgets.js:209
+msgid "Move to another group"
+msgstr "העברה לקבוצה אחרת"
+
+#: extension/apps/widgets.js:216
+msgid "Remove…"
+msgstr "הסרה…"
+
+#: extension/apps/widgets.js:230
+msgid "Stage OS never removes software itself. App Center opens on its page, where Ubuntu asks for your password."
+msgstr "Stage OS אף פעם לא מסיר תכנה בעצמו. מרכז היישומים ייפתח בעמוד שלו, ושם Ubuntu תבקש את הססמה שלך."
+
+#: extension/apps/widgets.js:231
+msgid "Stage OS never removes software itself. Its own uninstaller opens."
+msgstr "Stage OS אף פעם לא מסיר תכנה בעצמו. מסיר ההתקנה של היישום עצמו ייפתח."
+
+#: extension/apps/widgets.js:232
+msgid "Stage OS never removes software itself. It is your own entry: Files opens its folder, so you can remove it there."
+msgstr "Stage OS אף פעם לא מסיר תכנה בעצמו. זו רשומה שיצרת בעצמך: קבצים יפתח את התיקייה שלה, כדי שאפשר יהיה להסיר אותה שם."
+
+#: extension/apps/widgets.js:233
+#, stage-format
+msgid "Remove {app}?"
+msgstr "להסיר את {app}?"
+
+#. a decision's button: not yet (the decision waits)
+#: extension/apps/widgets.js:236 extension/lib/decisions.js:25 extension/lib/stagecards.js:225 extension/world/world.js:1192
+msgid "Not now"
+msgstr "לא עכשיו"
+
+#: extension/apps/widgets.js:237
+msgid "Open App Center"
+msgstr "פתיחת מרכז היישומים"
+
+#: extension/apps/widgets.js:237
+msgid "Open its uninstaller"
+msgstr "פתיחת מסיר ההתקנה"
+
+#: extension/apps/widgets.js:238
+msgid "Show in Files"
+msgstr "הצגה ב־קבצים"
+
+#. shown on hover over the hand in the top bar: how many things wait for the user
+#: extension/chip.js:138
+#, stage-format
+msgid "{n} needs you"
+msgid_plural "{n} need you"
+msgstr[0] "דבר {n} מחכה לך"
+msgstr[1] "{n} דברים מחכים לך"
+
+#. the Mantiq chip for screen readers; {name} is "Mantiq" or what Mantiq is doing, {n} how many things wait for the user (English says "need you" for one too)
+#: extension/chip.js:143
+#, stage-format
+msgid "{name}, {n} need you. Open the Stage"
+msgid_plural "{name}, {n} need you. Open the Stage"
+msgstr[0] "{name}, {n} דברים מחכים לך. פתיחת ה־Stage"
+msgstr[1] "{name}, {n} דברים מחכים לך. פתיחת ה־Stage"
+
+#: extension/chip.js:144
+#, stage-format
+msgid "{name}. Open the Stage"
+msgstr "{name}. פתיחת ה־Stage"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "send"
+msgstr "שליחה"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "Shift"
+msgstr "Shift"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "new line"
+msgstr "שורה חדשה"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40 extension/lib/tools.js:114
+msgid "Esc"
+msgstr "Esc"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "back out"
+msgstr "יציאה"
+
+#. the key hints under Mantiq's panel: drag or scroll (with the mouse) moves the panel's words
+#: extension/composer/composer.js:42
+msgid "drag"
+msgstr "גרירה"
+
+#. the key hints under Mantiq's panel: drag or scroll (with the mouse) moves the panel's words
+#: extension/composer/composer.js:42
+msgid "scroll"
+msgstr "גלילה"
+
+#. the key hints under Mantiq's panel: drag or scroll (with the mouse) moves the panel's words
+#: extension/composer/composer.js:42
+msgid "move"
+msgstr "הזזה"
+
+#: extension/composer/composer.js:189 extension/composer/composer.js:369 extension/takeover/items.js:333
+msgid "Attach a picture or file for Mantiq"
+msgstr "צירוף תמונה או קובץ עבור Mantiq"
+
+#: extension/composer/composer.js:190 extension/composer/composer.js:371 extension/takeover/items.js:334
+msgid "Talk to Mantiq"
+msgstr "לדבר עם Mantiq"
+
+#: extension/composer/composer.js:220
+msgid "Cancel: nothing is sent"
+msgstr "ביטול: שום דבר לא נשלח"
+
+#. the button that ends the recording and sends what was heard to Mantiq
+#: extension/composer/composer.js:226
+msgid "Done"
+msgstr "סיום"
+
+#: extension/composer/composer.js:228
+msgid "Done: send what was heard to Mantiq"
+msgstr "סיום: שליחת מה שנשמע ל־Mantiq"
+
+#: extension/composer/composer.js:239
+msgid "Listening…"
+msgstr "מקשיב…"
+
+#. the button that stops the microphone
+#: extension/composer/composer.js:353 extension/lib/focus.js:139 extension/world/settings-panel.js:479 extension/world/settings-panel.js:550
+msgid "Stop"
+msgstr "עצירה"
+
+#: extension/composer/composer.js:354
+msgid "Stop listening"
+msgstr "הפסקת ההקשבה"
+
+#. the button that sends the words to Mantiq
+#: extension/composer/composer.js:389
+msgid "Send"
+msgstr "שליחה"
+
+#: extension/composer/composer.js:443
+msgid "I did not hear anything. Tap the mic and try again."
+msgstr "לא שמעתי כלום. יש לגעת במיקרופון ולנסות שוב."
+
+#. Mantiq's panel while the microphone is on
+#: extension/composer/composer.js:479
+msgid "Listening"
+msgstr "מקשיב"
+
+#: extension/composer/composer.js:480
+msgid "Mantiq is writing down what you say"
+msgstr "Mantiq רושם את מה שנאמר"
+
+#: extension/composer/composer.js:481
+msgid "The Stage is not reached: your words wait here"
+msgstr "אין חיבור ל־Stage: המילים שלך ממתינות כאן"
+
+#: extension/composer/composer.js:482
+msgid "Enter sends it to Mantiq"
+msgstr "Enter שולח את זה ל־Mantiq"
+
+#: extension/composer/composer.js:482
+msgid "ready · type, or tap the mic"
+msgstr "מוכן · אפשר להקליד או לגעת במיקרופון"
+
+#. a heading over the questions asked before (shown in capitals)
+#: extension/composer/composer.js:502 extension/lib/notifications.js:14 extension/lib/topbar.js:89
+msgid "Earlier"
+msgstr "קודם"
+
+#: extension/composer/composer.js:508
+#, stage-format
+msgid "Earlier: {question}"
+msgstr "קודם: {question}"
+
+#: extension/composer/composer.js:686
+msgid "Type anywhere, or tap the mic"
+msgstr "אפשר להקליד בכל מקום או לגעת במיקרופון"
+
+#. a result's name for screen readers: its group (Apps, Files, …) and its words
+#: extension/composer/composer.js:901
+#, stage-format
+msgid "{group}: {label}"
+msgstr "{group}: {label}"
+
+#: extension/composer/composer.js:989 extension/world/settings-panel.js:1572
+#, stage-format
+msgid "Remove {name}"
+msgstr "הסרת {name}"
+
+#: extension/composer/composer.js:996
+msgid "Say something about it, or press Enter to send"
+msgstr "אפשר לומר משהו על זה, או ללחוץ Enter לשליחה"
+
+#. a message on screen: {value} (a calculator's answer) is on the clipboard
+#: extension/composer/composer.js:1096
+#, stage-format
+msgid "Copied {value}"
+msgstr "{value} הועתק"
+
+#: extension/composer/composer.js:1103
+msgid "Your question is copied: paste it in the Stage"
+msgstr "השאלה שלך הועתקה: אפשר להדביק אותה ב־Stage"
+
+#: extension/composer/composer.js:1173 extension/takeover/items.js:326 extension/takeover/items.js:343
+msgid "Ask Mantiq, or search apps and files"
+msgstr "לשאול את Mantiq, או לחפש יישומים וקבצים"
+
+#: extension/composer/composer.js:1173 extension/takeover/items.js:343
+msgid "Search apps and files"
+msgstr "חיפוש יישומים וקבצים"
+
+#. the hint in the search field; typing ? shows the help
+#: extension/composer/composer.js:1178
+msgid "Search apps, files, settings, or ask Mantiq  ( ? for help )"
+msgstr "חיפוש יישומים, קבצים, הגדרות, או לשאול את Mantiq  ( ? לעזרה )"
+
+#. the hint in the search field; typing ? shows the help
+#: extension/composer/composer.js:1178
+msgid "Search apps, files and settings  ( ? for help )"
+msgstr "חיפוש יישומים, קבצים והגדרות  ( ? לעזרה )"
+
+#. the title of a reminder's notification when the reminder has none of its own
+#: extension/extension.js:110 extension/extension.js:688 extension/lib/stagecards.js:130
+msgid "Reminder"
+msgstr "תזכורת"
+
+#: extension/extension.js:210
+#, stage-format
+msgid "Updating Mantiq · {progress}%"
+msgstr "Mantiq מתעדכן · {progress}%"
+
+#: extension/extension.js:210
+#, stage-format
+msgid "Installing Mantiq · {progress}%"
+msgstr "Mantiq מותקן · {progress}%"
+
+#: extension/extension.js:584
+msgid "Mantiq did not take that answer. Try again on its page."
+msgstr "Mantiq לא קיבל את התשובה הזו. כדאי לנסות שוב בעמוד שלו."
+
+#: extension/extension.js:584 extension/extension.js:593
+msgid "Mantiq's Stage is not reached. Try again in a moment."
+msgstr "אין חיבור ל־Stage של Mantiq. כדאי לנסות שוב בעוד רגע."
+
+#: extension/extension.js:593
+msgid "Mantiq did not take that. Try again on its page."
+msgstr "Mantiq לא קיבל את זה. כדאי לנסות שוב בעמוד שלו."
+
+#: extension/extension.js:661
+#, stage-format
+msgid "Could not open: {reason}"
+msgstr "לא ניתן לפתוח: {reason}"
+
+#. stands for a card with no title, in "Removed “the card”"
+#: extension/extension.js:669
+msgid "the card"
+msgstr "הכרטיס"
+
+#: extension/extension.js:672
+#, stage-format
+msgid "Removed “{title}”"
+msgstr "„{title}” הוסר"
+
+#: extension/extension.js:672
+msgid "Undo"
+msgstr "ביטול"
+
+#: extension/extension.js:676 extension/extension.js:843
+msgid "The Stage did not take it. Try again in a moment."
+msgstr "ה־Stage לא קיבל את זה. כדאי לנסות שוב בעוד רגע."
+
+#: extension/extension.js:829
+#, stage-format
+msgid "Not sent: Mantiq's Stage is not reached ({reason}). It is tried again by itself."
+msgstr "לא נשלח: אין חיבור ל־Stage של Mantiq ({reason}). יתבצע ניסיון חוזר אוטומטית."
+
+#: extension/extension.js:829
+msgid "no answer"
+msgstr "אין תשובה"
+
+#: extension/extension.js:884
+msgid "Mantiq answered"
+msgstr "Mantiq ענה"
+
+#: extension/extension.js:898
+msgid "Listening… press the mic again to send"
+msgstr "מקשיב… יש ללחוץ שוב על המיקרופון כדי לשלוח"
+
+#: extension/extension.js:913
+msgid "I did not hear anything."
+msgstr "לא שמעתי כלום."
+
+#. the focus chip's name for screen readers: {mode} is the mode, {n} the notifications held back
+#: extension/focus/focus.js:45
+#, stage-format
+msgid "{mode}: {n} held back. Click to end"
+msgid_plural "{mode}: {n} held back. Click to end"
+msgstr[0] "{mode}: התראה {n} מעוכבת. יש ללחוץ לסיום"
+msgstr[1] "{mode}: {n} התראות מעוכבות. יש ללחוץ לסיום"
+
+#: extension/focus/focus.js:46
+#, stage-format
+msgid "{mode}. Click to end"
+msgstr "{mode}. יש ללחוץ לסיום"
+
+#: extension/focus/focus.js:288 extension/focus/privacy.js:31 extension/lib/sound.js:19
+msgid "An app"
+msgstr "יישום"
+
+#. the name focus modes' notifications come from
+#: extension/focus/focus.js:295
+msgid "Focus"
+msgstr "ריכוז"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/focus/privacy.js:76 extension/world/settings-panel.js:162 extension/world/settings-panel.js:1660
+msgid "Privacy"
+msgstr "פרטיות"
+
+#. the privacy lights' name for screen readers: {uses} is "Microphone, Firefox; Camera, In use"
+#: extension/focus/privacy.js:96
+#, stage-format
+msgid "In use: {uses}"
+msgstr "בשימוש: {uses}"
+
+#: extension/focus/privacy.js:119
+msgid "In use now"
+msgstr "בשימוש כעת"
+
+#. a Stop button in Now's Happening now, read out: {action} (Stop) and {what} (Camera in use)
+#: extension/focus/privacy.js:133 extension/now/inuse.js:64
+#, stage-format
+msgid "{action}: {what}"
+msgstr "{action}: {what}"
+
+#: extension/focus/privacy.js:141
+msgid "Close the app to stop"
+msgstr "יש לסגור את היישום כדי לעצור"
+
+#. the mode selector's name for no focus mode (banners as usual)
+#: extension/focus/row.js:16 extension/focus/row.js:29 extension/now/now.js:192
+msgid "Normal"
+msgstr "רגיל"
+
+#: extension/focus/row.js:40
+msgid "Choose a mode"
+msgstr "בחירת מצב"
+
+#: extension/focus/row.js:52
+#, stage-format
+msgid "Mode: {mode}. {detail}"
+msgstr "מצב: {mode}. {detail}"
+
+#: extension/focus/row.js:68
+#, stage-format
+msgid "Current mode: {mode}. Choose a mode"
+msgstr "המצב הנוכחי: {mode}. בחירת מצב"
+
+#: extension/lib/accent.js:11
+msgid "Amber"
+msgstr "ענבר"
+
+#: extension/lib/accent.js:12
+msgid "Blue"
+msgstr "כחול"
+
+#: extension/lib/accent.js:13
+msgid "Green"
+msgstr "ירוק"
+
+#: extension/lib/accent.js:14
+msgid "Violet"
+msgstr "סגול"
+
+#: extension/lib/accent.js:15
+msgid "Pink"
+msgstr "ורוד"
+
+#: extension/lib/accent.js:16
+msgid "Teal"
+msgstr "טורקיז"
+
+#. groups of apps in Applications: apps for work (office, development), and pictures, sound and video
+#: extension/lib/app-library.js:8 extension/lib/focus.js:20 extension/now/now.js:192
+msgid "Work"
+msgstr "עבודה"
+
+#. groups of apps in Applications: apps for work (office, development), and pictures, sound and video
+#: extension/lib/app-library.js:8
+msgid "Media"
+msgstr "מדיה"
+
+#: extension/lib/app-library.js:16 extension/lib/tools.js:138
+msgid "All apps"
+msgstr "כל היישומים"
+
+#. a group in Applications: the apps pinned to the bar
+#: extension/lib/app-library.js:18 extension/lib/app-library.js:41
+msgid "Pinned"
+msgstr "מוצמדים"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "For now"
+msgstr "לעכשיו"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "Most used this week"
+msgstr "הכי בשימוש השבוע"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "New today"
+msgstr "חדשים היום"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "Quiet"
+msgstr "שקטים"
+
+#. in Applications, the heading over the apps that are not pinned
+#: extension/lib/app-library.js:44
+msgid "More apps"
+msgstr "יישומים נוספים"
+
+#. the name of an app's place in the world when neither the app nor its window has a name
+#: extension/lib/appplaces.js:14 extension/windows/application-places.js:35 extension/world/world.js:715
+msgid "Application"
+msgstr "יישום"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Development"
+msgstr "פיתוח"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Internet"
+msgstr "אינטרנט"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Trading"
+msgstr "מסחר"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Office"
+msgstr "משרד"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Graphics"
+msgstr "גרפיקה"
+
+#: extension/lib/apps.js:23
+msgid "Sound & Video"
+msgstr "שמע ווידאו"
+
+#: extension/lib/apps.js:23
+msgid "Games"
+msgstr "משחקים"
+
+#: extension/lib/apps.js:23
+msgid "Education"
+msgstr "חינוך"
+
+#: extension/lib/apps.js:23
+msgid "Utilities"
+msgstr "כלים"
+
+#. a place in the world for this computer (its system monitor card); the card's title
+#: extension/lib/apps.js:23 extension/lib/focus.js:114 extension/lib/tools.js:138 extension/lib/tools.js:139 extension/lib/tools.js:140 extension/lib/tools.js:141 extension/lib/tools.js:142 extension/lib/tools.js:143 extension/world/world.js:749
+msgid "System"
+msgstr "מערכת"
+
+#: extension/lib/apps.js:23
+msgid "Other"
+msgstr "אחר"
+
+#: extension/lib/apps.js:202
+msgid "Opened lately"
+msgstr "נפתחו לאחרונה"
+
+#: extension/lib/apps.js:203
+msgid "Not opened yet"
+msgstr "טרם נפתחו"
+
+#. how the apps in Applications are sorted: by name (A to Z), by kind, by when they were last opened
+#: extension/lib/apps.js:208
+msgid "A–Z"
+msgstr "א–ת"
+
+#. how the apps in Applications are sorted: by name (A to Z), by kind, by when they were last opened
+#: extension/lib/apps.js:208
+msgid "By kind"
+msgstr "לפי סוג"
+
+#. how the apps in Applications are sorted: by name (A to Z), by kind, by when they were last opened
+#: extension/lib/apps.js:208 extension/tools/tools.js:187
+msgid "Recent"
+msgstr "אחרונים"
+
+#. when an app was last opened ("last opened today 14:05"); {time} is the time of day
+#: extension/lib/apps.js:235
+#, stage-format
+msgid "today {time}"
+msgstr "היום {time}"
+
+#. when an app was last opened ("last opened yesterday 14:05"); {time} is the time of day
+#: extension/lib/apps.js:237
+#, stage-format
+msgid "yesterday {time}"
+msgstr "אתמול {time}"
+
+#. when an app was last opened ("last opened Monday 14:05"); {weekday} is a day's name
+#: extension/lib/apps.js:239
+#, stage-format
+msgid "{weekday} {time}"
+msgstr "{weekday} {time}"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat night")
+#: extension/lib/apps.js:249
+#, stage-format
+msgid "{day} night"
+msgstr "{day} בלילה"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat morning")
+#: extension/lib/apps.js:251
+#, stage-format
+msgid "{day} morning"
+msgstr "{day} בבוקר"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat afternoon")
+#: extension/lib/apps.js:253
+#, stage-format
+msgid "{day} afternoon"
+msgstr "{day} אחה״צ"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat evening")
+#: extension/lib/apps.js:255
+#, stage-format
+msgid "{day} evening"
+msgstr "{day} בערב"
+
+#. the card on Home with what happened while the user was away (the items come from Mantiq)
+#: extension/lib/away.js:30
+msgid "While you were away"
+msgstr "בזמן שלא היית כאן"
+
+#: extension/lib/away.js:31
+#, stage-format
+msgid "{n} thing happened"
+msgid_plural "{n} things happened"
+msgstr[0] "דבר {n} קרה"
+msgstr[1] "{n} דברים קרו"
+
+#. the button on the "While you were away" card: the user has seen it
+#: extension/lib/away.js:35
+msgid "Got it"
+msgstr "הבנתי"
+
+#. on a notification banner's top line: it came just now
+#: extension/lib/banner.js:58 extension/lib/stage.js:133
+msgid "now"
+msgstr "עכשיו"
+
+#. on a notification banner's top line: it came {n} minutes ago (short)
+#: extension/lib/banner.js:60 extension/lib/focus.js:86 extension/lib/stage.js:135
+#, stage-format
+msgid "{n} min"
+msgid_plural "{n} min"
+msgstr[0] "דקה {n}"
+msgstr[1] "{n} דק׳"
+
+#. a time on the 12-hour clock (GNOME's clock set to AM/PM), {time} is like 9:30
+#: extension/lib/bar.js:46 extension/lib/now.js:15
+#, stage-format
+msgid "{time} AM"
+msgstr "{time} לפנה״צ"
+
+#. a time on the 12-hour clock (GNOME's clock set to AM/PM), {time} is like 9:30
+#: extension/lib/bar.js:46 extension/lib/now.js:15
+#, stage-format
+msgid "{time} PM"
+msgstr "{time} אחה״צ"
+
+#. the Notifications panel's sections
+#: extension/lib/calendar.js:58 extension/lib/notifications.js:14 extension/lib/settings.js:10 extension/lib/topbar.js:85 extension/lib/topbar.js:97 extension/world/world.js:733
+msgid "Today"
+msgstr "היום"
+
+#: extension/lib/calendar.js:59
+msgid "Tomorrow"
+msgstr "מחר"
+
+#. in the calendar's list of a day's events, instead of a time
+#: extension/lib/calendar.js:76
+msgid "All day"
+msgstr "כל היום"
+
+#. an event that began on an earlier day and ends at {time} (a time like 10:00)
+#: extension/lib/calendar.js:78
+#, stage-format
+msgid "until {time}"
+msgstr "עד {time}"
+
+#. an event that begins at {time} (a time like 22:00) and ends on a later day
+#: extension/lib/calendar.js:80
+#, stage-format
+msgid "from {time}"
+msgstr "מ־{time}"
+
+#. an event's start and end times, like 09:30 – 10:00
+#: extension/lib/calendar.js:83
+#, stage-format
+msgid "{start} – {end}"
+msgstr "{start} – {end}"
+
+#: extension/lib/calendar.js:84
+msgid "Untitled event"
+msgstr "אירוע ללא שם"
+
+#: extension/lib/cardtools.js:18 extension/lib/cardtools.js:59
+msgid "Open Gmail"
+msgstr "פתיחת Gmail"
+
+#: extension/lib/cardtools.js:19
+msgid "Open GitHub"
+msgstr "פתיחת GitHub"
+
+#: extension/lib/cardtools.js:20
+msgid "Open YouTube"
+msgstr "פתיחת YouTube"
+
+#: extension/lib/cardtools.js:21 extension/now/calendar.js:109
+msgid "Open Calendar"
+msgstr "פתיחת לוח השנה"
+
+#. a card's button that opens a web site; {site} is its address, e.g. bbc.co.uk
+#: extension/lib/cardtools.js:25
+#, stage-format
+msgid "Open {site}"
+msgstr "פתיחת {site}"
+
+#: extension/lib/cardtools.js:52
+msgid "Open link"
+msgstr "פתיחת קישור"
+
+#. a card's button that opens the mail app
+#: extension/lib/cardtools.js:62
+msgid "Open mail"
+msgstr "פתיחת הדואר"
+
+#. a notification card's buttons: open it, or let it go
+#: extension/lib/cardtools.js:74 extension/world/world.js:1128
+msgid "Dismiss"
+msgstr "התעלמות"
+
+#. a card's buttons: Less folds its details back; Ask asks Mantiq about the card
+#: extension/lib/cardtools.js:76 extension/lib/cardtools.js:78 extension/now/now.js:234 extension/world/world.js:1126
+msgid "Less"
+msgstr "פחות"
+
+#. a card's buttons: Less folds its details back; Ask asks Mantiq about the card
+#: extension/lib/cardtools.js:76 extension/lib/cardtools.js:78
+msgid "Ask"
+msgstr "לשאול"
+
+#. a card's buttons: Details opens its full content, Less folds it back; Ask asks Mantiq about it
+#: extension/lib/cardtools.js:78
+msgid "Details"
+msgstr "פרטים"
+
+#. a card's button: the card leaves the Stage (Undo brings it back)
+#: extension/lib/cardtools.js:82 extension/world/settings-panel.js:1515
+msgid "Remove"
+msgstr "הסרה"
+
+#. quick actions in the composer (Stage OS's search); short, as a menu item
+#: extension/lib/composer.js:139 extension/lib/tools.js:139
+msgid "Lock the screen"
+msgstr "נעילת המסך"
+
+#: extension/lib/composer.js:140
+msgid "Suspend"
+msgstr "השהיה"
+
+#: extension/lib/composer.js:141
+msgid "Restart…"
+msgstr "הפעלה מחדש…"
+
+#: extension/lib/composer.js:142
+msgid "Power off…"
+msgstr "כיבוי…"
+
+#: extension/lib/composer.js:143
+msgid "Log out…"
+msgstr "יציאה…"
+
+#: extension/lib/composer.js:144
+msgid "Turn off dark style"
+msgstr "כיבוי הסגנון הכהה"
+
+#: extension/lib/composer.js:144
+msgid "Turn on dark style"
+msgstr "הפעלת הסגנון הכהה"
+
+#: extension/lib/composer.js:145
+msgid "Turn off Wi-Fi"
+msgstr "כיבוי Wi-Fi"
+
+#: extension/lib/composer.js:145
+msgid "Turn on Wi-Fi"
+msgstr "הפעלת Wi-Fi"
+
+#: extension/lib/composer.js:146
+msgid "Turn off Do Not Disturb"
+msgstr "כיבוי „לא להפריע”"
+
+#: extension/lib/composer.js:146
+msgid "Turn on Do Not Disturb"
+msgstr "הפעלת „לא להפריע”"
+
+#: extension/lib/composer.js:148
+msgid "Turn off night light"
+msgstr "כיבוי תאורת הלילה"
+
+#: extension/lib/composer.js:148
+msgid "Turn on night light"
+msgstr "הפעלת תאורת הלילה"
+
+#: extension/lib/composer.js:149 extension/lib/composer.js:196
+msgid "Take a screenshot"
+msgstr "צילום מסך"
+
+#. a quick action: opens Now (Stage OS's panel of notifications, calendar and controls)
+#: extension/lib/composer.js:151
+msgid "Open Now"
+msgstr "פתיחת Now"
+
+#. a quick action: shows the world (Stage OS's zoomable view of everything)
+#: extension/lib/composer.js:153
+msgid "Show the world"
+msgstr "הצגת העולם"
+
+#: extension/lib/composer.js:154
+msgid "Show all apps"
+msgstr "הצגת כל היישומים"
+
+#. quick actions that turn on a focus mode
+#: extension/lib/composer.js:157
+msgid "Focus: Work"
+msgstr "ריכוז: עבודה"
+
+#: extension/lib/composer.js:158
+msgid "Focus: Sleep"
+msgstr "ריכוז: שינה"
+
+#: extension/lib/composer.js:159
+msgid "Focus: Meeting (1 hour)"
+msgstr "ריכוז: פגישה (שעה)"
+
+#: extension/lib/composer.js:160
+msgid "Focus: Presenting"
+msgstr "ריכוז: מצגת"
+
+#: extension/lib/composer.js:161
+msgid "Mode: Travel (power saver)"
+msgstr "מצב: נסיעה (חיסכון בחשמל)"
+
+#: extension/lib/composer.js:162
+msgid "Focus: Prayer (20 min)"
+msgstr "ריכוז: תפילה (20 דק׳)"
+
+#. a quick action that ends the focus mode; {focus} is its name (Work, Sleep, …) or the word "focus"
+#: extension/lib/composer.js:164
+#, stage-format
+msgid "End {focus}"
+msgstr "סיום {focus}"
+
+#. a quick action that ends the focus mode; {focus} is its name (Work, Sleep, …) or the word "focus"
+#: extension/lib/composer.js:164
+msgid "focus"
+msgstr "ריכוז"
+
+#: extension/lib/composer.js:166 extension/lib/settings.js:27 extension/lib/tools.js:117
+msgid "Clipboard history"
+msgstr "היסטוריית לוח הגזירים"
+
+#: extension/lib/composer.js:167 extension/lib/tools.js:118 extension/tools/tools.js:260
+msgid "Emoji"
+msgstr "אמוג׳י"
+
+#: extension/lib/composer.js:168
+msgid "Keys: every shortcut"
+msgstr "מקשים: כל קיצורי הדרך"
+
+#: extension/lib/composer.js:170
+msgid "Attach the last screenshot (for Mantiq)"
+msgstr "צירוף צילום המסך האחרון (עבור Mantiq)"
+
+#. the composer's help (typing ? shows it): what each example does
+#: extension/lib/composer.js:189
+msgid "Open an app by a few of its letters"
+msgstr "פתיחת יישום לפי כמה מהאותיות שלו"
+
+#: extension/lib/composer.js:190
+msgid "Files, settings and open windows by name"
+msgstr "קבצים, הגדרות וחלונות פתוחים לפי שם"
+
+#: extension/lib/composer.js:191
+msgid "Light or dark style"
+msgstr "סגנון בהיר או כהה"
+
+#: extension/lib/composer.js:192
+msgid "Wi-Fi, night light, Do Not Disturb"
+msgstr "Wi-Fi, תאורת לילה, „לא להפריע”"
+
+#: extension/lib/composer.js:193
+msgid "A calculator (Enter copies the answer)"
+msgstr "מחשבון (Enter מעתיק את התוצאה)"
+
+#: extension/lib/composer.js:194
+msgid "Unit conversion"
+msgstr "המרת יחידות"
+
+#: extension/lib/composer.js:195
+msgid "Lock, suspend, restart, power off (restart and power off ask first)"
+msgstr "נעילה, השהיה, הפעלה מחדש, כיבוי (הפעלה מחדש וכיבוי שואלים קודם)"
+
+#: extension/lib/composer.js:197
+msgid "Keep where every window is, by name; type the name to bring it back"
+msgstr "שמירת המיקום של כל חלון תחת שם; הקלדת השם מחזירה אותו"
+
+#. headings of the composer's (Stage OS's search) groups of results
+#: extension/lib/composer.js:212
+msgid "Calculator"
+msgstr "מחשבון"
+
+#. headings of the composer's (Stage OS's search) groups of results
+#: extension/lib/composer.js:212
+msgid "Top hit"
+msgstr "התוצאה המובילה"
+
+#. headings of the composer's (Stage OS's search) groups of results
+#: extension/lib/composer.js:212 extension/lib/tools.js:121 extension/lib/tools.js:122 extension/lib/tools.js:123 extension/lib/tools.js:124 extension/lib/tools.js:125 extension/lib/tools.js:126 extension/lib/tools.js:128 extension/lib/tools.js:129 extension/lib/tools.js:130 extension/lib/tools.js:131 extension/lib/tools.js:132 extension/world/world.js:666
+msgid "Windows"
+msgstr "חלונות"
+
+#. headings of the composer's groups of results: files, GNOME Settings, quick actions, the web, help
+#: extension/lib/composer.js:214
+msgid "Actions"
+msgstr "פעולות"
+
+#. headings of the composer's groups of results: files, GNOME Settings, quick actions, the web, help
+#: extension/lib/composer.js:214
+msgid "Web"
+msgstr "רשת"
+
+#. headings of the composer's groups of results: files, GNOME Settings, quick actions, the web, help
+#: extension/lib/composer.js:214
+msgid "Help"
+msgstr "עזרה"
+
+#. under a calculator's answer in the composer; {sum} is what was typed
+#: extension/lib/composer.js:239 extension/lib/composer.js:244
+#, stage-format
+msgid "{sum} · Enter copies it"
+msgstr "{sum} · Enter מעתיק"
+
+#. under an app's name in the composer's results
+#: extension/lib/composer.js:256 extension/lib/notifications.js:54 extension/now/notifications.js:186
+msgid "App"
+msgstr "יישום"
+
+#. under a window's title in the composer's results; {app} is the app's name
+#: extension/lib/composer.js:259
+#, stage-format
+msgid "{app} · open window"
+msgstr "{app} · חלון פתוח"
+
+#. under a window's title in the composer's results; {app} is the app's name
+#: extension/lib/composer.js:259
+msgid "Open window"
+msgstr "חלון פתוח"
+
+#. under a quick action in the composer's results
+#: extension/lib/composer.js:270
+msgid "Action"
+msgstr "פעולה"
+
+#. a composer row: keeps where every window is, under the name the user typed ({name})
+#: extension/lib/composer.js:277
+#, stage-format
+msgid "Save these windows as “{name}”"
+msgstr "שמירת החלונות האלה בשם „{name}”"
+
+#: extension/lib/composer.js:278
+msgid "Named view · replaces the one kept before"
+msgstr "תצוגה בשם · מחליפה את זו שנשמרה קודם"
+
+#: extension/lib/composer.js:278
+msgid "Named view · where every window is now"
+msgstr "תצוגה בשם · היכן שכל חלון נמצא עכשיו"
+
+#: extension/lib/composer.js:281
+#, stage-format
+msgid "Forget the view “{name}”"
+msgstr "שכחת התצוגה „{name}”"
+
+#: extension/lib/composer.js:282
+msgid "Named view · the windows stay where they are"
+msgstr "תצוגה בשם · החלונות נשארים במקומם"
+
+#: extension/lib/composer.js:284
+#, stage-format
+msgid "Bring back “{name}”"
+msgstr "החזרת „{name}”"
+
+#: extension/lib/composer.js:285
+#, stage-format
+msgid "Named view · {n} window"
+msgid_plural "Named view · {n} windows"
+msgstr[0] "תצוגה בשם · חלון {n}"
+msgstr[1] "תצוגה בשם · {n} חלונות"
+
+#: extension/lib/composer.js:289
+#, stage-format
+msgid "Search the web for “{words}”"
+msgstr "חיפוש „{words}” ברשת"
+
+#: extension/lib/composer.js:290
+msgid "Opens your browser · nothing is sent before you choose this"
+msgstr "פותח את הדפדפן שלך · שום דבר לא נשלח לפני שבוחרים בזה"
+
+#. the composer's row that sends the typed words ({words}) to Mantiq
+#: extension/lib/composer.js:293
+#, stage-format
+msgid "Ask Mantiq: {words}"
+msgstr "לשאול את Mantiq: {words}"
+
+#: extension/lib/composer.js:294
+msgid "Mantiq answers here, in the world"
+msgstr "Mantiq עונה כאן, בעולם"
+
+#: extension/lib/decisions.js:27
+msgid "Open on the Stage"
+msgstr "פתיחה ב־Stage"
+
+#: extension/lib/decisions.js:33 extension/lib/stagecards.js:224
+msgid "Install"
+msgstr "התקנה"
+
+#: extension/lib/decisions.js:33 extension/lib/decisions.js:45 extension/lib/stagecards.js:224
+msgid "Approve"
+msgstr "אישור"
+
+#: extension/lib/decisions.js:38
+msgid "I have a question"
+msgstr "יש לי שאלה"
+
+#. a decision's button: Mantiq explains the decision before the user decides
+#: extension/lib/decisions.js:42
+msgid "Read why"
+msgstr "לקרוא למה"
+
+#. a decision's button: Mantiq explains the decision before the user decides
+#: extension/lib/decisions.js:42
+msgid "Explain"
+msgstr "הסבר"
+
+#: extension/lib/decisions.js:44
+msgid "See the plan"
+msgstr "הצגת התכנית"
+
+#: extension/lib/decisions.js:47
+msgid "Explain more"
+msgstr "הסבר נוסף"
+
+#. the steps of a decision, in a row on its card: Explanation, Plan, Decide (step 1)
+#: extension/lib/decisions.js:50
+msgid "Mantiq is explaining"
+msgstr "Mantiq מסביר"
+
+#. the steps of a decision, in a row on its card: Explanation, Plan, Decide (step 1)
+#: extension/lib/decisions.js:50
+msgid "Explanation"
+msgstr "הסבר"
+
+#. a decision's step 2, the plan (a noun)
+#: extension/lib/decisions.js:52
+msgid "Plan"
+msgstr "תכנית"
+
+#. a decision's step 3, where the user decides (a verb)
+#: extension/lib/decisions.js:54
+msgid "Decide"
+msgstr "החלטה"
+
+#. a focus mode: none is on (banners show as usual)
+#: extension/lib/focus.js:17 extension/world/settings-panel.js:1217 extension/world/settings-panel.js:1290 extension/world/settings-panel.js:1355
+msgid "Off"
+msgstr "כבוי"
+
+#. a focus mode: none is on (banners show as usual)
+#: extension/lib/focus.js:17
+msgid "Banners show as usual"
+msgstr "ההודעות הקופצות מוצגות כרגיל"
+
+#. GNOME's Do Not Disturb (its own name for it)
+#: extension/lib/focus.js:18 extension/now/notifications.js:101
+msgid "Do Not Disturb"
+msgstr "לא להפריע"
+
+#: extension/lib/focus.js:18
+msgid "No banners; critical ones still come through"
+msgstr "אין הודעות קופצות; התראות קריטיות עדיין מגיעות"
+
+#. a focus mode's name: working (only the work apps' banners come through)
+#: extension/lib/focus.js:20
+msgid "Only the apps on the work list"
+msgstr "רק היישומים ברשימת העבודה"
+
+#. a focus mode's name: in a meeting
+#: extension/lib/focus.js:22 extension/now/now.js:192
+msgid "Meeting"
+msgstr "פגישה"
+
+#. a focus mode's name: in a meeting
+#: extension/lib/focus.js:22
+msgid "No banners for an hour; microphone and sound on, sound at 50 %"
+msgstr "אין הודעות קופצות למשך שעה; מיקרופון ושמע פועלים, עוצמת שמע 50 %"
+
+#. a focus mode's name: showing the screen to others
+#: extension/lib/focus.js:25 extension/now/now.js:192
+msgid "Presenting"
+msgstr "מצגת"
+
+#. a focus mode's name: showing the screen to others
+#: extension/lib/focus.js:25
+msgid "Nothing pops up; the screen stays on, full bright, night light off"
+msgstr "שום דבר לא קופץ; המסך נשאר דולק, בהירות מלאה, תאורת לילה כבויה"
+
+#. a focus mode's name: travelling (saves battery)
+#: extension/lib/focus.js:28 extension/now/now.js:193
+msgid "Travel"
+msgstr "נסיעה"
+
+#. a focus mode's name: travelling (saves battery)
+#: extension/lib/focus.js:28
+msgid "Saves battery: Power Saver, dimmer, Bluetooth off; banners as usual"
+msgstr "חוסך בסוללה: חיסכון בחשמל, תאורה עמומה יותר, Bluetooth כבוי; הודעות קופצות כרגיל"
+
+#. a focus mode's name: sleeping (nothing comes through)
+#: extension/lib/focus.js:31 extension/now/now.js:193
+msgid "Sleep"
+msgstr "שינה"
+
+#. a focus mode's name: sleeping (nothing comes through)
+#: extension/lib/focus.js:31
+msgid "Nothing until you end it; dark, warm, quiet"
+msgstr "שום דבר עד שמסיימים; כהה, חם, שקט"
+
+#. a focus mode's name: praying (20 minutes without notifications)
+#: extension/lib/focus.js:34 extension/now/now.js:193
+msgid "Prayer"
+msgstr "תפילה"
+
+#. a focus mode's name: praying (20 minutes without notifications)
+#: extension/lib/focus.js:34
+msgid "Nothing for 20 minutes, then it ends by itself"
+msgstr "שום דבר למשך 20 דקות, ואז זה מסתיים מעצמו"
+
+#. who sent notifications during a focus mode: {apps} are up to three app names, {n} how many more
+#: extension/lib/focus.js:100
+#, stage-format
+msgid "{apps} and {n} more"
+msgid_plural "{apps} and {n} more"
+msgstr[0] "{apps} ועוד {n}"
+msgstr[1] "{apps} ועוד {n}"
+
+#. a notification when a focus mode ends: {mode} is the mode's name, {n} how many notifications came
+#: extension/lib/focus.js:102
+#, stage-format
+msgid "While you were in {mode}: {n}"
+msgstr "בזמן מצב {mode}: {n}"
+
+#. a notification when a focus mode ends: {mode} is the mode's name, {n} how many notifications came
+#: extension/lib/focus.js:102 extension/lib/gestures.js:20 extension/lib/settings.js:26 extension/now/notifications.js:41 extension/now/notifications.js:44 extension/now/notifications.js:73 extension/now/notifications.js:80 extension/now/notifications.js:94
+msgid "Notifications"
+msgstr "התראות"
+
+#. a critical notification shown as a card in Needs you: its title when it has none, and the line above it ("Critical · Battery"); {app} is who sent it, System when nobody is named
+#: extension/lib/focus.js:113
+msgid "Critical"
+msgstr "קריטי"
+
+#: extension/lib/focus.js:114
+#, stage-format
+msgid "Critical · {app}"
+msgstr "קריטי · {app}"
+
+#: extension/lib/focus.js:115
+msgid "Open the notification"
+msgstr "פתיחת ההתראה"
+
+#. a privacy light's list: the microphone, camera or location is in use, by an app not named
+#: extension/lib/focus.js:129 extension/now/inuse.js:58
+msgid "In use"
+msgstr "בשימוש"
+
+#. a privacy light's button: mute the microphone (a verb)
+#: extension/lib/focus.js:132 extension/lib/usual.js:19
+msgid "Microphone"
+msgstr "מיקרופון"
+
+#. a privacy light's button: mute the microphone (a verb)
+#: extension/lib/focus.js:132
+msgid "Mute"
+msgstr "השתקה"
+
+#: extension/lib/focus.js:133
+msgid "Camera"
+msgstr "מצלמה"
+
+#. a privacy light's button: turn location services off
+#: extension/lib/focus.js:135
+msgid "Location"
+msgstr "מיקום"
+
+#. a privacy light's button: turn location services off
+#: extension/lib/focus.js:135
+msgid "Turn off"
+msgstr "כיבוי"
+
+#: extension/lib/focus.js:136 extension/lib/tools.js:141
+msgid "Screen recording"
+msgstr "הקלטת מסך"
+
+#: extension/lib/focus.js:136
+msgid "Screen sharing"
+msgstr "שיתוף מסך"
+
+#: extension/lib/focus.js:137 extension/now/inuse.js:53
+msgid "Recording the screen"
+msgstr "המסך מוקלט"
+
+#: extension/lib/focus.js:137 extension/now/inuse.js:53
+msgid "Sharing the screen"
+msgstr "המסך משותף"
+
+#. Settings: which way three fingers swipe on the touchpad
+#: extension/lib/gestures.js:11
+msgid "Left to right"
+msgstr "משמאל לימין"
+
+#: extension/lib/gestures.js:12
+msgid "Right to left"
+msgstr "מימין לשמאל"
+
+#: extension/lib/gestures.js:13
+msgid "Bottom to top"
+msgstr "מלמטה למעלה"
+
+#: extension/lib/gestures.js:14
+msgid "Top to bottom"
+msgstr "מלמעלה למטה"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Previous app"
+msgstr "היישום הקודם"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Next app"
+msgstr "היישום הבא"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Show the Stage"
+msgstr "הצגת ה־Stage"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Back to the app"
+msgstr "חזרה ליישום"
+
+#. Settings: what a three-finger swipe does: open Applications, Now (Stage OS's panel), the notifications, or nothing
+#: extension/lib/gestures.js:20 extension/lib/topbar.js:52 extension/lib/welcome.js:18 extension/now/now.js:67 extension/now/now.js:111 extension/now/now.js:116 extension/world/topbar.js:236
+msgid "Now"
+msgstr "Now"
+
+#. Settings: what a three-finger swipe does: open Applications, Now (Stage OS's panel), the notifications, or nothing
+#: extension/lib/gestures.js:20
+msgid "Nothing"
+msgstr "כלום"
+
+#: extension/lib/grounds.js:10
+msgid "Stars"
+msgstr "כוכבים"
+
+#: extension/lib/grounds.js:10
+msgid "Today's ground; they drift a little with the lens."
+msgstr "הרקע של היום; הם נעים מעט עם העדשה."
+
+#: extension/lib/grounds.js:11
+msgid "Plain"
+msgstr "חלק"
+
+#: extension/lib/grounds.js:11
+msgid "Nothing but the ground colour."
+msgstr "רק צבע הרקע."
+
+#: extension/lib/grounds.js:12
+msgid "Dot grid"
+msgstr "רשת נקודות"
+
+#: extension/lib/grounds.js:12
+msgid "A quiet grid, like a cutting mat."
+msgstr "רשת שקטה, כמו משטח חיתוך."
+
+#: extension/lib/grounds.js:13
+msgid "Graph paper"
+msgstr "נייר משבצות"
+
+#: extension/lib/grounds.js:13
+msgid "Fine lines, a stronger one every fifth."
+msgstr "קווים דקים, וקו חזק יותר בכל חמישי."
+
+#: extension/lib/grounds.js:14
+msgid "Dusk"
+msgstr "דמדומים"
+
+#: extension/lib/grounds.js:14
+msgid "A cool sky fading into the ground."
+msgstr "שמיים קרירים הנמוגים אל הרקע."
+
+#: extension/lib/grounds.js:15
+msgid "Contours"
+msgstr "קווי גובה"
+
+#: extension/lib/grounds.js:15
+msgid "Height lines, as on a map."
+msgstr "קווי גובה, כמו במפה."
+
+#: extension/lib/grounds.js:16
+msgid "Horizon"
+msgstr "אופק"
+
+#: extension/lib/grounds.js:16
+msgid "A soft light under the bar."
+msgstr "אור רך מתחת לסרגל."
+
+#: extension/lib/grounds.js:17
+msgid "Your wallpaper"
+msgstr "הרקע שלך"
+
+#: extension/lib/grounds.js:17
+msgid "GNOME's picture, blurred and dimmed."
+msgstr "התמונה של GNOME, מטושטשת ומעומעמת."
+
+#: extension/lib/grounds.js:19
+msgid "Aurora"
+msgstr "זוהר"
+
+#: extension/lib/grounds.js:19
+msgid "Soft glows of indigo, teal and a little warmth."
+msgstr "זוהר רך של אינדיגו, טורקיז ומעט חום."
+
+#: extension/lib/grounds.js:20
+msgid "Misty ridges"
+msgstr "רכסים בערפל"
+
+#: extension/lib/grounds.js:20
+msgid "Blue mountains fading into fog, a pale moon."
+msgstr "הרים כחולים הנמוגים בערפל, ירח חיוור."
+
+#: extension/lib/grounds.js:21
+msgid "Northern lights"
+msgstr "זוהר הקוטב"
+
+#: extension/lib/grounds.js:21
+msgid "Bands of green and violet light over a dark ridge."
+msgstr "רצועות אור ירוק וסגול מעל רכס כהה."
+
+#: extension/lib/grounds.js:22
+msgid "Deep ocean"
+msgstr "אוקיינוס עמוק"
+
+#: extension/lib/grounds.js:22
+msgid "Teal depth with soft rays from above."
+msgstr "עומק טורקיז עם קרניים רכות מלמעלה."
+
+#: extension/lib/grounds.js:23
+msgid "Night forest"
+msgstr "יער לילי"
+
+#: extension/lib/grounds.js:23
+msgid "Rows of pines, mist between them, a moon glow."
+msgstr "שורות אורנים, ערפל ביניהן, זוהר ירח."
+
+#: extension/lib/grounds.js:24
+msgid "Dunes"
+msgstr "דיונות"
+
+#: extension/lib/grounds.js:24
+msgid "Sand curves in layers under the sky."
+msgstr "קימורי חול בשכבות מתחת לשמיים."
+
+#: extension/lib/grounds.js:25
+msgid "Moonlit lake"
+msgstr "אגם לאור ירח"
+
+#: extension/lib/grounds.js:25
+msgid "Still water, a low shore, the moon's line on it."
+msgstr "מים שקטים, חוף נמוך, שביל הירח עליהם."
+
+#: extension/lib/grounds.js:26
+msgid "Morning mist"
+msgstr "ערפל בוקר"
+
+#: extension/lib/grounds.js:26
+msgid "Pale ridges in fog and a low warm sun."
+msgstr "רכסים חיוורים בערפל ושמש חמה ונמוכה."
+
+#: extension/lib/grounds.js:27
+msgid "Sand"
+msgstr "חול"
+
+#: extension/lib/grounds.js:27
+msgid "Soft dune layers in warm beige."
+msgstr "שכבות דיונה רכות בבז׳ חם."
+
+#: extension/lib/grounds.js:28
+msgid "Glacier"
+msgstr "קרחון"
+
+#: extension/lib/grounds.js:28
+msgid "Ice blue peaks and snow."
+msgstr "פסגות בכחול קרח ושלג."
+
+#. the name shown for another extension's icon when it gives no name at all
+#: extension/lib/indicators.js:17
+msgid "Extension"
+msgstr "הרחבה"
+
+#: extension/lib/lens.js:14 extension/lib/stagecards.js:139
+msgid "Untitled"
+msgstr "ללא שם"
+
+#. a group of cards in the world (Library, Found for you), by what they are
+#: extension/lib/lens.js:19 extension/lib/lens.js:19
+msgid "Documents"
+msgstr "מסמכים"
+
+#. a group of cards in the world (Library, Found for you), by what they are
+#: extension/lib/lens.js:19 extension/lib/lens.js:19
+msgid "Pictures"
+msgstr "תמונות"
+
+#. a group of cards in the world (Library, Found for you), by what they are
+#: extension/lib/lens.js:19
+msgid "Videos"
+msgstr "סרטונים"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Notes"
+msgstr "פתקים"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Tables"
+msgstr "טבלאות"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Comparisons"
+msgstr "השוואות"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Connections"
+msgstr "קישורים"
+
+#. a group of cards in the world: what fits no other group
+#: extension/lib/lens.js:23
+msgid "Reference"
+msgstr "עיון"
+
+#. a card's earlier values, oldest first: 'History: 3 → 5 → 4'
+#: extension/lib/lens.js:34
+#, stage-format
+msgid "History: {values}"
+msgstr "היסטוריה: {values}"
+
+#. a line between two linked cards on the Map, when the link has no name of its own
+#: extension/lib/lens.js:69
+msgid "linked"
+msgstr "מקושר"
+
+#: extension/lib/lens.js:98
+#, stage-format
+msgid "{n} item"
+msgid_plural "{n} items"
+msgstr[0] "פריט {n}"
+msgstr[1] "{n} פריטים"
+
+#: extension/lib/lens.js:136
+msgid "Project"
+msgstr "מיזם"
+
+#: extension/lib/lens.js:137
+#, stage-format
+msgid "{n} related card"
+msgid_plural "{n} related cards"
+msgstr[0] "כרטיס קשור {n}"
+msgstr[1] "{n} כרטיסים קשורים"
+
+#: extension/lib/lens.js:145
+msgid "Product"
+msgstr "מוצר"
+
+#: extension/lib/lens.js:146
+#, stage-format
+msgid "Last commit: {when}"
+msgstr "commit אחרון: {when}"
+
+#: extension/lib/lens.js:153
+msgid "Completed"
+msgstr "הושלם"
+
+#: extension/lib/lens.js:352 extension/lib/settings.js:16 extension/world/settings-panel.js:1229 extension/world/world.js:319
+msgid "Running apps"
+msgstr "יישומים פועלים"
+
+#. the parts of Mantiq's memory, as the Memory place shows them
+#: extension/lib/lens.js:375
+msgid "Mantiq's mind"
+msgstr "התודעה של Mantiq"
+
+#. the parts of Mantiq's memory, as the Memory place shows them
+#: extension/lib/lens.js:375
+msgid "Work and projects"
+msgstr "עבודה ומיזמים"
+
+#. the parts of Mantiq's memory: the user's documents, the archive, conversations with Mantiq
+#: extension/lib/lens.js:377
+msgid "Your documents"
+msgstr "המסמכים שלך"
+
+#. the parts of Mantiq's memory: the user's documents, the archive, conversations with Mantiq
+#: extension/lib/lens.js:377
+msgid "Archive"
+msgstr "ארכיון"
+
+#. the parts of Mantiq's memory: the user's documents, the archive, conversations with Mantiq
+#: extension/lib/lens.js:377
+msgid "Conversations"
+msgstr "שיחות"
+
+#: extension/lib/licence.js:67
+msgid "Mantiq isn't set up on this computer"
+msgstr "Mantiq לא מוגדר במחשב הזה"
+
+#: extension/lib/licence.js:68
+msgid "Mantiq isn't set up on this computer."
+msgstr "Mantiq לא מוגדר במחשב הזה."
+
+#: extension/lib/licence.js:70
+msgid "Mantiq needs its licence key"
+msgstr "Mantiq צריך את מפתח הרישיון שלו"
+
+#: extension/lib/licence.js:71
+msgid "Mantiq needs its licence key: enter it in Settings › Licence."
+msgstr "Mantiq צריך את מפתח הרישיון שלו: יש להזין אותו בהגדרות › רישיון."
+
+#: extension/lib/licence.js:73
+msgid "Mantiq is newer than this Stage OS · update needed"
+msgstr "Mantiq חדש יותר מ־Stage OS הזה · נדרש עדכון"
+
+#: extension/lib/licence.js:74
+msgid "Mantiq is newer than this Stage OS: update Stage OS to answer here."
+msgstr "Mantiq חדש יותר מ־Stage OS הזה: יש לעדכן את Stage OS כדי לענות כאן."
+
+#: extension/lib/mantiq-install.js:46
+msgid "This key is not valid for Mantiq."
+msgstr "המפתח הזה אינו תקף עבור Mantiq."
+
+#: extension/lib/mantiq-install.js:47
+msgid "Mantiq is not ready to download yet. Try again later."
+msgstr "Mantiq עדיין לא מוכן להורדה. כדאי לנסות שוב מאוחר יותר."
+
+#: extension/lib/mantiq-install.js:48
+#, stage-format
+msgid "The shop did not answer as expected (HTTP {status}). Try again later."
+msgstr "החנות לא ענתה כמצופה (HTTP {status}). כדאי לנסות שוב מאוחר יותר."
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113
+msgid "Low"
+msgstr "נמוכה"
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113 extension/world/settings-panel.js:1226
+msgid "Medium"
+msgstr "בינונית"
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113
+msgid "High"
+msgstr "גבוהה"
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113
+msgid "Urgent"
+msgstr "דחופה"
+
+#. the Notifications panel's sections
+#: extension/lib/notifications.js:14
+msgid "Needs attention"
+msgstr "דורש תשומת לב"
+
+#. the Notifications panel's sections
+#: extension/lib/notifications.js:14 extension/lib/topbar.js:85 extension/lib/topbar.js:86 extension/lib/topbar.js:87
+msgid "This week"
+msgstr "השבוע"
+
+#. the first filter in the Notifications panel: every app's notifications
+#: extension/lib/notifications.js:60
+msgid "All"
+msgstr "הכול"
+
+#. under a row of several notifications from one app folded into one
+#: extension/lib/notifications.js:80
+#, stage-format
+msgid "{app} · {n} more"
+msgid_plural "{app} · {n} more"
+msgstr[0] "{app} · ועוד {n}"
+msgstr[1] "{app} · ועוד {n}"
+
+#. in Now's week, instead of a time beside an event that lasts the whole day
+#: extension/lib/now.js:114
+msgid "all day"
+msgstr "כל היום"
+
+#. a place in the world: windows asking for the user's attention
+#: extension/lib/places.js:107 extension/lib/settings.js:9 extension/lib/stage.js:150 extension/lib/stage.js:152 extension/lib/stagecards.js:130 extension/world/world.js:719 extension/world/world.js:740
+msgid "Needs you"
+msgstr "מחכה לך"
+
+#. a place in the world: windows used in the last hour
+#: extension/lib/places.js:109 extension/lib/settings.js:11 extension/world/world.js:732
+msgid "In motion"
+msgstr "בתנועה"
+
+#. a place in the world: windows not used for a while
+#: extension/lib/places.js:113
+msgid "Resting"
+msgstr "במנוחה"
+
+#: extension/lib/settings-schema.js:87 extension/world/settings-panel.js:809 extension/world/settings-panel.js:1514
+msgid "Save"
+msgstr "שמירה"
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/lib/settings-schema.js:160 extension/world/settings-panel.js:1354
+msgid "Subscription"
+msgstr "מינוי"
+
+#: extension/lib/settings-schema.js:160
+msgid "API"
+msgstr "API"
+
+#: extension/lib/settings-schema.js:160
+msgid "Custom API"
+msgstr "API מותאם"
+
+#: extension/lib/settings-schema.js:160
+msgid "This computer"
+msgstr "המחשב הזה"
+
+#: extension/lib/settings.js:9
+msgid "Mantiq asks before acting: approvals and questions."
+msgstr "Mantiq שואל לפני שהוא פועל: אישורים ושאלות."
+
+#: extension/lib/settings.js:10
+msgid "What is due today and what got done."
+msgstr "מה צריך להיעשות היום ומה נעשה."
+
+#: extension/lib/settings.js:11
+msgid "What Mantiq is working on now."
+msgstr "על מה Mantiq עובד עכשיו."
+
+#: extension/lib/settings.js:12 extension/world/world.js:736
+msgid "Projects"
+msgstr "מיזמים"
+
+#: extension/lib/settings.js:12
+msgid "One hub per project and product."
+msgstr "מרכז אחד לכל מיזם ומוצר."
+
+#: extension/lib/settings.js:13 extension/world/world.js:734
+msgid "Found for you"
+msgstr "נמצא בשבילך"
+
+#: extension/lib/settings.js:13
+msgid "New things from the last day."
+msgstr "דברים חדשים מהיממה האחרונה."
+
+#: extension/lib/settings.js:14 extension/world/world.js:735
+msgid "Library"
+msgstr "ספרייה"
+
+#: extension/lib/settings.js:14
+msgid "Everything kept, by topic."
+msgstr "כל מה שנשמר, לפי נושא."
+
+#. a place in the world: what Mantiq remembers
+#: extension/lib/settings.js:15 extension/sysmon.js:242 extension/world/world.js:769
+msgid "Memory"
+msgstr "זיכרון"
+
+#: extension/lib/settings.js:15
+msgid "The memory map and its search."
+msgstr "מפת הזיכרון והחיפוש בה."
+
+#: extension/lib/settings.js:16
+msgid "Your open apps, side by side."
+msgstr "היישומים הפתוחים שלך, זה לצד זה."
+
+#: extension/lib/settings.js:17
+msgid "Every app, pinned first."
+msgstr "כל יישום, המוצמדים קודם."
+
+#: extension/lib/settings.js:25
+msgid "Media controls"
+msgstr "בקרי מדיה"
+
+#: extension/lib/settings.js:25
+msgid "Play, pause and skip in Now."
+msgstr "ניגון, השהיה ודילוג ב־Now."
+
+#: extension/lib/settings.js:26
+msgid "The bell and its panel."
+msgstr "הפעמון והלוח שלו."
+
+#: extension/lib/settings.js:27
+msgid "Copied things kept for Super+V."
+msgstr "דברים שהועתקו, שמורים עבור Super+V."
+
+#: extension/lib/settings.js:28
+msgid "Magnetic tiling"
+msgstr "ריצוף מגנטי"
+
+#: extension/lib/settings.js:28
+msgid "Drop an app on another to tile them."
+msgstr "יש לגרור יישום על יישום אחר כדי לרצף אותם."
+
+#: extension/lib/settings.js:29
+msgid "Weather"
+msgstr "מזג אוויר"
+
+#: extension/lib/settings.js:29
+msgid "Today and tomorrow on Home."
+msgstr "היום ומחר בבית."
+
+#: extension/lib/settings.js:30
+msgid "Agenda"
+msgstr "יומן"
+
+#: extension/lib/settings.js:30
+msgid "Your calendar as a place."
+msgstr "לוח השנה שלך כמקום."
+
+#: extension/lib/settings.js:31 extension/sysmon.js:285 extension/world/settings-panel.js:1215
+msgid "System monitor"
+msgstr "צג מערכת"
+
+#: extension/lib/settings.js:31
+msgid "CPU, memory and battery."
+msgstr "מעבד, זיכרון וסוללה."
+
+#: extension/lib/settings.js:32
+msgid "Watchlist"
+msgstr "רשימת מעקב"
+
+#: extension/lib/settings.js:32
+msgid "Prices you follow, as a place."
+msgstr "מחירים שבמעקב שלך, כמקום."
+
+#. the Mantiq chip in the top bar while Mantiq works
+#: extension/lib/stage.js:109
+msgid "Mantiq · working"
+msgstr "Mantiq · עובד"
+
+#. how long ago, on a card: hours (short)
+#: extension/lib/stage.js:138
+#, stage-format
+msgid "{n} h"
+msgid_plural "{n} h"
+msgstr[0] "שעה {n}"
+msgstr[1] "{n} שע׳"
+
+#. how long ago, on a card: days (short)
+#: extension/lib/stage.js:140
+#, stage-format
+msgid "{n} d"
+msgid_plural "{n} d"
+msgstr[0] "יום {n}"
+msgstr[1] "{n} ימ׳"
+
+#: extension/lib/stage.js:152
+msgid "Needs you · important"
+msgstr "מחכה לך · חשוב"
+
+#: extension/lib/stage.js:158 extension/lib/stagecards.js:193
+msgid "A decision"
+msgstr "החלטה"
+
+#: extension/lib/stage.js:160
+msgid "Decision"
+msgstr "החלטה"
+
+#. a card's state, in small letters on the card (Needs you, working, waiting, done, reference)
+#: extension/lib/stagecards.js:118
+msgctxt "card state"
+msgid "needs you"
+msgstr "מחכה לך"
+
+#: extension/lib/stagecards.js:119
+msgctxt "card state"
+msgid "working"
+msgstr "בעבודה"
+
+#: extension/lib/stagecards.js:120
+msgctxt "card state"
+msgid "waiting"
+msgstr "ממתין"
+
+#: extension/lib/stagecards.js:121
+msgctxt "card state"
+msgid "done"
+msgstr "הושלם"
+
+#: extension/lib/stagecards.js:122
+msgctxt "card state"
+msgid "reference"
+msgstr "עיון"
+
+#. the small line above a card's title: a reminder that has rung, or a card that needs the user
+#: extension/lib/stagecards.js:130
+msgid "Card"
+msgstr "כרטיס"
+
+#. where a card comes from, on the card: the user's own files (Mantiq's memory)
+#: extension/lib/stagecards.js:137
+msgid "your files"
+msgstr "הקבצים שלך"
+
+#: extension/lib/stagecards.js:195
+msgid "Decision · needs you"
+msgstr "החלטה · מחכה לך"
+
+#. the system monitor: the free space on the disk; {size} is a number ("20.1"), GB gigabytes
+#: extension/lib/sysmon.js:91
+#, stage-format
+msgid "{size} GB left"
+msgstr "נותרו {size} GB"
+
+#: extension/lib/tools.js:88
+msgctxt "keyboard label"
+msgid "Ctrl"
+msgstr "Ctrl"
+
+#: extension/lib/tools.js:88
+msgctxt "keyboard label"
+msgid "Super"
+msgstr "Super"
+
+#: extension/lib/tools.js:91
+msgctxt "keyboard label"
+msgid "Shift"
+msgstr "Shift"
+
+#: extension/lib/tools.js:92
+msgctxt "keyboard label"
+msgid "Alt"
+msgstr "Alt"
+
+#: extension/lib/tools.js:96
+msgctxt "keyboard label"
+msgid "Space"
+msgstr "רווח"
+
+#: extension/lib/tools.js:96
+msgctxt "keyboard label"
+msgid "Enter"
+msgstr "Enter"
+
+#: extension/lib/tools.js:97
+msgctxt "keyboard label"
+msgid "Esc"
+msgstr "Esc"
+
+#: extension/lib/tools.js:97
+msgctxt "keyboard label"
+msgid "Print"
+msgstr "Print"
+
+#: extension/lib/tools.js:98
+msgctxt "keyboard label"
+msgid "Page Up"
+msgstr "Page Up"
+
+#: extension/lib/tools.js:98
+msgctxt "keyboard label"
+msgid "Page Down"
+msgstr "Page Down"
+
+#: extension/lib/tools.js:99
+msgctxt "keyboard label"
+msgid "Tab"
+msgstr "Tab"
+
+#: extension/lib/tools.js:100
+msgctxt "keyboard label"
+msgid "Backspace"
+msgstr "Backspace"
+
+#: extension/lib/tools.js:100
+msgctxt "keyboard label"
+msgid "Delete"
+msgstr "Delete"
+
+#: extension/lib/tools.js:101
+msgctxt "keyboard label"
+msgid "Home"
+msgstr "Home"
+
+#: extension/lib/tools.js:101
+msgctxt "keyboard label"
+msgid "End"
+msgstr "End"
+
+#. the keys sheet: what a key does, and the key (Super is the key with the logo on it)
+#: extension/lib/tools.js:111
+msgid "Return to Stage home"
+msgstr "חזרה לבית של Stage"
+
+#. the keys sheet: what a key does, and the key (Super is the key with the logo on it)
+#: extension/lib/tools.js:111
+msgid "Super"
+msgstr "Super"
+
+#. the keys sheet: press Super twice
+#: extension/lib/tools.js:113
+msgid "Super, Super"
+msgstr "Super, Super"
+
+#: extension/lib/tools.js:114
+msgid "Back from a card or place; home / whole canvas"
+msgstr "חזרה מכרטיס או ממקום; בית / כל הבד"
+
+#: extension/lib/tools.js:115
+msgid "Now: notifications, controls, time"
+msgstr "Now: התראות, בקרים, שעה"
+
+#: extension/lib/tools.js:116
+msgid "Search: type in the world, or click the bar's field"
+msgstr "חיפוש: להקליד בעולם, או ללחוץ על השדה בסרגל"
+
+#: extension/lib/tools.js:116
+msgid "type anything in the world"
+msgstr "להקליד כל דבר בעולם"
+
+#: extension/lib/tools.js:119
+msgid "This sheet"
+msgstr "הדף הזה"
+
+#. the keys sheet: a group of keys for the windows on the screen (not Microsoft Windows)
+#: extension/lib/tools.js:121
+msgid "Window switcher (hold Alt)"
+msgstr "מחליף חלונות (להחזיק Alt)"
+
+#: extension/lib/tools.js:122
+msgid "Switch apps"
+msgstr "החלפת יישומים"
+
+#: extension/lib/tools.js:123
+msgid "Snap layouts"
+msgstr "פריסות הצמדה"
+
+#: extension/lib/tools.js:124
+msgid "Maximise"
+msgstr "הגדלה"
+
+#: extension/lib/tools.js:125
+msgid "Restore"
+msgstr "שחזור"
+
+#: extension/lib/tools.js:126
+msgid "Minimise"
+msgstr "מזעור"
+
+#. the keys sheet: close the window (a verb)
+#: extension/lib/tools.js:128 extension/now/banner.js:85 extension/world/topbar.js:131
+msgid "Close"
+msgstr "סגירה"
+
+#: extension/lib/tools.js:129
+msgid "Full screen"
+msgstr "מסך מלא"
+
+#: extension/lib/tools.js:130
+msgid "Window menu"
+msgstr "תפריט חלון"
+
+#: extension/lib/tools.js:131
+msgid "Left half"
+msgstr "חצי שמאלי"
+
+#: extension/lib/tools.js:132
+msgid "Right half"
+msgstr "חצי ימני"
+
+#. the keys sheet: keys used in Stage OS's zoomable world (the tiles, the cards)
+#: extension/lib/tools.js:134 extension/lib/tools.js:135 extension/lib/tools.js:137
+msgid "In the world"
+msgstr "בעולם"
+
+#. the keys sheet: keys used in Stage OS's zoomable world (the tiles, the cards)
+#: extension/lib/tools.js:134
+msgid "Step through tiles"
+msgstr "מעבר בין האריחים"
+
+#. the keys sheet: keys used in Stage OS's zoomable world (the tiles, the cards)
+#: extension/lib/tools.js:134
+msgid "Tab · Shift+Tab · F6"
+msgstr "Tab · Shift+Tab · F6"
+
+#: extension/lib/tools.js:135
+msgid "Move, open"
+msgstr "הזזה, פתיחה"
+
+#: extension/lib/tools.js:135
+msgid "Arrows · Enter"
+msgstr "חצים · Enter"
+
+#. the keys sheet: + zooms in, − zooms out, 0 goes back home
+#: extension/lib/tools.js:137
+msgid "Zoom"
+msgstr "תקריב"
+
+#. the keys sheet: + zooms in, − zooms out, 0 goes back home
+#: extension/lib/tools.js:137
+msgid "+ · − · 0 for home"
+msgstr "+ · − · 0 לבית"
+
+#: extension/lib/tools.js:140
+msgid "Screenshot"
+msgstr "צילום מסך"
+
+#: extension/lib/tools.js:142
+msgid "Run a command"
+msgstr "הרצת פקודה"
+
+#: extension/lib/tools.js:143
+msgid "Next input source"
+msgstr "מקור הקלט הבא"
+
+#. the Stage's strip over the world: what Mantiq runs now, or what comes next
+#: extension/lib/topbar.js:52
+msgid "Next"
+msgstr "הבא"
+
+#. on the Mantiq chip over the world: how many promises Mantiq has open
+#: extension/lib/topbar.js:60
+#, stage-format
+msgid "{n} promise"
+msgid_plural "{n} promises"
+msgstr[0] "הבטחה {n}"
+msgstr[1] "{n} הבטחות"
+
+#: extension/lib/topbar.js:86 extension/lib/topbar.js:97
+msgid "Yesterday"
+msgstr "אתמול"
+
+#. the History window's title: the conversations with Mantiq, day by day
+#: extension/lib/topbar.js:94 extension/world/history-panel.js:54 extension/world/history-panel.js:77 extension/world/topbar.js:75
+msgid "History"
+msgstr "היסטוריה"
+
+#. under History's title: how many messages that day's conversation has
+#: extension/lib/topbar.js:99
+#, stage-format
+msgid "{n} message"
+msgid_plural "{n} messages"
+msgstr[0] "הודעה {n}"
+msgstr[1] "{n} הודעות"
+
+#. under History's title: how many messages that day's conversation has
+#: extension/lib/topbar.js:99
+msgid "Nothing said"
+msgstr "לא נאמר דבר"
+
+#. who said it, over a message in History (You · 12:00; Mantiq · 12:01)
+#: extension/lib/topbar.js:123
+#, stage-format
+msgid "You · {time}"
+msgstr "אני · {time}"
+
+#. a switch's state in Now's "Not usual" (Wi-Fi off · usually on)
+#: extension/lib/usual.js:11 extension/lib/usual.js:13
+msgctxt "switch"
+msgid "on"
+msgstr "פועל"
+
+#. a switch's state in Now's "Not usual" (Wi-Fi off · usually on)
+#: extension/lib/usual.js:11
+msgctxt "switch"
+msgid "off"
+msgstr "כבוי"
+
+#. the sound's or the microphone's state in Now's "Not usual" (Sound muted · usually on)
+#: extension/lib/usual.js:13
+msgctxt "switch"
+msgid "muted"
+msgstr "מושתק"
+
+#: extension/lib/usual.js:15
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: extension/lib/usual.js:16
+msgid "Airplane mode"
+msgstr "מצב טיסה"
+
+#: extension/lib/usual.js:17
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+#: extension/lib/usual.js:18
+msgid "Sound"
+msgstr "שמע"
+
+#. GNOME's power modes, as GNOME's quick settings name them
+#: extension/lib/usual.js:21
+msgid "Power mode"
+msgstr "מצב צריכת חשמל"
+
+#. GNOME's power modes, as GNOME's quick settings name them
+#: extension/lib/usual.js:21
+msgid "Power Saver"
+msgstr "חיסכון בחשמל"
+
+#. GNOME's power modes, as GNOME's quick settings name them
+#: extension/lib/usual.js:21
+msgid "Balanced"
+msgstr "מאוזן"
+
+#: extension/lib/usual.js:22
+msgid "Performance"
+msgstr "ביצועים"
+
+#: extension/lib/usual.js:23
+msgid "Night Light"
+msgstr "תאורת לילה"
+
+#: extension/lib/usual.js:24
+msgid "Dark style"
+msgstr "סגנון כהה"
+
+#. a row in Now's "Not usual": {setting} (Night Light) is {state} (off) though the mode on, {mode} (Sleep), has it {wanted} (on)
+#: extension/lib/usual.js:66
+#, stage-format
+msgid "{setting} {state} · {mode} has it {wanted}"
+msgstr "{setting} {state} · ב־{mode} זה {wanted}"
+
+#. a row in Now's "Not usual": {setting} (Night Light) is {state} (off) though the mode on, {mode} (Sleep), has it {wanted} (on)
+#: extension/lib/usual.js:66
+msgid "the mode"
+msgstr "המצב"
+
+#. a row in Now's "Not usual": {setting} (Wi-Fi) is {state} (off), and usually {wanted} (on)
+#: extension/lib/usual.js:68
+#, stage-format
+msgid "{setting} {state} · usually {wanted}"
+msgstr "{setting} {state} · בדרך כלל {wanted}"
+
+#. Settings › About: a test build of Stage OS; {n} is its number, {date} when it was built, {commit} its git commit
+#: extension/lib/version.js:15
+#, stage-format
+msgid "Build {n} · {date} · {commit}"
+msgstr "בנייה {n} · {date} · {commit}"
+
+#: extension/lib/welcome.js:12 extension/takeover/welcome-card.js:44
+msgid "Welcome to Stage OS"
+msgstr "ברוכים הבאים ל־Stage OS"
+
+#: extension/lib/welcome.js:13
+msgid "Your whole desktop as one world: your apps, your files and what Mantiq is working on, each in its own place. Zoom out to see everything, zoom in to work."
+msgstr "כל שולחן העבודה שלך כעולם אחד: היישומים שלך, הקבצים שלך ומה ש־Mantiq עובד עליו, כל דבר במקומו. יש להתרחק כדי לראות הכול ולהתקרב כדי לעבוד."
+
+#: extension/lib/welcome.js:14
+msgid "One bar for everything"
+msgstr "סרגל אחד לכל דבר"
+
+#: extension/lib/welcome.js:15
+msgid "Type to search apps, files and settings, or ask Mantiq. Your open apps sit beside it; right-click one to pin or close it. The time and Now are at its end."
+msgstr "אפשר להקליד כדי לחפש יישומים, קבצים והגדרות, או לשאול את Mantiq. היישומים הפתוחים נמצאים לצידו; לחיצה ימנית על אחד מהם מצמידה או סוגרת אותו. השעה ו־Now נמצאים בקצה."
+
+#: extension/lib/welcome.js:16
+msgid "The world is home"
+msgstr "העולם הוא הבית"
+
+#: extension/lib/welcome.js:17
+msgid "Press Super to fly home. Running apps, Applications, Memory and Projects each have a place around it; scroll or pinch to move between them."
+msgstr "לחיצה על Super מטיסה הביתה. ליישומים פועלים, ליישומים, לזיכרון ולמיזמים יש מקום משלהם סביבו; אפשר לגלול או לצבוט כדי לעבור ביניהם."
+
+#: extension/lib/welcome.js:19
+msgid "Wi-Fi, sound, brightness, focus modes and notifications in one panel. Choose Work or Do not disturb when you need quiet."
+msgstr "Wi-Fi, שמע, בהירות, מצבי ריכוז והתראות בלוח אחד. אפשר לבחור ב״עבודה״ או ב״לא להפריע״ כשצריך שקט."
+
+#: extension/lib/welcome.js:20
+msgid "Mantiq, when you want it"
+msgstr "Mantiq, כשרוצים"
+
+#: extension/lib/welcome.js:21
+msgid "Stage OS is free and works on its own. With a Mantiq key your assistant joins in: enter it in Settings › Mantiq."
+msgstr "Stage OS חינמי ועובד בעצמו. עם מפתח Mantiq העוזר שלך מצטרף: יש להזין אותו בהגדרות › Mantiq."
+
+#: extension/lib/welcome.js:22
+msgid "GNOME is one switch away"
+msgstr "GNOME במרחק מתג אחד"
+
+#: extension/lib/welcome.js:23
+msgid "Turn Stage OS off in Extensions and GNOME comes back exactly as it was, at once. Turn it on again whenever you like."
+msgstr "יש לכבות את Stage OS בהרחבות ו־GNOME חוזר מיד בדיוק כפי שהיה. אפשר להפעיל אותו שוב מתי שרוצים."
+
+#: extension/lib/welcome.js:29
+msgid "Drives, as an icon"
+msgstr "כוננים, כסמל"
+
+#: extension/lib/welcome.js:30
+msgid "A drive now shows as one icon in the bar, without its long name. Click it for the Drives panel: open a drive in Files, or eject it safely."
+msgstr "כונן מופיע כעת כסמל אחד בסרגל, בלי שמו הארוך. לחיצה עליו פותחת את לוח הכוננים: אפשר לפתוח כונן בקבצים, או לשלוף אותו בבטחה."
+
+#: extension/lib/welcome.js:31
+msgid "Stage OS speaks your language"
+msgstr "Stage OS מדבר בשפה שלך"
+
+#: extension/lib/welcome.js:32
+msgid "Stage OS follows GNOME’s language: 95 languages, with dates and day names to match. Urdu, Arabic, Persian and Hebrew turn the layout right to left."
+msgstr "Stage OS עוקב אחר השפה של GNOME: 95 שפות, עם תאריכים ושמות ימים תואמים. אורדו, ערבית, פרסית ועברית הופכות את הפריסה מימין לשמאל."
+
+#: extension/lib/welcome.js:33
+msgid "Every window, at a glance"
+msgstr "כל חלון, במבט אחד"
+
+#: extension/lib/welcome.js:34
+msgid "Rest the pointer on an app with several windows to see them all; click the one you want. Right-click an app to pin it, unpin it or close its windows."
+msgstr "השארת הסמן על יישום עם כמה חלונות מציגה את כולם; לחיצה על החלון הרצוי מביאה אותו. לחיצה ימנית על יישום מאפשרת להצמיד אותו, לבטל את הצמדתו או לסגור את חלונותיו."
+
+#: extension/lib/welcome.js:35
+msgid "Mantiq updates, one after another"
+msgstr "עדכוני Mantiq, אחד אחרי השני"
+
+#: extension/lib/welcome.js:36
+msgid "After a Mantiq update, Settings offers the next one straight away, without logging out."
+msgstr "אחרי עדכון של Mantiq, ההגדרות מציעות מיד את הבא, בלי להתנתק."
+
+#: extension/lib/windows.js:24
+#, stage-format
+msgid "Snap group · {n} window"
+msgid_plural "Snap group · {n} windows"
+msgstr[0] "קבוצת הצמדה · חלון {n}"
+msgstr[1] "קבוצת הצמדה · {n} חלונות"
+
+#. a snap layout (Super+Z): two windows side by side
+#: extension/lib/windows.js:51
+msgid "Halves"
+msgstr "חצאים"
+
+#. a snap layout (Super+Z): two windows side by side
+#: extension/lib/windows.js:51 extension/lib/windows.js:60
+msgid "left half"
+msgstr "חצי שמאלי"
+
+#. a snap layout (Super+Z): two windows side by side
+#: extension/lib/windows.js:51
+msgid "right half"
+msgstr "חצי ימני"
+
+#. a snap layout (Super+Z): one window two thirds wide, another one third
+#: extension/lib/windows.js:53
+msgid "Two thirds and one third"
+msgstr "שני שלישים ושליש"
+
+#: extension/lib/windows.js:54
+msgid "left two thirds"
+msgstr "שני שלישים משמאל"
+
+#: extension/lib/windows.js:54 extension/lib/windows.js:57
+msgid "right third"
+msgstr "שליש מימין"
+
+#. a snap layout (Super+Z): three windows side by side
+#: extension/lib/windows.js:56
+msgid "Thirds"
+msgstr "שלישים"
+
+#: extension/lib/windows.js:57
+msgid "left third"
+msgstr "שליש משמאל"
+
+#: extension/lib/windows.js:57
+msgid "middle third"
+msgstr "שליש אמצעי"
+
+#. a snap layout (Super+Z): one big window on the left, two stacked on the right
+#: extension/lib/windows.js:59
+msgid "One big, two stacked"
+msgstr "אחד גדול, שניים מוערמים"
+
+#: extension/lib/windows.js:60 extension/lib/windows.js:63
+msgid "top right"
+msgstr "למעלה מימין"
+
+#: extension/lib/windows.js:60 extension/lib/windows.js:63
+msgid "bottom right"
+msgstr "למטה מימין"
+
+#. a snap layout (Super+Z): four windows, one in each corner
+#: extension/lib/windows.js:62
+msgid "Quarters"
+msgstr "רבעים"
+
+#: extension/lib/windows.js:63
+msgid "top left"
+msgstr "למעלה משמאל"
+
+#: extension/lib/windows.js:63
+msgid "bottom left"
+msgstr "למטה משמאל"
+
+#. a snap zone's name: {layout} is the layout (Halves, Thirds, …), {zone} where in it (left half, top right, …)
+#: extension/lib/windows.js:86
+#, stage-format
+msgid "{layout}: {zone}"
+msgstr "{layout}: {zone}"
+
+#: extension/now/apps-volume.js:27
+msgid "APPS PLAYING SOUND"
+msgstr "יישומים שמשמיעים קול"
+
+#. an app's own volume slider in Now, {app} its name
+#: extension/now/apps-volume.js:106
+#, stage-format
+msgid "{app} volume"
+msgstr "עוצמת השמע של {app}"
+
+#. an app's mute button in Now, {app} its name
+#: extension/now/apps-volume.js:110
+#, stage-format
+msgid "Mute {app}"
+msgstr "השתקת {app}"
+
+#. the top line of Mantiq's amber banner when it needs the user (Mantiq is a name: keep it)
+#: extension/now/banner.js:62 extension/now/banner.js:258
+msgid "Notification"
+msgstr "התראה"
+
+#. the top line of Mantiq's amber banner when it needs the user (Mantiq is a name: keep it)
+#: extension/now/banner.js:258
+msgid "Mantiq · needs you"
+msgstr "Mantiq · מחכה לך"
+
+#. on the banner: {n} more notifications from the same app are folded into it
+#: extension/now/banner.js:288 extension/now/now.js:901 extension/now/now.js:929
+#, stage-format
+msgid "+{n} more"
+msgid_plural "+{n} more"
+msgstr[0] "+{n} נוספת"
+msgstr[1] "+{n} נוספות"
+
+#: extension/now/banner.js:290
+#, stage-format
+msgid "{n} more from {app}: open the list"
+msgid_plural "{n} more from {app}: open the list"
+msgstr[0] "עוד {n} מ־{app}: פתיחת הרשימה"
+msgstr[1] "עוד {n} מ־{app}: פתיחת הרשימה"
+
+#: extension/now/banner.js:291
+#, stage-format
+msgid "{n} more from this app: open the list"
+msgid_plural "{n} more from this app: open the list"
+msgstr[0] "עוד {n} מהיישום הזה: פתיחת הרשימה"
+msgstr[1] "עוד {n} מהיישום הזה: פתיחת הרשימה"
+
+#. on the banner: this is the first of {total} notifications waiting their turn
+#: extension/now/banner.js:295
+#, stage-format
+msgid "1 of {total}"
+msgstr "1 מתוך {total}"
+
+#: extension/now/calendar.js:40 extension/now/calendar.js:46 extension/now/calendar.js:58
+msgid "Calendar"
+msgstr "לוח שנה"
+
+#: extension/now/calendar.js:78
+msgid "Previous month"
+msgstr "החודש הקודם"
+
+#: extension/now/calendar.js:81
+msgid "Next month"
+msgstr "החודש הבא"
+
+#. the caption over tomorrow's events in the calendar, in capitals where the language has them
+#: extension/now/calendar.js:96
+msgid "TOMORROW"
+msgstr "מחר"
+
+#: extension/now/calendar.js:102
+msgid "Add Google, Microsoft or Nextcloud in Online Accounts, and their events show here."
+msgstr "אפשר להוסיף Google, Microsoft או Nextcloud בחשבונות מקוונים, והאירועים שלהם יופיעו כאן."
+
+#. the button that opens GNOME Settings' Online Accounts (GNOME's own name for it)
+#: extension/now/calendar.js:113
+msgid "Online Accounts"
+msgstr "חשבונות מקוונים"
+
+#. the month's button over the calendar (a click goes back to today); {month} is like December
+#: extension/now/calendar.js:183
+#, stage-format
+msgid "{month}: back to today"
+msgstr "{month}: חזרה להיום"
+
+#. a day in the calendar's month, {day} like Tuesday 22 December
+#: extension/now/calendar.js:197
+#, stage-format
+msgid "{day}, has events"
+msgstr "{day}, יש אירועים"
+
+#: extension/now/calendar.js:217
+msgid "Nothing on the calendar"
+msgstr "אין כלום בלוח השנה"
+
+#. an event in the calendar's list that is happening at this moment: {time}, {event} (its title)
+#: extension/now/calendar.js:231
+#, stage-format
+msgid "{time}, {event}, now"
+msgstr "{time}, {event}, עכשיו"
+
+#. beside an event in the calendar that is happening at this moment
+#: extension/now/calendar.js:240
+msgctxt "event"
+msgid "now"
+msgstr "עכשיו"
+
+#: extension/now/devices.js:24
+msgid "Brightness unavailable: this display does not expose a brightness control"
+msgstr "הבהירות אינה זמינה: הצג הזה אינו מספק בקרת בהירות"
+
+#: extension/now/devices.js:29
+msgid "Brightness unavailable"
+msgstr "הבהירות אינה זמינה"
+
+#. the back button over a quick setting's menu in Now (back to Now's Device section)
+#: extension/now/devices.js:140
+msgid "Device"
+msgstr "התקן"
+
+#: extension/now/devices.js:142
+msgid "Back to device controls"
+msgstr "חזרה לבקרי ההתקן"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Microphone in use"
+msgstr "המיקרופון בשימוש"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Camera in use"
+msgstr "המצלמה בשימוש"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Location in use"
+msgstr "המיקום בשימוש"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Screen"
+msgstr "מסך"
+
+#. a media player's buttons in Now: the previous track, play, the next track
+#: extension/now/media.js:86
+msgctxt "media"
+msgid "Previous"
+msgstr "הקודם"
+
+#: extension/now/media.js:87 extension/now/media.js:122
+msgid "Play"
+msgstr "ניגון"
+
+#: extension/now/media.js:89
+msgctxt "media"
+msgid "Next"
+msgstr "הבא"
+
+#. a media player's line in Now when it names no track and no app
+#: extension/now/media.js:118
+msgid "Playing"
+msgstr "מתנגן"
+
+#: extension/now/media.js:122
+msgid "Pause"
+msgstr "השהיה"
+
+#. the bell on the bar, read out: {n} notifications not yet seen
+#: extension/now/notifications.js:73
+#, stage-format
+msgid "Notifications, {n} new"
+msgid_plural "Notifications, {n} new"
+msgstr[0] "התראות, {n} חדשה"
+msgstr[1] "התראות, {n} חדשות"
+
+#: extension/now/notifications.js:98 extension/now/notifications.js:108
+msgid "Search notifications"
+msgstr "חיפוש בהתראות"
+
+#: extension/now/notifications.js:103
+msgid "Close notifications"
+msgstr "סגירת ההתראות"
+
+#: extension/now/notifications.js:112
+msgid "Do Not Disturb is on · banners wait here, urgent ones still come"
+msgstr "„לא להפריע” פעיל · ההודעות הקופצות ממתינות כאן, דחופות עדיין מגיעות"
+
+#: extension/now/notifications.js:131
+msgid "All caught up"
+msgstr "הכול נקרא"
+
+#: extension/now/notifications.js:132
+msgid "New notifications will show up here."
+msgstr "התראות חדשות יופיעו כאן."
+
+#: extension/now/notifications.js:137
+msgid "Mark all as read"
+msgstr "סימון הכול כנקרא"
+
+#: extension/now/notifications.js:139
+msgid "Clear all"
+msgstr "ניקוי הכול"
+
+#. beside the Notifications panel's title: {n} not yet seen
+#: extension/now/notifications.js:276
+#, stage-format
+msgid "{n} new"
+msgid_plural "{n} new"
+msgstr[0] "{n} חדשה"
+msgstr[1] "{n} חדשות"
+
+#. a section's heading in the Notifications panel, read out: {section} (Today), {n} notifications in it, and what a click does
+#: extension/now/notifications.js:307
+#, stage-format
+msgid "{section}, {n}, fold"
+msgstr "{section}, {n}, קיפול"
+
+#. a section's heading in the Notifications panel, read out: {section} (Today), {n} notifications in it, and what a click does
+#: extension/now/notifications.js:307
+#, stage-format
+msgid "{section}, {n}, unfold"
+msgstr "{section}, {n}, פתיחה"
+
+#. the close button on a row of {n} notifications from {app}, or on one ({name}: its title)
+#: extension/now/notifications.js:357
+#, stage-format
+msgid "Dismiss the {n} notification from {app}"
+msgid_plural "Dismiss the {n} notifications from {app}"
+msgstr[0] "התעלמות מההתראה מ־{app}"
+msgstr[1] "התעלמות מ־{n} ההתראות מ־{app}"
+
+#: extension/now/notifications.js:358
+#, stage-format
+msgid "Dismiss {name}"
+msgstr "התעלמות מ־{name}"
+
+#: extension/now/now.js:69
+msgid "Now: controls and modes"
+msgstr "Now: בקרים ומצבים"
+
+#: extension/now/now.js:118
+msgid "Close Now"
+msgstr "סגירת Now"
+
+#. section captions in Now, in capitals where the language has them
+#: extension/now/now.js:125
+msgid "HAPPENING NOW"
+msgstr "קורה עכשיו"
+
+#. a section caption in Now (the focus mode: Normal, Do not disturb, Work, …)
+#: extension/now/now.js:140
+msgid "MODE"
+msgstr "מצב"
+
+#. a section caption in Now (sound, brightness, Wi-Fi, Bluetooth: this computer's controls)
+#: extension/now/now.js:144
+msgid "DEVICE"
+msgstr "התקן"
+
+#. the focus modes, on chips in Now
+#: extension/now/now.js:192
+msgid "Do not disturb"
+msgstr "לא להפריע"
+
+#. a mode's chip in Now, read out: {mode} (Work) and what it does, {description}
+#: extension/now/now.js:197
+#, stage-format
+msgid "Mode: {mode}. {description}"
+msgstr "מצב: {mode}. {description}"
+
+#. the chip after the modes in Now that shows them all (then Less folds them)
+#: extension/now/now.js:208 extension/now/now.js:234
+msgid "More"
+msgstr "עוד"
+
+#: extension/now/now.js:209 extension/now/now.js:241
+msgid "More modes"
+msgstr "מצבים נוספים"
+
+#: extension/now/now.js:241
+msgid "Fewer modes"
+msgstr "פחות מצבים"
+
+#: extension/now/now.js:318
+msgid "Stage OS Settings"
+msgstr "הגדרות Stage OS"
+
+#. over Now's day strip: today's whole-day events, {events} their titles
+#: extension/now/now.js:871
+#, stage-format
+msgid "All day: {events}"
+msgstr "כל היום: {events}"
+
+#. over Now's day strip: today's whole-day events, {events} their titles
+#: extension/now/now.js:871
+msgid "Nothing on the calendar today"
+msgstr "אין כלום בלוח השנה היום"
+
+#. a dot on Now's day strip: {n} notifications came in the hour {hour} (like 09)
+#: extension/now/now.js:891
+#, stage-format
+msgid "{n} notification at {hour}"
+msgid_plural "{n} notifications at {hour}"
+msgstr[0] "התראה {n} בשעה {hour}"
+msgstr[1] "{n} התראות בשעה {hour}"
+
+#. a download's size in megabytes, e.g. "12.5 MB"
+#: extension/now/update-bar.js:28
+#, stage-format
+msgid "{size} MB"
+msgstr "{size} MB"
+
+#: extension/now/update-bar.js:40
+msgid "Stage OS update"
+msgstr "עדכון Stage OS"
+
+#. a button on the update bar; it lists what is new in the newer Stage OS
+#: extension/now/update-bar.js:69
+msgid "What's new"
+msgstr "מה חדש"
+
+#. a button on the update bar; it lists what is new in the newer Stage OS
+#: extension/now/update-bar.js:69
+msgid "What's new in this Stage OS"
+msgstr "מה חדש ב־Stage OS הזה"
+
+#. a button on the update bar; it downloads the newer Stage OS
+#: extension/now/update-bar.js:71 extension/world/settings-panel.js:1617 extension/world/settings-panel.js:1649 extension/world/settings-panel.js:1671 extension/world/world.js:1192
+msgid "Download"
+msgstr "הורדה"
+
+#. a button on the update bar; it downloads the newer Stage OS
+#: extension/now/update-bar.js:71
+msgid "Download the new Stage OS"
+msgstr "הורדת Stage OS החדש"
+
+#. a button on the update bar; it stops the download
+#: extension/now/update-bar.js:73 extension/world/settings-panel.js:840 extension/world/settings-panel.js:840 extension/world/settings-panel.js:1393
+msgid "Cancel"
+msgstr "ביטול"
+
+#. a button on the update bar; it stops the download
+#: extension/now/update-bar.js:73
+msgid "Cancel the download"
+msgstr "ביטול ההורדה"
+
+#. a button on the update bar; it opens the downloaded file to install it
+#: extension/now/update-bar.js:75
+msgid "Open the downloaded Stage OS to install it"
+msgstr "פתיחת Stage OS שהורד כדי להתקין אותו"
+
+#: extension/now/update-bar.js:79 extension/world/settings-panel.js:480 extension/world/settings-panel.js:1583
+msgid "Try again"
+msgstr "לנסות שוב"
+
+#: extension/now/update-bar.js:79
+msgid "Download the new Stage OS again"
+msgstr "הורדת Stage OS החדש שוב"
+
+#: extension/now/update-bar.js:80
+msgid "Fold the update bar"
+msgstr "קיפול סרגל העדכון"
+
+#: extension/now/update-bar.js:89
+msgid "A new Stage OS is ready: open the update bar"
+msgstr "Stage OS חדש מוכן: פתיחת סרגל העדכון"
+
+#: extension/now/update-bar.js:140
+#, stage-format
+msgid "What's new in Stage OS {version}"
+msgstr "מה חדש ב־Stage OS {version}"
+
+#: extension/now/update-bar.js:173
+#, stage-format
+msgid "Stage OS {version} is ready"
+msgstr "Stage OS {version} מוכן"
+
+#: extension/now/update-bar.js:190
+#, stage-format
+msgid "Downloading… {got} of {total}"
+msgstr "מוריד… {got} מתוך {total}"
+
+#: extension/now/update-bar.js:191
+#, stage-format
+msgid "Downloading… {got}"
+msgstr "מוריד… {got}"
+
+#: extension/now/update-bar.js:195
+msgid "Downloaded. Open it to install, then log out and back in."
+msgstr "ההורדה הושלמה. יש לפתוח כדי להתקין, ואז לצאת ולהיכנס שוב."
+
+#: extension/now/update-bar.js:197
+msgid "The download did not finish. Try again."
+msgstr "ההורדה לא הסתיימה. כדאי לנסות שוב."
+
+#: extension/now/update-bar.js:200
+msgid "A newer Stage OS is ready to download."
+msgstr "Stage OS חדש יותר מוכן להורדה."
+
+#. a section caption in Now: the switches that are not as the user usually has them
+#: extension/now/usual.js:86
+msgid "NOT USUAL"
+msgstr "לא כרגיל"
+
+#: extension/now/usual.js:88
+msgid "Everything as usual."
+msgstr "הכול כרגיל."
+
+#. a button in Now's "Not usual": puts the switch back as usual
+#: extension/now/usual.js:131
+msgid "Set back"
+msgstr "החזרה"
+
+#. {setting} like Wi-Fi, {state} like on
+#: extension/now/usual.js:133
+#, stage-format
+msgid "Set {setting} back to {state}"
+msgstr "החזרת {setting} למצב {state}"
+
+#. a button in Now's "Not usual": what the switch is now becomes the usual
+#: extension/now/usual.js:139
+msgid "Keep as usual"
+msgstr "להשאיר כרגיל"
+
+#. {setting} like Wi-Fi, {state} like off
+#: extension/now/usual.js:141
+#, stage-format
+msgid "Keep {setting} {state} as usual"
+msgstr "להשאיר את {setting} {state} כרגיל"
+
+#. the title of the file chooser that picks a file to send to Mantiq
+#: extension/stage/attach.js:93
+msgid "Attach for Mantiq"
+msgstr "צירוף עבור Mantiq"
+
+#. Mantiq's install was stopped by the user
+#: extension/stage/installer.js:55 extension/stage/installer.js:285
+msgid "Stopped."
+msgstr "נעצר."
+
+#. Mantiq's install was stopped by the user
+#: extension/stage/installer.js:55
+msgid "The shop is not reached. Check the internet connection and try again."
+msgstr "אין חיבור לחנות. יש לבדוק את החיבור לאינטרנט ולנסות שוב."
+
+#: extension/stage/installer.js:62
+msgid "The shop's answer could not be used (no signature, or not as expected). Nothing was installed."
+msgstr "לא ניתן היה להשתמש בתשובת החנות (אין חתימה, או לא כמצופה). שום דבר לא הותקן."
+
+#: extension/stage/installer.js:68
+msgid "The shop address in Stage OS's settings is not allowed."
+msgstr "כתובת החנות בהגדרות של Stage OS אינה מותרת."
+
+#: extension/stage/installer.js:80
+msgid "Checking the key…"
+msgstr "המפתח נבדק…"
+
+#: extension/stage/installer.js:85
+#, stage-format
+msgid "Mantiq {version} is ready to install ({mb} MB)."
+msgstr "Mantiq {version} מוכן להתקנה ({mb} MB)."
+
+#: extension/stage/installer.js:86
+#, stage-format
+msgid "Mantiq is ready to install ({mb} MB)."
+msgstr "Mantiq מוכן להתקנה ({mb} MB)."
+
+#: extension/stage/installer.js:90
+msgid "The key could not be checked. Try again."
+msgstr "לא ניתן היה לבדוק את המפתח. כדאי לנסות שוב."
+
+#: extension/stage/installer.js:120
+msgid "Asking the shop for Mantiq…"
+msgstr "מבקש את Mantiq מהחנות…"
+
+#: extension/stage/installer.js:123
+msgid "Mantiq is on."
+msgstr "Mantiq פועל."
+
+#: extension/stage/installer.js:123
+msgid "Mantiq is installed but has not answered yet. It may need a moment, or a log out and in."
+msgstr "Mantiq מותקן אבל עדיין לא ענה. ייתכן שצריך רגע, או לצאת ולהיכנס שוב."
+
+#: extension/stage/installer.js:132
+msgid "Asking Mantiq for the update…"
+msgstr "מבקש מ־Mantiq את העדכון…"
+
+#: extension/stage/installer.js:137
+msgid "Mantiq could not get the update from the shop. Try again later."
+msgstr "Mantiq לא הצליח לקבל את העדכון מהחנות. כדאי לנסות שוב מאוחר יותר."
+
+#: extension/stage/installer.js:140
+msgid "The update could not be used (no signature, or not as expected). Nothing was changed."
+msgstr "לא ניתן היה להשתמש בעדכון (אין חתימה, או לא כמצופה). שום דבר לא השתנה."
+
+#: extension/stage/installer.js:143
+msgid "Mantiq is updated."
+msgstr "Mantiq עודכן."
+
+#: extension/stage/installer.js:143
+msgid "Mantiq is updated but has not answered yet. It may need a moment."
+msgstr "Mantiq עודכן אבל עדיין לא ענה. ייתכן שצריך רגע."
+
+#: extension/stage/installer.js:163
+msgid "Unpacking…"
+msgstr "מחלץ…"
+
+#: extension/stage/installer.js:165
+msgid "The package is not as expected: nothing was installed."
+msgstr "החבילה אינה כמצופה: שום דבר לא הותקן."
+
+#: extension/stage/installer.js:173
+msgid "Mantiq is updated. Starting it…"
+msgstr "Mantiq עודכן. מפעיל אותו…"
+
+#: extension/stage/installer.js:173
+msgid "Mantiq is installed. Starting it…"
+msgstr "Mantiq הותקן. מפעיל אותו…"
+
+#: extension/stage/installer.js:175
+#, stage-format
+msgid "Mantiq is updated to {version}."
+msgstr "Mantiq עודכן לגרסה {version}."
+
+#: extension/stage/installer.js:181
+msgid "The update stopped. Try again."
+msgstr "העדכון נעצר. כדאי לנסות שוב."
+
+#: extension/stage/installer.js:181
+msgid "The install stopped. Nothing more was changed. Try again."
+msgstr "ההתקנה נעצרה. שום דבר נוסף לא השתנה. כדאי לנסות שוב."
+
+#: extension/stage/installer.js:193
+#, stage-format
+msgid "Downloading Mantiq {version}…"
+msgstr "מוריד את Mantiq {version}…"
+
+#: extension/stage/installer.js:193
+msgid "Downloading Mantiq…"
+msgstr "מוריד את Mantiq…"
+
+#: extension/stage/installer.js:199
+msgid "The download did not start. Try again."
+msgstr "ההורדה לא התחילה. כדאי לנסות שוב."
+
+#: extension/stage/installer.js:202
+msgid "The download link ran out. Try again."
+msgstr "תוקף קישור ההורדה פג. כדאי לנסות שוב."
+
+#: extension/stage/installer.js:202
+#, stage-format
+msgid "The download did not start (HTTP {status}). Try again."
+msgstr "ההורדה לא התחילה (HTTP {status}). כדאי לנסות שוב."
+
+#: extension/stage/installer.js:212
+msgid "The download is bigger than the shop said: nothing was installed."
+msgstr "ההורדה גדולה ממה שהחנות אמרה: שום דבר לא הותקן."
+
+#: extension/stage/installer.js:218
+#, stage-format
+msgid "Downloading Mantiq… {pct}%"
+msgstr "מוריד את Mantiq… {pct}%"
+
+#: extension/stage/installer.js:225
+msgid "Checking the download…"
+msgstr "ההורדה נבדקת…"
+
+#: extension/stage/installer.js:227
+msgid "The download did not match its checksum: nothing was installed. Try again."
+msgstr "ההורדה לא תאמה את סכום הביקורת שלה: שום דבר לא הותקן. כדאי לנסות שוב."
+
+#: extension/stage/installer.js:233
+msgid "Checking Mantiq's signature…"
+msgstr "החתימה של Mantiq נבדקת…"
+
+#: extension/stage/installer.js:237
+msgid "Stage OS has no key to check Mantiq's signature: nothing was installed."
+msgstr "ל־Stage OS אין מפתח לבדיקת החתימה של Mantiq: שום דבר לא הותקן."
+
+#: extension/stage/installer.js:247
+msgid "Mantiq's signature did not check out: nothing was installed."
+msgstr "החתימה של Mantiq לא אומתה: שום דבר לא הותקן."
+
+#: extension/stage/installer.js:252
+msgid "The package has no installer: nothing was installed."
+msgstr "בחבילה אין תכנית התקנה: שום דבר לא הותקן."
+
+#: extension/stage/installer.js:253 extension/stage/installer.js:276
+msgid "Installing Mantiq…"
+msgstr "Mantiq מותקן…"
+
+#: extension/stage/installer.js:274
+msgid "Mantiq's installer stopped."
+msgstr "תכנית ההתקנה של Mantiq נעצרה."
+
+#: extension/stage/installer.js:285
+msgid "Mantiq's installer stopped before the end. Try again."
+msgstr "תכנית ההתקנה של Mantiq נעצרה לפני הסוף. כדאי לנסות שוב."
+
+#: extension/stage/stage-update.js:80
+msgid "The shop did not answer. Try again later."
+msgstr "החנות לא ענתה. כדאי לנסות שוב מאוחר יותר."
+
+#: extension/stage/stage-update.js:84
+msgid "The shop's answer could not be read. Try again later."
+msgstr "לא ניתן היה לקרוא את תשובת החנות. כדאי לנסות שוב מאוחר יותר."
+
+#: extension/stage/stage-update.js:87
+#, stage-format
+msgid "Stage OS {version} is the newest."
+msgstr "Stage OS {version} היא הגרסה החדשה ביותר."
+
+#: extension/stage/stage-update.js:91 extension/stage/stage-update.js:166
+msgid "The shop is not reached. Check the internet connection."
+msgstr "אין חיבור לחנות. יש לבדוק את החיבור לאינטרנט."
+
+#: extension/stage/stage-update.js:141
+msgid "The shop did not give the file. Try again later."
+msgstr "החנות לא מסרה את הקובץ. כדאי לנסות שוב מאוחר יותר."
+
+#: extension/stage/stage-update.js:158
+msgid "The download was damaged. Try again."
+msgstr "ההורדה נפגמה. כדאי לנסות שוב."
+
+#. the system monitor's rows: the processor (CPU), the memory, the disk and the network
+#: extension/sysmon.js:240 extension/sysmon.js:290
+msgid "CPU"
+msgstr "מעבד"
+
+#: extension/sysmon.js:244
+msgid "Disk"
+msgstr "כונן"
+
+#. the system monitor's network row; Net is its short form on a small card
+#: extension/sysmon.js:248
+msgid "Net"
+msgstr "רשת"
+
+#. the system monitor's network row; Net is its short form on a small card
+#: extension/sysmon.js:248
+msgid "Network"
+msgstr "רשת"
+
+#. the system monitor's ring on the bar: the memory in use (RAM)
+#: extension/sysmon.js:292
+msgid "RAM"
+msgstr "RAM"
+
+#. the system monitor on the bar, for screen readers; {cpu} and {memory} are percentages
+#: extension/sysmon.js:314
+#, stage-format
+msgid "System: CPU {cpu}%, memory {memory}%. Open for details"
+msgstr "מערכת: מעבד {cpu}%, זיכרון {memory}%. פתיחה לפרטים"
+
+#: extension/takeover/displays.js:43
+msgid "Open apps on this display, or Applications"
+msgstr "יישומים פתוחים בצג הזה, או יישומים"
+
+#: extension/takeover/items.js:62
+msgid "Stage: Applications"
+msgstr "Stage: יישומים"
+
+#. on an app's menu in the bar: closes all its {n} windows here (one window says "Close window")
+#: extension/takeover/items.js:236 extension/takeover/previews.js:155 extension/world/tile.js:59
+msgid "Close window"
+msgstr "סגירת החלון"
+
+#. on an app's menu in the bar: closes all its {n} windows here (one window says "Close window")
+#: extension/takeover/items.js:236
+#, stage-format
+msgid "Close {n} window"
+msgid_plural "Close {n} windows"
+msgstr[0] "סגירת חלון אחד"
+msgstr[1] "סגירת {n} חלונות"
+
+#: extension/takeover/items.js:301
+msgid "Search apps, files, settings, or ask Mantiq"
+msgstr "חיפוש יישומים, קבצים, הגדרות, או לשאול את Mantiq"
+
+#: extension/takeover/items.js:304
+msgid "Search apps, files, settings"
+msgstr "חיפוש יישומים, קבצים, הגדרות"
+
+#: extension/takeover/items.js:331 extension/takeover/items.js:344
+msgid "Ask Mantiq, or search apps, files and settings; or just start typing"
+msgstr "לשאול את Mantiq, או לחפש יישומים, קבצים והגדרות; או פשוט להתחיל להקליד"
+
+#: extension/takeover/items.js:344
+msgid "Search apps, files and settings"
+msgstr "חיפוש יישומים, קבצים והגדרות"
+
+#: extension/takeover/previews.js:105
+#, stage-format
+msgid "Windows of {app}"
+msgstr "החלונות של {app}"
+
+#: extension/takeover/split-bar.js:128
+msgid "Super: Stage home; double click for Applications"
+msgstr "Super: הבית של Stage; לחיצה כפולה ליישומים"
+
+#: extension/takeover/split-bar.js:230 extension/takeover/split-bar.js:259
+msgid "Other extensions"
+msgstr "הרחבות אחרות"
+
+#: extension/takeover/split-bar.js:255
+#, stage-format
+msgid "Other extensions: {n}"
+msgstr "הרחבות אחרות: {n}"
+
+#: extension/takeover/split-bar.js:292
+#, stage-format
+msgid "Unpin {name} from the bar"
+msgstr "ביטול הצמדת {name} לסרגל"
+
+#: extension/takeover/split-bar.js:292
+#, stage-format
+msgid "Pin {name} to the bar"
+msgstr "הצמדת {name} לסרגל"
+
+#: extension/takeover/split-bar.js:339
+#, stage-format
+msgid "{n} pinned to the bar: unpin one to pin another"
+msgid_plural "{n} pinned to the bar: unpin one to pin another"
+msgstr[0] "{n} מוצמד לסרגל: יש לבטל הצמדה של אחד כדי להצמיד אחר"
+msgstr[1] "{n} מוצמדים לסרגל: יש לבטל הצמדה של אחד כדי להצמיד אחר"
+
+#: extension/takeover/split-bar.js:340
+#, stage-format
+msgid "Pin up to {n} to sit in the bar"
+msgid_plural "Pin up to {n} to sit in the bar"
+msgstr[0] "אפשר להצמיד עד {n} לסרגל"
+msgstr[1] "אפשר להצמיד עד {n} לסרגל"
+
+#: extension/takeover/welcome-card.js:44
+#, stage-format
+msgid "What’s new in Stage OS {version}"
+msgstr "מה חדש ב־Stage OS {version}"
+
+#. the welcome or what's-new card: the previous slide
+#: extension/takeover/welcome-card.js:68
+msgid "Back"
+msgstr "חזרה"
+
+#. over the welcome card's picture: which slide this is ("Welcome · 2 of 6"), in capitals as shown
+#: extension/takeover/welcome-card.js:112
+#, stage-format
+msgid "Welcome · {n} of {total}"
+msgstr "ברוכים הבאים · {n} מתוך {total}"
+
+#. over the what's-new card's picture ("What's new in 1.2.30 · 2 of 4"), in capitals as shown
+#: extension/takeover/welcome-card.js:114
+#, stage-format
+msgid "What’s new in {version} · {n} of {total}"
+msgstr "חדש ב־{version} · {n} מתוך {total}"
+
+#. the welcome card's last button (after the first install, after an update): it closes the card for good
+#: extension/takeover/welcome-card.js:121
+msgid "Start using Stage OS"
+msgstr "להתחיל להשתמש ב־Stage OS"
+
+#. the welcome card's last button (after the first install, after an update): it closes the card for good
+#: extension/takeover/welcome-card.js:121
+msgid "Finish"
+msgstr "סיום"
+
+#. the welcome card's button to the next slide
+#: extension/takeover/welcome-card.js:123
+msgctxt "button"
+msgid "Next"
+msgstr "הבא"
+
+#. clipboard-history is the setting's name: keep it as it is
+#: extension/tools/tools.js:118
+msgid "Clipboard history is off (the setting clipboard-history)"
+msgstr "היסטוריית לוח הגזירים כבויה (ההגדרה clipboard-history)"
+
+#: extension/tools/tools.js:121
+msgid "Nothing copied has those words"
+msgstr "אין העתקה עם המילים האלה"
+
+#: extension/tools/tools.js:121
+msgid "Nothing copied yet. Copy something and it shows here"
+msgstr "עוד לא הועתק כלום. מה שיועתק יופיע כאן"
+
+#: extension/tools/tools.js:175
+msgid "No emoji by that name"
+msgstr "אין אמוג׳י בשם הזה"
+
+#: extension/tools/tools.js:175
+#, stage-format
+msgid "No emoji list on this computer ({file})"
+msgstr "אין רשימת אמוג׳י במחשב הזה ({file})"
+
+#: extension/tools/tools.js:189
+msgid "Smileys and people"
+msgstr "פרצופים ואנשים"
+
+#: extension/tools/tools.js:230
+msgid "No keys with those words"
+msgstr "אין מקשים עם המילים האלה"
+
+#: extension/tools/tools.js:256
+msgid "Clipboard"
+msgstr "לוח גזירים"
+
+#: extension/tools/tools.js:256
+msgid "Search what you copied"
+msgstr "חיפוש במה שהעתקת"
+
+#. the clipboard history's hint: the keys and what they do (Ctrl+P pins the chosen copy)
+#: extension/tools/tools.js:258
+msgid "Enter pastes · Ctrl+P pins · Delete forgets · Esc closes"
+msgstr "Enter מדביק · Ctrl+P מצמיד · Delete שוכח · Esc סוגר"
+
+#. the emoji picker's search field; emoji are found by their English names (Unicode's)
+#: extension/tools/tools.js:262
+msgid "Search emoji: heart, thumbs up, moon"
+msgstr "חיפוש אמוג׳י: heart, thumbs up, moon"
+
+#. the keys sheet: a list of the keyboard shortcuts
+#: extension/tools/tools.js:265
+msgid "Keys"
+msgstr "מקשים"
+
+#. the keys sheet: a list of the keyboard shortcuts
+#: extension/tools/tools.js:265
+msgid "Search the keys"
+msgstr "חיפוש מקשים"
+
+#. Settings → Keyboard is GNOME Settings' Keyboard page: use GNOME's own words for it
+#: extension/tools/tools.js:267
+msgid "The keys as they are set now; change GNOME's in Settings → Keyboard"
+msgstr "המקשים כפי שהם מוגדרים כעת; את אלו של GNOME אפשר לשנות בהגדרות ← מקלדת"
+
+#. the names of Stage OS's player window (a video) and of its viewer window (documents, pictures)
+#: extension/viewer/app.js:51 extension/viewer/app.js:54 extension/viewer/app.js:129 extension/windows/application-places.js:32
+msgid "Now playing"
+msgstr "מתנגן כעת"
+
+#. the names of Stage OS's player window (a video) and of its viewer window (documents, pictures)
+#: extension/viewer/app.js:51 extension/viewer/app.js:54
+msgid "Stage viewer"
+msgstr "מציג Stage"
+
+#. the player window's title; {title} is the video's title
+#: extension/viewer/app.js:129
+#, stage-format
+msgid "Now playing · {title}"
+msgstr "מתנגן כעת · {title}"
+
+#: extension/windows/magnetic.js:234
+msgid "The tiles are still arranging."
+msgstr "האריחים עדיין מסתדרים."
+
+#: extension/windows/magnetic.js:236
+msgid "No room for more tiles."
+msgstr "אין מקום לאריחים נוספים."
+
+#: extension/windows/magnetic.js:237
+msgid "One of those windows is no longer available."
+msgstr "אחד החלונות האלה כבר אינו זמין."
+
+#: extension/windows/magnetic.js:238
+msgid "Separate this window before attaching it elsewhere."
+msgstr "יש לנתק את החלון הזה לפני שמצמידים אותו במקום אחר."
+
+#: extension/windows/magnetic.js:261
+msgid "The drag was canceled."
+msgstr "הגרירה בוטלה."
+
+#: extension/windows/magnetic.js:265
+msgid "These apps need more room to tile together."
+msgstr "היישומים האלה צריכים יותר מקום כדי להתרצף יחד."
+
+#: extension/windows/magnetic.js:451
+#, stage-format
+msgid "{name} needs more room; its windows were restored"
+msgstr "{name} צריך יותר מקום; החלונות שלו שוחזרו"
+
+#: extension/windows/magnetic.js:488
+msgid "Drag tiled apps to another display"
+msgstr "גרירת יישומים מרוצפים לצג אחר"
+
+#: extension/windows/magnetic.js:511
+msgid "Resize columns between tiled apps; use arrow keys"
+msgstr "שינוי רוחב העמודות בין יישומים מרוצפים; בעזרת מקשי החצים"
+
+#: extension/windows/magnetic.js:511
+msgid "Resize rows between tiled apps; use arrow keys"
+msgstr "שינוי גובה השורות בין יישומים מרוצפים; בעזרת מקשי החצים"
+
+#: extension/windows/magnetic.js:548
+msgid "These apps need more room"
+msgstr "היישומים האלה צריכים יותר מקום"
+
+#. stands for a window with no name, in "Snap “this window”"
+#: extension/windows/snap.js:113
+msgid "this window"
+msgstr "החלון הזה"
+
+#: extension/windows/snap.js:149
+msgid "Focus a window first, then snap it"
+msgstr "יש לבחור חלון קודם, ואז להצמיד אותו"
+
+#: extension/windows/snap.js:152
+#, stage-format
+msgid "Snap “{name}”"
+msgstr "הצמדת „{name}”"
+
+#: extension/windows/snap.js:153
+msgid "Pick where it goes. The other places are filled next."
+msgstr "יש לבחור לאן הוא הולך. המקומות האחרים יתמלאו אחר כך."
+
+#. snap assist's question; {zone} is where the window goes (left half, top right, …)
+#: extension/windows/snap.js:193
+#, stage-format
+msgid "Choose a window for the {zone}"
+msgstr "בחירת חלון עבור {zone}"
+
+#. snap assist's question; {zone} is where the window goes (left half, top right, …)
+#: extension/windows/snap.js:193
+msgid "Esc leaves it empty"
+msgstr "Esc משאיר את זה ריק"
+
+#: extension/windows/views.js:83
+#, stage-format
+msgid "Saved “{name}” · {n} window"
+msgid_plural "Saved “{name}” · {n} windows"
+msgstr[0] "„{name}” נשמר · חלון {n}"
+msgstr[1] "„{name}” נשמר · {n} חלונות"
+
+#: extension/windows/views.js:89
+#, stage-format
+msgid "Forgot “{name}”"
+msgstr "„{name}” נשכח"
+
+#. a saved window view being brought back: its name in quotation marks (use your language's own)
+#: extension/windows/views.js:122
+#, stage-format
+msgid "“{name}”"
+msgstr "„{name}”"
+
+#. a card's footer: how long it has waited for the user; {time} is a short time ("2 h")
+#: extension/world/card.js:142
+#, stage-format
+msgid "waiting {time}"
+msgstr "ממתין {time}"
+
+#. a card's state, small at its top right: it waits for the user ("needs you") or is only there to read ("reference")
+#: extension/world/card.js:146 extension/world/topbar.js:57
+msgid "needs you"
+msgstr "מחכה לך"
+
+#. a card's state, small at its top right: it waits for the user ("needs you") or is only there to read ("reference")
+#: extension/world/card.js:146
+msgid "reference"
+msgstr "עיון"
+
+#. a screen reader's name for an item a summary card lists; {item} is its words
+#: extension/world/card.js:190
+#, stage-format
+msgid "Open: {item}"
+msgstr "פתיחה: {item}"
+
+#. a card's progress: {done} of its {n} steps are done ("6 / 8 steps")
+#: extension/world/card.js:231
+#, stage-format
+msgid "{done} / {n} steps"
+msgid_plural "{done} / {n} steps"
+msgstr[0] "{done} / {n} שלבים"
+msgstr[1] "{done} / {n} שלבים"
+
+#. a card's current step, under its progress; {step} is the step's words (from Mantiq)
+#: extension/world/card.js:236
+#, stage-format
+msgid "blocked: {step}"
+msgstr "חסום: {step}"
+
+#. a card's current step, under its progress; {step} is the step's words (from Mantiq)
+#: extension/world/card.js:236
+#, stage-format
+msgid "now: {step}"
+msgstr "עכשיו: {step}"
+
+#. a card's button back to the summary card it was opened from; keep the ‹ arrow
+#: extension/world/card.js:264
+msgid "‹  Back"
+msgstr "‹  חזרה"
+
+#. a card's button once its tap has gone to Mantiq; keep the ✓ at the start
+#: extension/world/card.js:385
+msgid "✓ Sent"
+msgstr "✓ נשלח"
+
+#. a screen reader's name for an old card shown as a dot; {title} is the card's title, {age} how old it is; a click grows the dot back into its card
+#: extension/world/card.js:468
+#, stage-format
+msgid "{title}, {age}. Grow it back"
+msgstr "{title}, {age}. הגדלה חזרה"
+
+#. a chip at the screen's edge that flies the view to a place; {place} is its name
+#: extension/world/compass.js:38
+#, stage-format
+msgid "Fly to {place}, {n} items"
+msgid_plural "Fly to {place}, {n} items"
+msgstr[0] "מעבר אל {place}, פריט {n}"
+msgstr[1] "מעבר אל {place}, {n} פריטים"
+
+#: extension/world/compass.js:39
+#, stage-format
+msgid "Fly to {place}"
+msgstr "מעבר אל {place}"
+
+#: extension/world/displays.js:192
+msgid "Move to this display"
+msgstr "העברה לצג הזה"
+
+#: extension/world/displays.js:192
+#, stage-format
+msgid "Move to display {n}"
+msgstr "העברה לצג {n}"
+
+#: extension/world/history-panel.js:55 extension/world/history-panel.js:56
+msgid "Search every day"
+msgstr "חיפוש בכל הימים"
+
+#: extension/world/history-panel.js:64
+msgid "More days above"
+msgstr "ימים נוספים למעלה"
+
+#: extension/world/history-panel.js:65
+msgid "More days below"
+msgstr "ימים נוספים למטה"
+
+#. two lines under History's list of days
+#: extension/world/history-panel.js:68
+msgid ""
+"Kept by Mantiq on this computer\n"
+"Last 14 days"
+msgstr ""
+"נשמר על ידי Mantiq במחשב הזה\n"
+"14 הימים האחרונים"
+
+#: extension/world/history-panel.js:82 extension/world/history-panel.js:83
+msgid "Find in this day"
+msgstr "חיפוש ביום הזה"
+
+#: extension/world/history-panel.js:93
+msgid "Close History"
+msgstr "סגירת ההיסטוריה"
+
+#: extension/world/history-panel.js:104
+msgid "Carry on where you left off:"
+msgstr "להמשיך מהמקום שבו עצרת:"
+
+#: extension/world/history-panel.js:105 extension/world/history-panel.js:105
+msgid "Continue in the Ask bar"
+msgstr "להמשיך בסרגל השאלות"
+
+#. History's keys: the arrow keys change the day, Ctrl F finds, Esc closes; keep the key names
+#: extension/world/history-panel.js:108
+msgid "↑ ↓ days · Ctrl F find · Esc close"
+msgstr "↑ ↓ ימים · Ctrl F חיפוש · Esc סגירה"
+
+#. Search every day found nothing; {words} is what the user typed
+#: extension/world/history-panel.js:170
+msgid "Looking…"
+msgstr "מחפש…"
+
+#. Search every day found nothing; {words} is what the user typed
+#: extension/world/history-panel.js:170
+#, stage-format
+msgid "No day has “{words}”."
+msgstr "אין יום עם „{words}”."
+
+#. beside a day in History's list while searching every day: how many times the words are in it
+#: extension/world/history-panel.js:181
+#, stage-format
+msgid "{n} found"
+msgid_plural "{n} found"
+msgstr[0] "נמצא {n}"
+msgstr[1] "נמצאו {n}"
+
+#: extension/world/history-panel.js:205
+msgid "Nothing said on this day."
+msgstr "לא נאמר דבר ביום הזה."
+
+#: extension/world/history-panel.js:205
+msgid "Mantiq's Stage is not reached."
+msgstr "אין חיבור ל־Stage של Mantiq."
+
+#: extension/world/history-panel.js:208 extension/world/history-panel.js:208
+msgid "Go to Today"
+msgstr "מעבר להיום"
+
+#: extension/world/history-panel.js:237
+#, stage-format
+msgid "Go to the card {title}"
+msgstr "מעבר לכרטיס {title}"
+
+#. a button on a message in History: copy its words
+#: extension/world/history-panel.js:256 extension/world/history-panel.js:263 extension/world/settings-panel.js:864
+msgid "Copy"
+msgstr "העתקה"
+
+#. the Copy button once the code is on the clipboard
+#: extension/world/history-panel.js:258 extension/world/settings-panel.js:867
+msgid "Copied"
+msgstr "הועתק"
+
+#: extension/world/history-panel.js:259
+msgid "Copy this message"
+msgstr "העתקת ההודעה הזו"
+
+#: extension/world/history-panel.js:261
+msgid "Ask again"
+msgstr "לשאול שוב"
+
+#: extension/world/history-panel.js:261
+msgid "Ask this again"
+msgstr "לשאול את זה שוב"
+
+#. the Memory place's heading, in capitals (what Mantiq remembers)
+#: extension/world/memory.js:35
+msgid "MEMORY"
+msgstr "זיכרון"
+
+#: extension/world/memory.js:37 extension/world/memory.js:37
+msgid "Search what I remember"
+msgstr "חיפוש במה שאני זוכר"
+
+#. a button: search Mantiq's memory for the words typed
+#: extension/world/memory.js:47 extension/world/settings-panel.js:1600
+msgid "Search"
+msgstr "חיפוש"
+
+#: extension/world/memory.js:55
+msgid "Loading memory…"
+msgstr "הזיכרון נטען…"
+
+#: extension/world/memory.js:70
+#, stage-format
+msgid "{n} things remembered"
+msgid_plural "{n} things remembered"
+msgstr[0] "דבר {n} שמור בזיכרון"
+msgstr[1] "{n} דברים שמורים בזיכרון"
+
+#: extension/world/memory.js:70
+msgid "Nothing remembered yet"
+msgstr "עוד אין זיכרונות"
+
+#: extension/world/memory.js:75
+msgid "Memory is not reachable. Reopen this place to try again."
+msgstr "הזיכרון אינו זמין. יש לפתוח מחדש את המקום הזה כדי לנסות שוב."
+
+#. a heading in the Memory place, in capitals: a small map of what Mantiq remembers
+#: extension/world/memory.js:84
+msgid "THE MAP"
+msgstr "המפה"
+
+#. a screen reader's name for an area of the memory map; {zone} is its name
+#: extension/world/memory.js:111
+#, stage-format
+msgid "{zone}: {n} things. Open the map"
+msgid_plural "{zone}: {n} things. Open the map"
+msgstr[0] "{zone}: דבר {n}. פתיחת המפה"
+msgstr[1] "{zone}: {n} דברים. פתיחת המפה"
+
+#. headings in the Memory place, in capitals: what Mantiq learned lately, and the people it knows
+#: extension/world/memory.js:116
+msgid "LEARNED LATELY"
+msgstr "נלמד לאחרונה"
+
+#. headings in the Memory place, in capitals: what Mantiq learned lately, and the people it knows
+#: extension/world/memory.js:116
+msgid "Nothing dated yet"
+msgstr "עוד אין דבר עם תאריך"
+
+#: extension/world/memory.js:117
+msgid "PEOPLE"
+msgstr "אנשים"
+
+#: extension/world/memory.js:117
+msgid "No people yet"
+msgstr "עוד אין אנשים"
+
+#: extension/world/memory.js:131
+msgid "Searching…"
+msgstr "מחפש…"
+
+#. a heading in capitals over what a memory search found; {words} is what the user typed
+#: extension/world/memory.js:141
+#, stage-format
+msgid "RESULTS · {words}"
+msgstr "תוצאות · {words}"
+
+#: extension/world/memory.js:143
+msgid "Memory search is not reachable"
+msgstr "החיפוש בזיכרון אינו זמין"
+
+#: extension/world/memory.js:143
+msgid "No matching memories"
+msgstr "אין זיכרונות תואמים"
+
+#. a small arrow over a list that scrolls (its name for screen readers): more rows above
+#: extension/world/scroll-arrows.js:39
+msgid "More above"
+msgstr "עוד למעלה"
+
+#. a small arrow over a list that scrolls (its name for screen readers): more rows below
+#: extension/world/scroll-arrows.js:41
+msgid "More below"
+msgstr "עוד למטה"
+
+#. words Settings' search finds the Places section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:76
+msgid "needs you today in motion projects found library memory running apps applications world"
+msgstr "מחכה לך היום בתנועה מיזמים נמצא ספרייה זיכרון פועלים יישומים עולם"
+
+#. words Settings' search finds the Look section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:78
+msgid "theme dark light panels transparent solid accent colour color background wallpaper stars drift motion animation app switch fly slide"
+msgstr "ערכת נושא כהה בהיר לוחות שקוף אטום צבע הדגשה צבע רקע תמונת רקע כוכבים נעים תנועה הנפשה יישום החלפה טיסה החלקה"
+
+#. words Settings' search finds the Bar and apps section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:80
+msgid "bar layout centred edge system monitor cpu memory app strip dock pinned running side icon size super key home"
+msgstr "סרגל פריסה ממורכז קצה מערכת צג מעבד זיכרון יישום רצועה מעגן מוצמד פועל צד סמל גודל מקש סופר בית"
+
+#. words Settings' search finds the Touchpad section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:82
+msgid "swipe three fingers gestures"
+msgstr "החלקה שלוש אצבעות מחוות"
+
+#. words Settings' search finds the Displays section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:84
+msgid "monitor screen main second other"
+msgstr "צג מסך ראשי שני אחר"
+
+#. words Settings' search finds the Add-ons section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:86
+msgid "add-ons media notifications bell clipboard magnetic tiling weather agenda watchlist"
+msgstr "תוספות מדיה התראות פעמון לוח גזירים מגנטי ריצוף מזג אוויר יומן רשימת מעקב"
+
+#. words Settings' search finds the Privacy section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:88
+msgid "updates check download version error reports"
+msgstr "עדכונים בדיקה הורדה גרסה שגיאה דוחות"
+
+#. words Settings' search finds Mantiq's AI engines section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:90
+msgid "ai engines provider model key second engine claude chatgpt ollama"
+msgstr "בינה מלאכותית מנועים ספק מודל מפתח שני מנוע claude chatgpt ollama"
+
+#. words Settings' search finds the Get Mantiq section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:92
+msgid "mantiq key install licence get"
+msgstr "mantiq מפתח התקנה רישיון קבלה"
+
+#: extension/world/settings-panel.js:97 extension/world/settings-panel.js:98
+msgid "AI engines"
+msgstr "מנועי בינה מלאכותית"
+
+#: extension/world/settings-panel.js:97 extension/world/settings-panel.js:99
+msgid "Voice"
+msgstr "קול"
+
+#: extension/world/settings-panel.js:97
+msgid "Mail and calendar"
+msgstr "דואר ולוח שנה"
+
+#: extension/world/settings-panel.js:97
+msgid "My day"
+msgstr "היום שלי"
+
+#: extension/world/settings-panel.js:98
+msgid "Claude, ChatGPT, an API key or a model on this computer."
+msgstr "Claude, ChatGPT, מפתח API או מודל במחשב הזה."
+
+#: extension/world/settings-panel.js:99
+msgid "Talk to it; it can speak up when something moves."
+msgstr "אפשר לדבר איתו; הוא יכול לדבר כשמשהו זז."
+
+#: extension/world/settings-panel.js:100
+msgid "Mail and accounts"
+msgstr "דואר וחשבונות"
+
+#: extension/world/settings-panel.js:100
+msgid "It watches your mailboxes and tells you what matters."
+msgstr "הוא עוקב אחרי תיבות הדואר שלך ואומר מה חשוב."
+
+#: extension/world/settings-panel.js:101
+msgid "Routines"
+msgstr "שגרות"
+
+#: extension/world/settings-panel.js:101
+msgid "A morning brief and a weekly review."
+msgstr "תדריך בוקר וסקירה שבועית."
+
+#: extension/world/settings-panel.js:102
+msgid "Places in the world"
+msgstr "מקומות בעולם"
+
+#: extension/world/settings-panel.js:102
+msgid "Needs you, Today, In motion, Projects, Found, Library, Memory."
+msgstr "מחכה לך, היום, בתנועה, מיזמים, נמצא, ספרייה, זיכרון."
+
+#: extension/world/settings-panel.js:103
+msgid "Asks before acting"
+msgstr "שואל לפני שפועל"
+
+#: extension/world/settings-panel.js:103
+msgid "Nothing happens without your Approve."
+msgstr "שום דבר לא קורה בלי האישור שלך."
+
+#. a tag on an add-on in Settings: it shows in Now (the quick panel); keep it short
+#: extension/world/settings-panel.js:107
+msgid "NOW"
+msgstr "NOW"
+
+#. a tag on an add-on in Settings: it shows on the bar; keep it short
+#: extension/world/settings-panel.js:109
+msgid "BAR"
+msgstr "סרגל"
+
+#. a tag on an add-on in Settings: it works with a keyboard shortcut; keep it short
+#: extension/world/settings-panel.js:111
+msgid "KEYS"
+msgstr "מקשים"
+
+#. a tag on an add-on in Settings: it works in the zoomable world; keep it short
+#: extension/world/settings-panel.js:113
+msgid "WORLD"
+msgstr "עולם"
+
+#. a tag on an add-on in Settings: it is a widget on Home; keep it short
+#: extension/world/settings-panel.js:115
+msgid "WIDGET"
+msgstr "וידג׳ט"
+
+#. a tag on an add-on in Settings: it is a place in the world; keep it short
+#: extension/world/settings-panel.js:117
+msgid "PLACE"
+msgstr "מקום"
+
+#: extension/world/settings-panel.js:136 extension/world/settings-panel.js:137
+msgid "Search settings"
+msgstr "חיפוש בהגדרות"
+
+#: extension/world/settings-panel.js:150
+msgid "More settings above"
+msgstr "הגדרות נוספות למעלה"
+
+#: extension/world/settings-panel.js:151
+msgid "More settings below"
+msgstr "הגדרות נוספות למטה"
+
+#. a heading in Settings' side list, in capitals: Stage OS's own sections (Stage OS is a name)
+#: extension/world/settings-panel.js:159
+msgid "STAGE OS · THE DESKTOP"
+msgstr "STAGE OS · שולחן העבודה"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1117
+msgid "Places"
+msgstr "מקומות"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1138
+msgid "Look"
+msgstr "מראה"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1211
+msgid "Bar and apps"
+msgstr "סרגל ויישומים"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1689
+msgid "Touchpad"
+msgstr "משטח מגע"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1713
+msgid "Displays"
+msgstr "צגים"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1751
+msgid "Add-ons"
+msgstr "תוספות"
+
+#: extension/world/settings-panel.js:177
+msgid "Made by Invoxity Inc."
+msgstr "נוצר על ידי Invoxity Inc."
+
+#: extension/world/settings-panel.js:181
+msgid "Stage OS · development copy"
+msgstr "Stage OS · עותק פיתוח"
+
+#: extension/world/settings-panel.js:192
+#, stage-format
+msgid "Write to support: {email}"
+msgstr "כתיבה לתמיכה: {email}"
+
+#: extension/world/settings-panel.js:193
+msgid "The Invoxity website, opens a page"
+msgstr "אתר Invoxity, פותח עמוד"
+
+#: extension/world/settings-panel.js:221
+msgid "Close Settings"
+msgstr "סגירת ההגדרות"
+
+#. a heading in Settings' side list, in capitals: Mantiq's sections (Mantiq is a name)
+#: extension/world/settings-panel.js:297
+msgid "MANTIQ · THE ASSISTANT"
+msgstr "MANTIQ · העוזר"
+
+#: extension/world/settings-panel.js:309 extension/world/settings-panel.js:1277
+msgid "Mantiq and AI"
+msgstr "Mantiq ובינה מלאכותית"
+
+#: extension/world/settings-panel.js:313 extension/world/settings-panel.js:488 extension/world/world.js:136 extension/world/world.js:140 extension/world/world.js:1035
+msgid "Get Mantiq"
+msgstr "קבלת Mantiq"
+
+#: extension/world/settings-panel.js:454
+#, stage-format
+msgid "Mantiq {version} is ready"
+msgstr "Mantiq {version} מוכן"
+
+#: extension/world/settings-panel.js:455
+#, stage-format
+msgid "You have {version}. Your memory, settings and licence stay."
+msgstr "הגרסה שלך היא {version}. הזיכרון, ההגדרות והרישיון שלך נשמרים."
+
+#: extension/world/settings-panel.js:456
+msgid "Your memory, settings and licence stay."
+msgstr "הזיכרון, ההגדרות והרישיון שלך נשמרים."
+
+#: extension/world/settings-panel.js:457 extension/world/settings-panel.js:457 extension/world/settings-panel.js:481 extension/world/settings-panel.js:481
+#, stage-format
+msgid "Update Mantiq to {version}"
+msgstr "עדכון Mantiq לגרסה {version}"
+
+#: extension/world/settings-panel.js:467
+#, stage-format
+msgid "Updating Mantiq: {pct}%"
+msgstr "Mantiq מתעדכן: {pct}%"
+
+#. Mantiq's update is running (a row in Settings)
+#: extension/world/settings-panel.js:477
+msgid "Updating"
+msgstr "מתעדכן"
+
+#. Mantiq's update is running (a row in Settings)
+#: extension/world/settings-panel.js:477
+msgid "You can close Settings: it goes on."
+msgstr "אפשר לסגור את ההגדרות: זה ממשיך."
+
+#. a button: it stops the update or install
+#: extension/world/settings-panel.js:479
+msgid "Stop updating Mantiq"
+msgstr "עצירת העדכון של Mantiq"
+
+#: extension/world/settings-panel.js:489
+msgid "Mantiq isn't answering on this computer. Enter your Mantiq key to reinstall it: your memory, settings and licence stay."
+msgstr "Mantiq לא עונה במחשב הזה. יש להזין את מפתח ה־Mantiq שלך כדי להתקין אותו מחדש: הזיכרון, ההגדרות והרישיון שלך נשמרים."
+
+#: extension/world/settings-panel.js:490
+msgid "Your assistant, on this computer. Stage OS is free and works without it."
+msgstr "העוזר שלך, במחשב הזה. Stage OS חינמי ועובד גם בלעדיו."
+
+#: extension/world/settings-panel.js:502 extension/world/settings-panel.js:511 extension/world/settings-panel.js:511
+msgid "Reinstall Mantiq"
+msgstr "התקנת Mantiq מחדש"
+
+#: extension/world/settings-panel.js:502
+msgid "Have a Mantiq key?"
+msgstr "יש לך מפתח Mantiq?"
+
+#: extension/world/settings-panel.js:503
+msgid "Enter it and Mantiq installs here: downloaded from account.invoxity.com, checked, and installed for you alone, without an admin password."
+msgstr "יש להזין אותו ו־Mantiq יותקן כאן: יורד מ־account.invoxity.com, נבדק ומותקן עבורך בלבד, בלי ססמת מנהל."
+
+#: extension/world/settings-panel.js:510
+msgid "Downloaded from account.invoxity.com, checked, and installed for you alone, without an admin password."
+msgstr "יורד מ־account.invoxity.com, נבדק ומותקן עבורך בלבד, בלי ססמת מנהל."
+
+#: extension/world/settings-panel.js:511 extension/world/settings-panel.js:511
+msgid "Install Mantiq"
+msgstr "התקנת Mantiq"
+
+#: extension/world/settings-panel.js:512
+msgid "Another key"
+msgstr "מפתח אחר"
+
+#: extension/world/settings-panel.js:512 extension/world/settings-panel.js:512
+msgid "Use another key"
+msgstr "שימוש במפתח אחר"
+
+#: extension/world/settings-panel.js:517
+msgid "Paste your Mantiq key"
+msgstr "יש להדביק את מפתח ה־Mantiq שלך"
+
+#: extension/world/settings-panel.js:517
+msgid "Mantiq key"
+msgstr "מפתח Mantiq"
+
+#. a button beside the Mantiq key: it checks the key with the shop
+#: extension/world/settings-panel.js:525
+msgid "Check"
+msgstr "בדיקה"
+
+#. a button beside the Mantiq key: it checks the key with the shop
+#: extension/world/settings-panel.js:525
+msgid "Check this Mantiq key"
+msgstr "בדיקת מפתח ה־Mantiq הזה"
+
+#: extension/world/settings-panel.js:526
+msgid "The key is checked with account.invoxity.com. It is not kept or shown here."
+msgstr "המפתח נבדק מול account.invoxity.com. הוא לא נשמר ולא מוצג כאן."
+
+#: extension/world/settings-panel.js:538
+#, stage-format
+msgid "Installing Mantiq: {pct}%"
+msgstr "Mantiq מותקן: {pct}%"
+
+#. Mantiq's install is running (a row in Settings)
+#: extension/world/settings-panel.js:549
+msgid "Installing"
+msgstr "מתקין"
+
+#. Mantiq's install is running (a row in Settings)
+#: extension/world/settings-panel.js:549
+msgid "You can close Settings: it goes on, and the world shows how far it is."
+msgstr "אפשר לסגור את ההגדרות: זה ממשיך, והעולם מראה כמה התקדם."
+
+#: extension/world/settings-panel.js:550
+msgid "Stop installing Mantiq"
+msgstr "עצירת ההתקנה של Mantiq"
+
+#: extension/world/settings-panel.js:551
+msgid "No key yet?"
+msgstr "עוד אין מפתח?"
+
+#: extension/world/settings-panel.js:551
+msgid "Mantiq keys come from account.invoxity.com."
+msgstr "מפתחות Mantiq מגיעים מ־account.invoxity.com."
+
+#: extension/world/settings-panel.js:552
+msgid "Get Mantiq ↗"
+msgstr "קבלת Mantiq ↗"
+
+#: extension/world/settings-panel.js:552
+msgid "Get Mantiq, opens a page"
+msgstr "קבלת Mantiq, פותח עמוד"
+
+#: extension/world/settings-panel.js:554
+msgid "What Mantiq adds"
+msgstr "מה Mantiq מוסיף"
+
+#: extension/world/settings-panel.js:670 extension/world/settings-panel.js:1281
+msgid "Reading the Stage…"
+msgstr "ה־Stage נקרא…"
+
+#: extension/world/settings-panel.js:683 extension/world/settings-panel.js:1290
+msgid "Main engine"
+msgstr "מנוע ראשי"
+
+#: extension/world/settings-panel.js:683
+msgid "Show the main engine"
+msgstr "הצגת המנוע הראשי"
+
+#: extension/world/settings-panel.js:683
+msgid "Second engine · on"
+msgstr "מנוע שני · פועל"
+
+#: extension/world/settings-panel.js:683
+msgid "Second engine · off"
+msgstr "מנוע שני · כבוי"
+
+#: extension/world/settings-panel.js:683
+msgid "Show the second engine"
+msgstr "הצגת המנוע השני"
+
+#: extension/world/settings-panel.js:751
+msgid "Not saved: a number, please."
+msgstr "לא נשמר: נא להזין מספר."
+
+#. the name of the − button beside a number in Settings; {setting} is the setting's name
+#: extension/world/settings-panel.js:758
+#, stage-format
+msgid "{setting}: less"
+msgstr "{setting}: פחות"
+
+#. the name of the + button beside a number in Settings; {setting} is the setting's name
+#: extension/world/settings-panel.js:762
+#, stage-format
+msgid "{setting}: more"
+msgstr "{setting}: יותר"
+
+#: extension/world/settings-panel.js:773 extension/world/settings-panel.js:967 extension/world/settings-panel.js:989 extension/world/settings-panel.js:1004
+#, stage-format
+msgid "Not saved: {reason}"
+msgstr "לא נשמר: {reason}"
+
+#: extension/world/settings-panel.js:773
+msgid "Not saved: not in the right form."
+msgstr "לא נשמר: לא בתבנית הנכונה."
+
+#. the hint in a time field: hours and minutes, typed as digits like 07:30
+#: extension/world/settings-panel.js:788
+msgid "HH:MM"
+msgstr "HH:MM"
+
+#: extension/world/settings-panel.js:793
+msgid "Not saved: a time as HH:MM, like 07:30."
+msgstr "לא נשמר: שעה בתבנית HH:MM, כמו 07:30."
+
+#: extension/world/settings-panel.js:806
+msgid "Saved. Paste a new one to replace it"
+msgstr "נשמר. אפשר להדביק חדש כדי להחליף"
+
+#: extension/world/settings-panel.js:806
+msgid "Paste it here"
+msgstr "יש להדביק כאן"
+
+#: extension/world/settings-panel.js:809 extension/world/settings-panel.js:1514
+#, stage-format
+msgid "Save the {name}"
+msgstr "שמירת {name}"
+
+#: extension/world/settings-panel.js:815
+#, stage-format
+msgid "{name}, opens a page"
+msgstr "{name}, פותח עמוד"
+
+#. the name of the button that confirms an action in Settings; {action} is the action's name (Remove, Pause…)
+#: extension/world/settings-panel.js:839
+#, stage-format
+msgid "{action}: yes"
+msgstr "{action}: כן"
+
+#: extension/world/settings-panel.js:868
+#, stage-format
+msgid "Copy {code}"
+msgstr "העתקת {code}"
+
+#: extension/world/settings-panel.js:879 extension/world/settings-panel.js:1020
+msgid "Working…"
+msgstr "עובד…"
+
+#: extension/world/settings-panel.js:882 extension/world/settings-panel.js:1025
+msgid "Did not work."
+msgstr "לא הצליח."
+
+#: extension/world/settings-panel.js:882 extension/world/settings-panel.js:1025
+msgid "Done."
+msgstr "בוצע."
+
+#: extension/world/settings-panel.js:884 extension/world/settings-panel.js:1032 extension/world/settings-panel.js:1437
+#, stage-format
+msgid "Did not work: {reason}"
+msgstr "לא הצליח: {reason}"
+
+#: extension/world/settings-panel.js:951
+#, stage-format
+msgid "{field}: a time as HH:MM, like 07:30."
+msgstr "{field}: שעה בתבנית HH:MM, כמו 07:30."
+
+#: extension/world/settings-panel.js:952
+#, stage-format
+msgid "{field}: not in the right form."
+msgstr "{field}: לא בתבנית הנכונה."
+
+#: extension/world/settings-panel.js:952
+#, stage-format
+msgid "{field}: please fill it in."
+msgstr "{field}: נא למלא."
+
+#: extension/world/settings-panel.js:960 extension/world/settings-panel.js:997
+msgid "Checking…"
+msgstr "בודק…"
+
+#: extension/world/settings-panel.js:965 extension/world/settings-panel.js:1001
+msgid "Saved."
+msgstr "נשמר."
+
+#: extension/world/settings-panel.js:1117
+msgid "What the world shows. Switch off what you don't use; nothing is deleted."
+msgstr "מה שהעולם מציג. אפשר לכבות את מה שלא בשימוש; שום דבר לא נמחק."
+
+#. tags on a place in Settings, in capitals: it needs Mantiq / it cannot be switched off
+#: extension/world/settings-panel.js:1125
+msgid "WITH MANTIQ"
+msgstr "עם MANTIQ"
+
+#. tags on a place in Settings, in capitals: it needs Mantiq / it cannot be switched off
+#: extension/world/settings-panel.js:1125
+msgid "ALWAYS ON"
+msgstr "תמיד פעיל"
+
+#: extension/world/settings-panel.js:1126
+#, stage-format
+msgid "Show {place}"
+msgstr "הצגת {place}"
+
+#: extension/world/settings-panel.js:1131
+msgid "Always there"
+msgstr "תמיד שם"
+
+#: extension/world/settings-panel.js:1133
+msgid "From Mantiq"
+msgstr "מ־Mantiq"
+
+#: extension/world/settings-panel.js:1138
+msgid "How Stage OS looks. Dark Style in Now switches it too."
+msgstr "המראה של Stage OS. גם „סגנון כהה” ב־Now מחליף אותו."
+
+#: extension/world/settings-panel.js:1140
+msgid "Theme"
+msgstr "ערכת נושא"
+
+#. the theme's choices; Dark Style is GNOME's own switch of that name
+#: extension/world/settings-panel.js:1144
+msgid "Follow Dark Style"
+msgstr "לפי „סגנון כהה”"
+
+#. the theme's choices; Dark Style is GNOME's own switch of that name
+#: extension/world/settings-panel.js:1144
+msgid "Light"
+msgstr "בהיר"
+
+#. the theme's choices; Dark Style is GNOME's own switch of that name
+#: extension/world/settings-panel.js:1144
+msgid "Dark"
+msgstr "כהה"
+
+#: extension/world/settings-panel.js:1145
+#, stage-format
+msgid "Theme: {name}"
+msgstr "ערכת נושא: {name}"
+
+#. a card in Settings › Look: the panels' surfaces (solid or transparent)
+#: extension/world/settings-panel.js:1164
+msgid "Surfaces"
+msgstr "משטחים"
+
+#: extension/world/settings-panel.js:1165
+msgid "Panels"
+msgstr "לוחות"
+
+#: extension/world/settings-panel.js:1165
+msgid "Transparent: the bar, cards, Now and menus let the background show through."
+msgstr "שקוף: הסרגל, הכרטיסים, Now והתפריטים מראים את הרקע דרכם."
+
+#: extension/world/settings-panel.js:1166
+msgid "Solid"
+msgstr "אטום"
+
+#: extension/world/settings-panel.js:1166
+msgid "Transparent"
+msgstr "שקוף"
+
+#. a card in Settings › Look: the accent colour
+#: extension/world/settings-panel.js:1169
+msgid "Accent"
+msgstr "צבע הדגשה"
+
+#: extension/world/settings-panel.js:1172
+#, stage-format
+msgid "Accent: {name}"
+msgstr "צבע הדגשה: {name}"
+
+#: extension/world/settings-panel.js:1182
+msgid "What the accent colours"
+msgstr "מה צבע ההדגשה צובע"
+
+#: extension/world/settings-panel.js:1182
+msgid "What needs you, Approve and the counts. Everything else stays grey."
+msgstr "מה שמחכה לך, אישור והמונים. כל השאר נשאר אפור."
+
+#: extension/world/settings-panel.js:1183
+msgid "Background"
+msgstr "רקע"
+
+#: extension/world/settings-panel.js:1187
+#, stage-format
+msgid "Background: {name}"
+msgstr "רקע: {name}"
+
+#: extension/world/settings-panel.js:1199
+msgid "Drifts with the world"
+msgstr "נע עם העולם"
+
+#: extension/world/settings-panel.js:1199
+msgid "It moves a little as you pan and zoom."
+msgstr "הוא זז מעט כשמזיזים ומתקרבים."
+
+#: extension/world/settings-panel.js:1200
+msgid "Background drifts"
+msgstr "הרקע נע"
+
+#. a card in Settings › Look: animations
+#: extension/world/settings-panel.js:1202
+msgid "Motion"
+msgstr "תנועה"
+
+#: extension/world/settings-panel.js:1203 extension/world/settings-panel.js:1204
+msgid "Smooth motion"
+msgstr "תנועה חלקה"
+
+#: extension/world/settings-panel.js:1203
+msgid "Off: the world jumps instead of flying."
+msgstr "כבוי: העולם קופץ במקום לעוף."
+
+#: extension/world/settings-panel.js:1205
+msgid "App switch"
+msgstr "החלפת יישום"
+
+#: extension/world/settings-panel.js:1205
+msgid "How the camera goes from one app to the next: flies, glides sideways, or the app comes at once."
+msgstr "איך המצלמה עוברת מיישום אחד לבא: עפה, גולשת הצידה, או שהיישום מופיע מיד."
+
+#. how the camera moves to the next app: it flies, it slides sideways, or it is there at once
+#: extension/world/settings-panel.js:1207
+msgid "Fly"
+msgstr "מעוף"
+
+#. how the camera moves to the next app: it flies, it slides sideways, or it is there at once
+#: extension/world/settings-panel.js:1207
+msgid "Slide"
+msgstr "החלקה"
+
+#. how the camera moves to the next app: it flies, it slides sideways, or it is there at once
+#: extension/world/settings-panel.js:1207
+msgid "Instant"
+msgstr "מיידי"
+
+#: extension/world/settings-panel.js:1211
+msgid "The bar at the bottom and the app strip."
+msgstr "הסרגל בתחתית ורצועת היישומים."
+
+#: extension/world/settings-panel.js:1212
+msgid "The bar"
+msgstr "הסרגל"
+
+#: extension/world/settings-panel.js:1213
+msgid "Layout"
+msgstr "פריסה"
+
+#: extension/world/settings-panel.js:1213
+msgid "Centred floats in the middle; edge to edge runs along the whole bottom, the ask field in its middle."
+msgstr "ממורכז צף באמצע; מקצה לקצה נמתח לאורך כל התחתית, ושדה השאלות באמצעו."
+
+#: extension/world/settings-panel.js:1214
+msgid "Centred"
+msgstr "ממורכז"
+
+#: extension/world/settings-panel.js:1214
+msgid "Edge to edge"
+msgstr "מקצה לקצה"
+
+#: extension/world/settings-panel.js:1215
+msgid "CPU, memory, disk and network: on the bar beside the battery (a click shows the rest), or as a live card in This laptop."
+msgstr "מעבד, זיכרון, כונן ורשת: בסרגל ליד הסוללה (לחיצה מציגה את השאר), או ככרטיס חי ב„המחשב הנייד הזה”."
+
+#. where the system monitor shows: nowhere, on the bar, or as a card
+#: extension/world/settings-panel.js:1217
+msgid "On the bar"
+msgstr "בסרגל"
+
+#. where the system monitor shows: nowhere, on the bar, or as a card
+#: extension/world/settings-panel.js:1217
+msgid "A card"
+msgstr "כרטיס"
+
+#. a row in Settings › Bar and apps: which apps the app strip shows
+#: extension/world/settings-panel.js:1220
+msgid "Shows"
+msgstr "מציג"
+
+#. a row in Settings › Bar and apps: which apps the app strip shows
+#: extension/world/settings-panel.js:1220
+msgid "Pinned apps stay even when closed; a mark shows which are open."
+msgstr "יישומים מוצמדים נשארים גם כשהם סגורים; סימן מראה אילו פתוחים."
+
+#: extension/world/settings-panel.js:1221
+msgid "Pinned and running"
+msgstr "מוצמדים ופועלים"
+
+#: extension/world/settings-panel.js:1221
+msgid "Running only"
+msgstr "פועלים בלבד"
+
+#. a row in Settings › Bar and apps: where the app strip is
+#: extension/world/settings-panel.js:1223
+msgid "Where"
+msgstr "מיקום"
+
+#. a row in Settings › Bar and apps: where the app strip is
+#: extension/world/settings-panel.js:1223
+msgid "A strip at the left or right edge of the screen, or in the bar after the mark, with Ask in its middle."
+msgstr "רצועה בקצה השמאלי או הימני של המסך, או בסרגל אחרי הסימן, עם „לשאול” באמצעה."
+
+#: extension/world/settings-panel.js:1224
+msgid "Left edge"
+msgstr "קצה שמאלי"
+
+#: extension/world/settings-panel.js:1224
+msgid "Right edge"
+msgstr "קצה ימני"
+
+#: extension/world/settings-panel.js:1224
+msgid "In the bar"
+msgstr "בסרגל"
+
+#: extension/world/settings-panel.js:1225
+msgid "Icon size"
+msgstr "גודל סמל"
+
+#: extension/world/settings-panel.js:1225
+msgid "In the strip and in Applications (in the bar, at most medium)."
+msgstr "ברצועה וביישומים (בסרגל, לכל היותר בינוני)."
+
+#: extension/world/settings-panel.js:1226
+msgid "Small"
+msgstr "קטן"
+
+#: extension/world/settings-panel.js:1226
+msgid "Large"
+msgstr "גדול"
+
+#: extension/world/settings-panel.js:1227
+msgid "Super key"
+msgstr "מקש Super"
+
+#: extension/world/settings-panel.js:1228
+msgid "Home while apps are open"
+msgstr "בית כשיש יישומים פתוחים"
+
+#: extension/world/settings-panel.js:1228
+msgid "Where Super goes, and where the world comes back after anything closes. A second Super goes to the other."
+msgstr "לאן Super מוביל, ולאן העולם חוזר אחרי שמשהו נסגר. Super נוסף מוביל לשני."
+
+#: extension/world/settings-panel.js:1229
+msgid "Stage home"
+msgstr "הבית של Stage"
+
+#: extension/world/settings-panel.js:1277
+msgid "Which engine answers you, and the one that answers when it can't."
+msgstr "איזה מנוע עונה לך, ואיזה עונה כשהוא לא יכול."
+
+#: extension/world/settings-panel.js:1282
+msgid "Mantiq's Stage has not loaded its engines yet: it shows them after its next restart."
+msgstr "ה־Stage של Mantiq עוד לא טען את המנועים שלו: הם יוצגו אחרי ההפעלה מחדש הבאה."
+
+#: extension/world/settings-panel.js:1283
+#, stage-format
+msgid "The Stage is not reached: {reason}"
+msgstr "אין חיבור ל־Stage: {reason}"
+
+#: extension/world/settings-panel.js:1290
+msgid "Second engine"
+msgstr "מנוע שני"
+
+#: extension/world/settings-panel.js:1309
+msgid "Answers at once when the main engine can't: its usage limit, a sign-in that ran out, or the local model not running. It answers without tools, mail or files, and says so."
+msgstr "עונה מיד כשהמנוע הראשי לא יכול: מגבלת השימוש שלו, כניסה שפג תוקפה, או מודל מקומי שלא פועל. הוא עונה בלי כלים, דואר או קבצים, ואומר זאת."
+
+#: extension/world/settings-panel.js:1319
+#, stage-format
+msgid "→ Using {engine} ({model}), falling back to {second}."
+msgstr "→ בשימוש {engine} ({model}), עם גיבוי {second}."
+
+#: extension/world/settings-panel.js:1319
+#, stage-format
+msgid "→ Using {engine} ({model}), with no fallback (the second engine is off)."
+msgstr "→ בשימוש {engine} ({model}), ללא גיבוי (המנוע השני כבוי)."
+
+#: extension/world/settings-panel.js:1320
+#, stage-format
+msgid "→ Using {engine}, falling back to {second}."
+msgstr "→ בשימוש {engine}, עם גיבוי {second}."
+
+#: extension/world/settings-panel.js:1320
+#, stage-format
+msgid "→ Using {engine}, with no fallback (the second engine is off)."
+msgstr "→ בשימוש {engine}, ללא גיבוי (המנוע השני כבוי)."
+
+#: extension/world/settings-panel.js:1327
+#, stage-format
+msgid "Mantiq is restarting to switch to {engine}…"
+msgstr "Mantiq מופעל מחדש כדי לעבור ל־{engine}…"
+
+#: extension/world/settings-panel.js:1329
+#, stage-format
+msgid "Not switched yet: {reason}."
+msgstr "עוד לא הוחלף: {reason}."
+
+#: extension/world/settings-panel.js:1331
+#, stage-format
+msgid "{engine} is at its usage limit until {until}. The second engine is answering for now."
+msgstr "{engine} הגיע למגבלת השימוש עד {until}. המנוע השני עונה בינתיים."
+
+#: extension/world/settings-panel.js:1332
+#, stage-format
+msgid "{engine} is at its usage limit until {until}. Messages wait until then."
+msgstr "{engine} הגיע למגבלת השימוש עד {until}. ההודעות ממתינות עד אז."
+
+#: extension/world/settings-panel.js:1335
+#, stage-format
+msgid "{engine}: its sign-in ran out. The second engine is answering for now."
+msgstr "{engine}: תוקף הכניסה פג. המנוע השני עונה בינתיים."
+
+#: extension/world/settings-panel.js:1336
+#, stage-format
+msgid "{engine}: its sign-in ran out. Messages wait for a sign-in."
+msgstr "{engine}: תוקף הכניסה פג. ההודעות ממתינות לכניסה."
+
+#: extension/world/settings-panel.js:1338
+#, stage-format
+msgid "{engine} is answering."
+msgstr "{engine} עונה."
+
+#: extension/world/settings-panel.js:1346
+msgid "This Stage can't switch its main engine yet: it can after its next restart."
+msgstr "ה־Stage הזה עוד לא יכול להחליף את המנוע הראשי: הוא יוכל אחרי ההפעלה מחדש הבאה."
+
+#: extension/world/settings-panel.js:1347
+msgid "This Stage can't choose the second engine this way yet: it can after its next restart."
+msgstr "ה־Stage הזה עוד לא יכול לבחור את המנוע השני בדרך זו: הוא יוכל אחרי ההפעלה מחדש הבאה."
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/world/settings-panel.js:1354
+msgid "API key"
+msgstr "מפתח API"
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/world/settings-panel.js:1354
+msgid "Custom endpoint"
+msgstr "נקודת קצה מותאמת"
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/world/settings-panel.js:1354
+msgid "Local model"
+msgstr "מודל מקומי"
+
+#: extension/world/settings-panel.js:1363
+msgid "The second engine is off"
+msgstr "המנוע השני כבוי"
+
+#: extension/world/settings-panel.js:1363
+msgid "A message waits for the main engine when it can't answer."
+msgstr "הודעה ממתינה למנוע הראשי כשהוא לא יכול לענות."
+
+#: extension/world/settings-panel.js:1369
+msgid "This is the main engine too: it can't stand in for itself. Choose another one."
+msgstr "זה גם המנוע הראשי: הוא לא יכול להחליף את עצמו. יש לבחור אחר."
+
+#: extension/world/settings-panel.js:1375
+msgid "Signed in with your plan"
+msgstr "מחובר עם המינוי שלך"
+
+#: extension/world/settings-panel.js:1375
+#, stage-format
+msgid "Signed in with {method}"
+msgstr "מחובר עם {method}"
+
+#: extension/world/settings-panel.js:1376
+msgid "Not signed in"
+msgstr "לא מחובר"
+
+#: extension/world/settings-panel.js:1376
+msgid "Sign-in not known"
+msgstr "מצב הכניסה לא ידוע"
+
+#. a tag, in capitals: this engine or model is the one in use
+#: extension/world/settings-panel.js:1379 extension/world/settings-panel.js:1419 extension/world/settings-panel.js:1435 extension/world/settings-panel.js:1569
+msgid "IN USE"
+msgstr "בשימוש"
+
+#. a button: use this engine or model
+#: extension/world/settings-panel.js:1381 extension/world/settings-panel.js:1419 extension/world/settings-panel.js:1435 extension/world/settings-panel.js:1571
+msgid "Use"
+msgstr "שימוש"
+
+#. a button: use this engine or model
+#: extension/world/settings-panel.js:1381 extension/world/settings-panel.js:1417 extension/world/settings-panel.js:1419 extension/world/settings-panel.js:1571
+#, stage-format
+msgid "Use {name}"
+msgstr "שימוש ב־{name}"
+
+#: extension/world/settings-panel.js:1383
+msgid "Sign in"
+msgstr "כניסה"
+
+#: extension/world/settings-panel.js:1384
+#, stage-format
+msgid "Sign in to {name}"
+msgstr "כניסה ל־{name}"
+
+#. a button: it opens the Codex sign-in page
+#: extension/world/settings-panel.js:1392
+msgid "Open the Codex sign-in page"
+msgstr "פתיחת עמוד הכניסה של Codex"
+
+#. {code} is a code to type on the sign-in page at {url}
+#: extension/world/settings-panel.js:1395
+#, stage-format
+msgid "Codex sign-in: enter {code}"
+msgstr "כניסה ל־Codex: יש להזין {code}"
+
+#. {code} is a code to type on the sign-in page at {url}
+#: extension/world/settings-panel.js:1395
+#, stage-format
+msgid "at {url}"
+msgstr "בכתובת {url}"
+
+#: extension/world/settings-panel.js:1397
+#, stage-format
+msgid "Codex sign-in did not work: {reason}"
+msgstr "הכניסה ל־Codex לא הצליחה: {reason}"
+
+#. a heading, in capitals: the AI model to use
+#: extension/world/settings-panel.js:1401 extension/world/settings-panel.js:1412
+msgid "MODEL"
+msgstr "מודל"
+
+#. a heading, in capitals: the API providers to choose from and how many there are
+#: extension/world/settings-panel.js:1407
+#, stage-format
+msgid "PROVIDER · {n} AVAILABLE"
+msgid_plural "PROVIDER · {n} AVAILABLE"
+msgstr[0] "ספק · {n} זמין"
+msgstr[1] "ספק · {n} זמינים"
+
+#. a note beside an API provider: its API key is saved on this computer
+#: extension/world/settings-panel.js:1409
+msgid "key saved"
+msgstr "המפתח נשמר"
+
+#. a note beside an API provider: its API key is saved on this computer
+#: extension/world/settings-panel.js:1409
+msgid "Provider"
+msgstr "ספק"
+
+#: extension/world/settings-panel.js:1411
+#, stage-format
+msgid "{provider} API key"
+msgstr "מפתח API של {provider}"
+
+#: extension/world/settings-panel.js:1416
+#, stage-format
+msgid "Mantiq answers through {provider}"
+msgstr "Mantiq עונה דרך {provider}"
+
+#: extension/world/settings-panel.js:1417
+#, stage-format
+msgid "Use {name} · {model}"
+msgstr "שימוש ב־{name} · {model}"
+
+#: extension/world/settings-panel.js:1418
+msgid "Save the key first."
+msgstr "יש לשמור את המפתח קודם."
+
+#: extension/world/settings-panel.js:1418
+msgid "Choose a model first."
+msgstr "יש לבחור מודל קודם."
+
+#: extension/world/settings-panel.js:1418 extension/world/settings-panel.js:1434
+msgid "Mantiq switches now; the conversation starts fresh."
+msgstr "Mantiq מתחלף עכשיו; השיחה מתחילה מחדש."
+
+#. a heading, in capitals: a custom AI endpoint's address
+#: extension/world/settings-panel.js:1425
+msgid "ENDPOINT"
+msgstr "נקודת קצה"
+
+#. the hint in the endpoint address field; keep the two addresses as they are
+#: extension/world/settings-panel.js:1427
+msgid "https://…/v1  (or http://127.0.0.1:… on this laptop)"
+msgstr "https://…/v1  (או http://127.0.0.1:… במחשב הנייד הזה)"
+
+#. the hint in the endpoint address field; keep the two addresses as they are
+#: extension/world/settings-panel.js:1427
+msgid "Endpoint address"
+msgstr "כתובת נקודת הקצה"
+
+#. a row: which API the custom endpoint speaks (Anthropic's or OpenAI Responses)
+#: extension/world/settings-panel.js:1429
+msgid "It speaks"
+msgstr "פרוטוקול"
+
+#. a row: which API the custom endpoint speaks (Anthropic's or OpenAI Responses)
+#: extension/world/settings-panel.js:1429
+msgid "Claude Code runs an Anthropic-style endpoint; Codex runs an OpenAI Responses one."
+msgstr "Claude Code מריץ נקודת קצה בסגנון Anthropic; Codex מריץ נקודת קצה של OpenAI Responses."
+
+#: extension/world/settings-panel.js:1431
+msgid "Model name, e.g. qwen3-coder"
+msgstr "שם המודל, למשל qwen3-coder"
+
+#: extension/world/settings-panel.js:1431 extension/world/settings-panel.js:1522 extension/world/settings-panel.js:1522
+msgid "Model name"
+msgstr "שם המודל"
+
+#: extension/world/settings-panel.js:1432
+msgid "Endpoint key (if it needs one)"
+msgstr "מפתח נקודת הקצה (אם צריך)"
+
+#: extension/world/settings-panel.js:1434
+msgid "Mantiq answers through this endpoint"
+msgstr "Mantiq עונה דרך נקודת הקצה הזו"
+
+#: extension/world/settings-panel.js:1434 extension/world/settings-panel.js:1435
+msgid "Use this endpoint"
+msgstr "שימוש בנקודת הקצה הזו"
+
+#: extension/world/settings-panel.js:1508
+msgid "Saved. Paste a new key to replace it"
+msgstr "נשמר. אפשר להדביק מפתח חדש כדי להחליף"
+
+#: extension/world/settings-panel.js:1508
+msgid "Paste the key"
+msgstr "יש להדביק את המפתח"
+
+#: extension/world/settings-panel.js:1515
+#, stage-format
+msgid "Remove the {name}"
+msgstr "הסרת {name}"
+
+#: extension/world/settings-panel.js:1516
+msgid "Stored on this laptop only. Billed per token by the provider."
+msgstr "נשמר במחשב הנייד הזה בלבד. הספק מחייב לפי אסימון."
+
+#: extension/world/settings-panel.js:1532
+#, stage-format
+msgid "Asking {provider} for its models…"
+msgstr "מבקש מ־{provider} את המודלים שלו…"
+
+#. a model's size in gigabytes, e.g. "4.7 GB"
+#: extension/world/settings-panel.js:1552
+#, stage-format
+msgid "{size} GB"
+msgstr "{size} GB"
+
+#: extension/world/settings-panel.js:1553
+msgid "Runs on this laptop through Ollama: nothing leaves it. A small model is slower and less sure than a plan or a provider."
+msgstr "פועל במחשב הנייד הזה דרך Ollama: שום דבר לא יוצא ממנו. מודל קטן איטי יותר ופחות בטוח ממינוי או מספק."
+
+#: extension/world/settings-panel.js:1561
+msgid "MODELS ON THIS LAPTOP"
+msgstr "מודלים במחשב הנייד הזה"
+
+#. keep the command (systemctl --user start ollama) as it is
+#: extension/world/settings-panel.js:1564
+msgid "Ollama is not running"
+msgstr "Ollama לא פועל"
+
+#. keep the command (systemctl --user start ollama) as it is
+#: extension/world/settings-panel.js:1564
+msgid "It runs as your user: systemctl --user start ollama"
+msgstr "הוא פועל כמשתמש שלך: systemctl --user start ollama"
+
+#: extension/world/settings-panel.js:1566
+msgid "No model yet"
+msgstr "עוד אין מודל"
+
+#: extension/world/settings-panel.js:1566
+msgid "Find one below and download it."
+msgstr "אפשר למצוא אחד למטה ולהוריד אותו."
+
+#: extension/world/settings-panel.js:1580
+#, stage-format
+msgid "Downloading {name}"
+msgstr "מוריד את {name}"
+
+#: extension/world/settings-panel.js:1580
+#, stage-format
+msgid "Failed: {reason}"
+msgstr "נכשל: {reason}"
+
+#. a model's download; {status} is Ollama's own word for the step
+#: extension/world/settings-panel.js:1582
+#, stage-format
+msgid "{status} · {pct}% of {size}"
+msgstr "{status} · {pct}% מתוך {size}"
+
+#: extension/world/settings-panel.js:1593
+msgid "FIND A MODEL"
+msgstr "חיפוש מודל"
+
+#: extension/world/settings-panel.js:1595
+msgid "Search models, e.g. qwen, llama, gemma"
+msgstr "חיפוש מודלים, למשל qwen, llama, gemma"
+
+#: extension/world/settings-panel.js:1603
+msgid "Searching ollama.com…"
+msgstr "מחפש ב־ollama.com…"
+
+#: extension/world/settings-panel.js:1604
+#, stage-format
+msgid "Search did not work: {reason}"
+msgstr "החיפוש לא הצליח: {reason}"
+
+#: extension/world/settings-panel.js:1605
+msgid "Nothing found."
+msgstr "לא נמצא כלום."
+
+#. tags on a model found on ollama.com: no size of it fits this laptop / it comes in one size only
+#: extension/world/settings-panel.js:1610
+msgid "too big for this laptop"
+msgstr "גדול מדי למחשב הנייד הזה"
+
+#. tags on a model found on ollama.com: no size of it fits this laptop / it comes in one size only
+#: extension/world/settings-panel.js:1610
+msgid "one size"
+msgstr "גודל אחד"
+
+#: extension/world/settings-panel.js:1613 extension/world/settings-panel.js:1617
+#, stage-format
+msgid "Download {name}"
+msgstr "הורדת {name}"
+
+#: extension/world/settings-panel.js:1642
+msgid "Up to date."
+msgstr "מעודכן."
+
+#. a card for a newer Stage OS; {version} is its number ("1.2.31")
+#: extension/world/settings-panel.js:1646 extension/world/settings-panel.js:1668 extension/world/world.js:1188
+#, stage-format
+msgid "Stage OS {version} is available"
+msgstr "Stage OS {version} זמין"
+
+#: extension/world/settings-panel.js:1649 extension/world/settings-panel.js:1671
+#, stage-format
+msgid "Download Stage OS {version}"
+msgstr "הורדת Stage OS {version}"
+
+#: extension/world/settings-panel.js:1652
+msgid "Open the downloaded file to install it, then log out and back in."
+msgstr "יש לפתוח את הקובץ שהורד כדי להתקין אותו, ואז לצאת ולהיכנס שוב."
+
+#: extension/world/settings-panel.js:1660
+msgid "What Stage OS sends from this computer. Nothing, unless you turn it on here."
+msgstr "מה Stage OS שולח מהמחשב הזה. כלום, אלא אם מפעילים זאת כאן."
+
+#: extension/world/settings-panel.js:1662
+msgid "Updates"
+msgstr "עדכונים"
+
+#: extension/world/settings-panel.js:1663 extension/world/settings-panel.js:1665
+msgid "Check for Stage OS updates"
+msgstr "בדיקת עדכונים ל־Stage OS"
+
+#: extension/world/settings-panel.js:1664
+msgid "Once a day, ask account.invoxity.com for the newest Stage OS version number. Nothing about you is sent. Stage OS never installs anything by itself."
+msgstr "פעם ביום, לשאול את account.invoxity.com מה מספר הגרסה החדשה ביותר של Stage OS. שום דבר עליך לא נשלח. Stage OS אף פעם לא מתקין דבר בעצמו."
+
+#: extension/world/settings-panel.js:1668
+msgid "Stage OS updates"
+msgstr "עדכוני Stage OS"
+
+#: extension/world/settings-panel.js:1669
+msgid "Download it, open the downloaded file to install it, then log out and back in."
+msgstr "להוריד, לפתוח את הקובץ שהורד כדי להתקין אותו, ואז לצאת ולהיכנס שוב."
+
+#: extension/world/settings-panel.js:1670
+#, stage-format
+msgid "This is Stage OS {version}."
+msgstr "זו גרסה {version} של Stage OS."
+
+#: extension/world/settings-panel.js:1670
+msgid "This is Stage OS."
+msgstr "זהו Stage OS."
+
+#. a button in Settings › Privacy: ask now whether a newer Stage OS is out
+#: extension/world/settings-panel.js:1674
+msgid "Check now"
+msgstr "לבדוק עכשיו"
+
+#. a button in Settings › Privacy: ask now whether a newer Stage OS is out
+#: extension/world/settings-panel.js:1674
+msgid "Check for a newer Stage OS now"
+msgstr "לבדוק עכשיו אם יש Stage OS חדש יותר"
+
+#: extension/world/settings-panel.js:1679 extension/world/settings-panel.js:1681
+msgid "Beta testing"
+msgstr "בדיקות בטא"
+
+#: extension/world/settings-panel.js:1680
+msgid "Get new Stage OS versions before everyone else. They may have bugs. Turn it off to go back to the releases with the next update."
+msgstr "לקבל גרסאות חדשות של Stage OS לפני כולם. ייתכנו בהן תקלות. כיבוי מחזיר לגרסאות הרשמיות בעדכון הבא."
+
+#: extension/world/settings-panel.js:1682
+msgid "Errors"
+msgstr "שגיאות"
+
+#: extension/world/settings-panel.js:1683 extension/world/settings-panel.js:1685
+msgid "Send error reports"
+msgstr "שליחת דוחות שגיאה"
+
+#: extension/world/settings-panel.js:1684
+msgid "When Stage OS fails, send the kind of error and where in Stage OS's own code it happened, and once per version which version runs here. No files, messages or names."
+msgstr "כש־Stage OS נכשל, לשלוח את סוג השגיאה והיכן בקוד של Stage OS עצמו היא קרתה, ופעם אחת לכל גרסה איזו גרסה פועלת כאן. בלי קבצים, הודעות או שמות."
+
+#: extension/world/settings-panel.js:1689
+msgid "Three fingers. Off, GNOME's own swipes come back."
+msgstr "שלוש אצבעות. כשכבוי, ההחלקות של GNOME עצמו חוזרות."
+
+#: extension/world/settings-panel.js:1692 extension/world/settings-panel.js:1693
+msgid "Three-finger swipes"
+msgstr "החלקות בשלוש אצבעות"
+
+#: extension/world/settings-panel.js:1692
+msgid "Stage OS reads them, on the desktop and in the world."
+msgstr "Stage OS קורא אותן, בשולחן העבודה ובעולם."
+
+#: extension/world/settings-panel.js:1695
+msgid "Each swipe"
+msgstr "כל החלקה"
+
+#: extension/world/settings-panel.js:1713
+msgid "The Stage lives on the main display. Others hold their own apps."
+msgstr "ה־Stage נמצא בצג הראשי. האחרים מחזיקים את היישומים שלהם."
+
+#: extension/world/settings-panel.js:1716
+msgid "Your displays"
+msgstr "הצגים שלך"
+
+#. a display's number on the drawing of the displays; main: the main display
+#: extension/world/settings-panel.js:1727
+#, stage-format
+msgid "{n} · main"
+msgstr "{n} · ראשי"
+
+#. tags under a display, in capitals: it holds the Stage and apps / only apps
+#: extension/world/settings-panel.js:1732 extension/world/settings-panel.js:1740
+msgid "STAGE + APPS"
+msgstr "STAGE + יישומים"
+
+#. tags under a display, in capitals: it holds the Stage and apps / only apps
+#: extension/world/settings-panel.js:1732 extension/world/settings-panel.js:1740
+msgid "APPS"
+msgstr "יישומים"
+
+#: extension/world/settings-panel.js:1740
+#, stage-format
+msgid "Display {n} · main"
+msgstr "צג {n} · ראשי"
+
+#. a tag on a window shown from another screen; {n} is the screen's number
+#: extension/world/settings-panel.js:1740 extension/world/world.js:850
+#, stage-format
+msgid "Display {n}"
+msgstr "צג {n}"
+
+#: extension/world/settings-panel.js:1742
+msgid "Main display"
+msgstr "צג ראשי"
+
+#: extension/world/settings-panel.js:1742
+msgid "Choose it in GNOME Settings › Displays."
+msgstr "אפשר לבחור אותו בהגדרות של GNOME › צגים."
+
+#: extension/world/settings-panel.js:1744
+msgid "Other displays"
+msgstr "צגים אחרים"
+
+#. ALWAYS is a tag, in capitals: the other displays always have this bar
+#: extension/world/settings-panel.js:1746
+msgid "Their bar"
+msgstr "הסרגל שלהם"
+
+#. ALWAYS is a tag, in capitals: the other displays always have this bar
+#: extension/world/settings-panel.js:1746
+msgid "One bar at the bottom centre: Applications, then the apps open there."
+msgstr "סרגל אחד במרכז התחתית: יישומים, ואז היישומים שפתוחים שם."
+
+#. ALWAYS is a tag, in capitals: the other displays always have this bar
+#: extension/world/settings-panel.js:1746
+msgid "ALWAYS"
+msgstr "תמיד"
+
+#: extension/world/settings-panel.js:1751
+msgid "An add-on brings a place to the world, a widget on Home, or a row in Now."
+msgstr "תוספת מביאה מקום לעולם, וידג׳ט לבית, או שורה ב־Now."
+
+#. a card in Settings › Add-ons: the add-ons that work now
+#: extension/world/settings-panel.js:1754
+msgid "Ready"
+msgstr "מוכנות"
+
+#: extension/world/settings-panel.js:1760
+msgid "Coming later"
+msgstr "בקרוב"
+
+#. a tag, in capitals: this add-on comes in a later version
+#: extension/world/settings-panel.js:1763
+msgid "LATER"
+msgstr "בהמשך"
+
+#. beside the Stage's three numbers over the world (3 needs you · 2 in motion · 5 done today)
+#: extension/world/topbar.js:57
+msgid "in motion"
+msgstr "בתנועה"
+
+#. beside the Stage's three numbers over the world (3 needs you · 2 in motion · 5 done today)
+#: extension/world/topbar.js:57
+msgid "done today"
+msgstr "הושלמו היום"
+
+#. starts a new conversation with Mantiq (the cards stay)
+#: extension/world/topbar.js:74 extension/world/topbar.js:283 extension/world/topbar.js:289
+msgid "New conversation"
+msgstr "שיחה חדשה"
+
+#. one of the Stage's three numbers over the world, read out; a click flies there
+#: extension/world/topbar.js:226
+#, stage-format
+msgid "{n} need you. Go there"
+msgid_plural "{n} need you. Go there"
+msgstr[0] "{n} מחכה לך. מעבר לשם"
+msgstr[1] "{n} מחכים לך. מעבר לשם"
+
+#: extension/world/topbar.js:227
+#, stage-format
+msgid "{n} in motion. Go there"
+msgid_plural "{n} in motion. Go there"
+msgstr[0] "{n} בתנועה. מעבר לשם"
+msgstr[1] "{n} בתנועה. מעבר לשם"
+
+#: extension/world/topbar.js:228
+#, stage-format
+msgid "{n} done today. Go there"
+msgid_plural "{n} done today. Go there"
+msgstr[0] "{n} הושלם היום. מעבר לשם"
+msgstr[1] "{n} הושלמו היום. מעבר לשם"
+
+#: extension/world/topbar.js:279
+msgid "Click again to start fresh"
+msgstr "לחיצה נוספת תתחיל מחדש"
+
+#. sections of Mantiq's panel (Mantiq is a name: keep it)
+#: extension/world/topbar.js:336
+msgid "Promises"
+msgstr "הבטחות"
+
+#: extension/world/topbar.js:337
+msgid "Nothing promised right now."
+msgstr "אין הבטחות כרגע."
+
+#. under a promise in Mantiq's panel that waits on the user, not on Mantiq
+#: extension/world/topbar.js:346
+msgid "waits on you"
+msgstr "מחכה לך"
+
+#: extension/world/topbar.js:350
+msgid "How Mantiq is doing · measured"
+msgstr "איך Mantiq מתפקד · נמדד"
+
+#: extension/world/topbar.js:351
+msgid "Not measured yet."
+msgstr "עוד לא נמדד."
+
+#: extension/world/topbar.js:367
+msgid "Learned about you"
+msgstr "מה נלמד עליך"
+
+#: extension/world/topbar.js:368
+msgid "Not enough yet."
+msgstr "עוד לא מספיק."
+
+#. buttons under what Mantiq learned about the user: it is right, or correct it
+#: extension/world/topbar.js:375
+msgid "That's right"
+msgstr "נכון"
+
+#: extension/world/topbar.js:380
+msgid "Correct it"
+msgstr "תיקון"
+
+#: extension/world/world.js:96
+msgid "Say or type anything."
+msgstr "אפשר לומר או להקליד כל דבר."
+
+#: extension/world/world.js:103
+msgid "Stage: return Home"
+msgstr "Stage: חזרה לבית"
+
+#. where the view is, after "Stage ›" at the top left: Stage's home view
+#: extension/world/world.js:109 extension/world/world.js:318
+msgid "Home"
+msgstr "בית"
+
+#. a chip at the top: the whole world (every place) at once
+#: extension/world/world.js:112 extension/world/world.js:251 extension/world/world.js:318
+msgid "World"
+msgstr "עולם"
+
+#. a card in Needs you: an app's window asks for attention; {app} is the app's name
+#: extension/world/world.js:715
+#, stage-format
+msgid "{app} needs you"
+msgstr "{app} מחכה לך"
+
+#: extension/world/world.js:716
+msgid "Open its place to see the window asking for you."
+msgstr "יש לפתוח את המקום שלו כדי לראות את החלון שמחכה לך."
+
+#. a place in the world for this computer (its system monitor card); the card's title
+#: extension/world/world.js:749 extension/world/world.js:756
+msgid "This laptop"
+msgstr "המחשב הנייד הזה"
+
+#. the system monitor card's state, small at its top right: its numbers are live
+#: extension/world/world.js:751
+msgid "live"
+msgstr "חי"
+
+#: extension/world/world.js:1034
+msgid "Enter licence key"
+msgstr "הזנת מפתח רישיון"
+
+#: extension/world/world.js:1035
+msgid "Enter Mantiq key"
+msgstr "הזנת מפתח Mantiq"
+
+#. a line at the top of the screen; {reason} says why (from the system); Stage OS tries again by itself
+#: extension/world/world.js:1056
+#, stage-format
+msgid "Mantiq's Stage is not reached: {reason} · tried again by itself"
+msgstr "אין חיבור ל־Stage של Mantiq: {reason} · ניסיון חוזר אוטומטי"
+
+#: extension/world/world.js:1057
+msgid "Mantiq's Stage is not reached · tried again by itself"
+msgstr "אין חיבור ל־Stage של Mantiq · ניסיון חוזר אוטומטי"
+
+#. the user's question over Mantiq's answer, in quotation marks; use the language's own marks
+#: extension/world/world.js:1086
+#, stage-format
+msgid "“{words}”"
+msgstr "„{words}”"
+
+#: extension/world/world.js:1088
+msgid "Mantiq is thinking…"
+msgstr "Mantiq חושב…"
+
+#. under Mantiq's answer: what it checked for it ({what}: a list), and the time ({time}) it answered
+#: extension/world/world.js:1107
+#, stage-format
+msgid "Checked: {what} · {time}"
+msgstr "נבדק: {what} · {time}"
+
+#. under Mantiq's answer: the time ({time}) it answered
+#: extension/world/world.js:1109
+#, stage-format
+msgid "Said {time}"
+msgstr "נאמר ב־{time}"
+
+#. buttons under Mantiq's answer: keep it as a card in the world; show more or less of it
+#: extension/world/world.js:1122
+msgid "Keep on stage"
+msgstr "להשאיר ב־Stage"
+
+#: extension/world/world.js:1126
+msgid "Read all"
+msgstr "לקרוא הכול"
+
+#. the state of the card for a newer Stage OS, small at its top right
+#: extension/world/world.js:1190
+msgid "update"
+msgstr "עדכון"
+
+#: extension/world/world.js:1191
+msgid "Open the downloaded file to install it."
+msgstr "יש לפתוח את הקובץ שהורד כדי להתקין אותו."
+
+#: extension/world/world.js:1191
+msgid "Then log out and back in."
+msgstr "ואז לצאת ולהיכנס שוב."
+
+#: extension/world/world.js:1477
+msgid "Loading project…"
+msgstr "המיזם נטען…"
+
+#. lines in a project's card: an email ({subject}), a card ({title}) and a promise ({words}) of it
+#: extension/world/world.js:1483
+#, stage-format
+msgid "Mail: {subject}"
+msgstr "דואר: {subject}"
+
+#: extension/world/world.js:1484
+#, stage-format
+msgid "Card: {title}"
+msgstr "כרטיס: {title}"
+
+#: extension/world/world.js:1484
+#, stage-format
+msgid "Promise: {words}"
+msgstr "הבטחה: {words}"
+
+#: extension/world/world.js:1490
+msgid "Project details are not reachable right now."
+msgstr "פרטי המיזם אינם זמינים כרגע."

@@ -29,7 +29,7 @@ const assert = (cond, msg) => { if (!cond) throw new Error(msg); };
 
 async function check(name, fn) {
     try {
-        await sh(`A?.closeMenu(); A?.lastDialog?.close?.(); for (const c of A?.devices?.chips.values() ?? []) c.menu.close();
+        await sh(`A?.closeMenu(); A?.lastDialog?.close?.(); A?.devices?.button?.menu.close();
             W?.closeNow(); E?.composer?.close(); return 1`).catch(() => {});
         await S.sleep(250);
         await fn();
@@ -254,42 +254,53 @@ async function main() {
         await S.waitFor(() => sh(`return W.state === 'closed' && global.display.focus_window?.get_title() === 'Clocks'`), {what: 'Clocks in front'});
     });
 
-    await check('the device chip: beside the ask bar only while a drive is mounted; Open in Files, Eject safely; gone when unplugged', async () => {
+    await check('drives: one icon beside the ask bar while a drive is mounted, no name; its panel lists each drive (name, free space), a click opens it in Files, its eject button ejects; gone when unplugged', async () => {
         await sh(`const Gio = imports.gi.Gio;
             const root = Gio.File.new_for_path(imports.gi.GLib.get_home_dir());
-            globalThis.__drive = {get_name: () => 'SANDISK', get_root: () => root, can_eject: () => true, can_unmount: () => true,
-                is_shadowed: () => false, get_drive: () => ({is_removable: () => true}), get_symbolic_icon: () => Gio.ThemedIcon.new('media-removable-symbolic')};
+            const tmp = Gio.File.new_for_path(imports.gi.GLib.get_tmp_dir());
+            const drive = (name, r) => ({get_name: () => name, get_root: () => r, can_eject: () => true, can_unmount: () => true,
+                is_shadowed: () => false, get_drive: () => ({is_removable: () => true}), get_symbolic_icon: () => Gio.ThemedIcon.new('media-removable-symbolic')});
+            globalThis.__drive = drive('SANDISK', root);
+            globalThis.__drive2 = drive('Ubuntu 26.04 LTS amd64', tmp);
             globalThis.__mounts = [];
             globalThis.__did = [];
             A.devices.opener = u => __did.push(['open', u]);
             A.devices.ejector = m => { __did.push(['eject', m.get_name()]); return true; };
             A.devices.useSource({get_mounts: () => __mounts});
             return 1`);
-        assert((await sh(`return A.devices.shown`)).length === 0, 'a chip without a drive');
-        await sh(`__mounts.push(__drive); A.devices.sync(); return 1`);
-        const r = await sh(`await sleep(300); const c = [...A.devices.chips.values()][0];
-            const right = Main.panel._rightBox; const kids = right.get_children();
-            return {shown: A.devices.shown, inPill: E.takeover.bar.status?.contains(c.container),
-                beforeTime: kids.indexOf(c.container) < kids.indexOf(E.takeover.bar.now.container)}`);
-        assert(r.shown.length === 1 && r.shown[0].name === 'SANDISK' && r.shown[0].inBar && r.shown[0].visible && r.inPill && r.beforeTime,
-            JSON.stringify(r));
-        await click(`[...A.devices.chips.values()][0]`);
-        await S.waitFor(() => sh(`return [...A.devices.chips.values()][0].menu.isOpen`), {what: 'its menu'});
+        assert((await sh(`return A.devices.shown`)) === null, 'a drives button without a drive');
+        await sh(`__mounts.push(__drive, __drive2); A.devices.sync(); return 1`);
+        const r = await sh(`await sleep(300); const b = A.devices.button;
+            const kids = Main.panel._rightBox.get_children();
+            return {shown: A.devices.shown, inPill: E.takeover.bar.status?.contains(b.container),
+                beforeTime: kids.indexOf(b.container) < kids.indexOf(E.takeover.bar.now.container),
+                texts: texts(b), width: b.width}`);
+        assert(r.shown?.inBar && r.shown.visible && r.inPill && r.beforeTime && r.shown.labels === 0 && !r.texts.length
+            && r.shown.name === 'Drives: SANDISK, Ubuntu 26.04 LTS amd64' && r.width < 60, JSON.stringify(r));
+        await click(`A.devices.button`);
+        await S.waitFor(() => sh(`return A.devices.button.menu.isOpen`), {what: 'its panel'});
         await S.sleep(400);
-        const head = await sh(`return [...A.devices.chips.values()][0].head.label.text`);
-        assert(/^SANDISK · [\d.]+ [kMGT]?B free$/.test(head), head);
-        S.screenshot('apps-device-chip-dark');
-        await click(`[...A.devices.chips.values()][0].openItem`);
-        await S.waitFor(() => sh(`return __did.some(d => d[0] === 'open')`), {what: 'Open in Files'});
-        await click(`[...A.devices.chips.values()][0]`);
-        await S.waitFor(() => sh(`return [...A.devices.chips.values()][0].menu.isOpen`), {what: 'its menu again'});
+        const p = await sh(`const b = A.devices.button; return {texts: texts(b.menu.box), drives: A.devices.shown.drives}`);
+        assert(p.texts[0] === 'Drives' && p.texts.at(-1) === 'Click a drive to open it in Files'
+            && p.drives.map(d => d.name).join('|') === 'SANDISK|Ubuntu 26.04 LTS amd64'
+            && p.drives.every(d => /^[\d.]+ [kMGT]?B free$/.test(d.free)), JSON.stringify(p));
+        S.screenshot('apps-drives-dark');
+        await click(`[...A.devices.rows.values()][0].nameLabel`);
+        await S.waitFor(() => sh(`return __did.some(d => d[0] === 'open') && !A.devices.button.menu.isOpen`), {what: 'a click opens it in Files'});
+        await click(`A.devices.button`);
+        await S.waitFor(() => sh(`return A.devices.button.menu.isOpen`), {what: 'its panel again'});
         await S.sleep(400);   // the menu slides in
-        await click(`[...A.devices.chips.values()][0].ejectItem`);
-        await S.waitFor(() => sh(`return __did.some(d => d[0] === 'eject') && A.devices.said === 'SANDISK can be unplugged'`), {what: 'Eject safely'});
-        const did = await sh(`return __did`);
-        assert(did[0][1].startsWith('file://'), JSON.stringify(did));
+        await click(`[...A.devices.rows.values()][1].ejectButton`);
+        await S.waitFor(() => sh(`return __did.some(d => d[0] === 'eject') && A.devices.said === 'Ubuntu 26.04 LTS amd64 can be unplugged'`), {what: 'Eject safely'});
+        const did = await sh(`return {did: __did, open: A.devices.button.menu.isOpen}`);
+        assert(did.did[0][1].startsWith('file://') && did.did.filter(d => d[0] === 'open').length === 1 && did.did.at(-1)[1] === 'Ubuntu 26.04 LTS amd64'
+            && !did.open, JSON.stringify(did));
+        await sh(`__mounts.splice(1); A.devices.sync(); return 1`);
+        const one = await sh(`return A.devices.shown`);
+        assert(one?.drives.length === 1 && one.name === 'Drives: SANDISK', JSON.stringify(one));
         await sh(`__mounts.length = 0; A.devices.sync(); return 1`);
-        assert((await sh(`return {n: A.devices.shown.length, kids: Main.panel._rightBox.get_children().filter(c => c.has_style_class_name?.('stage-device-chip')).length}`)).n === 0, 'the chip stayed');
+        const gone = await sh(`return {b: A.devices.shown, kids: Main.panel._rightBox.get_children().filter(c => c.get_first_child?.()?.has_style_class_name?.('stage-device-chip')).length}`);
+        assert(gone.b === null && gone.kids === 0, JSON.stringify(gone));
     });
 
     await check('no taskbar and no workspace UI added: the bar is as before, nothing about workspaces anywhere in Stage OS', async () => {
@@ -348,7 +359,7 @@ async function main() {
         rmSync(join(APPS, 'stage-test-urdu.desktop'));
     });
 
-    await check('light: Library browsing, search and the device chip', async () => {
+    await check('light: Library browsing, search and the drives panel', async () => {
         await sh(`E._settings.set_string('theme','light');return 1`);await S.sleep(350);
         try {
             await openApplications();
@@ -357,9 +368,9 @@ async function main() {
             S.screenshot('apps-library-light');await S.input.move(5,5);await S.input.type('calc');
             await S.waitFor(()=>sh(`return A.overview._results.current?.id==='${CALC}'`),{what:'Library search'});
             S.screenshot('apps-library-search-light');await S.input.key(S.KEY.Escape);
-            await sh(`W.closeNow();__mounts.push(__drive);A.devices.sync();await sleep(300);[...A.devices.chips.values()][0].menu.open();await sleep(400);return 1`);
-            S.screenshot('apps-device-chip-light');
-            await sh(`[...A.devices.chips.values()][0]?.menu.close();__mounts.length=0;A.devices.sync();return 1`);
+            await sh(`W.closeNow();__mounts.push(__drive,__drive2);A.devices.sync();await sleep(300);A.devices.button.menu.open();await sleep(400);return 1`);
+            S.screenshot('apps-drives-light');
+            await sh(`A.devices.button?.menu.close();__mounts.length=0;A.devices.sync();return 1`);
         }finally{await sh(`E._settings.set_string('theme','dark');return 1`);}
     });
 
@@ -376,7 +387,7 @@ async function main() {
             Main.extensionManager.disableExtension('${UUID}'); for (let i = 0; i < 150 && Main.extensionManager.lookup('${UUID}').state !== 2; i++) await sleep(100);
             await sleep(300);
             const all = a => [a.get_style_class_name?.() ?? '', ...(a.get_children?.() ?? []).flatMap(all)];
-            const left = all(global.stage).filter(c => /stage-apps|stage-device/.test(c));
+            const left = all(global.stage).filter(c => /stage-apps|stage-device|stage-drive/.test(c));
             const corner = Main.layoutManager.uiGroup.get_children().some(c => c.name === 'stage-fullscreen-corner');
             Main.extensionManager.enableExtension('${UUID}');
             for (let i = 0; i < 50 && !Main.extensionManager.lookup('${UUID}').stateObj?.apps?.catalog; i++) await sleep(200);

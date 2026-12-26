@@ -15,6 +15,7 @@ import * as Main from 'resource:///org/gnome/shell/ui/main.js';
 import {VERTICAL} from '../compat.js';
 import {stripRect} from '../lib/stage-update.js';
 import {guard} from '../lib/guard.js';
+import {_, fmt} from '../lib/i18n.js';
 
 const G = 'now/update-bar';
 const SPEED = 40;   // px a second, the scrolling notes
@@ -23,7 +24,8 @@ const rectOf = a => {
     const [x, y] = a.get_transformed_position(), [w, h] = a.get_transformed_size();
     return {x, y, w, h};
 };
-const mb = n => `${(n / 1048576).toFixed(n < 10485760 ? 1 : 0)} MB`;
+// Translators: a download's size in megabytes, e.g. "12.5 MB"
+const mb = n => fmt(_('{size} MB'), {size: (n / 1048576).toFixed(n < 10485760 ? 1 : 0)});
 
 export class UpdateBar {
     // update: the StageUpdate; onDownload(): what Download does (the extension's downloadStageUpdate); bar(): the ask
@@ -35,7 +37,7 @@ export class UpdateBar {
         const lm = Main.layoutManager;
 
         // the strip
-        this.actor = new St.BoxLayout({style_class: 'stage-upbar', reactive: true, visible: false, accessible_name: 'Stage OS update'});
+        this.actor = new St.BoxLayout({style_class: 'stage-upbar', reactive: true, visible: false, accessible_name: _('Stage OS update')});
         this.actor.connect('destroy', () => {this._destroyed = true;});   // the Shell quitting, without disable
         this.icon = new St.Icon({icon_name: 'software-update-available-symbolic', icon_size: 14, style_class: 'stage-upbar-icon',
             y_align: Clutter.ActorAlign.CENTER});
@@ -63,15 +65,19 @@ export class UpdateBar {
             b.connect('clicked', guard(G, fn));
             return b;
         };
-        this.newsButton = button("What's new", "What's new in this Stage OS", () => this.toggleNotes());
-        this.downloadButton = button('Download', 'Download the new Stage OS', () => this._onDownload(), true);
-        this.cancelButton = button('Cancel', 'Cancel the download', () => update.cancelDownload());
-        this.openButton = button('Open', 'Open the downloaded Stage OS to install it', () => {
+        // Translators: a button on the update bar; it lists what is new in the newer Stage OS
+        this.newsButton = button(_("What's new"), _("What's new in this Stage OS"), () => this.toggleNotes());
+        // Translators: a button on the update bar; it downloads the newer Stage OS
+        this.downloadButton = button(_('Download'), _('Download the new Stage OS'), () => this._onDownload(), true);
+        // Translators: a button on the update bar; it stops the download
+        this.cancelButton = button(_('Cancel'), _('Cancel the download'), () => update.cancelDownload());
+        // Translators: a button on the update bar; it opens the downloaded file to install it
+        this.openButton = button(_('Open'), _('Open the downloaded Stage OS to install it'), () => {
             update.openDownload();
             this.closeNotes();
         }, true);
-        this.retryButton = button('Try again', 'Download the new Stage OS again', () => this._onDownload(), true);
-        this.foldButton = new St.Button({style_class: 'stage-upbar-fold', can_focus: true, accessible_name: 'Fold the update bar',
+        this.retryButton = button(_('Try again'), _('Download the new Stage OS again'), () => this._onDownload(), true);
+        this.foldButton = new St.Button({style_class: 'stage-upbar-fold', can_focus: true, accessible_name: _('Fold the update bar'),
             child: new St.Icon({icon_name: 'pan-down-symbolic', icon_size: 14}), y_align: Clutter.ActorAlign.CENTER});
         this.foldButton.connect('clicked', guard(G, () => this.fold()));
         for (const a of [this.icon, this.title, this.ticker, this.state, this.track, this.newsButton, this.downloadButton,
@@ -80,7 +86,7 @@ export class UpdateBar {
 
         // folded: the thin line along the bar's top
         this.line = new St.Button({style_class: 'stage-upbar-line', reactive: true, can_focus: true, visible: false,
-            accessible_name: 'A new Stage OS is ready: open the update bar'});
+            accessible_name: _('A new Stage OS is ready: open the update bar')});
         this.line.connect('clicked', guard(G, () => update.unskip()));
 
         // What's new, the whole list, just above the strip
@@ -131,7 +137,7 @@ export class UpdateBar {
     openNotes() {
         const a = this._update.available;
         if (!a?.notes?.length || !this.actor.visible) return;
-        this.notesHead.text = `What's new in Stage OS ${a.version}`;
+        this.notesHead.text = fmt(_("What's new in Stage OS {version}"), {version: a.version});
         this.notesList.destroy_all_children();
         for (const n of a.notes) {
             const row = new St.BoxLayout({style_class: 'stage-upbar-panel-row'});
@@ -164,7 +170,7 @@ export class UpdateBar {
         if (!open) this.closeNotes();
         if (!a) return;
         const notes = a.notes ?? [];
-        this.title.text = `Stage OS ${a.version} is ready`;
+        this.title.text = fmt(_('Stage OS {version} is ready'), {version: a.version});
         const text = notes.join('     ·     ');
         if (this.notesLine.text !== text) {
             this.notesLine.text = text;
@@ -181,16 +187,17 @@ export class UpdateBar {
         this.track.visible = st === 'downloading';
         this.actor.remove_style_class_name('failed');
         if (st === 'downloading') {
-            this.state.text = dl.total ? `Downloading… ${mb(dl.got)} of ${mb(dl.total)}` : `Downloading… ${mb(dl.got)}`;
+            this.state.text = dl.total ? fmt(_('Downloading… {got} of {total}'), {got: mb(dl.got), total: mb(dl.total)})
+                : fmt(_('Downloading… {got}'), {got: mb(dl.got)});
             const f = dl.total ? Math.min(1, dl.got / dl.total) : 0;
             this.fill.set_width(Math.round(f * (this.track.width || 120)));
         } else if (st === 'done') {
-            this.state.text = 'Downloaded. Open it to install, then log out and back in.';
+            this.state.text = _('Downloaded. Open it to install, then log out and back in.');
         } else if (st === 'failed') {
-            this.state.text = dl.why ?? 'The download did not finish. Try again.';
+            this.state.text = dl.why ?? _('The download did not finish. Try again.');
             this.actor.add_style_class_name('failed');
         } else if (!notes.length) {
-            this.state.text = 'A newer Stage OS is ready to download.';
+            this.state.text = _('A newer Stage OS is ready to download.');
         }
         this._placeLater();
     }

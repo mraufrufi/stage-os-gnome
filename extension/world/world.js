@@ -37,6 +37,7 @@ import {drawMark} from '../takeover/items.js';
 import {MOTION,move,enabled as animationsOn} from '../motion.js';
 import {flightDuration,smooth,SWITCH_MS,switchStyle} from '../lib/motion.js';
 import {guard} from '../lib/guard.js';
+import {_, fmt} from '../lib/i18n.js';
 
 export const FLIGHT_MS = MOTION.flight;
 const STEP_MS = MOTION.step;
@@ -92,21 +93,23 @@ export const World = GObject.registerClass({
         const mark = new St.DrawingArea({width: 240, height: 240, x_align: Clutter.ActorAlign.CENTER});
         mark.connect('repaint', guard('world/world', drawMark));
         this._homeMark.add_child(mark);
-        this._homePrompt = new ZoomLabel({text: 'Say or type anything.', style_class: 'stage-home-prompt'});
+        this._homePrompt = new ZoomLabel({text: _('Say or type anything.'), style_class: 'stage-home-prompt'});
         this._homeMark.add_child(this._homePrompt);
         this._layer.add_child(this._homeMark);
         this._compass = new Compass(id => this.flyToRegion(id));
         this.add_child(this._compass);
         this._nav = new St.BoxLayout({style_class:'stage-world-nav'});
         //
-        const crumb=new St.Button({style_class:'stage-world-crumb',can_focus:true,reactive:true,accessible_name:'Stage: return Home'});
+        const crumb=new St.Button({style_class:'stage-world-crumb',can_focus:true,reactive:true,accessible_name:_('Stage: return Home')});
         crumb.stageOwnInput=true;crumb.connect('clicked',guard('world/world', ()=>this.flyHome()));
         const trail=new St.BoxLayout({style_class:'stage-world-trail',y_align:Clutter.ActorAlign.CENTER});
         trail.add_child(new St.Label({text:'Stage',style_class:'stage-world-brand'}));
         trail.add_child(new St.Label({text:'›',style_class:'stage-world-brand'}));
-        this._crumbLabel=new St.Label({text:'Home',style_class:'stage-world-current'});trail.add_child(this._crumbLabel);crumb.set_child(trail);
+        // Translators: where the view is, after "Stage ›" at the top left: Stage's home view
+        this._crumbLabel=new St.Label({text:_('Home'),style_class:'stage-world-current'});trail.add_child(this._crumbLabel);crumb.set_child(trail);
         this._nav.add_child(crumb);this.add_child(this._nav);
-        this._worldButton=new St.Button({label:'World',style_class:'stage-compass-chip',can_focus:true,reactive:true});
+        // Translators: a chip at the top: the whole world (every place) at once
+        this._worldButton=new St.Button({label:_('World'),style_class:'stage-compass-chip',can_focus:true,reactive:true});
         this._worldButton.stageOwnInput=true;this._worldButton.connect('clicked',guard('world/world', ()=>this.flyToRegion(this.primaryStage?'projects':'apps')));
         // the Stage's top row (v4): the three numbers, New conversation · History · Settings, NOW / NEXT, World and Mantiq
         const stage=()=>this._opts.stageClient?.()??null;
@@ -130,11 +133,11 @@ export const World = GObject.registerClass({
         this.add_child(this._mantiq);
         // without Mantiq: Get Mantiq, beside the line, with Mantiq's own mark; opens its page in the browser
         this._getButton = new St.Button({style_class: 'stage-world-getmantiq', visible: false, reactive: true, can_focus: true,
-            accessible_name: 'Get Mantiq'});
+            accessible_name: _('Get Mantiq')});
         const getRow = new St.BoxLayout({style_class: 'stage-world-getmantiq-row'});
         getRow.add_child(new St.Icon({style_class: 'stage-world-getmantiq-icon', icon_size: 18,
             gicon: new Gio.FileIcon({file: Gio.File.new_for_uri(import.meta.url).get_parent().get_parent().get_child('icons/mantiq.svg')})}));
-        this._getLabel = new St.Label({text: 'Get Mantiq', y_align: Clutter.ActorAlign.CENTER});
+        this._getLabel = new St.Label({text: _('Get Mantiq'), y_align: Clutter.ActorAlign.CENTER});
         getRow.add_child(this._getLabel);
         this._getButton.set_child(getRow);
         this._getButton.stageOwnInput = true;   // a real click reaches it (the world takes the others)
@@ -245,7 +248,7 @@ export const World = GObject.registerClass({
         this._compass.set_size(m.width, m.height);
         this._nav.set_position(6,top+6);   // 6 px from the top and the side, as every part
         // a second display has no Stage trail and no World chip: its Applications tile is at the bottom (11 Dec)
-        this._worldButton.label='World';this._worldButton.visible=this.primaryStage;this._nav.visible=this.primaryStage;
+        this._worldButton.label=_('World');this._worldButton.visible=this.primaryStage;this._nav.visible=this.primaryStage;
         this._top.set_size(m.width,m.height);
         this._top.place(m.width,m.height,top,this.primaryStage,m.index===Main.layoutManager.primaryIndex,side);
 
@@ -312,8 +315,8 @@ export const World = GObject.registerClass({
             move(this._mantiq,{opacity:onApps&&!this._getMantiq?0:255},MOTION.content);
             move(this._getButton,{opacity:onApps&&!this._getMantiq?0:255},MOTION.content);
         }
-        const crumb=this._place==='home'?'Home':this._place==='all'||this._place==='free'?'World':
-            this._place==='apps'?'Applications':this._place==='running-apps'?'Running apps':this.groups.find(g=>g.id===this._place)?.title??'Stage';
+        const crumb=this._place==='home'?_('Home'):this._place==='all'||this._place==='free'?_('World'):
+            this._place==='apps'?_('Applications'):this._place==='running-apps'?_('Running apps'):this.groups.find(g=>g.id===this._place)?.title??'Stage';
         if(this._crumbLabel.text!==crumb)this._crumbLabel.text=crumb;
         this.emit('camera-changed');
     }
@@ -660,7 +663,7 @@ export const World = GObject.registerClass({
     groupRegions(windows) {
         if (this._opts.places) return this._opts.places.groupRegions(windows);
         const sorted = [...windows].sort((a, b) => a.get_stable_sequence() - b.get_stable_sequence());
-        return [{id: 'windows', title: 'Windows', windows: sorted, dots: []}];
+        return [{id: 'windows', title: _('Windows'), windows: sorted, dots: []}];
     }
 
     // The Stage's cards that need the user (read only), from opts.stageCards: [{id, title, lines, eye, age, ...}]
@@ -708,10 +711,12 @@ export const World = GObject.registerClass({
             return g;
         };
         const appAttention = groups.filter(g=>this.primaryStage&&g.application&&g.amber).map(g=>({id:`attention:${g.id}`,kind:'app-place',
-            appPlace:g.id,title:`${g.title} needs you`,eye:'Application',amber:true,
-            lines:['Open its place to see the window asking for you.'],actions:[],steps:[],size:{w:560,h:230}}));
+            // Translators: a card in Needs you: an app's window asks for attention; {app} is the app's name
+            appPlace:g.id,title:fmt(_('{app} needs you'),{app:g.title}),eye:_('Application'),amber:true,
+            lines:[_('Open its place to see the window asking for you.')],actions:[],steps:[],size:{w:560,h:230}}));
         const needsCards = [...crit, ...appAttention, ...(P?.needs ?? [])];
-        if (needsCards.length) place('needs', 'Needs you', true).cards = needsCards;
+        // Translators: a place in the world: what waits for the user (Mantiq's questions, windows asking for attention)
+        if (needsCards.length) place('needs', _('Needs you'), true).cards = needsCards;
         // Settings › Places: what the user switched off is left out (Needs you, Running apps and Applications never are)
         const off = placesOff(this._opts.settings?.get_strv('places-off'));
         if (P) {
@@ -722,15 +727,17 @@ export const World = GObject.registerClass({
                 g.cards = [...(g.cards ?? []), ...cards];
                 g.cardDots = dots;
             };
-            add('motion', 'In motion', P.motion, P.dots.motion);
-            add('today', 'Today', P.today, P.dots.today);
-            add('found', 'Found for you', P.found, P.dots.found);
-            add('library', 'Library', P.library ?? []);
-            add('projects', 'Projects', P.projects);
+            // Translators: places in the world: what Mantiq is working on, today's reminders, what it found for the
+            // user, the library of documents and the user's projects
+            add('motion', _('In motion'), P.motion, P.dots.motion);
+            add('today', _('Today'), P.today, P.dots.today);
+            add('found', _('Found for you'), P.found, P.dots.found);
+            add('library', _('Library'), P.library ?? []);
+            add('projects', _('Projects'), P.projects);
             // what has waited more than a day: amber dots under Needs you's cards, so everything its count says is
             // under its heading; a tap grows a dot to its card
             if (P.orbit?.length) {
-                const n = place('needs', 'Needs you', true);
+                const n = place('needs', _('Needs you'), true);
                 n.cardDots = [...(n.cardDots ?? []), ...P.orbit];
             }
             this._lensPlaces = P;
@@ -738,13 +745,15 @@ export const World = GObject.registerClass({
         // the system monitor as a card (Settings › Bar and apps › System monitor: A card in the world), in a place of
         // its own: This laptop
         if (this.primaryStage && placeOf(this._opts.settings?.get_string('system-monitor')) === 'card')
-            place('laptop', 'This laptop').cards = [{id: 'sysmon', kind: 'sysmon', title: 'System', eye: '',
-                status: 'live', state: 'reference', stateLabel: 'live', lines: [], actions: [], steps: [], size: {w: 560, h: 300}}];
+            // Translators: a place in the world for this computer (its system monitor card); the card's title
+            place('laptop', _('This laptop')).cards = [{id: 'sysmon', kind: 'sysmon', title: _('System'), eye: '',
+                // Translators: the system monitor card's state, small at its top right: its numbers are live
+                status: 'live', state: 'reference', stateLabel: _('live'), lines: [], actions: [], steps: [], size: {w: 560, h: 300}}];
         // a newer Stage OS (18 Dec, the user: "a card on Stage OS that a new update is available"): a quiet card in
         // This laptop, with Download and Not now; Not now hides it until a newer one comes
         const upd = this._updateCard();
         if (upd) {
-            const g = place('laptop', 'This laptop');
+            const g = place('laptop', _('This laptop'));
             g.cards = [...(g.cards ?? []), upd];
         }
         // Always offer the Memory place; when its service is offline it says so explicitly.
@@ -756,7 +765,8 @@ export const World = GObject.registerClass({
                 this._tileLayer.add_child(this._memoryActor);
                 this._memoryActor.load();
             }
-            place('memory', 'Memory').memory = this._memoryActor.size();
+            // Translators: a place in the world: what Mantiq remembers
+            place('memory', _('Memory')).memory = this._memoryActor.size();
         }
         // Applications: its own place, the size of the free screen (opts.appsPlace)
         let apps = null;
@@ -765,7 +775,7 @@ export const World = GObject.registerClass({
         } catch (e) {
             console.warn(`stage-world: the Applications place: ${e.message}`);
         }
-        if (apps) groups.push({id: 'apps', title: 'Applications', kind: 'apps', windows: [], dots: [], apps});
+        if (apps) groups.push({id: 'apps', title: _('Applications'), kind: 'apps', windows: [], dots: [], apps});
         const cards = groups.flatMap(g => g.cards ?? []);
         if (this._expandedCard && this._productDetails?.has(this._expandedCard)) {
             const i = cards.findIndex(c => c.id === this._expandedCard);
@@ -836,7 +846,8 @@ export const World = GObject.registerClass({
                 asTile.add(w);
                 this._dropDot(w);
                 const t = this._ensureTile(w);
-                t.setDisplay(w.get_monitor()===this._monitor().index?null:`Display ${w.get_monitor()+1}`);
+                // Translators: a tag on a window shown from another screen; {n} is the screen's number
+                t.setDisplay(w.get_monitor()===this._monitor().index?null:fmt(_('Display {n}'),{n:w.get_monitor()+1}));
                 t.setGeometry(this.layout.tiles[winId(w)], t.geom ? ms : 0);
                 if (g.amber) t.add_style_class_name('amber');
                 else t.remove_style_class_name('amber');
@@ -1020,8 +1031,8 @@ export const World = GObject.registerClass({
                 this._getLink = v.gateLink ?? null;
                 this._getAction = v.gateAction ?? null;
                 const b = this._getButton;
-                this._getLabel.text = this._getAction === 'licence' ? 'Enter licence key'
-                    : this._getAction === 'install' ? 'Enter Mantiq key' : 'Get Mantiq';
+                this._getLabel.text = this._getAction === 'licence' ? _('Enter licence key')
+                    : this._getAction === 'install' ? _('Enter Mantiq key') : _('Get Mantiq');
                 b.accessible_name = this._getLabel.text;
                 b.show();
                 const [, bw] = b.get_preferred_width(-1);
@@ -1041,7 +1052,9 @@ export const World = GObject.registerClass({
         }
         if (v.state === 'offline') {
             // Mantiq lives here: when the Stage is not reached the world says so (and why), it never opens the web page
-            l.text = `Mantiq's Stage is not reached${v.reason ? `: ${v.reason}` : ''} · tried again by itself`;
+            // Translators: a line at the top of the screen; {reason} says why (from the system); Stage OS tries again by itself
+            l.text = v.reason ? fmt(_('Mantiq\'s Stage is not reached: {reason} · tried again by itself'), {reason: v.reason})
+                : _('Mantiq\'s Stage is not reached · tried again by itself');
             l.style_class = 'stage-world-mantiq offline';
             l.show();
             const [, w0] = l.get_preferred_width(-1);
@@ -1069,9 +1082,10 @@ export const World = GObject.registerClass({
         }
         if (this.answer?.at !== a.at || this.answer?.say !== a.say) this._answerOpen = false;   // a new answer starts short
         this.answer = a;
-        this._answerAsked.text = a.asked ? (a.wake ? a.asked : `“${a.asked}”`) : '';
+        // Translators: the user's question over Mantiq's answer, in quotation marks; use the language's own marks
+        this._answerAsked.text = a.asked ? (a.wake ? a.asked : fmt(_('“{words}”'), {words: a.asked})) : '';
         this._answerAsked.visible = !!a.asked;
-        this._answerSay.text = a.waiting ? (a.say || 'Mantiq is thinking…') : a.say;
+        this._answerSay.text = a.waiting ? (a.say || _('Mantiq is thinking…')) : a.say;
         this._answerSay.set_style_class_name(`stage-answer-say${a.waiting ? ' waiting' : ''}`);
         this._answerDetails.destroy_all_children();
         for (const d of a.details ?? []) {
@@ -1088,8 +1102,11 @@ export const World = GObject.registerClass({
             const t = new Date(a.at), hm = `${String(t.getHours()).padStart(2, '0')}:${String(t.getMinutes()).padStart(2, '0')}`;
             const esc = x => GLib.markup_escape_text(String(x), -1);
             this._answerChecked.clutter_text.set_markup(a.checked?.length
-                ? `Checked: ${a.checked.map(c => `<span weight="600" foreground="#2E9E5B">${esc(c)}</span>`).join(' · ')} · ${hm}`
-                : `Said ${hm}`);
+                // Translators: under Mantiq's answer: what it checked for it ({what}: a list), and the time ({time}) it
+                // answered
+                ? fmt(esc(_('Checked: {what} · {time}')), {what: a.checked.map(c => `<span weight="600" foreground="#2E9E5B">${esc(c)}</span>`).join(' · '), time: hm})
+                // Translators: under Mantiq's answer: the time ({time}) it answered
+                : fmt(esc(_('Said {time}')), {time: hm}));
             this._answerChecked.show();
         } else this._answerChecked.hide();
         this._answerActions.destroy_all_children();
@@ -1101,13 +1118,14 @@ export const World = GObject.registerClass({
             return b;
         };
         if (!a.waiting) {
-            button('Keep on stage', () => {
+            // Translators: buttons under Mantiq's answer: keep it as a card in the world; show more or less of it
+            button(_('Keep on stage'), () => {
                 try {this._opts.onAnswerKeep?.(a);} catch (e) {console.warn(`stage-world: keep on stage: ${e.message}`);}
                 this.showAnswer(null);
             });
-            if (longer) button(this._answerOpen ? 'Less' : 'Read all', () => {this._answerOpen = !this._answerOpen; this.showAnswer(a);});
+            if (longer) button(this._answerOpen ? _('Less') : _('Read all'), () => {this._answerOpen = !this._answerOpen; this.showAnswer(a);});
         }
-        button('Dismiss', () => this.showAnswer(null), true);
+        button(_('Dismiss'), () => this.showAnswer(null), true);
         this._homePrompt.hide();
         this._answerBox = null;   // a panel over the world: the world keeps its own layout
         this._placeAnswer();
@@ -1166,10 +1184,12 @@ export const World = GObject.registerClass({
     _updateCard() {
         const u = this.primaryStage ? this._opts.stageUpdate?.()?.available : null;
         if (!u || u.quiet) return null;
-        return {id: 'stage-os-update', kind: 'stage-update', title: `Stage OS ${u.version} is available`, eye: 'Stage OS',
-            source: 'Stage OS', status: 'live', state: 'reference', stateLabel: 'update',
-            lines: ['Open the downloaded file to install it.', 'Then log out and back in.'],
-            actions: [{label: 'Download', open: '@stage-update:download'}, {label: 'Not now', open: '@stage-update:skip'}],
+        // Translators: a card for a newer Stage OS; {version} is its number ("1.2.31")
+        return {id: 'stage-os-update', kind: 'stage-update', title: fmt(_('Stage OS {version} is available'), {version: u.version}), eye: 'Stage OS',
+            // Translators: the state of the card for a newer Stage OS, small at its top right
+            source: 'Stage OS', status: 'live', state: 'reference', stateLabel: _('update'),
+            lines: [_('Open the downloaded file to install it.'), _('Then log out and back in.')],
+            actions: [{label: _('Download'), open: '@stage-update:download'}, {label: _('Not now'), open: '@stage-update:skip'}],
             steps: [], size: {w: 560, h: 310}};
     }
 
@@ -1454,19 +1474,20 @@ export const World = GObject.registerClass({
     async openProduct(card) {
         if (!this._opts.readJson) return;
         const id = card.cardId, token = this._loadToken;
-        const data = {...card.data, kind: 'product-detail', fullLines: ['Loading project…']};
+        const data = {...card.data, kind: 'product-detail', fullLines: [_('Loading project…')]};
         card.update(data); this.openCard(card);
         try {
             const a = await this._opts.readJson(`/api/world/about?id=${encodeURIComponent(data.product)}`);
             if (token !== this._loadToken || !this.isOpen || this._expandedCard !== id) return;
-            const lines = [...(a.lines ?? []), ...(a.mail ?? []).map(x => `Mail: ${x.subject || x}`),
-                ...(a.cards ?? []).map(x => `Card: ${x}`), ...(a.promises ?? []).map(x => `Promise: ${x}`)];
+            // Translators: lines in a project's card: an email ({subject}), a card ({title}) and a promise ({words}) of it
+            const lines = [...(a.lines ?? []), ...(a.mail ?? []).map(x => fmt(_('Mail: {subject}'), {subject: x.subject || x})),
+                ...(a.cards ?? []).map(x => fmt(_('Card: {title}'), {title: x})), ...(a.promises ?? []).map(x => fmt(_('Promise: {words}'), {words: x}))];
             this._productDetails ??= new Map();
             this._productDetails.set(id, {...data, fullLines: lines, lines: lines.slice(0, 4)});
         } catch {
             if (token !== this._loadToken || !this.isOpen || this._expandedCard !== id) return;
             this._productDetails ??= new Map();
-            this._productDetails.set(id, {...data, fullLines: ['Project details are not reachable right now.']});
+            this._productDetails.set(id, {...data, fullLines: [_('Project details are not reachable right now.')]});
         }
         const detail = this._productDetails.get(id);
         this.cards.get(id)?.update(detail);

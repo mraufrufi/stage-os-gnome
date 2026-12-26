@@ -4,17 +4,24 @@
 // has (taken once from the first state seen, then changed only by "Keep as usual"); Now shows the watched switches
 // that differ from what the current mode expects, with Set back and Keep as usual. Pure: tested in test/unit.
 
-const onOff = v => (v ? 'on' : 'off');
+import {N_, _, fmt, pgettext} from './i18n.js';
+
+// (the labels are marked here and translated where they are shown; the states are words for Now, made when shown)
+// Translators: a switch's state in Now's "Not usual" (Wi-Fi off · usually on)
+const onOff = v => (v ? pgettext('switch', 'on') : pgettext('switch', 'off'));
+// Translators: the sound's or the microphone's state in Now's "Not usual" (Sound muted · usually on)
+const mutedOn = v => (v ? pgettext('switch', 'muted') : pgettext('switch', 'on'));
 export const KNOBS = {
-    wifi: {label: 'Wi-Fi', show: onOff},
-    airplane: {label: 'Airplane mode', show: onOff},
-    bluetooth: {label: 'Bluetooth', show: onOff},
-    muted: {label: 'Sound', show: v => (v ? 'muted' : 'on')},
-    micMuted: {label: 'Microphone', show: v => (v ? 'muted' : 'on')},
-    power: {label: 'Power mode', show: v => ({'power-saver': 'Power Saver', balanced: 'Balanced',
-        performance: 'Performance'})[v] ?? String(v)},
-    nightLight: {label: 'Night Light', show: onOff},
-    dark: {label: 'Dark style', show: onOff},
+    wifi: {label: N_('Wi-Fi'), show: onOff},
+    airplane: {label: N_('Airplane mode'), show: onOff},
+    bluetooth: {label: N_('Bluetooth'), show: onOff},
+    muted: {label: N_('Sound'), show: mutedOn},
+    micMuted: {label: N_('Microphone'), show: mutedOn},
+    // Translators: GNOME's power modes, as GNOME's quick settings name them
+    power: {label: N_('Power mode'), show: v => ({'power-saver': _('Power Saver'), balanced: _('Balanced'),
+        performance: _('Performance')})[v] ?? String(v)},
+    nightLight: {label: N_('Night Light'), show: onOff},
+    dark: {label: N_('Dark style'), show: onOff},
 };
 export const KNOB_IDS = Object.keys(KNOBS);
 
@@ -53,9 +60,13 @@ export function notUsual(now, usual, mode = {}, {modeLabel = '', nightAuto = fal
         if (v === null || v === undefined) continue;
         if (k === 'nightLight' && nightAuto && !(k in mode)) continue;
         if (v === e[k]) continue;
-        const K = KNOBS[k], byMode = k in mode;
-        out.push({k, label: K.label, now: K.show(v), want: K.show(e[k]), byMode,
-            line: `${K.label} ${K.show(v)} · ${byMode ? `${modeLabel || 'the mode'} has it ${K.show(e[k])}` : `usually ${K.show(e[k])}`}`});
+        const K = KNOBS[k], byMode = k in mode, label = _(K.label), state = K.show(v), want = K.show(e[k]);
+        // Translators: a row in Now's "Not usual": {setting} (Night Light) is {state} (off) though the mode on, {mode}
+        // (Sleep), has it {wanted} (on)
+        const line = byMode ? fmt(_('{setting} {state} · {mode} has it {wanted}'), {setting: label, state, mode: modeLabel || _('the mode'), wanted: want})
+            // Translators: a row in Now's "Not usual": {setting} (Wi-Fi) is {state} (off), and usually {wanted} (on)
+            : fmt(_('{setting} {state} · usually {wanted}'), {setting: label, state, wanted: want});
+        out.push({k, label, now: state, want, byMode, line});
     }
     return out;
 }

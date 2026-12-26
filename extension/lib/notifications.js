@@ -5,8 +5,13 @@
 //
 // item: {id, appId, app, title, body, at (ms), urgency (GNOME's: 0 low, 1 normal, 2 high, 3 critical), unread}
 
-export const IMPORTANCE = ['Low', 'Medium', 'High', 'Urgent'];
-export const SECTIONS = [['needs', 'Needs attention'], ['today', 'Today'], ['week', 'This week'], ['earlier', 'Earlier']];
+import {N_, _, dateText, fmt, ngettext} from './i18n.js';
+
+// (English here: the level's CSS class; the label shown is translated)
+// Translators: a notification's importance, on a small badge in the Notifications panel
+export const IMPORTANCE = [N_('Low'), N_('Medium'), N_('High'), N_('Urgent')];
+// Translators: the Notifications panel's sections
+export const SECTIONS = [['needs', N_('Needs attention')], ['today', N_('Today')], ['week', N_('This week')], ['earlier', N_('Earlier')]];
 const DAY = 86400e3;
 
 const startOfDay = t => {const d = new Date(t); d.setHours(0, 0, 0, 0); return d.getTime();};
@@ -25,13 +30,13 @@ export function timeLabel(at, now = Date.now()) {
     if (!Number.isFinite(at)) return '';
     const d = new Date(at), day0 = startOfDay(now);
     if (at >= day0) return `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`;
-    if (at >= day0 - 6 * DAY) return d.toLocaleDateString('en-GB', {weekday: 'short'});
-    return d.toLocaleDateString('en-GB', {day: 'numeric', month: 'short'});
+    if (at >= day0 - 6 * DAY) return dateText(d, {weekday: 'short'}, x => x.toLocaleDateString('en-GB', {weekday: 'short'}));
+    return dateText(d, {day: 'numeric', month: 'short'}, x => x.toLocaleDateString('en-GB', {day: 'numeric', month: 'short'}));
 }
 
 export const importance = urgency => {
     const i = Math.max(0, Math.min(3, Number.isFinite(urgency) ? urgency : 1));
-    return {label: IMPORTANCE[i], level: IMPORTANCE[i].toLowerCase()};
+    return {label: _(IMPORTANCE[i]), level: IMPORTANCE[i].toLowerCase()};
 };
 
 const oneLine = s => String(s ?? '').replace(/\s+/g, ' ').trim();
@@ -45,12 +50,14 @@ export function notificationView(items, {now = Date.now(), filter = 'all', query
     // the filters: All, then the apps with the most, each with its count
     const byApp = new Map();
     for (const n of list) {
-        const e = byApp.get(n.appId) ?? {id: n.appId, label: n.app || 'App', n: 0, newest: 0};
+        // Translators: a notification from an app with no name
+        const e = byApp.get(n.appId) ?? {id: n.appId, label: n.app || _('App'), n: 0, newest: 0};
         e.n++; e.newest = Math.max(e.newest, n.at ?? 0);
         byApp.set(n.appId, e);
     }
     const apps = [...byApp.values()].sort((a, b) => b.n - a.n || b.newest - a.newest);
-    const chips = [{id: 'all', label: 'All', n: list.length}, ...apps.slice(0, chipsMax).map(({id, label, n}) => ({id, label, n}))];
+    // Translators: the first filter in the Notifications panel: every app's notifications
+    const chips = [{id: 'all', label: _('All'), n: list.length}, ...apps.slice(0, chipsMax).map(({id, label, n}) => ({id, label, n}))];
     if (filter !== 'all' && !byApp.has(filter)) filter = 'all';
     const q = oneLine(query).toLowerCase();
     const shown = list.filter(n => (filter === 'all' || n.appId === filter) &&
@@ -69,7 +76,8 @@ export function notificationView(items, {now = Date.now(), filter = 'all', query
             if (ns.length > 1 && !expanded.has(key) && !q) {
                 const top = ns[0];
                 rows.push({kind: 'group', key, ids: ns.map(n => n.id), appId: top.appId, app: top.app,
-                    title: oneLine(top.title), sub: `${top.app} · ${ns.length - 1} more`, time: timeLabel(top.at, now),
+                    // Translators: under a row of several notifications from one app folded into one
+                    title: oneLine(top.title), sub: fmt(ngettext('{app} · {n} more', '{app} · {n} more', ns.length - 1), {app: top.app, n: ns.length - 1}), time: timeLabel(top.at, now),
                     unread: ns.some(n => n.unread), count: ns.length, ...importance(Math.max(...ns.map(n => n.urgency ?? 1)))});
             } else {
                 for (const n of ns) rows.push({kind: 'one', key: `${key}:${n.id}`, ids: [n.id], appId: n.appId, app: n.app,
@@ -80,7 +88,7 @@ export function notificationView(items, {now = Date.now(), filter = 'all', query
         }
         // Earlier starts folded; a search opens everything it finds
         const open = !!q || (id === 'earlier' ? opened.has(id) : !closed.has(id));
-        return {id, title, n: members.length, open, rows};
+        return {id, title: _(title), n: members.length, open, rows};
     }).filter(s => s.n);
     return {unread, total: list.length, filter, chips, sections, empty: !sections.length};
 }

@@ -20,6 +20,7 @@ import {dayEvents, dayHeading, monthGrid, monthName, monthRange, stepMonth, week
 import {startOfDay} from '../lib/now.js';
 import {BarClock} from '../takeover/items.js';
 import {guard} from '../lib/guard.js';
+import {_, dateText, fmt, pgettext} from '../lib/i18n.js';
 
 const g = fn => guard('now/calendar', fn);
 const addDays = (d, n) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + n);
@@ -36,13 +37,13 @@ export const CalendarButton = GObject.registerClass(
 class StageCalendarButton extends PanelMenu.Button {
     // source: {getEvents(b, e), requestRange(b, e), hasCalendars(), connect(fn) -> disconnect fn}
     _init(wallClock, source) {
-        super._init(0.5, 'Calendar', false);
+        super._init(0.5, _('Calendar'), false);
         this.add_style_class_name('stage-cal-button');
         this.clock = new BarClock(wallClock);
         this.pill = new St.BoxLayout({style_class: 'stage-cal-pill', y_align: Clutter.ActorAlign.CENTER});
         this.pill.add_child(this.clock);
         this.add_child(this.pill);
-        this.accessible_name = 'Calendar';
+        this.accessible_name = _('Calendar');
         this.menu.box.add_style_class_name('stage-cal');
         this.panel = new CalendarPanel(this, source);
         this.menu.box.add_child(this.panel);
@@ -54,7 +55,7 @@ class StageCalendarButton extends PanelMenu.Button {
 const CalendarPanel = GObject.registerClass(
 class StageCalendarPanel extends St.BoxLayout {
     _init(button, source) {
-        super._init({style_class: 'stage-cal-panel', ...VERTICAL, accessible_name: 'Calendar'});
+        super._init({style_class: 'stage-cal-panel', ...VERTICAL, accessible_name: _('Calendar')});
         this._button = button;
         this.source = source;
         this.now = () => new Date();     // tests set the day
@@ -74,10 +75,10 @@ class StageCalendarPanel extends St.BoxLayout {
             b.connect('clicked', g(() => this.step(by)));
             return b;
         };
-        this.prev = arrow('Previous month', 'go-previous-symbolic', -1);
+        this.prev = arrow(_('Previous month'), 'go-previous-symbolic', -1);
         this.month = new St.Button({style_class: 'stage-cal-month', can_focus: true, label: ''});
         this.month.connect('clicked', g(() => this.today()));
-        this.next = arrow('Next month', 'go-next-symbolic', 1);
+        this.next = arrow(_('Next month'), 'go-next-symbolic', 1);
         for (const a of [this.prev, this.month, this.next]) nav.add_child(a);
         head.add_child(nav);
         this.add_child(head);
@@ -91,23 +92,25 @@ class StageCalendarPanel extends St.BoxLayout {
         this.add_child(this.dayCaption);
         this.list = new St.BoxLayout({style_class: 'stage-cal-list', ...VERTICAL});
         this.add_child(this.list);
-        this.tomorrowCaption = new St.Label({style_class: 'stage-cal-caption', text: 'TOMORROW'});
+        // Translators: the caption over tomorrow's events in the calendar, in capitals where the language has them
+        this.tomorrowCaption = new St.Label({style_class: 'stage-cal-caption', text: _('TOMORROW')});
         this.add_child(this.tomorrowCaption);
         this.tomorrow = new St.BoxLayout({style_class: 'stage-cal-list tomorrow', ...VERTICAL});
         this.add_child(this.tomorrow);
 
         this.noCalendars = new St.Label({style_class: 'stage-cal-none',
-            text: 'Add Google, Microsoft or Nextcloud in Online Accounts, and their events show here.'});
+            text: _('Add Google, Microsoft or Nextcloud in Online Accounts, and their events show here.')});
         this.noCalendars.clutter_text.line_wrap = true;
         this.noCalendars.clutter_text.line_wrap_mode = Pango.WrapMode.WORD_CHAR;
         this.add_child(this.noCalendars);
 
         const foot = new St.BoxLayout({style_class: 'stage-cal-foot'});
         this.openButton = new St.Button({style_class: 'stage-cal-open', can_focus: true, x_expand: true,
-            label: 'Open Calendar'});
+            label: _('Open Calendar')});
         this.openButton.connect('clicked', g(() => this.openCalendar()));
         this.accountsButton = new St.Button({style_class: 'stage-cal-open', can_focus: true, x_expand: true,
-            label: 'Online Accounts'});
+            // Translators: the button that opens GNOME Settings' Online Accounts (GNOME's own name for it)
+            label: _('Online Accounts')});
         this.accountsButton.connect('clicked', g(() => this.openAccounts()));
         foot.add_child(this.openButton);
         foot.add_child(this.accountsButton);
@@ -172,9 +175,12 @@ class StageCalendarPanel extends St.BoxLayout {
         const events = has ? this.source.getEvents(from, to) : [];
 
         this.weekday.text = weekdayName(now);
-        this.date.text = `${now.getDate()} ${monthName(now.getMonth())} ${now.getFullYear()}`;
-        this.month.label = year === now.getFullYear() ? monthName(month) : `${monthName(month)} ${year}`;
-        this.month.accessible_name = `${this.month.label}: back to today`;
+        this.date.text = dateText(now, {day: 'numeric', month: 'long', year: 'numeric'},
+            d => `${d.getDate()} ${monthName(d.getMonth())} ${d.getFullYear()}`);
+        this.month.label = year === now.getFullYear() ? monthName(month)
+            : dateText(new Date(year, month, 1), {month: 'long', year: 'numeric'}, () => `${monthName(month)} ${year}`);
+        // Translators: the month's button over the calendar (a click goes back to today); {month} is like December
+        this.month.accessible_name = fmt(_('{month}: back to today'), {month: this.month.label});
 
         this.grid.destroy_all_children();
         weekdayLetters(this.firstDay).forEach((l, i) =>
@@ -187,7 +193,8 @@ class StageCalendarPanel extends St.BoxLayout {
             const cls = ['stage-cal-day', c.other ? 'other' : '', c.today ? 'today' : '', c.selected ? 'picked' : '']
                 .filter(Boolean).join(' ');
             const b = new St.Button({style_class: cls, can_focus: true, x_expand: true,
-                accessible_name: c.label + (c.dot ? ', has events' : '')});
+                // Translators: a day in the calendar's month, {day} like Tuesday 22 December
+                accessible_name: c.dot ? fmt(_('{day}, has events'), {day: c.label}) : c.label});
             const box = new St.BoxLayout({...VERTICAL, x_align: Clutter.ActorAlign.CENTER});
             box.add_child(new St.Label({text: `${c.n}`, style_class: 'stage-cal-num', x_align: Clutter.ActorAlign.CENTER}));
             box.add_child(new St.Widget({style_class: `stage-cal-dot${c.dot ? '' : ' none'}`,
@@ -207,7 +214,7 @@ class StageCalendarPanel extends St.BoxLayout {
         this.dayCaption.visible = this.list.visible = has;
         const shown = has ? fill(this.list, this.selected) : [];
         if (has && !shown.length)
-            this.list.add_child(new St.Label({text: 'Nothing on the calendar', style_class: 'stage-cal-empty'}));
+            this.list.add_child(new St.Label({text: _('Nothing on the calendar'), style_class: 'stage-cal-empty'}));
         const isToday = +this.selected === +today;
         const next = has && isToday ? fill(this.tomorrow, tomorrow) : [];
         this.tomorrowCaption.visible = this.tomorrow.visible = next.length > 0;
@@ -220,7 +227,8 @@ class StageCalendarPanel extends St.BoxLayout {
 
     _event(e) {
         const row = new St.Button({style_class: `stage-cal-event${e.now ? ' now' : ''}${e.past ? ' past' : ''}`,
-            can_focus: true, x_expand: true, accessible_name: `${e.time}, ${e.summary}${e.now ? ', now' : ''}`});
+            // Translators: an event in the calendar's list that is happening at this moment: {time}, {event} (its title)
+            can_focus: true, x_expand: true, accessible_name: e.now ? fmt(_('{time}, {event}, now'), {time: e.time, event: e.summary}) : `${e.time}, ${e.summary}`});
         const box = new St.BoxLayout({x_expand: true});
         box.add_child(new St.Widget({style_class: 'stage-cal-mark', y_expand: true}));
         box.add_child(new St.Label({text: e.time, style_class: 'stage-cal-time', y_align: Clutter.ActorAlign.CENTER}));
@@ -228,7 +236,8 @@ class StageCalendarPanel extends St.BoxLayout {
             y_align: Clutter.ActorAlign.CENTER});
         title.clutter_text.ellipsize = Pango.EllipsizeMode.END;
         box.add_child(title);
-        if (e.now) box.add_child(new St.Label({text: 'now', style_class: 'stage-cal-now', y_align: Clutter.ActorAlign.CENTER}));
+        // Translators: beside an event in the calendar that is happening at this moment
+        if (e.now) box.add_child(new St.Label({text: pgettext('event', 'now'), style_class: 'stage-cal-now', y_align: Clutter.ActorAlign.CENTER}));
         row.set_child(box);
         row.connect('clicked', g(() => this.openCalendar()));
         return row;

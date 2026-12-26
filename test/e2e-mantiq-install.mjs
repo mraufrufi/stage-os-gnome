@@ -262,6 +262,17 @@ try {
         const t = await sh(`return {texts: texts(P._body), line: I.state.line, posted: E._stage.posted.filter(p => p.path === '/api/update/ticket').length}`);
         assert(t.line === 'Mantiq is updated to 1.1.0.' && t.texts.includes('Mantiq is updated to 1.1.0.') && !t.texts.includes('Update Mantiq to 1.1.0') && t.posted === 2, JSON.stringify(t));
         S.screenshot('mantiq-update-done');
+        // a newer Mantiq after that one, in the same session: offered again at once (22 Dec: hidden until a relogin)
+        fake.json['/api/licence'] = {...lic, update: {version: '1.2.0', current: '1.1.0'}};
+        fake.event('licence', {});
+        try {await S.waitFor(async () => (await sh(`return texts(P._body)`)).includes('Update Mantiq to 1.2.0'), {timeout: 15000, what: 'the next Update button'});}
+        catch (e) {throw new Error(e.message + ' ' + JSON.stringify(await sh(`return {upd: E._mantiq.update, ph: I.state.phase, u: P._opts.mantiqUpdate?.()?.running, t: texts(P._body).slice(0, 6)}`)));}
+        const t2 = await sh(`return texts(P._body)`);
+        assert(t2.includes('Mantiq 1.2.0 is ready') && t2.some(x => /You have 1\.1\.0\./.test(x)) && !t2.includes('Mantiq is updated to 1.1.0.'), JSON.stringify(t2));
+        S.screenshot('mantiq-update-next');
+        fake.json['/api/licence'] = lic;
+        fake.event('licence', {});
+        await S.waitFor(async () => !(await sh(`return texts(P._body)`)).includes('Update Mantiq to 1.2.0'), {timeout: 15000, what: 'the offer gone'});
     });
 
     await check('Mantiq stops answering: after two minutes Settings › Mantiq says so and offers Reinstall with the key; Mantiq\'s sections come back after', async () => {

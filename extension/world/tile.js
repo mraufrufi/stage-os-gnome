@@ -9,6 +9,7 @@ import St from 'gi://St';
 import {move} from '../motion.js';
 import {ZoomLabel} from './zoom-label.js';
 import {guard} from '../lib/guard.js';
+import {_} from '../lib/i18n.js';
 
 const ICON_SIZE = 36;
 const CLOSE_SIZE = 44;   // world units: about 30 px at Home   // world units; the tile is seen at about a third of this on the home view
@@ -55,7 +56,7 @@ export const Tile = GObject.registerClass({
         // so a click in that corner otherwise reaches the tile. The world leaves its click alone (stageOwnInput).
         // It asks the window to close as its own close button would, so an app with unsaved work can ask first.
         this._close = new St.Button({style_class: 'stage-tile-close', reactive: true, can_focus: false, visible: false,
-            accessible_name: 'Close window'});
+            accessible_name: _('Close window')});
         this._close.stageOwnInput = true;
         this._close.set_child(new ZoomLabel({text: '×', style_class: 'stage-tile-close-mark', x_align: Clutter.ActorAlign.CENTER, y_align: Clutter.ActorAlign.CENTER}));
         this._close.connect('clicked', guard('world/tile', () => this.metaWindow?.delete(global.get_current_time())));

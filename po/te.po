@@ -1,0 +1,5169 @@
+# Stage OS in te.
+# Copyright (C) 2026 Invoxity Inc.
+# This file is distributed under the same licence as Stage OS (GPL-3.0-or-later).
+msgid ""
+msgstr ""
+"Project-Id-Version: stage-world\n"
+"Language: te\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: extension/apps/corner.js:40
+msgid "Stage: the world"
+msgstr "Stage: ప్రపంచం"
+
+#: extension/apps/devices.js:52
+#, stage-format
+msgid "Eject {name} safely"
+msgstr "{name}ను సురక్షితంగా తీసివేయండి"
+
+#: extension/apps/devices.js:67
+#, stage-format
+msgid "Open {name} in Files"
+msgstr "{name}ను ఫైళ్ళలో తెరవండి"
+
+#: extension/apps/devices.js:74 extension/apps/devices.js:79
+msgid "Drives"
+msgstr "డ్రైవ్‌లు"
+
+#: extension/apps/devices.js:83
+msgid "Click a drive to open it in Files"
+msgstr "డ్రైవ్‌ను ఫైళ్ళలో తెరవడానికి దాన్ని నొక్కండి"
+
+#: extension/apps/devices.js:158
+#, stage-format
+msgid "Drives: {names}"
+msgstr "డ్రైవ్‌లు: {names}"
+
+#: extension/apps/devices.js:179
+#, stage-format
+msgid "{size} free"
+msgstr "{size} ఖాళీ"
+
+#: extension/apps/devices.js:196
+#, stage-format
+msgid "{name} can be unplugged"
+msgstr "{name}ను ఇప్పుడు తీసివేయవచ్చు"
+
+#: extension/apps/devices.js:200
+#, stage-format
+msgid "{name} is still in use: {reason}"
+msgstr "{name} ఇంకా వాడుకలో ఉంది: {reason}"
+
+#: extension/apps/devices.js:201
+#, stage-format
+msgid "{name} was not ejected"
+msgstr "{name} తీసివేయబడలేదు"
+
+#. Settings: what a three-finger swipe does: open Applications, Now (Stage OS's panel), the notifications, or nothing
+#: extension/apps/library.js:31 extension/lib/gestures.js:20 extension/lib/settings.js:17 extension/lib/tools.js:113 extension/world/world.js:319 extension/world/world.js:778
+msgid "Applications"
+msgstr "అనువర్తనాలు"
+
+#: extension/apps/library.js:33
+msgid "Find an app, a file or a setting"
+msgstr "అనువర్తనం, ఫైల్ లేదా అమరికను వెతకండి"
+
+#. the hint at the foot of Applications; Enter is the key on the keyboard
+#: extension/apps/library.js:51
+msgid "Type to search · Enter to open"
+msgstr "వెతకడానికి టైప్ చేయండి · తెరవడానికి Enter"
+
+#: extension/apps/library.js:106
+#, stage-format
+msgid "{n} application"
+msgid_plural "{n} applications"
+msgstr[0] "{n} అనువర్తనం"
+msgstr[1] "{n} అనువర్తనాలు"
+
+#: extension/apps/library.js:149
+#, stage-format
+msgid "Category: {name}"
+msgstr "వర్గం: {name}"
+
+#: extension/apps/library.js:181
+#, stage-format
+msgid "Options for {app}"
+msgstr "{app} కోసం ఎంపికలు"
+
+#: extension/apps/library.js:203
+msgid "Grid view"
+msgstr "గ్రిడ్ వీక్షణ"
+
+#: extension/apps/library.js:203
+msgid "List view"
+msgstr "జాబితా వీక్షణ"
+
+#: extension/apps/library.js:209
+msgid "No apps here yet."
+msgstr "ఇక్కడ ఇంకా అనువర్తనాలు లేవు."
+
+#. a heading in Applications: the apps that have windows open now
+#: extension/apps/library.js:231 extension/lib/app-library.js:20
+msgid "Running"
+msgstr "నడుస్తున్నవి"
+
+#. under Running in Applications: "3 apps · 5 windows"; {apps} and {windows} are the two counts
+#: extension/apps/library.js:234
+#, stage-format
+msgid "{apps} · {windows}"
+msgstr "{apps} · {windows}"
+
+#. under Running in Applications: "3 apps · 5 windows"; {apps} and {windows} are the two counts
+#: extension/apps/library.js:234 extension/windows/magnetic.js:248 extension/windows/magnetic.js:339 extension/windows/magnetic.js:424
+#, stage-format
+msgid "{n} app"
+msgid_plural "{n} apps"
+msgstr[0] "{n} యాప్"
+msgstr[1] "{n} యాప్‌లు"
+
+#: extension/apps/library.js:235
+#, stage-format
+msgid "{n} window"
+msgid_plural "{n} windows"
+msgstr[0] "{n} విండో"
+msgstr[1] "{n} విండోలు"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18 extension/lib/composer.js:212 extension/world/settings-panel.js:1218
+msgid "Apps"
+msgstr "యాప్‌లు"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18 extension/lib/composer.js:214
+msgid "Files"
+msgstr "ఫైళ్ళు"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18 extension/lib/apps.js:23 extension/lib/composer.js:214 extension/now/notifications.js:142 extension/world/settings-panel.js:134 extension/world/topbar.js:77
+msgid "Settings"
+msgstr "అమరికలు"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18
+msgid "Ask Mantiq"
+msgstr "Mantiqను అడగండి"
+
+#. under an app found in Applications; {when} is "today 14:05", "Monday 14:05", "5 Nov"
+#: extension/apps/search.js:115
+#, stage-format
+msgid "last opened {when}"
+msgstr "చివరిగా తెరిచింది {when}"
+
+#: extension/apps/search.js:122
+msgid "opens GNOME Settings at that page"
+msgstr "GNOME అమరికలను ఆ పేజీలో తెరుస్తుంది"
+
+#. the last search result in Applications: {words} are the words typed, sent to Mantiq
+#: extension/apps/search.js:127
+#, stage-format
+msgid "“{words}” → ask Mantiq"
+msgstr "“{words}” → Mantiqను అడగండి"
+
+#: extension/apps/search.js:128
+msgid "for anything that is not an app, a file or a setting"
+msgstr "యాప్, ఫైల్ లేదా అమరిక కాని దేనికైనా"
+
+#: extension/apps/widgets.js:118
+#, stage-format
+msgid "{group}: {name}"
+msgstr "{group}: {name}"
+
+#. keys on the keyboard, shown on the chosen search result (Tab asks Mantiq, Enter opens)
+#: extension/apps/widgets.js:140
+msgid "Tab"
+msgstr "Tab"
+
+#. keys on the keyboard, shown on the chosen search result (Tab asks Mantiq, Enter opens)
+#: extension/apps/widgets.js:140 extension/composer/composer.js:40 extension/composer/composer.js:40 extension/composer/composer.js:915
+msgid "Enter"
+msgstr "Enter"
+
+#. a menu item on an app: open it (a verb)
+#: extension/apps/widgets.js:205 extension/lib/cardtools.js:74 extension/now/update-bar.js:75 extension/world/card.js:281 extension/world/settings-panel.js:1392
+msgid "Open"
+msgstr "తెరువు"
+
+#: extension/apps/widgets.js:206
+msgid "Open a new window"
+msgstr "కొత్త విండో తెరువు"
+
+#. menu items on an app: take it off the bar, put it on the bar (verbs)
+#: extension/apps/widgets.js:208 extension/takeover/items.js:230
+msgid "Unpin"
+msgstr "పిన్ తీసివేయి"
+
+#. menu items on an app: take it off the bar, put it on the bar (verbs)
+#: extension/apps/widgets.js:208 extension/takeover/items.js:230
+msgid "Pin"
+msgstr "పిన్ చేయి"
+
+#: extension/apps/widgets.js:209
+msgid "Move to another group"
+msgstr "వేరే సమూహానికి తరలించు"
+
+#: extension/apps/widgets.js:216
+msgid "Remove…"
+msgstr "తొలగించు…"
+
+#: extension/apps/widgets.js:230
+msgid "Stage OS never removes software itself. App Center opens on its page, where Ubuntu asks for your password."
+msgstr "Stage OS తనంతట తానే ఎప్పుడూ సాఫ్ట్‌వేర్‌ను తొలగించదు. App Center దాని పేజీలో తెరుచుకుంటుంది, అక్కడ Ubuntu మీ సంకేతపదం అడుగుతుంది."
+
+#: extension/apps/widgets.js:231
+msgid "Stage OS never removes software itself. Its own uninstaller opens."
+msgstr "Stage OS తనంతట తానే ఎప్పుడూ సాఫ్ట్‌వేర్‌ను తొలగించదు. దాని సొంత అన్‌ఇన్‌స్టాలర్ తెరుచుకుంటుంది."
+
+#: extension/apps/widgets.js:232
+msgid "Stage OS never removes software itself. It is your own entry: Files opens its folder, so you can remove it there."
+msgstr "Stage OS తనంతట తానే ఎప్పుడూ సాఫ్ట్‌వేర్‌ను తొలగించదు. ఇది మీ సొంత ఎంట్రీ: ఫైళ్ళు దాని సంచయాన్ని తెరుస్తుంది, అక్కడ మీరు తొలగించవచ్చు."
+
+#: extension/apps/widgets.js:233
+#, stage-format
+msgid "Remove {app}?"
+msgstr "{app}ను తొలగించాలా?"
+
+#. a decision's button: not yet (the decision waits)
+#: extension/apps/widgets.js:236 extension/lib/decisions.js:25 extension/lib/stagecards.js:225 extension/world/world.js:1192
+msgid "Not now"
+msgstr "ఇప్పుడు కాదు"
+
+#: extension/apps/widgets.js:237
+msgid "Open App Center"
+msgstr "App Center తెరువు"
+
+#: extension/apps/widgets.js:237
+msgid "Open its uninstaller"
+msgstr "దాని అన్‌ఇన్‌స్టాలర్ తెరువు"
+
+#: extension/apps/widgets.js:238
+msgid "Show in Files"
+msgstr "ఫైళ్ళలో చూపు"
+
+#. shown on hover over the hand in the top bar: how many things wait for the user
+#: extension/chip.js:138
+#, stage-format
+msgid "{n} needs you"
+msgid_plural "{n} need you"
+msgstr[0] "{n} మీ కోసం వేచి ఉంది"
+msgstr[1] "{n} మీ కోసం వేచి ఉన్నాయి"
+
+#. the Mantiq chip for screen readers; {name} is "Mantiq" or what Mantiq is doing, {n} how many things wait for the user (English says "need you" for one too)
+#: extension/chip.js:143
+#, stage-format
+msgid "{name}, {n} need you. Open the Stage"
+msgid_plural "{name}, {n} need you. Open the Stage"
+msgstr[0] "{name}, {n} మీ కోసం వేచి ఉంది. Stage తెరవండి"
+msgstr[1] "{name}, {n} మీ కోసం వేచి ఉన్నాయి. Stage తెరవండి"
+
+#: extension/chip.js:144
+#, stage-format
+msgid "{name}. Open the Stage"
+msgstr "{name}. Stage తెరవండి"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "send"
+msgstr "పంపు"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "Shift"
+msgstr "Shift"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "new line"
+msgstr "కొత్త వరుస"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40 extension/lib/tools.js:114
+msgid "Esc"
+msgstr "Esc"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "back out"
+msgstr "వెనక్కి"
+
+#. the key hints under Mantiq's panel: drag or scroll (with the mouse) moves the panel's words
+#: extension/composer/composer.js:42
+msgid "drag"
+msgstr "లాగు"
+
+#. the key hints under Mantiq's panel: drag or scroll (with the mouse) moves the panel's words
+#: extension/composer/composer.js:42
+msgid "scroll"
+msgstr "స్క్రోల్"
+
+#. the key hints under Mantiq's panel: drag or scroll (with the mouse) moves the panel's words
+#: extension/composer/composer.js:42
+msgid "move"
+msgstr "కదుపు"
+
+#: extension/composer/composer.js:189 extension/composer/composer.js:369 extension/takeover/items.js:333
+msgid "Attach a picture or file for Mantiq"
+msgstr "Mantiq కోసం చిత్రం లేదా ఫైల్ జత చేయండి"
+
+#: extension/composer/composer.js:190 extension/composer/composer.js:371 extension/takeover/items.js:334
+msgid "Talk to Mantiq"
+msgstr "Mantiqతో మాట్లాడండి"
+
+#: extension/composer/composer.js:220
+msgid "Cancel: nothing is sent"
+msgstr "రద్దు చేయి: ఏమీ పంపబడదు"
+
+#. the button that ends the recording and sends what was heard to Mantiq
+#: extension/composer/composer.js:226
+msgid "Done"
+msgstr "పూర్తయింది"
+
+#: extension/composer/composer.js:228
+msgid "Done: send what was heard to Mantiq"
+msgstr "పూర్తయింది: విన్నదాన్ని Mantiqకు పంపు"
+
+#: extension/composer/composer.js:239
+msgid "Listening…"
+msgstr "వింటోంది…"
+
+#. the button that stops the microphone
+#: extension/composer/composer.js:353 extension/lib/focus.js:139 extension/world/settings-panel.js:479 extension/world/settings-panel.js:550
+msgid "Stop"
+msgstr "ఆపు"
+
+#: extension/composer/composer.js:354
+msgid "Stop listening"
+msgstr "వినడం ఆపు"
+
+#. the button that sends the words to Mantiq
+#: extension/composer/composer.js:389
+msgid "Send"
+msgstr "పంపు"
+
+#: extension/composer/composer.js:443
+msgid "I did not hear anything. Tap the mic and try again."
+msgstr "నాకు ఏమీ వినిపించలేదు. మైక్ నొక్కి మళ్ళీ ప్రయత్నించండి."
+
+#. Mantiq's panel while the microphone is on
+#: extension/composer/composer.js:479
+msgid "Listening"
+msgstr "వింటోంది"
+
+#: extension/composer/composer.js:480
+msgid "Mantiq is writing down what you say"
+msgstr "మీరు చెప్పేది Mantiq రాస్తోంది"
+
+#: extension/composer/composer.js:481
+msgid "The Stage is not reached: your words wait here"
+msgstr "Stage అందడం లేదు: మీ మాటలు ఇక్కడ వేచి ఉంటాయి"
+
+#: extension/composer/composer.js:482
+msgid "Enter sends it to Mantiq"
+msgstr "Enter దాన్ని Mantiqకు పంపుతుంది"
+
+#: extension/composer/composer.js:482
+msgid "ready · type, or tap the mic"
+msgstr "సిద్ధం · టైప్ చేయండి, లేదా మైక్ నొక్కండి"
+
+#. a heading over the questions asked before (shown in capitals)
+#: extension/composer/composer.js:502 extension/lib/notifications.js:14 extension/lib/topbar.js:89
+msgid "Earlier"
+msgstr "ఇంతకుముందు"
+
+#: extension/composer/composer.js:508
+#, stage-format
+msgid "Earlier: {question}"
+msgstr "ఇంతకుముందు: {question}"
+
+#: extension/composer/composer.js:686
+msgid "Type anywhere, or tap the mic"
+msgstr "ఎక్కడైనా టైప్ చేయండి, లేదా మైక్ నొక్కండి"
+
+#. a result's name for screen readers: its group (Apps, Files, …) and its words
+#: extension/composer/composer.js:901
+#, stage-format
+msgid "{group}: {label}"
+msgstr "{group}: {label}"
+
+#: extension/composer/composer.js:989 extension/world/settings-panel.js:1572
+#, stage-format
+msgid "Remove {name}"
+msgstr "{name}ను తొలగించు"
+
+#: extension/composer/composer.js:996
+msgid "Say something about it, or press Enter to send"
+msgstr "దాని గురించి ఏదైనా చెప్పండి, లేదా పంపడానికి Enter నొక్కండి"
+
+#. a message on screen: {value} (a calculator's answer) is on the clipboard
+#: extension/composer/composer.js:1096
+#, stage-format
+msgid "Copied {value}"
+msgstr "{value} నకలు చేయబడింది"
+
+#: extension/composer/composer.js:1103
+msgid "Your question is copied: paste it in the Stage"
+msgstr "మీ ప్రశ్న నకలు చేయబడింది: దాన్ని Stageలో అతికించండి"
+
+#: extension/composer/composer.js:1173 extension/takeover/items.js:326 extension/takeover/items.js:343
+msgid "Ask Mantiq, or search apps and files"
+msgstr "Mantiqను అడగండి, లేదా యాప్‌లు, ఫైళ్ళు వెతకండి"
+
+#: extension/composer/composer.js:1173 extension/takeover/items.js:343
+msgid "Search apps and files"
+msgstr "యాప్‌లు, ఫైళ్ళు వెతకండి"
+
+#. the hint in the search field; typing ? shows the help
+#: extension/composer/composer.js:1178
+msgid "Search apps, files, settings, or ask Mantiq  ( ? for help )"
+msgstr "యాప్‌లు, ఫైళ్ళు, అమరికలు వెతకండి, లేదా Mantiqను అడగండి  ( సహాయానికి ? )"
+
+#. the hint in the search field; typing ? shows the help
+#: extension/composer/composer.js:1178
+msgid "Search apps, files and settings  ( ? for help )"
+msgstr "యాప్‌లు, ఫైళ్ళు, అమరికలు వెతకండి  ( సహాయానికి ? )"
+
+#. the title of a reminder's notification when the reminder has none of its own
+#: extension/extension.js:110 extension/extension.js:688 extension/lib/stagecards.js:130
+msgid "Reminder"
+msgstr "రిమైండర్"
+
+#: extension/extension.js:210
+#, stage-format
+msgid "Updating Mantiq · {progress}%"
+msgstr "Mantiq నవీకరించబడుతోంది · {progress}%"
+
+#: extension/extension.js:210
+#, stage-format
+msgid "Installing Mantiq · {progress}%"
+msgstr "Mantiq స్థాపించబడుతోంది · {progress}%"
+
+#: extension/extension.js:584
+msgid "Mantiq did not take that answer. Try again on its page."
+msgstr "Mantiq ఆ సమాధానాన్ని తీసుకోలేదు. దాని పేజీలో మళ్ళీ ప్రయత్నించండి."
+
+#: extension/extension.js:584 extension/extension.js:593
+msgid "Mantiq's Stage is not reached. Try again in a moment."
+msgstr "Mantiq Stage అందడం లేదు. కాసేపట్లో మళ్ళీ ప్రయత్నించండి."
+
+#: extension/extension.js:593
+msgid "Mantiq did not take that. Try again on its page."
+msgstr "Mantiq దాన్ని తీసుకోలేదు. దాని పేజీలో మళ్ళీ ప్రయత్నించండి."
+
+#: extension/extension.js:661
+#, stage-format
+msgid "Could not open: {reason}"
+msgstr "తెరవలేకపోయింది: {reason}"
+
+#. stands for a card with no title, in "Removed “the card”"
+#: extension/extension.js:669
+msgid "the card"
+msgstr "కార్డు"
+
+#: extension/extension.js:672
+#, stage-format
+msgid "Removed “{title}”"
+msgstr "“{title}” తొలగించబడింది"
+
+#: extension/extension.js:672
+msgid "Undo"
+msgstr "రద్దుచేయి"
+
+#: extension/extension.js:676 extension/extension.js:843
+msgid "The Stage did not take it. Try again in a moment."
+msgstr "Stage దాన్ని తీసుకోలేదు. కాసేపట్లో మళ్ళీ ప్రయత్నించండి."
+
+#: extension/extension.js:829
+#, stage-format
+msgid "Not sent: Mantiq's Stage is not reached ({reason}). It is tried again by itself."
+msgstr "పంపబడలేదు: Mantiq Stage అందడం లేదు ({reason}). అదే మళ్ళీ ప్రయత్నిస్తుంది."
+
+#: extension/extension.js:829
+msgid "no answer"
+msgstr "సమాధానం లేదు"
+
+#: extension/extension.js:884
+msgid "Mantiq answered"
+msgstr "Mantiq సమాధానం ఇచ్చింది"
+
+#: extension/extension.js:898
+msgid "Listening… press the mic again to send"
+msgstr "వింటోంది… పంపడానికి మైక్‌ను మళ్ళీ నొక్కండి"
+
+#: extension/extension.js:913
+msgid "I did not hear anything."
+msgstr "నాకు ఏమీ వినిపించలేదు."
+
+#. the focus chip's name for screen readers: {mode} is the mode, {n} the notifications held back
+#: extension/focus/focus.js:45
+#, stage-format
+msgid "{mode}: {n} held back. Click to end"
+msgid_plural "{mode}: {n} held back. Click to end"
+msgstr[0] "{mode}: {n} ఆపి ఉంచబడింది. ముగించడానికి నొక్కండి"
+msgstr[1] "{mode}: {n} ఆపి ఉంచబడ్డాయి. ముగించడానికి నొక్కండి"
+
+#: extension/focus/focus.js:46
+#, stage-format
+msgid "{mode}. Click to end"
+msgstr "{mode}. ముగించడానికి నొక్కండి"
+
+#: extension/focus/focus.js:288 extension/focus/privacy.js:31 extension/lib/sound.js:19
+msgid "An app"
+msgstr "ఒక యాప్"
+
+#. the name focus modes' notifications come from
+#: extension/focus/focus.js:295
+msgid "Focus"
+msgstr "ఫోకస్"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/focus/privacy.js:76 extension/world/settings-panel.js:162 extension/world/settings-panel.js:1660
+msgid "Privacy"
+msgstr "గోప్యత"
+
+#. the privacy lights' name for screen readers: {uses} is "Microphone, Firefox; Camera, In use"
+#: extension/focus/privacy.js:96
+#, stage-format
+msgid "In use: {uses}"
+msgstr "వాడుకలో: {uses}"
+
+#: extension/focus/privacy.js:119
+msgid "In use now"
+msgstr "ఇప్పుడు వాడుకలో"
+
+#. a Stop button in Now's Happening now, read out: {action} (Stop) and {what} (Camera in use)
+#: extension/focus/privacy.js:133 extension/now/inuse.js:64
+#, stage-format
+msgid "{action}: {what}"
+msgstr "{action}: {what}"
+
+#: extension/focus/privacy.js:141
+msgid "Close the app to stop"
+msgstr "ఆపడానికి యాప్‌ను మూసివేయండి"
+
+#. the mode selector's name for no focus mode (banners as usual)
+#: extension/focus/row.js:16 extension/focus/row.js:29 extension/now/now.js:192
+msgid "Normal"
+msgstr "సాధారణం"
+
+#: extension/focus/row.js:40
+msgid "Choose a mode"
+msgstr "ఒక మోడ్ ఎంచుకోండి"
+
+#: extension/focus/row.js:52
+#, stage-format
+msgid "Mode: {mode}. {detail}"
+msgstr "మోడ్: {mode}. {detail}"
+
+#: extension/focus/row.js:68
+#, stage-format
+msgid "Current mode: {mode}. Choose a mode"
+msgstr "ప్రస్తుత మోడ్: {mode}. ఒక మోడ్ ఎంచుకోండి"
+
+#: extension/lib/accent.js:11
+msgid "Amber"
+msgstr "ఆంబర్"
+
+#: extension/lib/accent.js:12
+msgid "Blue"
+msgstr "నీలం"
+
+#: extension/lib/accent.js:13
+msgid "Green"
+msgstr "ఆకుపచ్చ"
+
+#: extension/lib/accent.js:14
+msgid "Violet"
+msgstr "వంగపూవు"
+
+#: extension/lib/accent.js:15
+msgid "Pink"
+msgstr "గులాబీ"
+
+#: extension/lib/accent.js:16
+msgid "Teal"
+msgstr "టీల్"
+
+#. groups of apps in Applications: apps for work (office, development), and pictures, sound and video
+#: extension/lib/app-library.js:8 extension/lib/focus.js:20 extension/now/now.js:192
+msgid "Work"
+msgstr "పని"
+
+#. groups of apps in Applications: apps for work (office, development), and pictures, sound and video
+#: extension/lib/app-library.js:8
+msgid "Media"
+msgstr "మీడియా"
+
+#: extension/lib/app-library.js:16 extension/lib/tools.js:138
+msgid "All apps"
+msgstr "అన్ని యాప్‌లు"
+
+#. a group in Applications: the apps pinned to the bar
+#: extension/lib/app-library.js:18 extension/lib/app-library.js:41
+msgid "Pinned"
+msgstr "పిన్ చేసినవి"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "For now"
+msgstr "ఇప్పటికి"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "Most used this week"
+msgstr "ఈ వారం ఎక్కువగా వాడినవి"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "New today"
+msgstr "ఈరోజు కొత్తవి"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "Quiet"
+msgstr "వాడనివి"
+
+#. in Applications, the heading over the apps that are not pinned
+#: extension/lib/app-library.js:44
+msgid "More apps"
+msgstr "మరిన్ని యాప్‌లు"
+
+#. the name of an app's place in the world when neither the app nor its window has a name
+#: extension/lib/appplaces.js:14 extension/windows/application-places.js:35 extension/world/world.js:715
+msgid "Application"
+msgstr "అనువర్తనం"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Development"
+msgstr "అభివృద్ధి"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Internet"
+msgstr "అంతర్జాలం"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Trading"
+msgstr "ట్రేడింగ్"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Office"
+msgstr "కార్యాలయం"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Graphics"
+msgstr "గ్రాఫిక్స్"
+
+#: extension/lib/apps.js:23
+msgid "Sound & Video"
+msgstr "శబ్దం & వీడియో"
+
+#: extension/lib/apps.js:23
+msgid "Games"
+msgstr "ఆటలు"
+
+#: extension/lib/apps.js:23
+msgid "Education"
+msgstr "విద్య"
+
+#: extension/lib/apps.js:23
+msgid "Utilities"
+msgstr "ఉపకరణాలు"
+
+#. a place in the world for this computer (its system monitor card); the card's title
+#: extension/lib/apps.js:23 extension/lib/focus.js:114 extension/lib/tools.js:138 extension/lib/tools.js:139 extension/lib/tools.js:140 extension/lib/tools.js:141 extension/lib/tools.js:142 extension/lib/tools.js:143 extension/world/world.js:749
+msgid "System"
+msgstr "వ్యవస్థ"
+
+#: extension/lib/apps.js:23
+msgid "Other"
+msgstr "ఇతర"
+
+#: extension/lib/apps.js:202
+msgid "Opened lately"
+msgstr "ఇటీవల తెరిచినవి"
+
+#: extension/lib/apps.js:203
+msgid "Not opened yet"
+msgstr "ఇంకా తెరవనివి"
+
+#. how the apps in Applications are sorted: by name (A to Z), by kind, by when they were last opened
+#: extension/lib/apps.js:208
+msgid "A–Z"
+msgstr "A–Z"
+
+#. how the apps in Applications are sorted: by name (A to Z), by kind, by when they were last opened
+#: extension/lib/apps.js:208
+msgid "By kind"
+msgstr "రకం ప్రకారం"
+
+#. how the apps in Applications are sorted: by name (A to Z), by kind, by when they were last opened
+#: extension/lib/apps.js:208 extension/tools/tools.js:187
+msgid "Recent"
+msgstr "ఇటీవలివి"
+
+#. when an app was last opened ("last opened today 14:05"); {time} is the time of day
+#: extension/lib/apps.js:235
+#, stage-format
+msgid "today {time}"
+msgstr "ఈరోజు {time}"
+
+#. when an app was last opened ("last opened yesterday 14:05"); {time} is the time of day
+#: extension/lib/apps.js:237
+#, stage-format
+msgid "yesterday {time}"
+msgstr "నిన్న {time}"
+
+#. when an app was last opened ("last opened Monday 14:05"); {weekday} is a day's name
+#: extension/lib/apps.js:239
+#, stage-format
+msgid "{weekday} {time}"
+msgstr "{weekday} {time}"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat night")
+#: extension/lib/apps.js:249
+#, stage-format
+msgid "{day} night"
+msgstr "{day} రాత్రి"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat morning")
+#: extension/lib/apps.js:251
+#, stage-format
+msgid "{day} morning"
+msgstr "{day} ఉదయం"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat afternoon")
+#: extension/lib/apps.js:253
+#, stage-format
+msgid "{day} afternoon"
+msgstr "{day} మధ్యాహ్నం"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat evening")
+#: extension/lib/apps.js:255
+#, stage-format
+msgid "{day} evening"
+msgstr "{day} సాయంత్రం"
+
+#. the card on Home with what happened while the user was away (the items come from Mantiq)
+#: extension/lib/away.js:30
+msgid "While you were away"
+msgstr "మీరు లేనప్పుడు"
+
+#: extension/lib/away.js:31
+#, stage-format
+msgid "{n} thing happened"
+msgid_plural "{n} things happened"
+msgstr[0] "{n} విషయం జరిగింది"
+msgstr[1] "{n} విషయాలు జరిగాయి"
+
+#. the button on the "While you were away" card: the user has seen it
+#: extension/lib/away.js:35
+msgid "Got it"
+msgstr "అర్థమైంది"
+
+#. on a notification banner's top line: it came just now
+#: extension/lib/banner.js:58 extension/lib/stage.js:133
+msgid "now"
+msgstr "ఇప్పుడు"
+
+#. on a notification banner's top line: it came {n} minutes ago (short)
+#: extension/lib/banner.js:60 extension/lib/focus.js:86 extension/lib/stage.js:135
+#, stage-format
+msgid "{n} min"
+msgid_plural "{n} min"
+msgstr[0] "{n} నిమి"
+msgstr[1] "{n} నిమి"
+
+#. a time on the 12-hour clock (GNOME's clock set to AM/PM), {time} is like 9:30
+#: extension/lib/bar.js:46 extension/lib/now.js:15
+#, stage-format
+msgid "{time} AM"
+msgstr "{time} AM"
+
+#. a time on the 12-hour clock (GNOME's clock set to AM/PM), {time} is like 9:30
+#: extension/lib/bar.js:46 extension/lib/now.js:15
+#, stage-format
+msgid "{time} PM"
+msgstr "{time} PM"
+
+#. the Notifications panel's sections
+#: extension/lib/calendar.js:58 extension/lib/notifications.js:14 extension/lib/settings.js:10 extension/lib/topbar.js:85 extension/lib/topbar.js:97 extension/world/world.js:733
+msgid "Today"
+msgstr "ఈరోజు"
+
+#: extension/lib/calendar.js:59
+msgid "Tomorrow"
+msgstr "రేపు"
+
+#. in the calendar's list of a day's events, instead of a time
+#: extension/lib/calendar.js:76
+msgid "All day"
+msgstr "రోజంతా"
+
+#. an event that began on an earlier day and ends at {time} (a time like 10:00)
+#: extension/lib/calendar.js:78
+#, stage-format
+msgid "until {time}"
+msgstr "{time} వరకు"
+
+#. an event that begins at {time} (a time like 22:00) and ends on a later day
+#: extension/lib/calendar.js:80
+#, stage-format
+msgid "from {time}"
+msgstr "{time} నుండి"
+
+#. an event's start and end times, like 09:30 – 10:00
+#: extension/lib/calendar.js:83
+#, stage-format
+msgid "{start} – {end}"
+msgstr "{start} – {end}"
+
+#: extension/lib/calendar.js:84
+msgid "Untitled event"
+msgstr "శీర్షిక లేని కార్యక్రమం"
+
+#: extension/lib/cardtools.js:18 extension/lib/cardtools.js:59
+msgid "Open Gmail"
+msgstr "Gmail తెరువు"
+
+#: extension/lib/cardtools.js:19
+msgid "Open GitHub"
+msgstr "GitHub తెరువు"
+
+#: extension/lib/cardtools.js:20
+msgid "Open YouTube"
+msgstr "YouTube తెరువు"
+
+#: extension/lib/cardtools.js:21 extension/now/calendar.js:109
+msgid "Open Calendar"
+msgstr "క్యాలెండర్ తెరువు"
+
+#. a card's button that opens a web site; {site} is its address, e.g. bbc.co.uk
+#: extension/lib/cardtools.js:25
+#, stage-format
+msgid "Open {site}"
+msgstr "{site} తెరువు"
+
+#: extension/lib/cardtools.js:52
+msgid "Open link"
+msgstr "లింక్ తెరువు"
+
+#. a card's button that opens the mail app
+#: extension/lib/cardtools.js:62
+msgid "Open mail"
+msgstr "మెయిల్ తెరువు"
+
+#. a notification card's buttons: open it, or let it go
+#: extension/lib/cardtools.js:74 extension/world/world.js:1128
+msgid "Dismiss"
+msgstr "తీసివేయి"
+
+#. a card's buttons: Less folds its details back; Ask asks Mantiq about the card
+#: extension/lib/cardtools.js:76 extension/lib/cardtools.js:78 extension/now/now.js:234 extension/world/world.js:1126
+msgid "Less"
+msgstr "తక్కువ"
+
+#. a card's buttons: Less folds its details back; Ask asks Mantiq about the card
+#: extension/lib/cardtools.js:76 extension/lib/cardtools.js:78
+msgid "Ask"
+msgstr "అడుగు"
+
+#. a card's buttons: Details opens its full content, Less folds it back; Ask asks Mantiq about it
+#: extension/lib/cardtools.js:78
+msgid "Details"
+msgstr "వివరాలు"
+
+#. a card's button: the card leaves the Stage (Undo brings it back)
+#: extension/lib/cardtools.js:82 extension/world/settings-panel.js:1515
+msgid "Remove"
+msgstr "తొలగించు"
+
+#. quick actions in the composer (Stage OS's search); short, as a menu item
+#: extension/lib/composer.js:139 extension/lib/tools.js:139
+msgid "Lock the screen"
+msgstr "తెరకు తాళం వేయి"
+
+#: extension/lib/composer.js:140
+msgid "Suspend"
+msgstr "తాత్కాలికంగా నిలిపివేయి"
+
+#: extension/lib/composer.js:141
+msgid "Restart…"
+msgstr "పునఃప్రారంభించు…"
+
+#: extension/lib/composer.js:142
+msgid "Power off…"
+msgstr "విద్యుత్ ఆపివేయి…"
+
+#: extension/lib/composer.js:143
+msgid "Log out…"
+msgstr "నిష్క్రమించు…"
+
+#: extension/lib/composer.js:144
+msgid "Turn off dark style"
+msgstr "ముదురు శైలిని ఆపివేయి"
+
+#: extension/lib/composer.js:144
+msgid "Turn on dark style"
+msgstr "ముదురు శైలిని ఆన్ చేయి"
+
+#: extension/lib/composer.js:145
+msgid "Turn off Wi-Fi"
+msgstr "Wi-Fi ఆపివేయి"
+
+#: extension/lib/composer.js:145
+msgid "Turn on Wi-Fi"
+msgstr "Wi-Fi ఆన్ చేయి"
+
+#: extension/lib/composer.js:146
+msgid "Turn off Do Not Disturb"
+msgstr "అంతరాయం కలిగించవద్దు ఆపివేయి"
+
+#: extension/lib/composer.js:146
+msgid "Turn on Do Not Disturb"
+msgstr "అంతరాయం కలిగించవద్దు ఆన్ చేయి"
+
+#: extension/lib/composer.js:148
+msgid "Turn off night light"
+msgstr "రాత్రి కాంతిని ఆపివేయి"
+
+#: extension/lib/composer.js:148
+msgid "Turn on night light"
+msgstr "రాత్రి కాంతిని ఆన్ చేయి"
+
+#: extension/lib/composer.js:149 extension/lib/composer.js:196
+msgid "Take a screenshot"
+msgstr "తెరపట్టు తీయి"
+
+#. a quick action: opens Now (Stage OS's panel of notifications, calendar and controls)
+#: extension/lib/composer.js:151
+msgid "Open Now"
+msgstr "Now తెరువు"
+
+#. a quick action: shows the world (Stage OS's zoomable view of everything)
+#: extension/lib/composer.js:153
+msgid "Show the world"
+msgstr "ప్రపంచాన్ని చూపు"
+
+#: extension/lib/composer.js:154
+msgid "Show all apps"
+msgstr "అన్ని యాప్‌లు చూపు"
+
+#. quick actions that turn on a focus mode
+#: extension/lib/composer.js:157
+msgid "Focus: Work"
+msgstr "ఫోకస్: పని"
+
+#: extension/lib/composer.js:158
+msgid "Focus: Sleep"
+msgstr "ఫోకస్: నిద్ర"
+
+#: extension/lib/composer.js:159
+msgid "Focus: Meeting (1 hour)"
+msgstr "ఫోకస్: సమావేశం (1 గంట)"
+
+#: extension/lib/composer.js:160
+msgid "Focus: Presenting"
+msgstr "ఫోకస్: ప్రదర్శన"
+
+#: extension/lib/composer.js:161
+msgid "Mode: Travel (power saver)"
+msgstr "మోడ్: ప్రయాణం (విద్యుత్ ఆదా)"
+
+#: extension/lib/composer.js:162
+msgid "Focus: Prayer (20 min)"
+msgstr "ఫోకస్: ప్రార్థన (20 నిమి)"
+
+#. a quick action that ends the focus mode; {focus} is its name (Work, Sleep, …) or the word "focus"
+#: extension/lib/composer.js:164
+#, stage-format
+msgid "End {focus}"
+msgstr "{focus} ముగించు"
+
+#. a quick action that ends the focus mode; {focus} is its name (Work, Sleep, …) or the word "focus"
+#: extension/lib/composer.js:164
+msgid "focus"
+msgstr "ఫోకస్"
+
+#: extension/lib/composer.js:166 extension/lib/settings.js:27 extension/lib/tools.js:117
+msgid "Clipboard history"
+msgstr "క్లిప్‌బోర్డ్ చరిత్ర"
+
+#: extension/lib/composer.js:167 extension/lib/tools.js:118 extension/tools/tools.js:260
+msgid "Emoji"
+msgstr "ఇమోజీ"
+
+#: extension/lib/composer.js:168
+msgid "Keys: every shortcut"
+msgstr "కీలు: అన్ని షార్ట్‌కట్లు"
+
+#: extension/lib/composer.js:170
+msgid "Attach the last screenshot (for Mantiq)"
+msgstr "చివరి తెరపట్టును జత చేయి (Mantiq కోసం)"
+
+#. the composer's help (typing ? shows it): what each example does
+#: extension/lib/composer.js:189
+msgid "Open an app by a few of its letters"
+msgstr "కొన్ని అక్షరాలతో యాప్‌ను తెరవండి"
+
+#: extension/lib/composer.js:190
+msgid "Files, settings and open windows by name"
+msgstr "ఫైళ్ళు, అమరికలు, తెరిచిన విండోలు పేరుతో"
+
+#: extension/lib/composer.js:191
+msgid "Light or dark style"
+msgstr "లేత లేదా ముదురు శైలి"
+
+#: extension/lib/composer.js:192
+msgid "Wi-Fi, night light, Do Not Disturb"
+msgstr "Wi-Fi, రాత్రి కాంతి, అంతరాయం కలిగించవద్దు"
+
+#: extension/lib/composer.js:193
+msgid "A calculator (Enter copies the answer)"
+msgstr "కాలిక్యులేటర్ (Enter సమాధానాన్ని నకలు చేస్తుంది)"
+
+#: extension/lib/composer.js:194
+msgid "Unit conversion"
+msgstr "యూనిట్ మార్పిడి"
+
+#: extension/lib/composer.js:195
+msgid "Lock, suspend, restart, power off (restart and power off ask first)"
+msgstr "తాళం, నిలిపివేత, పునఃప్రారంభం, విద్యుత్ ఆపివేత (పునఃప్రారంభం, ఆపివేత ముందుగా అడుగుతాయి)"
+
+#: extension/lib/composer.js:197
+msgid "Keep where every window is, by name; type the name to bring it back"
+msgstr "ప్రతి విండో ఎక్కడుందో పేరుతో భద్రపరచండి; తిరిగి తేవడానికి పేరు టైప్ చేయండి"
+
+#. headings of the composer's (Stage OS's search) groups of results
+#: extension/lib/composer.js:212
+msgid "Calculator"
+msgstr "కాలిక్యులేటర్"
+
+#. headings of the composer's (Stage OS's search) groups of results
+#: extension/lib/composer.js:212
+msgid "Top hit"
+msgstr "ఉత్తమ ఫలితం"
+
+#. headings of the composer's (Stage OS's search) groups of results
+#: extension/lib/composer.js:212 extension/lib/tools.js:121 extension/lib/tools.js:122 extension/lib/tools.js:123 extension/lib/tools.js:124 extension/lib/tools.js:125 extension/lib/tools.js:126 extension/lib/tools.js:128 extension/lib/tools.js:129 extension/lib/tools.js:130 extension/lib/tools.js:131 extension/lib/tools.js:132 extension/world/world.js:666
+msgid "Windows"
+msgstr "విండోలు"
+
+#. headings of the composer's groups of results: files, GNOME Settings, quick actions, the web, help
+#: extension/lib/composer.js:214
+msgid "Actions"
+msgstr "చర్యలు"
+
+#. headings of the composer's groups of results: files, GNOME Settings, quick actions, the web, help
+#: extension/lib/composer.js:214
+msgid "Web"
+msgstr "వెబ్"
+
+#. headings of the composer's groups of results: files, GNOME Settings, quick actions, the web, help
+#: extension/lib/composer.js:214
+msgid "Help"
+msgstr "సహాయం"
+
+#. under a calculator's answer in the composer; {sum} is what was typed
+#: extension/lib/composer.js:239 extension/lib/composer.js:244
+#, stage-format
+msgid "{sum} · Enter copies it"
+msgstr "{sum} · Enter నకలు చేస్తుంది"
+
+#. under an app's name in the composer's results
+#: extension/lib/composer.js:256 extension/lib/notifications.js:54 extension/now/notifications.js:186
+msgid "App"
+msgstr "యాప్"
+
+#. under a window's title in the composer's results; {app} is the app's name
+#: extension/lib/composer.js:259
+#, stage-format
+msgid "{app} · open window"
+msgstr "{app} · తెరిచిన విండో"
+
+#. under a window's title in the composer's results; {app} is the app's name
+#: extension/lib/composer.js:259
+msgid "Open window"
+msgstr "తెరిచిన విండో"
+
+#. under a quick action in the composer's results
+#: extension/lib/composer.js:270
+msgid "Action"
+msgstr "చర్య"
+
+#. a composer row: keeps where every window is, under the name the user typed ({name})
+#: extension/lib/composer.js:277
+#, stage-format
+msgid "Save these windows as “{name}”"
+msgstr "ఈ విండోలను “{name}”గా భద్రపరచు"
+
+#: extension/lib/composer.js:278
+msgid "Named view · replaces the one kept before"
+msgstr "పేరున్న వీక్షణ · ముందు భద్రపరచినదాన్ని మారుస్తుంది"
+
+#: extension/lib/composer.js:278
+msgid "Named view · where every window is now"
+msgstr "పేరున్న వీక్షణ · ప్రతి విండో ఇప్పుడున్న చోటు"
+
+#: extension/lib/composer.js:281
+#, stage-format
+msgid "Forget the view “{name}”"
+msgstr "“{name}” వీక్షణను మరచిపో"
+
+#: extension/lib/composer.js:282
+msgid "Named view · the windows stay where they are"
+msgstr "పేరున్న వీక్షణ · విండోలు ఉన్నచోటే ఉంటాయి"
+
+#: extension/lib/composer.js:284
+#, stage-format
+msgid "Bring back “{name}”"
+msgstr "“{name}”ను తిరిగి తెప్పించు"
+
+#: extension/lib/composer.js:285
+#, stage-format
+msgid "Named view · {n} window"
+msgid_plural "Named view · {n} windows"
+msgstr[0] "పేరున్న వీక్షణ · {n} విండో"
+msgstr[1] "పేరున్న వీక్షణ · {n} విండోలు"
+
+#: extension/lib/composer.js:289
+#, stage-format
+msgid "Search the web for “{words}”"
+msgstr "“{words}” కోసం వెబ్‌లో వెతుకు"
+
+#: extension/lib/composer.js:290
+msgid "Opens your browser · nothing is sent before you choose this"
+msgstr "మీ బ్రౌజర్‌ను తెరుస్తుంది · మీరు దీన్ని ఎంచుకునే ముందు ఏమీ పంపబడదు"
+
+#. the composer's row that sends the typed words ({words}) to Mantiq
+#: extension/lib/composer.js:293
+#, stage-format
+msgid "Ask Mantiq: {words}"
+msgstr "Mantiqను అడగండి: {words}"
+
+#: extension/lib/composer.js:294
+msgid "Mantiq answers here, in the world"
+msgstr "Mantiq ఇక్కడే, ప్రపంచంలో సమాధానం ఇస్తుంది"
+
+#: extension/lib/decisions.js:27
+msgid "Open on the Stage"
+msgstr "Stageలో తెరువు"
+
+#: extension/lib/decisions.js:33 extension/lib/stagecards.js:224
+msgid "Install"
+msgstr "స్థాపించు"
+
+#: extension/lib/decisions.js:33 extension/lib/decisions.js:45 extension/lib/stagecards.js:224
+msgid "Approve"
+msgstr "ఆమోదించు"
+
+#: extension/lib/decisions.js:38
+msgid "I have a question"
+msgstr "నాకు ఒక ప్రశ్న ఉంది"
+
+#. a decision's button: Mantiq explains the decision before the user decides
+#: extension/lib/decisions.js:42
+msgid "Read why"
+msgstr "ఎందుకో చదువు"
+
+#. a decision's button: Mantiq explains the decision before the user decides
+#: extension/lib/decisions.js:42
+msgid "Explain"
+msgstr "వివరించు"
+
+#: extension/lib/decisions.js:44
+msgid "See the plan"
+msgstr "ప్రణాళిక చూడు"
+
+#: extension/lib/decisions.js:47
+msgid "Explain more"
+msgstr "ఇంకా వివరించు"
+
+#. the steps of a decision, in a row on its card: Explanation, Plan, Decide (step 1)
+#: extension/lib/decisions.js:50
+msgid "Mantiq is explaining"
+msgstr "Mantiq వివరిస్తోంది"
+
+#. the steps of a decision, in a row on its card: Explanation, Plan, Decide (step 1)
+#: extension/lib/decisions.js:50
+msgid "Explanation"
+msgstr "వివరణ"
+
+#. a decision's step 2, the plan (a noun)
+#: extension/lib/decisions.js:52
+msgid "Plan"
+msgstr "ప్రణాళిక"
+
+#. a decision's step 3, where the user decides (a verb)
+#: extension/lib/decisions.js:54
+msgid "Decide"
+msgstr "నిర్ణయించు"
+
+#. a focus mode: none is on (banners show as usual)
+#: extension/lib/focus.js:17 extension/world/settings-panel.js:1217 extension/world/settings-panel.js:1290 extension/world/settings-panel.js:1355
+msgid "Off"
+msgstr "ఆఫ్"
+
+#. a focus mode: none is on (banners show as usual)
+#: extension/lib/focus.js:17
+msgid "Banners show as usual"
+msgstr "బ్యానర్లు ఎప్పటిలాగే కనిపిస్తాయి"
+
+#. GNOME's Do Not Disturb (its own name for it)
+#: extension/lib/focus.js:18 extension/now/notifications.js:101
+msgid "Do Not Disturb"
+msgstr "అంతరాయం కలిగించవద్దు"
+
+#: extension/lib/focus.js:18
+msgid "No banners; critical ones still come through"
+msgstr "బ్యానర్లు లేవు; అత్యవసరమైనవి మాత్రం వస్తాయి"
+
+#. a focus mode's name: working (only the work apps' banners come through)
+#: extension/lib/focus.js:20
+msgid "Only the apps on the work list"
+msgstr "పని జాబితాలోని యాప్‌లు మాత్రమే"
+
+#. a focus mode's name: in a meeting
+#: extension/lib/focus.js:22 extension/now/now.js:192
+msgid "Meeting"
+msgstr "సమావేశం"
+
+#. a focus mode's name: in a meeting
+#: extension/lib/focus.js:22
+msgid "No banners for an hour; microphone and sound on, sound at 50 %"
+msgstr "ఒక గంట బ్యానర్లు లేవు; మైక్, శబ్దం ఆన్, శబ్దం 50 %"
+
+#. a focus mode's name: showing the screen to others
+#: extension/lib/focus.js:25 extension/now/now.js:192
+msgid "Presenting"
+msgstr "ప్రదర్శన"
+
+#. a focus mode's name: showing the screen to others
+#: extension/lib/focus.js:25
+msgid "Nothing pops up; the screen stays on, full bright, night light off"
+msgstr "ఏదీ పైకి రాదు; తెర పూర్తి వెలుగుతో ఆన్‌లో ఉంటుంది, రాత్రి కాంతి ఆఫ్"
+
+#. a focus mode's name: travelling (saves battery)
+#: extension/lib/focus.js:28 extension/now/now.js:193
+msgid "Travel"
+msgstr "ప్రయాణం"
+
+#. a focus mode's name: travelling (saves battery)
+#: extension/lib/focus.js:28
+msgid "Saves battery: Power Saver, dimmer, Bluetooth off; banners as usual"
+msgstr "బ్యాటరీ ఆదా: విద్యుత్ ఆదా, మసక తెర, Bluetooth ఆఫ్; బ్యానర్లు ఎప్పటిలాగే"
+
+#. a focus mode's name: sleeping (nothing comes through)
+#: extension/lib/focus.js:31 extension/now/now.js:193
+msgid "Sleep"
+msgstr "నిద్ర"
+
+#. a focus mode's name: sleeping (nothing comes through)
+#: extension/lib/focus.js:31
+msgid "Nothing until you end it; dark, warm, quiet"
+msgstr "మీరు ముగించే వరకు ఏమీ రాదు; చీకటి, వెచ్చని, నిశ్శబ్దం"
+
+#. a focus mode's name: praying (20 minutes without notifications)
+#: extension/lib/focus.js:34 extension/now/now.js:193
+msgid "Prayer"
+msgstr "ప్రార్థన"
+
+#. a focus mode's name: praying (20 minutes without notifications)
+#: extension/lib/focus.js:34
+msgid "Nothing for 20 minutes, then it ends by itself"
+msgstr "20 నిమిషాలు ఏమీ రాదు, తర్వాత దానంతట అదే ముగుస్తుంది"
+
+#. who sent notifications during a focus mode: {apps} are up to three app names, {n} how many more
+#: extension/lib/focus.js:100
+#, stage-format
+msgid "{apps} and {n} more"
+msgid_plural "{apps} and {n} more"
+msgstr[0] "{apps}, మరో {n}"
+msgstr[1] "{apps}, మరో {n}"
+
+#. a notification when a focus mode ends: {mode} is the mode's name, {n} how many notifications came
+#: extension/lib/focus.js:102
+#, stage-format
+msgid "While you were in {mode}: {n}"
+msgstr "మీరు {mode}లో ఉన్నప్పుడు: {n}"
+
+#. a notification when a focus mode ends: {mode} is the mode's name, {n} how many notifications came
+#: extension/lib/focus.js:102 extension/lib/gestures.js:20 extension/lib/settings.js:26 extension/now/notifications.js:41 extension/now/notifications.js:44 extension/now/notifications.js:73 extension/now/notifications.js:80 extension/now/notifications.js:94
+msgid "Notifications"
+msgstr "నోటిఫికేషన్లు"
+
+#. a critical notification shown as a card in Needs you: its title when it has none, and the line above it ("Critical · Battery"); {app} is who sent it, System when nobody is named
+#: extension/lib/focus.js:113
+msgid "Critical"
+msgstr "అత్యవసరం"
+
+#: extension/lib/focus.js:114
+#, stage-format
+msgid "Critical · {app}"
+msgstr "అత్యవసరం · {app}"
+
+#: extension/lib/focus.js:115
+msgid "Open the notification"
+msgstr "నోటిఫికేషన్ తెరువు"
+
+#. a privacy light's list: the microphone, camera or location is in use, by an app not named
+#: extension/lib/focus.js:129 extension/now/inuse.js:58
+msgid "In use"
+msgstr "వాడుకలో ఉంది"
+
+#. a privacy light's button: mute the microphone (a verb)
+#: extension/lib/focus.js:132 extension/lib/usual.js:19
+msgid "Microphone"
+msgstr "మైక్రోఫోన్"
+
+#. a privacy light's button: mute the microphone (a verb)
+#: extension/lib/focus.js:132
+msgid "Mute"
+msgstr "మ్యూట్ చేయి"
+
+#: extension/lib/focus.js:133
+msgid "Camera"
+msgstr "కెమెరా"
+
+#. a privacy light's button: turn location services off
+#: extension/lib/focus.js:135
+msgid "Location"
+msgstr "స్థానం"
+
+#. a privacy light's button: turn location services off
+#: extension/lib/focus.js:135
+msgid "Turn off"
+msgstr "ఆపివేయి"
+
+#: extension/lib/focus.js:136 extension/lib/tools.js:141
+msgid "Screen recording"
+msgstr "తెర రికార్డింగ్"
+
+#: extension/lib/focus.js:136
+msgid "Screen sharing"
+msgstr "తెర పంచుకోవడం"
+
+#: extension/lib/focus.js:137 extension/now/inuse.js:53
+msgid "Recording the screen"
+msgstr "తెర రికార్డ్ అవుతోంది"
+
+#: extension/lib/focus.js:137 extension/now/inuse.js:53
+msgid "Sharing the screen"
+msgstr "తెర పంచుకోబడుతోంది"
+
+#. Settings: which way three fingers swipe on the touchpad
+#: extension/lib/gestures.js:11
+msgid "Left to right"
+msgstr "ఎడమ నుండి కుడికి"
+
+#: extension/lib/gestures.js:12
+msgid "Right to left"
+msgstr "కుడి నుండి ఎడమకు"
+
+#: extension/lib/gestures.js:13
+msgid "Bottom to top"
+msgstr "కింది నుండి పైకి"
+
+#: extension/lib/gestures.js:14
+msgid "Top to bottom"
+msgstr "పై నుండి కిందికి"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Previous app"
+msgstr "మునుపటి యాప్"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Next app"
+msgstr "తదుపరి యాప్"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Show the Stage"
+msgstr "Stage చూపు"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Back to the app"
+msgstr "యాప్‌కు తిరిగి వెళ్ళు"
+
+#. Settings: what a three-finger swipe does: open Applications, Now (Stage OS's panel), the notifications, or nothing
+#: extension/lib/gestures.js:20 extension/lib/topbar.js:52 extension/lib/welcome.js:18 extension/now/now.js:67 extension/now/now.js:111 extension/now/now.js:116 extension/world/topbar.js:236
+msgid "Now"
+msgstr "Now"
+
+#. Settings: what a three-finger swipe does: open Applications, Now (Stage OS's panel), the notifications, or nothing
+#: extension/lib/gestures.js:20
+msgid "Nothing"
+msgstr "ఏదీ లేదు"
+
+#: extension/lib/grounds.js:10
+msgid "Stars"
+msgstr "నక్షత్రాలు"
+
+#: extension/lib/grounds.js:10
+msgid "Today's ground; they drift a little with the lens."
+msgstr "నేటి నేపథ్యం; వీక్షణతో పాటు కొద్దిగా కదులుతుంది."
+
+#: extension/lib/grounds.js:11
+msgid "Plain"
+msgstr "సాదా"
+
+#: extension/lib/grounds.js:11
+msgid "Nothing but the ground colour."
+msgstr "నేపథ్య రంగు తప్ప ఏమీ లేదు."
+
+#: extension/lib/grounds.js:12
+msgid "Dot grid"
+msgstr "చుక్కల గ్రిడ్"
+
+#: extension/lib/grounds.js:12
+msgid "A quiet grid, like a cutting mat."
+msgstr "కటింగ్ మ్యాట్ లాంటి ప్రశాంత గ్రిడ్."
+
+#: extension/lib/grounds.js:13
+msgid "Graph paper"
+msgstr "గ్రాఫ్ కాగితం"
+
+#: extension/lib/grounds.js:13
+msgid "Fine lines, a stronger one every fifth."
+msgstr "సన్నని గీతలు, ప్రతి ఐదవది కొంచెం మందంగా."
+
+#: extension/lib/grounds.js:14
+msgid "Dusk"
+msgstr "సంధ్య"
+
+#: extension/lib/grounds.js:14
+msgid "A cool sky fading into the ground."
+msgstr "నేపథ్యంలోకి కరిగే చల్లని ఆకాశం."
+
+#: extension/lib/grounds.js:15
+msgid "Contours"
+msgstr "కాంటూర్లు"
+
+#: extension/lib/grounds.js:15
+msgid "Height lines, as on a map."
+msgstr "మ్యాప్‌లో ఉన్నట్టు ఎత్తు గీతలు."
+
+#: extension/lib/grounds.js:16
+msgid "Horizon"
+msgstr "దిగంతం"
+
+#: extension/lib/grounds.js:16
+msgid "A soft light under the bar."
+msgstr "పట్టీ కింద మెత్తని వెలుగు."
+
+#: extension/lib/grounds.js:17
+msgid "Your wallpaper"
+msgstr "మీ వాల్‌పేపర్"
+
+#: extension/lib/grounds.js:17
+msgid "GNOME's picture, blurred and dimmed."
+msgstr "GNOME చిత్రం, మసకగా, ముదురుగా."
+
+#: extension/lib/grounds.js:19
+msgid "Aurora"
+msgstr "అరోరా"
+
+#: extension/lib/grounds.js:19
+msgid "Soft glows of indigo, teal and a little warmth."
+msgstr "ఇండిగో, టీల్, కొద్దిగా వెచ్చదనంతో మెత్తని కాంతులు."
+
+#: extension/lib/grounds.js:20
+msgid "Misty ridges"
+msgstr "పొగమంచు కొండలు"
+
+#: extension/lib/grounds.js:20
+msgid "Blue mountains fading into fog, a pale moon."
+msgstr "పొగమంచులో కలిసిపోయే నీలి పర్వతాలు, లేత చంద్రుడు."
+
+#: extension/lib/grounds.js:21
+msgid "Northern lights"
+msgstr "ఉత్తర ధ్రువ కాంతులు"
+
+#: extension/lib/grounds.js:21
+msgid "Bands of green and violet light over a dark ridge."
+msgstr "ముదురు కొండపై ఆకుపచ్చ, వంగపూవు కాంతి పట్టీలు."
+
+#: extension/lib/grounds.js:22
+msgid "Deep ocean"
+msgstr "లోతైన సముద్రం"
+
+#: extension/lib/grounds.js:22
+msgid "Teal depth with soft rays from above."
+msgstr "పైనుండి మెత్తని కిరణాలతో టీల్ లోతు."
+
+#: extension/lib/grounds.js:23
+msgid "Night forest"
+msgstr "రాత్రి అడవి"
+
+#: extension/lib/grounds.js:23
+msgid "Rows of pines, mist between them, a moon glow."
+msgstr "పైన్ చెట్ల వరుసలు, మధ్యలో పొగమంచు, చంద్రకాంతి."
+
+#: extension/lib/grounds.js:24
+msgid "Dunes"
+msgstr "ఇసుక దిబ్బలు"
+
+#: extension/lib/grounds.js:24
+msgid "Sand curves in layers under the sky."
+msgstr "ఆకాశం కింద పొరలుగా ఇసుక వంపులు."
+
+#: extension/lib/grounds.js:25
+msgid "Moonlit lake"
+msgstr "వెన్నెల సరస్సు"
+
+#: extension/lib/grounds.js:25
+msgid "Still water, a low shore, the moon's line on it."
+msgstr "నిశ్చలమైన నీరు, పల్లపు ఒడ్డు, దానిపై చంద్రుని గీత."
+
+#: extension/lib/grounds.js:26
+msgid "Morning mist"
+msgstr "ఉదయపు మంచు"
+
+#: extension/lib/grounds.js:26
+msgid "Pale ridges in fog and a low warm sun."
+msgstr "పొగమంచులో లేత కొండలు, కిందుగా వెచ్చని సూర్యుడు."
+
+#: extension/lib/grounds.js:27
+msgid "Sand"
+msgstr "ఇసుక"
+
+#: extension/lib/grounds.js:27
+msgid "Soft dune layers in warm beige."
+msgstr "వెచ్చని లేత గోధుమ రంగులో మెత్తని దిబ్బ పొరలు."
+
+#: extension/lib/grounds.js:28
+msgid "Glacier"
+msgstr "హిమానీనదం"
+
+#: extension/lib/grounds.js:28
+msgid "Ice blue peaks and snow."
+msgstr "మంచు నీలి శిఖరాలు, మంచు."
+
+#. the name shown for another extension's icon when it gives no name at all
+#: extension/lib/indicators.js:17
+msgid "Extension"
+msgstr "పొడిగింత"
+
+#: extension/lib/lens.js:14 extension/lib/stagecards.js:139
+msgid "Untitled"
+msgstr "శీర్షిక లేనిది"
+
+#. a group of cards in the world (Library, Found for you), by what they are
+#: extension/lib/lens.js:19 extension/lib/lens.js:19
+msgid "Documents"
+msgstr "పత్రాలు"
+
+#. a group of cards in the world (Library, Found for you), by what they are
+#: extension/lib/lens.js:19 extension/lib/lens.js:19
+msgid "Pictures"
+msgstr "చిత్రాలు"
+
+#. a group of cards in the world (Library, Found for you), by what they are
+#: extension/lib/lens.js:19
+msgid "Videos"
+msgstr "వీడియోలు"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Notes"
+msgstr "గమనికలు"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Tables"
+msgstr "పట్టికలు"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Comparisons"
+msgstr "పోలికలు"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Connections"
+msgstr "సంబంధాలు"
+
+#. a group of cards in the world: what fits no other group
+#: extension/lib/lens.js:23
+msgid "Reference"
+msgstr "రిఫరెన్స్"
+
+#. a card's earlier values, oldest first: 'History: 3 → 5 → 4'
+#: extension/lib/lens.js:34
+#, stage-format
+msgid "History: {values}"
+msgstr "చరిత్ర: {values}"
+
+#. a line between two linked cards on the Map, when the link has no name of its own
+#: extension/lib/lens.js:69
+msgid "linked"
+msgstr "జతచేయబడింది"
+
+#: extension/lib/lens.js:98
+#, stage-format
+msgid "{n} item"
+msgid_plural "{n} items"
+msgstr[0] "{n} అంశం"
+msgstr[1] "{n} అంశాలు"
+
+#: extension/lib/lens.js:136
+msgid "Project"
+msgstr "ప్రాజెక్ట్"
+
+#: extension/lib/lens.js:137
+#, stage-format
+msgid "{n} related card"
+msgid_plural "{n} related cards"
+msgstr[0] "{n} సంబంధిత కార్డు"
+msgstr[1] "{n} సంబంధిత కార్డులు"
+
+#: extension/lib/lens.js:145
+msgid "Product"
+msgstr "ఉత్పత్తి"
+
+#: extension/lib/lens.js:146
+#, stage-format
+msgid "Last commit: {when}"
+msgstr "చివరి కమిట్: {when}"
+
+#: extension/lib/lens.js:153
+msgid "Completed"
+msgstr "పూర్తయింది"
+
+#: extension/lib/lens.js:352 extension/lib/settings.js:16 extension/world/settings-panel.js:1229 extension/world/world.js:319
+msgid "Running apps"
+msgstr "నడుస్తున్న యాప్‌లు"
+
+#. the parts of Mantiq's memory, as the Memory place shows them
+#: extension/lib/lens.js:375
+msgid "Mantiq's mind"
+msgstr "Mantiq మనసు"
+
+#. the parts of Mantiq's memory, as the Memory place shows them
+#: extension/lib/lens.js:375
+msgid "Work and projects"
+msgstr "పని, ప్రాజెక్టులు"
+
+#. the parts of Mantiq's memory: the user's documents, the archive, conversations with Mantiq
+#: extension/lib/lens.js:377
+msgid "Your documents"
+msgstr "మీ పత్రాలు"
+
+#. the parts of Mantiq's memory: the user's documents, the archive, conversations with Mantiq
+#: extension/lib/lens.js:377
+msgid "Archive"
+msgstr "భాండాగారం"
+
+#. the parts of Mantiq's memory: the user's documents, the archive, conversations with Mantiq
+#: extension/lib/lens.js:377
+msgid "Conversations"
+msgstr "సంభాషణలు"
+
+#: extension/lib/licence.js:67
+msgid "Mantiq isn't set up on this computer"
+msgstr "Mantiq ఈ కంప్యూటర్‌లో సెటప్ చేయబడలేదు"
+
+#: extension/lib/licence.js:68
+msgid "Mantiq isn't set up on this computer."
+msgstr "Mantiq ఈ కంప్యూటర్‌లో సెటప్ చేయబడలేదు."
+
+#: extension/lib/licence.js:70
+msgid "Mantiq needs its licence key"
+msgstr "Mantiqకు దాని లైసెన్స్ కీ కావాలి"
+
+#: extension/lib/licence.js:71
+msgid "Mantiq needs its licence key: enter it in Settings › Licence."
+msgstr "Mantiqకు దాని లైసెన్స్ కీ కావాలి: అమరికలు › లైసెన్స్‌లో ఎంటర్ చేయండి."
+
+#: extension/lib/licence.js:73
+msgid "Mantiq is newer than this Stage OS · update needed"
+msgstr "Mantiq ఈ Stage OS కంటే కొత్తది · నవీకరణ అవసరం"
+
+#: extension/lib/licence.js:74
+msgid "Mantiq is newer than this Stage OS: update Stage OS to answer here."
+msgstr "Mantiq ఈ Stage OS కంటే కొత్తది: ఇక్కడ సమాధానం ఇవ్వడానికి Stage OSను నవీకరించండి."
+
+#: extension/lib/mantiq-install.js:46
+msgid "This key is not valid for Mantiq."
+msgstr "ఈ కీ Mantiqకు చెల్లదు."
+
+#: extension/lib/mantiq-install.js:47
+msgid "Mantiq is not ready to download yet. Try again later."
+msgstr "Mantiq ఇంకా దించుకోవడానికి సిద్ధంగా లేదు. తర్వాత ప్రయత్నించండి."
+
+#: extension/lib/mantiq-install.js:48
+#, stage-format
+msgid "The shop did not answer as expected (HTTP {status}). Try again later."
+msgstr "షాప్ ఊహించిన విధంగా సమాధానం ఇవ్వలేదు (HTTP {status}). తర్వాత ప్రయత్నించండి."
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113
+msgid "Low"
+msgstr "తక్కువ"
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113 extension/world/settings-panel.js:1226
+msgid "Medium"
+msgstr "మధ్యస్థం"
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113
+msgid "High"
+msgstr "ఎక్కువ"
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113
+msgid "Urgent"
+msgstr "అత్యవసరం"
+
+#. the Notifications panel's sections
+#: extension/lib/notifications.js:14
+msgid "Needs attention"
+msgstr "శ్రద్ధ అవసరం"
+
+#. the Notifications panel's sections
+#: extension/lib/notifications.js:14 extension/lib/topbar.js:85 extension/lib/topbar.js:86 extension/lib/topbar.js:87
+msgid "This week"
+msgstr "ఈ వారం"
+
+#. the first filter in the Notifications panel: every app's notifications
+#: extension/lib/notifications.js:60
+msgid "All"
+msgstr "అన్నీ"
+
+#. under a row of several notifications from one app folded into one
+#: extension/lib/notifications.js:80
+#, stage-format
+msgid "{app} · {n} more"
+msgid_plural "{app} · {n} more"
+msgstr[0] "{app} · మరో {n}"
+msgstr[1] "{app} · మరో {n}"
+
+#. in Now's week, instead of a time beside an event that lasts the whole day
+#: extension/lib/now.js:114
+msgid "all day"
+msgstr "రోజంతా"
+
+#. a place in the world: windows asking for the user's attention
+#: extension/lib/places.js:107 extension/lib/settings.js:9 extension/lib/stage.js:150 extension/lib/stage.js:152 extension/lib/stagecards.js:130 extension/world/world.js:719 extension/world/world.js:740
+msgid "Needs you"
+msgstr "మీ కోసం వేచి ఉన్నవి"
+
+#. a place in the world: windows used in the last hour
+#: extension/lib/places.js:109 extension/lib/settings.js:11 extension/world/world.js:732
+msgid "In motion"
+msgstr "కదలికలో"
+
+#. a place in the world: windows not used for a while
+#: extension/lib/places.js:113
+msgid "Resting"
+msgstr "విశ్రాంతిలో"
+
+#: extension/lib/settings-schema.js:87 extension/world/settings-panel.js:809 extension/world/settings-panel.js:1514
+msgid "Save"
+msgstr "భద్రపరచు"
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/lib/settings-schema.js:160 extension/world/settings-panel.js:1354
+msgid "Subscription"
+msgstr "చందా"
+
+#: extension/lib/settings-schema.js:160
+msgid "API"
+msgstr "API"
+
+#: extension/lib/settings-schema.js:160
+msgid "Custom API"
+msgstr "అనుకూల API"
+
+#: extension/lib/settings-schema.js:160
+msgid "This computer"
+msgstr "ఈ కంప్యూటర్"
+
+#: extension/lib/settings.js:9
+msgid "Mantiq asks before acting: approvals and questions."
+msgstr "Mantiq పని చేసే ముందు అడుగుతుంది: ఆమోదాలు, ప్రశ్నలు."
+
+#: extension/lib/settings.js:10
+msgid "What is due today and what got done."
+msgstr "ఈరోజు చేయాల్సినవి, పూర్తయినవి."
+
+#: extension/lib/settings.js:11
+msgid "What Mantiq is working on now."
+msgstr "Mantiq ఇప్పుడు పని చేస్తున్నవి."
+
+#: extension/lib/settings.js:12 extension/world/world.js:736
+msgid "Projects"
+msgstr "ప్రాజెక్టులు"
+
+#: extension/lib/settings.js:12
+msgid "One hub per project and product."
+msgstr "ప్రతి ప్రాజెక్టు, ఉత్పత్తికి ఒక కేంద్రం."
+
+#: extension/lib/settings.js:13 extension/world/world.js:734
+msgid "Found for you"
+msgstr "మీ కోసం దొరికినవి"
+
+#: extension/lib/settings.js:13
+msgid "New things from the last day."
+msgstr "గత రోజులోని కొత్త విషయాలు."
+
+#: extension/lib/settings.js:14 extension/world/world.js:735
+msgid "Library"
+msgstr "లైబ్రరీ"
+
+#: extension/lib/settings.js:14
+msgid "Everything kept, by topic."
+msgstr "భద్రపరచినవన్నీ, అంశాల వారీగా."
+
+#. a place in the world: what Mantiq remembers
+#: extension/lib/settings.js:15 extension/sysmon.js:242 extension/world/world.js:769
+msgid "Memory"
+msgstr "జ్ఞాపకం"
+
+#: extension/lib/settings.js:15
+msgid "The memory map and its search."
+msgstr "జ్ఞాపకాల మ్యాప్, దాని వెతుకులాట."
+
+#: extension/lib/settings.js:16
+msgid "Your open apps, side by side."
+msgstr "మీ తెరిచిన యాప్‌లు, పక్కపక్కన."
+
+#: extension/lib/settings.js:17
+msgid "Every app, pinned first."
+msgstr "ప్రతి యాప్, పిన్ చేసినవి ముందు."
+
+#: extension/lib/settings.js:25
+msgid "Media controls"
+msgstr "మీడియా నియంత్రణలు"
+
+#: extension/lib/settings.js:25
+msgid "Play, pause and skip in Now."
+msgstr "Nowలో ప్లే, విరామం, దాటవేత."
+
+#: extension/lib/settings.js:26
+msgid "The bell and its panel."
+msgstr "గంట, దాని ప్యానెల్."
+
+#: extension/lib/settings.js:27
+msgid "Copied things kept for Super+V."
+msgstr "Super+V కోసం భద్రపరచిన నకలు చేసినవి."
+
+#: extension/lib/settings.js:28
+msgid "Magnetic tiling"
+msgstr "అయస్కాంత టైలింగ్"
+
+#: extension/lib/settings.js:28
+msgid "Drop an app on another to tile them."
+msgstr "టైల్ చేయడానికి ఒక యాప్‌ను మరొకదానిపై వదలండి."
+
+#: extension/lib/settings.js:29
+msgid "Weather"
+msgstr "వాతావరణం"
+
+#: extension/lib/settings.js:29
+msgid "Today and tomorrow on Home."
+msgstr "హోమ్‌లో ఈరోజు, రేపు."
+
+#: extension/lib/settings.js:30
+msgid "Agenda"
+msgstr "కార్యక్రమ పట్టిక"
+
+#: extension/lib/settings.js:30
+msgid "Your calendar as a place."
+msgstr "మీ క్యాలెండర్ ఒక ప్రదేశంగా."
+
+#: extension/lib/settings.js:31 extension/sysmon.js:285 extension/world/settings-panel.js:1215
+msgid "System monitor"
+msgstr "వ్యవస్థ పర్యవేక్షకం"
+
+#: extension/lib/settings.js:31
+msgid "CPU, memory and battery."
+msgstr "CPU, మెమరీ, బ్యాటరీ."
+
+#: extension/lib/settings.js:32
+msgid "Watchlist"
+msgstr "వాచ్‌లిస్ట్"
+
+#: extension/lib/settings.js:32
+msgid "Prices you follow, as a place."
+msgstr "మీరు అనుసరించే ధరలు, ఒక ప్రదేశంగా."
+
+#. the Mantiq chip in the top bar while Mantiq works
+#: extension/lib/stage.js:109
+msgid "Mantiq · working"
+msgstr "Mantiq · పని చేస్తోంది"
+
+#. how long ago, on a card: hours (short)
+#: extension/lib/stage.js:138
+#, stage-format
+msgid "{n} h"
+msgid_plural "{n} h"
+msgstr[0] "{n} గం"
+msgstr[1] "{n} గం"
+
+#. how long ago, on a card: days (short)
+#: extension/lib/stage.js:140
+#, stage-format
+msgid "{n} d"
+msgid_plural "{n} d"
+msgstr[0] "{n} రో"
+msgstr[1] "{n} రో"
+
+#: extension/lib/stage.js:152
+msgid "Needs you · important"
+msgstr "మీ అవసరం ఉంది · ముఖ్యం"
+
+#: extension/lib/stage.js:158 extension/lib/stagecards.js:193
+msgid "A decision"
+msgstr "ఒక నిర్ణయం"
+
+#: extension/lib/stage.js:160
+msgid "Decision"
+msgstr "నిర్ణయం"
+
+#. a card's state, in small letters on the card (Needs you, working, waiting, done, reference)
+#: extension/lib/stagecards.js:118
+msgctxt "card state"
+msgid "needs you"
+msgstr "మీ అవసరం ఉంది"
+
+#: extension/lib/stagecards.js:119
+msgctxt "card state"
+msgid "working"
+msgstr "పని జరుగుతోంది"
+
+#: extension/lib/stagecards.js:120
+msgctxt "card state"
+msgid "waiting"
+msgstr "వేచి ఉంది"
+
+#: extension/lib/stagecards.js:121
+msgctxt "card state"
+msgid "done"
+msgstr "పూర్తయింది"
+
+#: extension/lib/stagecards.js:122
+msgctxt "card state"
+msgid "reference"
+msgstr "రిఫరెన్స్"
+
+#. the small line above a card's title: a reminder that has rung, or a card that needs the user
+#: extension/lib/stagecards.js:130
+msgid "Card"
+msgstr "కార్డు"
+
+#. where a card comes from, on the card: the user's own files (Mantiq's memory)
+#: extension/lib/stagecards.js:137
+msgid "your files"
+msgstr "మీ ఫైళ్ళు"
+
+#: extension/lib/stagecards.js:195
+msgid "Decision · needs you"
+msgstr "నిర్ణయం · మీ అవసరం ఉంది"
+
+#. the system monitor: the free space on the disk; {size} is a number ("20.1"), GB gigabytes
+#: extension/lib/sysmon.js:91
+#, stage-format
+msgid "{size} GB left"
+msgstr "{size} GB మిగిలింది"
+
+#: extension/lib/tools.js:88
+msgctxt "keyboard label"
+msgid "Ctrl"
+msgstr "Ctrl"
+
+#: extension/lib/tools.js:88
+msgctxt "keyboard label"
+msgid "Super"
+msgstr "Super"
+
+#: extension/lib/tools.js:91
+msgctxt "keyboard label"
+msgid "Shift"
+msgstr "Shift"
+
+#: extension/lib/tools.js:92
+msgctxt "keyboard label"
+msgid "Alt"
+msgstr "Alt"
+
+#: extension/lib/tools.js:96
+msgctxt "keyboard label"
+msgid "Space"
+msgstr "Space"
+
+#: extension/lib/tools.js:96
+msgctxt "keyboard label"
+msgid "Enter"
+msgstr "Enter"
+
+#: extension/lib/tools.js:97
+msgctxt "keyboard label"
+msgid "Esc"
+msgstr "Esc"
+
+#: extension/lib/tools.js:97
+msgctxt "keyboard label"
+msgid "Print"
+msgstr "Print"
+
+#: extension/lib/tools.js:98
+msgctxt "keyboard label"
+msgid "Page Up"
+msgstr "Page Up"
+
+#: extension/lib/tools.js:98
+msgctxt "keyboard label"
+msgid "Page Down"
+msgstr "Page Down"
+
+#: extension/lib/tools.js:99
+msgctxt "keyboard label"
+msgid "Tab"
+msgstr "Tab"
+
+#: extension/lib/tools.js:100
+msgctxt "keyboard label"
+msgid "Backspace"
+msgstr "Backspace"
+
+#: extension/lib/tools.js:100
+msgctxt "keyboard label"
+msgid "Delete"
+msgstr "Delete"
+
+#: extension/lib/tools.js:101
+msgctxt "keyboard label"
+msgid "Home"
+msgstr "Home"
+
+#: extension/lib/tools.js:101
+msgctxt "keyboard label"
+msgid "End"
+msgstr "End"
+
+#. the keys sheet: what a key does, and the key (Super is the key with the logo on it)
+#: extension/lib/tools.js:111
+msgid "Return to Stage home"
+msgstr "Stage హోమ్‌కు తిరిగి వెళ్ళు"
+
+#. the keys sheet: what a key does, and the key (Super is the key with the logo on it)
+#: extension/lib/tools.js:111
+msgid "Super"
+msgstr "Super"
+
+#. the keys sheet: press Super twice
+#: extension/lib/tools.js:113
+msgid "Super, Super"
+msgstr "Super, Super"
+
+#: extension/lib/tools.js:114
+msgid "Back from a card or place; home / whole canvas"
+msgstr "కార్డు లేదా ప్రదేశం నుండి వెనక్కి; హోమ్ / మొత్తం కాన్వాస్"
+
+#: extension/lib/tools.js:115
+msgid "Now: notifications, controls, time"
+msgstr "Now: నోటిఫికేషన్లు, నియంత్రణలు, సమయం"
+
+#: extension/lib/tools.js:116
+msgid "Search: type in the world, or click the bar's field"
+msgstr "వెతుకు: ప్రపంచంలో టైప్ చేయండి, లేదా పట్టీలోని పెట్టెను నొక్కండి"
+
+#: extension/lib/tools.js:116
+msgid "type anything in the world"
+msgstr "ప్రపంచంలో ఏదైనా టైప్ చేయండి"
+
+#: extension/lib/tools.js:119
+msgid "This sheet"
+msgstr "ఈ షీట్"
+
+#. the keys sheet: a group of keys for the windows on the screen (not Microsoft Windows)
+#: extension/lib/tools.js:121
+msgid "Window switcher (hold Alt)"
+msgstr "విండో స్విచ్చర్ (Alt పట్టుకోండి)"
+
+#: extension/lib/tools.js:122
+msgid "Switch apps"
+msgstr "యాప్‌లు మార్చు"
+
+#: extension/lib/tools.js:123
+msgid "Snap layouts"
+msgstr "స్నాప్ లేఅవుట్‌లు"
+
+#: extension/lib/tools.js:124
+msgid "Maximise"
+msgstr "గరిష్ఠీకరించు"
+
+#: extension/lib/tools.js:125
+msgid "Restore"
+msgstr "పునరుద్ధరించు"
+
+#: extension/lib/tools.js:126
+msgid "Minimise"
+msgstr "కనిష్ఠీకరించు"
+
+#. the keys sheet: close the window (a verb)
+#: extension/lib/tools.js:128 extension/now/banner.js:85 extension/world/topbar.js:131
+msgid "Close"
+msgstr "మూసివేయి"
+
+#: extension/lib/tools.js:129
+msgid "Full screen"
+msgstr "పూర్తి తెర"
+
+#: extension/lib/tools.js:130
+msgid "Window menu"
+msgstr "విండో మెనూ"
+
+#: extension/lib/tools.js:131
+msgid "Left half"
+msgstr "ఎడమ సగం"
+
+#: extension/lib/tools.js:132
+msgid "Right half"
+msgstr "కుడి సగం"
+
+#. the keys sheet: keys used in Stage OS's zoomable world (the tiles, the cards)
+#: extension/lib/tools.js:134 extension/lib/tools.js:135 extension/lib/tools.js:137
+msgid "In the world"
+msgstr "ప్రపంచంలో"
+
+#. the keys sheet: keys used in Stage OS's zoomable world (the tiles, the cards)
+#: extension/lib/tools.js:134
+msgid "Step through tiles"
+msgstr "టైల్స్ మధ్య కదలండి"
+
+#. the keys sheet: keys used in Stage OS's zoomable world (the tiles, the cards)
+#: extension/lib/tools.js:134
+msgid "Tab · Shift+Tab · F6"
+msgstr "Tab · Shift+Tab · F6"
+
+#: extension/lib/tools.js:135
+msgid "Move, open"
+msgstr "కదులు, తెరువు"
+
+#: extension/lib/tools.js:135
+msgid "Arrows · Enter"
+msgstr "బాణాలు · Enter"
+
+#. the keys sheet: + zooms in, − zooms out, 0 goes back home
+#: extension/lib/tools.js:137
+msgid "Zoom"
+msgstr "జూమ్"
+
+#. the keys sheet: + zooms in, − zooms out, 0 goes back home
+#: extension/lib/tools.js:137
+msgid "+ · − · 0 for home"
+msgstr "+ · − · హోమ్ కోసం 0"
+
+#: extension/lib/tools.js:140
+msgid "Screenshot"
+msgstr "తెరపట్టు"
+
+#: extension/lib/tools.js:142
+msgid "Run a command"
+msgstr "ఆదేశాన్ని నడుపు"
+
+#: extension/lib/tools.js:143
+msgid "Next input source"
+msgstr "తదుపరి ఇన్‌పుట్ మూలం"
+
+#. the Stage's strip over the world: what Mantiq runs now, or what comes next
+#: extension/lib/topbar.js:52
+msgid "Next"
+msgstr "తదుపరి"
+
+#. on the Mantiq chip over the world: how many promises Mantiq has open
+#: extension/lib/topbar.js:60
+#, stage-format
+msgid "{n} promise"
+msgid_plural "{n} promises"
+msgstr[0] "{n} వాగ్దానం"
+msgstr[1] "{n} వాగ్దానాలు"
+
+#: extension/lib/topbar.js:86 extension/lib/topbar.js:97
+msgid "Yesterday"
+msgstr "నిన్న"
+
+#. the History window's title: the conversations with Mantiq, day by day
+#: extension/lib/topbar.js:94 extension/world/history-panel.js:54 extension/world/history-panel.js:77 extension/world/topbar.js:75
+msgid "History"
+msgstr "చరిత్ర"
+
+#. under History's title: how many messages that day's conversation has
+#: extension/lib/topbar.js:99
+#, stage-format
+msgid "{n} message"
+msgid_plural "{n} messages"
+msgstr[0] "{n} సందేశం"
+msgstr[1] "{n} సందేశాలు"
+
+#. under History's title: how many messages that day's conversation has
+#: extension/lib/topbar.js:99
+msgid "Nothing said"
+msgstr "ఏమీ మాట్లాడలేదు"
+
+#. who said it, over a message in History (You · 12:00; Mantiq · 12:01)
+#: extension/lib/topbar.js:123
+#, stage-format
+msgid "You · {time}"
+msgstr "మీరు · {time}"
+
+#. a switch's state in Now's "Not usual" (Wi-Fi off · usually on)
+#: extension/lib/usual.js:11 extension/lib/usual.js:13
+msgctxt "switch"
+msgid "on"
+msgstr "ఆన్"
+
+#. a switch's state in Now's "Not usual" (Wi-Fi off · usually on)
+#: extension/lib/usual.js:11
+msgctxt "switch"
+msgid "off"
+msgstr "ఆఫ్"
+
+#. the sound's or the microphone's state in Now's "Not usual" (Sound muted · usually on)
+#: extension/lib/usual.js:13
+msgctxt "switch"
+msgid "muted"
+msgstr "మ్యూట్‌లో"
+
+#: extension/lib/usual.js:15
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: extension/lib/usual.js:16
+msgid "Airplane mode"
+msgstr "విమాన రీతి"
+
+#: extension/lib/usual.js:17
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+#: extension/lib/usual.js:18
+msgid "Sound"
+msgstr "శబ్దం"
+
+#. GNOME's power modes, as GNOME's quick settings name them
+#: extension/lib/usual.js:21
+msgid "Power mode"
+msgstr "విద్యుత్ రీతి"
+
+#. GNOME's power modes, as GNOME's quick settings name them
+#: extension/lib/usual.js:21
+msgid "Power Saver"
+msgstr "విద్యుత్ ఆదా"
+
+#. GNOME's power modes, as GNOME's quick settings name them
+#: extension/lib/usual.js:21
+msgid "Balanced"
+msgstr "సమతుల్యం"
+
+#: extension/lib/usual.js:22
+msgid "Performance"
+msgstr "పనితీరు"
+
+#: extension/lib/usual.js:23
+msgid "Night Light"
+msgstr "రాత్రి కాంతి"
+
+#: extension/lib/usual.js:24
+msgid "Dark style"
+msgstr "ముదురు శైలి"
+
+#. a row in Now's "Not usual": {setting} (Night Light) is {state} (off) though the mode on, {mode} (Sleep), has it {wanted} (on)
+#: extension/lib/usual.js:66
+#, stage-format
+msgid "{setting} {state} · {mode} has it {wanted}"
+msgstr "{setting} {state} · {mode} దీన్ని {wanted}గా ఉంచుతుంది"
+
+#. a row in Now's "Not usual": {setting} (Night Light) is {state} (off) though the mode on, {mode} (Sleep), has it {wanted} (on)
+#: extension/lib/usual.js:66
+msgid "the mode"
+msgstr "మోడ్"
+
+#. a row in Now's "Not usual": {setting} (Wi-Fi) is {state} (off), and usually {wanted} (on)
+#: extension/lib/usual.js:68
+#, stage-format
+msgid "{setting} {state} · usually {wanted}"
+msgstr "{setting} {state} · సాధారణంగా {wanted}"
+
+#. Settings › About: a test build of Stage OS; {n} is its number, {date} when it was built, {commit} its git commit
+#: extension/lib/version.js:15
+#, stage-format
+msgid "Build {n} · {date} · {commit}"
+msgstr "బిల్డ్ {n} · {date} · {commit}"
+
+#: extension/lib/welcome.js:12 extension/takeover/welcome-card.js:44
+msgid "Welcome to Stage OS"
+msgstr "Stage OS కు స్వాగతం"
+
+#: extension/lib/welcome.js:13
+msgid "Your whole desktop as one world: your apps, your files and what Mantiq is working on, each in its own place. Zoom out to see everything, zoom in to work."
+msgstr "మీ మొత్తం డెస్క్‌టాప్ ఒకే ప్రపంచంగా: మీ యాప్‌లు, మీ ఫైళ్ళు, Mantiq పని చేస్తున్నది, ప్రతిదీ దాని స్థానంలో. అన్నీ చూడటానికి జూమ్ అవుట్ చేయండి, పని చేయడానికి జూమ్ ఇన్ చేయండి."
+
+#: extension/lib/welcome.js:14
+msgid "One bar for everything"
+msgstr "అన్నిటికీ ఒకే బార్"
+
+#: extension/lib/welcome.js:15
+msgid "Type to search apps, files and settings, or ask Mantiq. Your open apps sit beside it; right-click one to pin or close it. The time and Now are at its end."
+msgstr "యాప్‌లు, ఫైళ్ళు, అమరికలను వెతకడానికి టైప్ చేయండి, లేదా Mantiq ను అడగండి. మీ తెరిచిన యాప్‌లు దాని పక్కనే ఉంటాయి; పిన్ చేయడానికి లేదా మూసివేయడానికి ఒకదానిపై కుడి-క్లిక్ చేయండి. సమయం మరియు Now దాని చివర ఉంటాయి."
+
+#: extension/lib/welcome.js:16
+msgid "The world is home"
+msgstr "ప్రపంచమే ఇల్లు"
+
+#: extension/lib/welcome.js:17
+msgid "Press Super to fly home. Running apps, Applications, Memory and Projects each have a place around it; scroll or pinch to move between them."
+msgstr "ఇంటికి ఎగిరి వెళ్ళడానికి Super నొక్కండి. నడుస్తున్న యాప్‌లు, అనువర్తనాలు, జ్ఞాపకం, ప్రాజెక్టులు ప్రతిదానికీ దాని చుట్టూ ఒక స్థానం ఉంది; వాటి మధ్య కదలడానికి స్క్రోల్ లేదా పించ్ చేయండి."
+
+#: extension/lib/welcome.js:19
+msgid "Wi-Fi, sound, brightness, focus modes and notifications in one panel. Choose Work or Do not disturb when you need quiet."
+msgstr "Wi-Fi, శబ్దం, ప్రకాశం, ఫోకస్ మోడ్‌లు, నోటిఫికేషన్లు ఒకే ప్యానెల్‌లో. నిశ్శబ్దం కావాలంటే పని లేదా అంతరాయం కలిగించవద్దు ఎంచుకోండి."
+
+#: extension/lib/welcome.js:20
+msgid "Mantiq, when you want it"
+msgstr "Mantiq, మీకు కావలసినప్పుడు"
+
+#: extension/lib/welcome.js:21
+msgid "Stage OS is free and works on its own. With a Mantiq key your assistant joins in: enter it in Settings › Mantiq."
+msgstr "Stage OS ఉచితం, సొంతంగా పనిచేస్తుంది. Mantiq కీతో మీ సహాయకుడు చేరుతుంది: దాన్ని అమరికలు › Mantiq లో ఎంటర్ చేయండి."
+
+#: extension/lib/welcome.js:22
+msgid "GNOME is one switch away"
+msgstr "GNOME ఒక్క స్విచ్ దూరంలో"
+
+#: extension/lib/welcome.js:23
+msgid "Turn Stage OS off in Extensions and GNOME comes back exactly as it was, at once. Turn it on again whenever you like."
+msgstr "పొడిగింతలలో Stage OS ఆఫ్ చేయండి, GNOME వెంటనే ముందు ఉన్నట్టే తిరిగి వస్తుంది. ఎప్పుడు కావాలన్నా మళ్ళీ ఆన్ చేయండి."
+
+#: extension/lib/welcome.js:29
+msgid "Drives, as an icon"
+msgstr "డ్రైవ్‌లు, ఒక ఐకాన్‌గా"
+
+#: extension/lib/welcome.js:30
+msgid "A drive now shows as one icon in the bar, without its long name. Click it for the Drives panel: open a drive in Files, or eject it safely."
+msgstr "డ్రైవ్ ఇప్పుడు బార్‌లో దాని పొడవైన పేరు లేకుండా ఒక ఐకాన్‌గా కనిపిస్తుంది. డ్రైవ్‌లు ప్యానెల్ కోసం దానిపై క్లిక్ చేయండి: ఫైళ్ళులో డ్రైవ్‌ను తెరవండి, లేదా సురక్షితంగా తీసివేయండి."
+
+#: extension/lib/welcome.js:31
+msgid "Stage OS speaks your language"
+msgstr "Stage OS మీ భాష మాట్లాడుతుంది"
+
+#: extension/lib/welcome.js:32
+msgid "Stage OS follows GNOME’s language: 95 languages, with dates and day names to match. Urdu, Arabic, Persian and Hebrew turn the layout right to left."
+msgstr "Stage OS GNOME భాషను అనుసరిస్తుంది: 95 భాషలు, సరిపోయే తేదీలు మరియు రోజుల పేర్లతో. ఉర్దూ, అరబిక్, పర్షియన్, హీబ్రూలలో లేఅవుట్ కుడి నుండి ఎడమకు మారుతుంది."
+
+#: extension/lib/welcome.js:33
+msgid "Every window, at a glance"
+msgstr "ప్రతి విండో, ఒక్క చూపులో"
+
+#: extension/lib/welcome.js:34
+msgid "Rest the pointer on an app with several windows to see them all; click the one you want. Right-click an app to pin it, unpin it or close its windows."
+msgstr "అనేక విండోలు ఉన్న యాప్‌పై పాయింటర్ ఉంచితే అన్నీ కనిపిస్తాయి; కావలసినదానిపై క్లిక్ చేయండి. యాప్‌ను పిన్ చేయడానికి, పిన్ తీసివేయడానికి లేదా దాని విండోలను మూసివేయడానికి దానిపై కుడి-క్లిక్ చేయండి."
+
+#: extension/lib/welcome.js:35
+msgid "Mantiq updates, one after another"
+msgstr "Mantiq నవీకరణలు, ఒకదాని తర్వాత ఒకటి"
+
+#: extension/lib/welcome.js:36
+msgid "After a Mantiq update, Settings offers the next one straight away, without logging out."
+msgstr "Mantiq నవీకరణ తర్వాత, లాగ్ అవుట్ చేయకుండానే అమరికలు వెంటనే తదుపరిదాన్ని అందిస్తాయి."
+
+#: extension/lib/windows.js:24
+#, stage-format
+msgid "Snap group · {n} window"
+msgid_plural "Snap group · {n} windows"
+msgstr[0] "స్నాప్ సమూహం · {n} విండో"
+msgstr[1] "స్నాప్ సమూహం · {n} విండోలు"
+
+#. a snap layout (Super+Z): two windows side by side
+#: extension/lib/windows.js:51
+msgid "Halves"
+msgstr "సగాలు"
+
+#. a snap layout (Super+Z): two windows side by side
+#: extension/lib/windows.js:51 extension/lib/windows.js:60
+msgid "left half"
+msgstr "ఎడమ సగం"
+
+#. a snap layout (Super+Z): two windows side by side
+#: extension/lib/windows.js:51
+msgid "right half"
+msgstr "కుడి సగం"
+
+#. a snap layout (Super+Z): one window two thirds wide, another one third
+#: extension/lib/windows.js:53
+msgid "Two thirds and one third"
+msgstr "రెండు వంతులు, ఒక వంతు"
+
+#: extension/lib/windows.js:54
+msgid "left two thirds"
+msgstr "ఎడమ రెండు వంతులు"
+
+#: extension/lib/windows.js:54 extension/lib/windows.js:57
+msgid "right third"
+msgstr "కుడి మూడవ వంతు"
+
+#. a snap layout (Super+Z): three windows side by side
+#: extension/lib/windows.js:56
+msgid "Thirds"
+msgstr "మూడు భాగాలు"
+
+#: extension/lib/windows.js:57
+msgid "left third"
+msgstr "ఎడమ మూడవ వంతు"
+
+#: extension/lib/windows.js:57
+msgid "middle third"
+msgstr "మధ్య మూడవ వంతు"
+
+#. a snap layout (Super+Z): one big window on the left, two stacked on the right
+#: extension/lib/windows.js:59
+msgid "One big, two stacked"
+msgstr "ఒక పెద్దది, రెండు ఒకదానిపై ఒకటి"
+
+#: extension/lib/windows.js:60 extension/lib/windows.js:63
+msgid "top right"
+msgstr "పైన కుడి"
+
+#: extension/lib/windows.js:60 extension/lib/windows.js:63
+msgid "bottom right"
+msgstr "కింద కుడి"
+
+#. a snap layout (Super+Z): four windows, one in each corner
+#: extension/lib/windows.js:62
+msgid "Quarters"
+msgstr "నాలుగు భాగాలు"
+
+#: extension/lib/windows.js:63
+msgid "top left"
+msgstr "పైన ఎడమ"
+
+#: extension/lib/windows.js:63
+msgid "bottom left"
+msgstr "కింద ఎడమ"
+
+#. a snap zone's name: {layout} is the layout (Halves, Thirds, …), {zone} where in it (left half, top right, …)
+#: extension/lib/windows.js:86
+#, stage-format
+msgid "{layout}: {zone}"
+msgstr "{layout}: {zone}"
+
+#: extension/now/apps-volume.js:27
+msgid "APPS PLAYING SOUND"
+msgstr "శబ్దం చేస్తున్న యాప్‌లు"
+
+#. an app's own volume slider in Now, {app} its name
+#: extension/now/apps-volume.js:106
+#, stage-format
+msgid "{app} volume"
+msgstr "{app} శబ్ద స్థాయి"
+
+#. an app's mute button in Now, {app} its name
+#: extension/now/apps-volume.js:110
+#, stage-format
+msgid "Mute {app}"
+msgstr "{app}ను మ్యూట్ చేయి"
+
+#. the top line of Mantiq's amber banner when it needs the user (Mantiq is a name: keep it)
+#: extension/now/banner.js:62 extension/now/banner.js:258
+msgid "Notification"
+msgstr "నోటిఫికేషన్"
+
+#. the top line of Mantiq's amber banner when it needs the user (Mantiq is a name: keep it)
+#: extension/now/banner.js:258
+msgid "Mantiq · needs you"
+msgstr "Mantiq · మీ అవసరం ఉంది"
+
+#. on the banner: {n} more notifications from the same app are folded into it
+#: extension/now/banner.js:288 extension/now/now.js:901 extension/now/now.js:929
+#, stage-format
+msgid "+{n} more"
+msgid_plural "+{n} more"
+msgstr[0] "మరో +{n}"
+msgstr[1] "మరో +{n}"
+
+#: extension/now/banner.js:290
+#, stage-format
+msgid "{n} more from {app}: open the list"
+msgid_plural "{n} more from {app}: open the list"
+msgstr[0] "{app} నుండి మరో {n}: జాబితా తెరవండి"
+msgstr[1] "{app} నుండి మరో {n}: జాబితా తెరవండి"
+
+#: extension/now/banner.js:291
+#, stage-format
+msgid "{n} more from this app: open the list"
+msgid_plural "{n} more from this app: open the list"
+msgstr[0] "ఈ యాప్ నుండి మరో {n}: జాబితా తెరవండి"
+msgstr[1] "ఈ యాప్ నుండి మరో {n}: జాబితా తెరవండి"
+
+#. on the banner: this is the first of {total} notifications waiting their turn
+#: extension/now/banner.js:295
+#, stage-format
+msgid "1 of {total}"
+msgstr "{total}లో 1"
+
+#: extension/now/calendar.js:40 extension/now/calendar.js:46 extension/now/calendar.js:58
+msgid "Calendar"
+msgstr "క్యాలెండర్"
+
+#: extension/now/calendar.js:78
+msgid "Previous month"
+msgstr "మునుపటి నెల"
+
+#: extension/now/calendar.js:81
+msgid "Next month"
+msgstr "తదుపరి నెల"
+
+#. the caption over tomorrow's events in the calendar, in capitals where the language has them
+#: extension/now/calendar.js:96
+msgid "TOMORROW"
+msgstr "రేపు"
+
+#: extension/now/calendar.js:102
+msgid "Add Google, Microsoft or Nextcloud in Online Accounts, and their events show here."
+msgstr "ఆన్‌లైన్ ఖాతాలలో Google, Microsoft లేదా Nextcloud జోడిస్తే, వాటి కార్యక్రమాలు ఇక్కడ కనిపిస్తాయి."
+
+#. the button that opens GNOME Settings' Online Accounts (GNOME's own name for it)
+#: extension/now/calendar.js:113
+msgid "Online Accounts"
+msgstr "ఆన్‌లైన్ ఖాతాలు"
+
+#. the month's button over the calendar (a click goes back to today); {month} is like December
+#: extension/now/calendar.js:183
+#, stage-format
+msgid "{month}: back to today"
+msgstr "{month}: ఈరోజుకు తిరిగి వెళ్ళు"
+
+#. a day in the calendar's month, {day} like Tuesday 22 December
+#: extension/now/calendar.js:197
+#, stage-format
+msgid "{day}, has events"
+msgstr "{day}, కార్యక్రమాలు ఉన్నాయి"
+
+#: extension/now/calendar.js:217
+msgid "Nothing on the calendar"
+msgstr "క్యాలెండర్‌లో ఏమీ లేదు"
+
+#. an event in the calendar's list that is happening at this moment: {time}, {event} (its title)
+#: extension/now/calendar.js:231
+#, stage-format
+msgid "{time}, {event}, now"
+msgstr "{time}, {event}, ఇప్పుడు"
+
+#. beside an event in the calendar that is happening at this moment
+#: extension/now/calendar.js:240
+msgctxt "event"
+msgid "now"
+msgstr "ఇప్పుడు"
+
+#: extension/now/devices.js:24
+msgid "Brightness unavailable: this display does not expose a brightness control"
+msgstr "ప్రకాశం అందుబాటులో లేదు: ఈ డిస్‌ప్లేలో ప్రకాశ నియంత్రణ లేదు"
+
+#: extension/now/devices.js:29
+msgid "Brightness unavailable"
+msgstr "ప్రకాశం అందుబాటులో లేదు"
+
+#. the back button over a quick setting's menu in Now (back to Now's Device section)
+#: extension/now/devices.js:140
+msgid "Device"
+msgstr "పరికరం"
+
+#: extension/now/devices.js:142
+msgid "Back to device controls"
+msgstr "పరికర నియంత్రణలకు తిరిగి వెళ్ళు"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Microphone in use"
+msgstr "మైక్రోఫోన్ వాడుకలో ఉంది"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Camera in use"
+msgstr "కెమెరా వాడుకలో ఉంది"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Location in use"
+msgstr "స్థానం వాడుకలో ఉంది"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Screen"
+msgstr "తెర"
+
+#. a media player's buttons in Now: the previous track, play, the next track
+#: extension/now/media.js:86
+msgctxt "media"
+msgid "Previous"
+msgstr "మునుపటిది"
+
+#: extension/now/media.js:87 extension/now/media.js:122
+msgid "Play"
+msgstr "ప్లే"
+
+#: extension/now/media.js:89
+msgctxt "media"
+msgid "Next"
+msgstr "తదుపరిది"
+
+#. a media player's line in Now when it names no track and no app
+#: extension/now/media.js:118
+msgid "Playing"
+msgstr "ప్లే అవుతోంది"
+
+#: extension/now/media.js:122
+msgid "Pause"
+msgstr "విరామం"
+
+#. the bell on the bar, read out: {n} notifications not yet seen
+#: extension/now/notifications.js:73
+#, stage-format
+msgid "Notifications, {n} new"
+msgid_plural "Notifications, {n} new"
+msgstr[0] "నోటిఫికేషన్లు, {n} కొత్తది"
+msgstr[1] "నోటిఫికేషన్లు, {n} కొత్తవి"
+
+#: extension/now/notifications.js:98 extension/now/notifications.js:108
+msgid "Search notifications"
+msgstr "నోటిఫికేషన్లను వెతుకు"
+
+#: extension/now/notifications.js:103
+msgid "Close notifications"
+msgstr "నోటిఫికేషన్లను మూసివేయి"
+
+#: extension/now/notifications.js:112
+msgid "Do Not Disturb is on · banners wait here, urgent ones still come"
+msgstr "అంతరాయం కలిగించవద్దు ఆన్‌లో ఉంది · బ్యానర్లు ఇక్కడ వేచి ఉంటాయి, అత్యవసరమైనవి వస్తాయి"
+
+#: extension/now/notifications.js:131
+msgid "All caught up"
+msgstr "అన్నీ చూశారు"
+
+#: extension/now/notifications.js:132
+msgid "New notifications will show up here."
+msgstr "కొత్త నోటిఫికేషన్లు ఇక్కడ కనిపిస్తాయి."
+
+#: extension/now/notifications.js:137
+msgid "Mark all as read"
+msgstr "అన్నీ చదివినట్టు గుర్తించు"
+
+#: extension/now/notifications.js:139
+msgid "Clear all"
+msgstr "అన్నీ తుడిచివేయి"
+
+#. beside the Notifications panel's title: {n} not yet seen
+#: extension/now/notifications.js:276
+#, stage-format
+msgid "{n} new"
+msgid_plural "{n} new"
+msgstr[0] "{n} కొత్తది"
+msgstr[1] "{n} కొత్తవి"
+
+#. a section's heading in the Notifications panel, read out: {section} (Today), {n} notifications in it, and what a click does
+#: extension/now/notifications.js:307
+#, stage-format
+msgid "{section}, {n}, fold"
+msgstr "{section}, {n}, ముడుచు"
+
+#. a section's heading in the Notifications panel, read out: {section} (Today), {n} notifications in it, and what a click does
+#: extension/now/notifications.js:307
+#, stage-format
+msgid "{section}, {n}, unfold"
+msgstr "{section}, {n}, విప్పు"
+
+#. the close button on a row of {n} notifications from {app}, or on one ({name}: its title)
+#: extension/now/notifications.js:357
+#, stage-format
+msgid "Dismiss the {n} notification from {app}"
+msgid_plural "Dismiss the {n} notifications from {app}"
+msgstr[0] "{app} నుండి {n} నోటిఫికేషన్‌ను తీసివేయి"
+msgstr[1] "{app} నుండి {n} నోటిఫికేషన్లను తీసివేయి"
+
+#: extension/now/notifications.js:358
+#, stage-format
+msgid "Dismiss {name}"
+msgstr "{name}ను తీసివేయి"
+
+#: extension/now/now.js:69
+msgid "Now: controls and modes"
+msgstr "Now: నియంత్రణలు, మోడ్‌లు"
+
+#: extension/now/now.js:118
+msgid "Close Now"
+msgstr "Now మూసివేయి"
+
+#. section captions in Now, in capitals where the language has them
+#: extension/now/now.js:125
+msgid "HAPPENING NOW"
+msgstr "ఇప్పుడు జరుగుతున్నవి"
+
+#. a section caption in Now (the focus mode: Normal, Do not disturb, Work, …)
+#: extension/now/now.js:140
+msgid "MODE"
+msgstr "మోడ్"
+
+#. a section caption in Now (sound, brightness, Wi-Fi, Bluetooth: this computer's controls)
+#: extension/now/now.js:144
+msgid "DEVICE"
+msgstr "పరికరం"
+
+#. the focus modes, on chips in Now
+#: extension/now/now.js:192
+msgid "Do not disturb"
+msgstr "అంతరాయం కలిగించవద్దు"
+
+#. a mode's chip in Now, read out: {mode} (Work) and what it does, {description}
+#: extension/now/now.js:197
+#, stage-format
+msgid "Mode: {mode}. {description}"
+msgstr "మోడ్: {mode}. {description}"
+
+#. the chip after the modes in Now that shows them all (then Less folds them)
+#: extension/now/now.js:208 extension/now/now.js:234
+msgid "More"
+msgstr "మరిన్ని"
+
+#: extension/now/now.js:209 extension/now/now.js:241
+msgid "More modes"
+msgstr "మరిన్ని మోడ్‌లు"
+
+#: extension/now/now.js:241
+msgid "Fewer modes"
+msgstr "తక్కువ మోడ్‌లు"
+
+#: extension/now/now.js:318
+msgid "Stage OS Settings"
+msgstr "Stage OS అమరికలు"
+
+#. over Now's day strip: today's whole-day events, {events} their titles
+#: extension/now/now.js:871
+#, stage-format
+msgid "All day: {events}"
+msgstr "రోజంతా: {events}"
+
+#. over Now's day strip: today's whole-day events, {events} their titles
+#: extension/now/now.js:871
+msgid "Nothing on the calendar today"
+msgstr "ఈరోజు క్యాలెండర్‌లో ఏమీ లేదు"
+
+#. a dot on Now's day strip: {n} notifications came in the hour {hour} (like 09)
+#: extension/now/now.js:891
+#, stage-format
+msgid "{n} notification at {hour}"
+msgid_plural "{n} notifications at {hour}"
+msgstr[0] "{hour} గంటలకు {n} నోటిఫికేషన్"
+msgstr[1] "{hour} గంటలకు {n} నోటిఫికేషన్లు"
+
+#. a download's size in megabytes, e.g. "12.5 MB"
+#: extension/now/update-bar.js:28
+#, stage-format
+msgid "{size} MB"
+msgstr "{size} MB"
+
+#: extension/now/update-bar.js:40
+msgid "Stage OS update"
+msgstr "Stage OS నవీకరణ"
+
+#. a button on the update bar; it lists what is new in the newer Stage OS
+#: extension/now/update-bar.js:69
+msgid "What's new"
+msgstr "కొత్తవి ఏమిటి"
+
+#. a button on the update bar; it lists what is new in the newer Stage OS
+#: extension/now/update-bar.js:69
+msgid "What's new in this Stage OS"
+msgstr "ఈ Stage OSలో కొత్తవి ఏమిటి"
+
+#. a button on the update bar; it downloads the newer Stage OS
+#: extension/now/update-bar.js:71 extension/world/settings-panel.js:1617 extension/world/settings-panel.js:1649 extension/world/settings-panel.js:1671 extension/world/world.js:1192
+msgid "Download"
+msgstr "దించుకో"
+
+#. a button on the update bar; it downloads the newer Stage OS
+#: extension/now/update-bar.js:71
+msgid "Download the new Stage OS"
+msgstr "కొత్త Stage OSను దించుకో"
+
+#. a button on the update bar; it stops the download
+#: extension/now/update-bar.js:73 extension/world/settings-panel.js:840 extension/world/settings-panel.js:840 extension/world/settings-panel.js:1393
+msgid "Cancel"
+msgstr "రద్దు చేయి"
+
+#. a button on the update bar; it stops the download
+#: extension/now/update-bar.js:73
+msgid "Cancel the download"
+msgstr "దించుకోవడాన్ని రద్దు చేయి"
+
+#. a button on the update bar; it opens the downloaded file to install it
+#: extension/now/update-bar.js:75
+msgid "Open the downloaded Stage OS to install it"
+msgstr "దించుకున్న Stage OSను తెరిచి స్థాపించండి"
+
+#: extension/now/update-bar.js:79 extension/world/settings-panel.js:480 extension/world/settings-panel.js:1583
+msgid "Try again"
+msgstr "మళ్ళీ ప్రయత్నించు"
+
+#: extension/now/update-bar.js:79
+msgid "Download the new Stage OS again"
+msgstr "కొత్త Stage OSను మళ్ళీ దించుకో"
+
+#: extension/now/update-bar.js:80
+msgid "Fold the update bar"
+msgstr "నవీకరణ పట్టీని ముడుచు"
+
+#: extension/now/update-bar.js:89
+msgid "A new Stage OS is ready: open the update bar"
+msgstr "కొత్త Stage OS సిద్ధం: నవీకరణ పట్టీ తెరవండి"
+
+#: extension/now/update-bar.js:140
+#, stage-format
+msgid "What's new in Stage OS {version}"
+msgstr "Stage OS {version}లో కొత్తవి ఏమిటి"
+
+#: extension/now/update-bar.js:173
+#, stage-format
+msgid "Stage OS {version} is ready"
+msgstr "Stage OS {version} సిద్ధంగా ఉంది"
+
+#: extension/now/update-bar.js:190
+#, stage-format
+msgid "Downloading… {got} of {total}"
+msgstr "దించుకుంటోంది… {total}లో {got}"
+
+#: extension/now/update-bar.js:191
+#, stage-format
+msgid "Downloading… {got}"
+msgstr "దించుకుంటోంది… {got}"
+
+#: extension/now/update-bar.js:195
+msgid "Downloaded. Open it to install, then log out and back in."
+msgstr "దించుకోవడం పూర్తయింది. స్థాపించడానికి తెరవండి, తర్వాత లాగ్ అవుట్ అయి మళ్ళీ లాగిన్ అవ్వండి."
+
+#: extension/now/update-bar.js:197
+msgid "The download did not finish. Try again."
+msgstr "దించుకోవడం పూర్తి కాలేదు. మళ్ళీ ప్రయత్నించండి."
+
+#: extension/now/update-bar.js:200
+msgid "A newer Stage OS is ready to download."
+msgstr "కొత్త Stage OS దించుకోవడానికి సిద్ధంగా ఉంది."
+
+#. a section caption in Now: the switches that are not as the user usually has them
+#: extension/now/usual.js:86
+msgid "NOT USUAL"
+msgstr "అసాధారణం"
+
+#: extension/now/usual.js:88
+msgid "Everything as usual."
+msgstr "అంతా ఎప్పటిలాగే."
+
+#. a button in Now's "Not usual": puts the switch back as usual
+#: extension/now/usual.js:131
+msgid "Set back"
+msgstr "తిరిగి పెట్టు"
+
+#. {setting} like Wi-Fi, {state} like on
+#: extension/now/usual.js:133
+#, stage-format
+msgid "Set {setting} back to {state}"
+msgstr "{setting}ను తిరిగి {state} చేయి"
+
+#. a button in Now's "Not usual": what the switch is now becomes the usual
+#: extension/now/usual.js:139
+msgid "Keep as usual"
+msgstr "ఇదే మామూలుగా ఉంచు"
+
+#. {setting} like Wi-Fi, {state} like off
+#: extension/now/usual.js:141
+#, stage-format
+msgid "Keep {setting} {state} as usual"
+msgstr "{setting} {state}ను మామూలుగా ఉంచు"
+
+#. the title of the file chooser that picks a file to send to Mantiq
+#: extension/stage/attach.js:93
+msgid "Attach for Mantiq"
+msgstr "Mantiq కోసం జత చేయి"
+
+#. Mantiq's install was stopped by the user
+#: extension/stage/installer.js:55 extension/stage/installer.js:285
+msgid "Stopped."
+msgstr "ఆపబడింది."
+
+#. Mantiq's install was stopped by the user
+#: extension/stage/installer.js:55
+msgid "The shop is not reached. Check the internet connection and try again."
+msgstr "షాప్ అందడం లేదు. అంతర్జాల కనెక్షన్ తనిఖీ చేసి మళ్ళీ ప్రయత్నించండి."
+
+#: extension/stage/installer.js:62
+msgid "The shop's answer could not be used (no signature, or not as expected). Nothing was installed."
+msgstr "షాప్ సమాధానాన్ని వాడలేకపోయాం (సంతకం లేదు, లేదా ఊహించినట్టు లేదు). ఏమీ స్థాపించబడలేదు."
+
+#: extension/stage/installer.js:68
+msgid "The shop address in Stage OS's settings is not allowed."
+msgstr "Stage OS అమరికలలోని షాప్ చిరునామాకు అనుమతి లేదు."
+
+#: extension/stage/installer.js:80
+msgid "Checking the key…"
+msgstr "కీని తనిఖీ చేస్తోంది…"
+
+#: extension/stage/installer.js:85
+#, stage-format
+msgid "Mantiq {version} is ready to install ({mb} MB)."
+msgstr "Mantiq {version} స్థాపనకు సిద్ధం ({mb} MB)."
+
+#: extension/stage/installer.js:86
+#, stage-format
+msgid "Mantiq is ready to install ({mb} MB)."
+msgstr "Mantiq స్థాపనకు సిద్ధం ({mb} MB)."
+
+#: extension/stage/installer.js:90
+msgid "The key could not be checked. Try again."
+msgstr "కీని తనిఖీ చేయలేకపోయాం. మళ్ళీ ప్రయత్నించండి."
+
+#: extension/stage/installer.js:120
+msgid "Asking the shop for Mantiq…"
+msgstr "షాప్‌ను Mantiq కోసం అడుగుతోంది…"
+
+#: extension/stage/installer.js:123
+msgid "Mantiq is on."
+msgstr "Mantiq ఆన్‌లో ఉంది."
+
+#: extension/stage/installer.js:123
+msgid "Mantiq is installed but has not answered yet. It may need a moment, or a log out and in."
+msgstr "Mantiq స్థాపించబడింది కానీ ఇంకా సమాధానం ఇవ్వలేదు. కాస్త సమయం, లేదా లాగ్ అవుట్ చేసి లాగిన్ అవసరం కావచ్చు."
+
+#: extension/stage/installer.js:132
+msgid "Asking Mantiq for the update…"
+msgstr "Mantiqను నవీకరణ కోసం అడుగుతోంది…"
+
+#: extension/stage/installer.js:137
+msgid "Mantiq could not get the update from the shop. Try again later."
+msgstr "Mantiq షాప్ నుండి నవీకరణ పొందలేకపోయింది. తర్వాత ప్రయత్నించండి."
+
+#: extension/stage/installer.js:140
+msgid "The update could not be used (no signature, or not as expected). Nothing was changed."
+msgstr "నవీకరణను వాడలేకపోయాం (సంతకం లేదు, లేదా ఊహించినట్టు లేదు). ఏమీ మారలేదు."
+
+#: extension/stage/installer.js:143
+msgid "Mantiq is updated."
+msgstr "Mantiq నవీకరించబడింది."
+
+#: extension/stage/installer.js:143
+msgid "Mantiq is updated but has not answered yet. It may need a moment."
+msgstr "Mantiq నవీకరించబడింది కానీ ఇంకా సమాధానం ఇవ్వలేదు. కాస్త సమయం పట్టవచ్చు."
+
+#: extension/stage/installer.js:163
+msgid "Unpacking…"
+msgstr "విప్పుతోంది…"
+
+#: extension/stage/installer.js:165
+msgid "The package is not as expected: nothing was installed."
+msgstr "ప్యాకేజీ ఊహించినట్టు లేదు: ఏమీ స్థాపించబడలేదు."
+
+#: extension/stage/installer.js:173
+msgid "Mantiq is updated. Starting it…"
+msgstr "Mantiq నవీకరించబడింది. ప్రారంభిస్తోంది…"
+
+#: extension/stage/installer.js:173
+msgid "Mantiq is installed. Starting it…"
+msgstr "Mantiq స్థాపించబడింది. ప్రారంభిస్తోంది…"
+
+#: extension/stage/installer.js:175
+#, stage-format
+msgid "Mantiq is updated to {version}."
+msgstr "Mantiq {version}కు నవీకరించబడింది."
+
+#: extension/stage/installer.js:181
+msgid "The update stopped. Try again."
+msgstr "నవీకరణ ఆగిపోయింది. మళ్ళీ ప్రయత్నించండి."
+
+#: extension/stage/installer.js:181
+msgid "The install stopped. Nothing more was changed. Try again."
+msgstr "స్థాపన ఆగిపోయింది. ఇంకేమీ మారలేదు. మళ్ళీ ప్రయత్నించండి."
+
+#: extension/stage/installer.js:193
+#, stage-format
+msgid "Downloading Mantiq {version}…"
+msgstr "Mantiq {version} దించుకుంటోంది…"
+
+#: extension/stage/installer.js:193
+msgid "Downloading Mantiq…"
+msgstr "Mantiq దించుకుంటోంది…"
+
+#: extension/stage/installer.js:199
+msgid "The download did not start. Try again."
+msgstr "దించుకోవడం మొదలవలేదు. మళ్ళీ ప్రయత్నించండి."
+
+#: extension/stage/installer.js:202
+msgid "The download link ran out. Try again."
+msgstr "దించుకునే లింక్ గడువు ముగిసింది. మళ్ళీ ప్రయత్నించండి."
+
+#: extension/stage/installer.js:202
+#, stage-format
+msgid "The download did not start (HTTP {status}). Try again."
+msgstr "దించుకోవడం మొదలవలేదు (HTTP {status}). మళ్ళీ ప్రయత్నించండి."
+
+#: extension/stage/installer.js:212
+msgid "The download is bigger than the shop said: nothing was installed."
+msgstr "దించుకున్నది షాప్ చెప్పినదానికంటే పెద్దది: ఏమీ స్థాపించబడలేదు."
+
+#: extension/stage/installer.js:218
+#, stage-format
+msgid "Downloading Mantiq… {pct}%"
+msgstr "Mantiq దించుకుంటోంది… {pct}%"
+
+#: extension/stage/installer.js:225
+msgid "Checking the download…"
+msgstr "దించుకున్నదాన్ని తనిఖీ చేస్తోంది…"
+
+#: extension/stage/installer.js:227
+msgid "The download did not match its checksum: nothing was installed. Try again."
+msgstr "దించుకున్నది దాని చెక్‌సమ్‌తో సరిపోలలేదు: ఏమీ స్థాపించబడలేదు. మళ్ళీ ప్రయత్నించండి."
+
+#: extension/stage/installer.js:233
+msgid "Checking Mantiq's signature…"
+msgstr "Mantiq సంతకాన్ని తనిఖీ చేస్తోంది…"
+
+#: extension/stage/installer.js:237
+msgid "Stage OS has no key to check Mantiq's signature: nothing was installed."
+msgstr "Mantiq సంతకాన్ని తనిఖీ చేయడానికి Stage OS వద్ద కీ లేదు: ఏమీ స్థాపించబడలేదు."
+
+#: extension/stage/installer.js:247
+msgid "Mantiq's signature did not check out: nothing was installed."
+msgstr "Mantiq సంతకం సరిగా లేదు: ఏమీ స్థాపించబడలేదు."
+
+#: extension/stage/installer.js:252
+msgid "The package has no installer: nothing was installed."
+msgstr "ప్యాకేజీలో ఇన్‌స్టాలర్ లేదు: ఏమీ స్థాపించబడలేదు."
+
+#: extension/stage/installer.js:253 extension/stage/installer.js:276
+msgid "Installing Mantiq…"
+msgstr "Mantiq స్థాపించబడుతోంది…"
+
+#: extension/stage/installer.js:274
+msgid "Mantiq's installer stopped."
+msgstr "Mantiq ఇన్‌స్టాలర్ ఆగిపోయింది."
+
+#: extension/stage/installer.js:285
+msgid "Mantiq's installer stopped before the end. Try again."
+msgstr "Mantiq ఇన్‌స్టాలర్ పూర్తికాకముందే ఆగింది. మళ్ళీ ప్రయత్నించండి."
+
+#: extension/stage/stage-update.js:80
+msgid "The shop did not answer. Try again later."
+msgstr "షాప్ సమాధానం ఇవ్వలేదు. తర్వాత ప్రయత్నించండి."
+
+#: extension/stage/stage-update.js:84
+msgid "The shop's answer could not be read. Try again later."
+msgstr "షాప్ సమాధానాన్ని చదవలేకపోయాం. తర్వాత ప్రయత్నించండి."
+
+#: extension/stage/stage-update.js:87
+#, stage-format
+msgid "Stage OS {version} is the newest."
+msgstr "Stage OS {version} తాజాది."
+
+#: extension/stage/stage-update.js:91 extension/stage/stage-update.js:166
+msgid "The shop is not reached. Check the internet connection."
+msgstr "షాప్ అందడం లేదు. అంతర్జాల కనెక్షన్ తనిఖీ చేయండి."
+
+#: extension/stage/stage-update.js:141
+msgid "The shop did not give the file. Try again later."
+msgstr "షాప్ ఫైల్ ఇవ్వలేదు. తర్వాత ప్రయత్నించండి."
+
+#: extension/stage/stage-update.js:158
+msgid "The download was damaged. Try again."
+msgstr "దించుకున్నది పాడైంది. మళ్ళీ ప్రయత్నించండి."
+
+#. the system monitor's rows: the processor (CPU), the memory, the disk and the network
+#: extension/sysmon.js:240 extension/sysmon.js:290
+msgid "CPU"
+msgstr "CPU"
+
+#: extension/sysmon.js:244
+msgid "Disk"
+msgstr "డిస్క్"
+
+#. the system monitor's network row; Net is its short form on a small card
+#: extension/sysmon.js:248
+msgid "Net"
+msgstr "నెట్"
+
+#. the system monitor's network row; Net is its short form on a small card
+#: extension/sysmon.js:248
+msgid "Network"
+msgstr "నెట్‌వర్క్"
+
+#. the system monitor's ring on the bar: the memory in use (RAM)
+#: extension/sysmon.js:292
+msgid "RAM"
+msgstr "RAM"
+
+#. the system monitor on the bar, for screen readers; {cpu} and {memory} are percentages
+#: extension/sysmon.js:314
+#, stage-format
+msgid "System: CPU {cpu}%, memory {memory}%. Open for details"
+msgstr "వ్యవస్థ: CPU {cpu}%, మెమరీ {memory}%. వివరాలకు తెరవండి"
+
+#: extension/takeover/displays.js:43
+msgid "Open apps on this display, or Applications"
+msgstr "ఈ డిస్‌ప్లేలో తెరిచిన యాప్‌లు, లేదా అనువర్తనాలు"
+
+#: extension/takeover/items.js:62
+msgid "Stage: Applications"
+msgstr "Stage: అనువర్తనాలు"
+
+#. on an app's menu in the bar: closes all its {n} windows here (one window says "Close window")
+#: extension/takeover/items.js:236 extension/takeover/previews.js:155 extension/world/tile.js:59
+msgid "Close window"
+msgstr "విండో మూసివేయి"
+
+#. on an app's menu in the bar: closes all its {n} windows here (one window says "Close window")
+#: extension/takeover/items.js:236
+#, stage-format
+msgid "Close {n} window"
+msgid_plural "Close {n} windows"
+msgstr[0] "{n} విండోను మూసివేయి"
+msgstr[1] "{n} విండోలను మూసివేయి"
+
+#: extension/takeover/items.js:301
+msgid "Search apps, files, settings, or ask Mantiq"
+msgstr "యాప్‌లు, ఫైళ్ళు, అమరికలు వెతుకు, లేదా Mantiqను అడుగు"
+
+#: extension/takeover/items.js:304
+msgid "Search apps, files, settings"
+msgstr "యాప్‌లు, ఫైళ్ళు, అమరికలు వెతుకు"
+
+#: extension/takeover/items.js:331 extension/takeover/items.js:344
+msgid "Ask Mantiq, or search apps, files and settings; or just start typing"
+msgstr "Mantiqను అడగండి, లేదా యాప్‌లు, ఫైళ్ళు, అమరికలు వెతకండి; లేదా టైప్ చేయడం మొదలుపెట్టండి"
+
+#: extension/takeover/items.js:344
+msgid "Search apps, files and settings"
+msgstr "యాప్‌లు, ఫైళ్ళు, అమరికలు వెతుకు"
+
+#: extension/takeover/previews.js:105
+#, stage-format
+msgid "Windows of {app}"
+msgstr "{app} విండోలు"
+
+#: extension/takeover/split-bar.js:128
+msgid "Super: Stage home; double click for Applications"
+msgstr "Super: Stage హోమ్; అనువర్తనాలకు రెండుసార్లు నొక్కు"
+
+#: extension/takeover/split-bar.js:230 extension/takeover/split-bar.js:259
+msgid "Other extensions"
+msgstr "ఇతర పొడిగింతలు"
+
+#: extension/takeover/split-bar.js:255
+#, stage-format
+msgid "Other extensions: {n}"
+msgstr "ఇతర పొడిగింతలు: {n}"
+
+#: extension/takeover/split-bar.js:292
+#, stage-format
+msgid "Unpin {name} from the bar"
+msgstr "{name}ను పట్టీ నుండి పిన్ తీసివేయి"
+
+#: extension/takeover/split-bar.js:292
+#, stage-format
+msgid "Pin {name} to the bar"
+msgstr "{name}ను పట్టీకి పిన్ చేయి"
+
+#: extension/takeover/split-bar.js:339
+#, stage-format
+msgid "{n} pinned to the bar: unpin one to pin another"
+msgid_plural "{n} pinned to the bar: unpin one to pin another"
+msgstr[0] "పట్టీకి {n} పిన్ చేయబడింది: ఇంకొకటి పిన్ చేయడానికి ఒకటి తీసివేయండి"
+msgstr[1] "పట్టీకి {n} పిన్ చేయబడ్డాయి: ఇంకొకటి పిన్ చేయడానికి ఒకటి తీసివేయండి"
+
+#: extension/takeover/split-bar.js:340
+#, stage-format
+msgid "Pin up to {n} to sit in the bar"
+msgid_plural "Pin up to {n} to sit in the bar"
+msgstr[0] "పట్టీలో ఉండేలా {n} వరకు పిన్ చేయండి"
+msgstr[1] "పట్టీలో ఉండేలా {n} వరకు పిన్ చేయండి"
+
+#: extension/takeover/welcome-card.js:44
+#, stage-format
+msgid "What’s new in Stage OS {version}"
+msgstr "Stage OS {version} లో కొత్తవి"
+
+#. the welcome or what's-new card: the previous slide
+#: extension/takeover/welcome-card.js:68
+msgid "Back"
+msgstr "వెనుకకు"
+
+#. over the welcome card's picture: which slide this is ("Welcome · 2 of 6"), in capitals as shown
+#: extension/takeover/welcome-card.js:112
+#, stage-format
+msgid "Welcome · {n} of {total}"
+msgstr "స్వాగతం · {total} లో {n}"
+
+#. over the what's-new card's picture ("What's new in 1.2.30 · 2 of 4"), in capitals as shown
+#: extension/takeover/welcome-card.js:114
+#, stage-format
+msgid "What’s new in {version} · {n} of {total}"
+msgstr "{version} లో కొత్తవి · {total} లో {n}"
+
+#. the welcome card's last button (after the first install, after an update): it closes the card for good
+#: extension/takeover/welcome-card.js:121
+msgid "Start using Stage OS"
+msgstr "Stage OS ఉపయోగించడం ప్రారంభించండి"
+
+#. the welcome card's last button (after the first install, after an update): it closes the card for good
+#: extension/takeover/welcome-card.js:121
+msgid "Finish"
+msgstr "ముగించు"
+
+#. the welcome card's button to the next slide
+#: extension/takeover/welcome-card.js:123
+msgctxt "button"
+msgid "Next"
+msgstr "తదుపరి"
+
+#. clipboard-history is the setting's name: keep it as it is
+#: extension/tools/tools.js:118
+msgid "Clipboard history is off (the setting clipboard-history)"
+msgstr "క్లిప్‌బోర్డ్ చరిత్ర ఆఫ్‌లో ఉంది (clipboard-history అమరిక)"
+
+#: extension/tools/tools.js:121
+msgid "Nothing copied has those words"
+msgstr "నకలు చేసిన దేనిలోనూ ఆ పదాలు లేవు"
+
+#: extension/tools/tools.js:121
+msgid "Nothing copied yet. Copy something and it shows here"
+msgstr "ఇంకా ఏమీ నకలు చేయలేదు. ఏదైనా నకలు చేస్తే ఇక్కడ కనిపిస్తుంది"
+
+#: extension/tools/tools.js:175
+msgid "No emoji by that name"
+msgstr "ఆ పేరుతో ఇమోజీ లేదు"
+
+#: extension/tools/tools.js:175
+#, stage-format
+msgid "No emoji list on this computer ({file})"
+msgstr "ఈ కంప్యూటర్‌లో ఇమోజీ జాబితా లేదు ({file})"
+
+#: extension/tools/tools.js:189
+msgid "Smileys and people"
+msgstr "స్మైలీలు, మనుషులు"
+
+#: extension/tools/tools.js:230
+msgid "No keys with those words"
+msgstr "ఆ పదాలతో కీలు లేవు"
+
+#: extension/tools/tools.js:256
+msgid "Clipboard"
+msgstr "క్లిప్‌బోర్డ్"
+
+#: extension/tools/tools.js:256
+msgid "Search what you copied"
+msgstr "మీరు నకలు చేసినవి వెతుకు"
+
+#. the clipboard history's hint: the keys and what they do (Ctrl+P pins the chosen copy)
+#: extension/tools/tools.js:258
+msgid "Enter pastes · Ctrl+P pins · Delete forgets · Esc closes"
+msgstr "Enter అతికిస్తుంది · Ctrl+P పిన్ చేస్తుంది · Delete మరచిపోతుంది · Esc మూసివేస్తుంది"
+
+#. the emoji picker's search field; emoji are found by their English names (Unicode's)
+#: extension/tools/tools.js:262
+msgid "Search emoji: heart, thumbs up, moon"
+msgstr "ఇమోజీ వెతుకు: heart, thumbs up, moon"
+
+#. the keys sheet: a list of the keyboard shortcuts
+#: extension/tools/tools.js:265
+msgid "Keys"
+msgstr "కీలు"
+
+#. the keys sheet: a list of the keyboard shortcuts
+#: extension/tools/tools.js:265
+msgid "Search the keys"
+msgstr "కీలు వెతుకు"
+
+#. Settings → Keyboard is GNOME Settings' Keyboard page: use GNOME's own words for it
+#: extension/tools/tools.js:267
+msgid "The keys as they are set now; change GNOME's in Settings → Keyboard"
+msgstr "ప్రస్తుతం అమర్చిన కీలు; GNOME కీలను అమరికలు → కీబోర్డ్‌లో మార్చండి"
+
+#. the names of Stage OS's player window (a video) and of its viewer window (documents, pictures)
+#: extension/viewer/app.js:51 extension/viewer/app.js:54 extension/viewer/app.js:129 extension/windows/application-places.js:32
+msgid "Now playing"
+msgstr "ఇప్పుడు ప్లే అవుతోంది"
+
+#. the names of Stage OS's player window (a video) and of its viewer window (documents, pictures)
+#: extension/viewer/app.js:51 extension/viewer/app.js:54
+msgid "Stage viewer"
+msgstr "Stage వీక్షకం"
+
+#. the player window's title; {title} is the video's title
+#: extension/viewer/app.js:129
+#, stage-format
+msgid "Now playing · {title}"
+msgstr "ఇప్పుడు ప్లే అవుతోంది · {title}"
+
+#: extension/windows/magnetic.js:234
+msgid "The tiles are still arranging."
+msgstr "టైల్స్ ఇంకా సర్దుకుంటున్నాయి."
+
+#: extension/windows/magnetic.js:236
+msgid "No room for more tiles."
+msgstr "మరిన్ని టైల్స్‌కు చోటు లేదు."
+
+#: extension/windows/magnetic.js:237
+msgid "One of those windows is no longer available."
+msgstr "ఆ విండోలలో ఒకటి ఇక అందుబాటులో లేదు."
+
+#: extension/windows/magnetic.js:238
+msgid "Separate this window before attaching it elsewhere."
+msgstr "వేరేచోట జతచేసే ముందు ఈ విండోను విడదీయండి."
+
+#: extension/windows/magnetic.js:261
+msgid "The drag was canceled."
+msgstr "లాగడం రద్దయింది."
+
+#: extension/windows/magnetic.js:265
+msgid "These apps need more room to tile together."
+msgstr "ఈ యాప్‌లను కలిపి టైల్ చేయడానికి మరింత చోటు కావాలి."
+
+#: extension/windows/magnetic.js:451
+#, stage-format
+msgid "{name} needs more room; its windows were restored"
+msgstr "{name}కు మరింత చోటు కావాలి; దాని విండోలు పునరుద్ధరించబడ్డాయి"
+
+#: extension/windows/magnetic.js:488
+msgid "Drag tiled apps to another display"
+msgstr "టైల్ చేసిన యాప్‌లను వేరే డిస్‌ప్లేకు లాగండి"
+
+#: extension/windows/magnetic.js:511
+msgid "Resize columns between tiled apps; use arrow keys"
+msgstr "టైల్ చేసిన యాప్‌ల మధ్య నిలువు వరుసల పరిమాణం మార్చండి; బాణం కీలు వాడండి"
+
+#: extension/windows/magnetic.js:511
+msgid "Resize rows between tiled apps; use arrow keys"
+msgstr "టైల్ చేసిన యాప్‌ల మధ్య అడ్డు వరుసల పరిమాణం మార్చండి; బాణం కీలు వాడండి"
+
+#: extension/windows/magnetic.js:548
+msgid "These apps need more room"
+msgstr "ఈ యాప్‌లకు మరింత చోటు కావాలి"
+
+#. stands for a window with no name, in "Snap “this window”"
+#: extension/windows/snap.js:113
+msgid "this window"
+msgstr "ఈ విండో"
+
+#: extension/windows/snap.js:149
+msgid "Focus a window first, then snap it"
+msgstr "ముందు ఒక విండోను ఎంచుకుని, తర్వాత స్నాప్ చేయండి"
+
+#: extension/windows/snap.js:152
+#, stage-format
+msgid "Snap “{name}”"
+msgstr "“{name}”ను స్నాప్ చేయి"
+
+#: extension/windows/snap.js:153
+msgid "Pick where it goes. The other places are filled next."
+msgstr "ఎక్కడికి వెళ్ళాలో ఎంచుకోండి. మిగతా చోట్లు తర్వాత నింపబడతాయి."
+
+#. snap assist's question; {zone} is where the window goes (left half, top right, …)
+#: extension/windows/snap.js:193
+#, stage-format
+msgid "Choose a window for the {zone}"
+msgstr "{zone} కోసం ఒక విండో ఎంచుకోండి"
+
+#. snap assist's question; {zone} is where the window goes (left half, top right, …)
+#: extension/windows/snap.js:193
+msgid "Esc leaves it empty"
+msgstr "Esc దాన్ని ఖాళీగా ఉంచుతుంది"
+
+#: extension/windows/views.js:83
+#, stage-format
+msgid "Saved “{name}” · {n} window"
+msgid_plural "Saved “{name}” · {n} windows"
+msgstr[0] "“{name}” భద్రపరచబడింది · {n} విండో"
+msgstr[1] "“{name}” భద్రపరచబడింది · {n} విండోలు"
+
+#: extension/windows/views.js:89
+#, stage-format
+msgid "Forgot “{name}”"
+msgstr "“{name}” మరచిపోయింది"
+
+#. a saved window view being brought back: its name in quotation marks (use your language's own)
+#: extension/windows/views.js:122
+#, stage-format
+msgid "“{name}”"
+msgstr "“{name}”"
+
+#. a card's footer: how long it has waited for the user; {time} is a short time ("2 h")
+#: extension/world/card.js:142
+#, stage-format
+msgid "waiting {time}"
+msgstr "{time}గా వేచి ఉంది"
+
+#. a card's state, small at its top right: it waits for the user ("needs you") or is only there to read ("reference")
+#: extension/world/card.js:146 extension/world/topbar.js:57
+msgid "needs you"
+msgstr "మీ అవసరం ఉంది"
+
+#. a card's state, small at its top right: it waits for the user ("needs you") or is only there to read ("reference")
+#: extension/world/card.js:146
+msgid "reference"
+msgstr "రిఫరెన్స్"
+
+#. a screen reader's name for an item a summary card lists; {item} is its words
+#: extension/world/card.js:190
+#, stage-format
+msgid "Open: {item}"
+msgstr "తెరువు: {item}"
+
+#. a card's progress: {done} of its {n} steps are done ("6 / 8 steps")
+#: extension/world/card.js:231
+#, stage-format
+msgid "{done} / {n} steps"
+msgid_plural "{done} / {n} steps"
+msgstr[0] "{done} / {n} దశ"
+msgstr[1] "{done} / {n} దశలు"
+
+#. a card's current step, under its progress; {step} is the step's words (from Mantiq)
+#: extension/world/card.js:236
+#, stage-format
+msgid "blocked: {step}"
+msgstr "ఆగిపోయింది: {step}"
+
+#. a card's current step, under its progress; {step} is the step's words (from Mantiq)
+#: extension/world/card.js:236
+#, stage-format
+msgid "now: {step}"
+msgstr "ఇప్పుడు: {step}"
+
+#. a card's button back to the summary card it was opened from; keep the ‹ arrow
+#: extension/world/card.js:264
+msgid "‹  Back"
+msgstr "‹  వెనక్కి"
+
+#. a card's button once its tap has gone to Mantiq; keep the ✓ at the start
+#: extension/world/card.js:385
+msgid "✓ Sent"
+msgstr "✓ పంపబడింది"
+
+#. a screen reader's name for an old card shown as a dot; {title} is the card's title, {age} how old it is; a click grows the dot back into its card
+#: extension/world/card.js:468
+#, stage-format
+msgid "{title}, {age}. Grow it back"
+msgstr "{title}, {age}. మళ్ళీ పెద్దది చేయి"
+
+#. a chip at the screen's edge that flies the view to a place; {place} is its name
+#: extension/world/compass.js:38
+#, stage-format
+msgid "Fly to {place}, {n} items"
+msgid_plural "Fly to {place}, {n} items"
+msgstr[0] "{place}కు వెళ్ళు, {n} అంశం"
+msgstr[1] "{place}కు వెళ్ళు, {n} అంశాలు"
+
+#: extension/world/compass.js:39
+#, stage-format
+msgid "Fly to {place}"
+msgstr "{place}కు వెళ్ళు"
+
+#: extension/world/displays.js:192
+msgid "Move to this display"
+msgstr "ఈ డిస్‌ప్లేకు తరలించు"
+
+#: extension/world/displays.js:192
+#, stage-format
+msgid "Move to display {n}"
+msgstr "డిస్‌ప్లే {n}కు తరలించు"
+
+#: extension/world/history-panel.js:55 extension/world/history-panel.js:56
+msgid "Search every day"
+msgstr "ప్రతి రోజులో వెతుకు"
+
+#: extension/world/history-panel.js:64
+msgid "More days above"
+msgstr "పైన మరిన్ని రోజులు"
+
+#: extension/world/history-panel.js:65
+msgid "More days below"
+msgstr "కింద మరిన్ని రోజులు"
+
+#. two lines under History's list of days
+#: extension/world/history-panel.js:68
+msgid ""
+"Kept by Mantiq on this computer\n"
+"Last 14 days"
+msgstr ""
+"Mantiq ఈ కంప్యూటర్‌లో భద్రపరచింది\n"
+"గత 14 రోజులు"
+
+#: extension/world/history-panel.js:82 extension/world/history-panel.js:83
+msgid "Find in this day"
+msgstr "ఈ రోజులో వెతుకు"
+
+#: extension/world/history-panel.js:93
+msgid "Close History"
+msgstr "చరిత్ర మూసివేయి"
+
+#: extension/world/history-panel.js:104
+msgid "Carry on where you left off:"
+msgstr "మీరు ఆపిన చోటనుండి కొనసాగించండి:"
+
+#: extension/world/history-panel.js:105 extension/world/history-panel.js:105
+msgid "Continue in the Ask bar"
+msgstr "అడిగే పట్టీలో కొనసాగించు"
+
+#. History's keys: the arrow keys change the day, Ctrl F finds, Esc closes; keep the key names
+#: extension/world/history-panel.js:108
+msgid "↑ ↓ days · Ctrl F find · Esc close"
+msgstr "↑ ↓ రోజులు · Ctrl F వెతుకు · Esc మూసివేయి"
+
+#. Search every day found nothing; {words} is what the user typed
+#: extension/world/history-panel.js:170
+msgid "Looking…"
+msgstr "వెతుకుతోంది…"
+
+#. Search every day found nothing; {words} is what the user typed
+#: extension/world/history-panel.js:170
+#, stage-format
+msgid "No day has “{words}”."
+msgstr "ఏ రోజులోనూ “{words}” లేదు."
+
+#. beside a day in History's list while searching every day: how many times the words are in it
+#: extension/world/history-panel.js:181
+#, stage-format
+msgid "{n} found"
+msgid_plural "{n} found"
+msgstr[0] "{n} దొరికింది"
+msgstr[1] "{n} దొరికాయి"
+
+#: extension/world/history-panel.js:205
+msgid "Nothing said on this day."
+msgstr "ఈ రోజు ఏమీ మాట్లాడలేదు."
+
+#: extension/world/history-panel.js:205
+msgid "Mantiq's Stage is not reached."
+msgstr "Mantiq Stage అందడం లేదు."
+
+#: extension/world/history-panel.js:208 extension/world/history-panel.js:208
+msgid "Go to Today"
+msgstr "ఈరోజుకు వెళ్ళు"
+
+#: extension/world/history-panel.js:237
+#, stage-format
+msgid "Go to the card {title}"
+msgstr "{title} కార్డుకు వెళ్ళు"
+
+#. a button on a message in History: copy its words
+#: extension/world/history-panel.js:256 extension/world/history-panel.js:263 extension/world/settings-panel.js:864
+msgid "Copy"
+msgstr "నకలు చేయి"
+
+#. the Copy button once the code is on the clipboard
+#: extension/world/history-panel.js:258 extension/world/settings-panel.js:867
+msgid "Copied"
+msgstr "నకలు చేయబడింది"
+
+#: extension/world/history-panel.js:259
+msgid "Copy this message"
+msgstr "ఈ సందేశాన్ని నకలు చేయి"
+
+#: extension/world/history-panel.js:261
+msgid "Ask again"
+msgstr "మళ్ళీ అడుగు"
+
+#: extension/world/history-panel.js:261
+msgid "Ask this again"
+msgstr "దీన్ని మళ్ళీ అడుగు"
+
+#. the Memory place's heading, in capitals (what Mantiq remembers)
+#: extension/world/memory.js:35
+msgid "MEMORY"
+msgstr "జ్ఞాపకం"
+
+#: extension/world/memory.js:37 extension/world/memory.js:37
+msgid "Search what I remember"
+msgstr "నాకు గుర్తున్నవి వెతుకు"
+
+#. a button: search Mantiq's memory for the words typed
+#: extension/world/memory.js:47 extension/world/settings-panel.js:1600
+msgid "Search"
+msgstr "వెతుకు"
+
+#: extension/world/memory.js:55
+msgid "Loading memory…"
+msgstr "జ్ఞాపకం లోడ్ అవుతోంది…"
+
+#: extension/world/memory.js:70
+#, stage-format
+msgid "{n} things remembered"
+msgid_plural "{n} things remembered"
+msgstr[0] "{n} విషయం గుర్తుంది"
+msgstr[1] "{n} విషయాలు గుర్తున్నాయి"
+
+#: extension/world/memory.js:70
+msgid "Nothing remembered yet"
+msgstr "ఇంకా ఏమీ గుర్తులేదు"
+
+#: extension/world/memory.js:75
+msgid "Memory is not reachable. Reopen this place to try again."
+msgstr "జ్ఞాపకం అందడం లేదు. మళ్ళీ ప్రయత్నించడానికి ఈ ప్రదేశాన్ని తిరిగి తెరవండి."
+
+#. a heading in the Memory place, in capitals: a small map of what Mantiq remembers
+#: extension/world/memory.js:84
+msgid "THE MAP"
+msgstr "మ్యాప్"
+
+#. a screen reader's name for an area of the memory map; {zone} is its name
+#: extension/world/memory.js:111
+#, stage-format
+msgid "{zone}: {n} things. Open the map"
+msgid_plural "{zone}: {n} things. Open the map"
+msgstr[0] "{zone}: {n} విషయం. మ్యాప్ తెరవండి"
+msgstr[1] "{zone}: {n} విషయాలు. మ్యాప్ తెరవండి"
+
+#. headings in the Memory place, in capitals: what Mantiq learned lately, and the people it knows
+#: extension/world/memory.js:116
+msgid "LEARNED LATELY"
+msgstr "ఇటీవల నేర్చుకున్నవి"
+
+#. headings in the Memory place, in capitals: what Mantiq learned lately, and the people it knows
+#: extension/world/memory.js:116
+msgid "Nothing dated yet"
+msgstr "తేదీ ఉన్నవి ఇంకా లేవు"
+
+#: extension/world/memory.js:117
+msgid "PEOPLE"
+msgstr "వ్యక్తులు"
+
+#: extension/world/memory.js:117
+msgid "No people yet"
+msgstr "ఇంకా ఎవరూ లేరు"
+
+#: extension/world/memory.js:131
+msgid "Searching…"
+msgstr "వెతుకుతోంది…"
+
+#. a heading in capitals over what a memory search found; {words} is what the user typed
+#: extension/world/memory.js:141
+#, stage-format
+msgid "RESULTS · {words}"
+msgstr "ఫలితాలు · {words}"
+
+#: extension/world/memory.js:143
+msgid "Memory search is not reachable"
+msgstr "జ్ఞాపకాల వెతుకులాట అందడం లేదు"
+
+#: extension/world/memory.js:143
+msgid "No matching memories"
+msgstr "సరిపోలే జ్ఞాపకాలు లేవు"
+
+#. a small arrow over a list that scrolls (its name for screen readers): more rows above
+#: extension/world/scroll-arrows.js:39
+msgid "More above"
+msgstr "పైన ఇంకా ఉన్నాయి"
+
+#. a small arrow over a list that scrolls (its name for screen readers): more rows below
+#: extension/world/scroll-arrows.js:41
+msgid "More below"
+msgstr "కింద ఇంకా ఉన్నాయి"
+
+#. words Settings' search finds the Places section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:76
+msgid "needs you today in motion projects found library memory running apps applications world"
+msgstr "అవసరం ఈరోజు కదలిక ప్రాజెక్టులు దొరికినవి లైబ్రరీ జ్ఞాపకం నడుస్తున్న యాప్‌లు అనువర్తనాలు ప్రపంచం"
+
+#. words Settings' search finds the Look section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:78
+msgid "theme dark light panels transparent solid accent colour color background wallpaper stars drift motion animation app switch fly slide"
+msgstr "థీమ్ ముదురు లేత ప్యానెల్‌లు పారదర్శకం ఘనం యాస రంగు వర్ణం నేపథ్యం వాల్‌పేపర్ నక్షత్రాలు కదలిక యానిమేషన్ యాప్ మార్పు ఎగురు జారు"
+
+#. words Settings' search finds the Bar and apps section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:80
+msgid "bar layout centred edge system monitor cpu memory app strip dock pinned running side icon size super key home"
+msgstr "పట్టీ అమరిక మధ్యలో అంచు వ్యవస్థ పర్యవేక్షకం cpu మెమరీ యాప్ స్ట్రిప్ డాక్ పిన్ నడుస్తున్న పక్క ప్రతీకం పరిమాణం super కీ హోమ్"
+
+#. words Settings' search finds the Touchpad section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:82
+msgid "swipe three fingers gestures"
+msgstr "స్వైప్ మూడు వేళ్ళు సంజ్ఞలు"
+
+#. words Settings' search finds the Displays section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:84
+msgid "monitor screen main second other"
+msgstr "మానిటర్ తెర ప్రధాన రెండవ ఇతర"
+
+#. words Settings' search finds the Add-ons section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:86
+msgid "add-ons media notifications bell clipboard magnetic tiling weather agenda watchlist"
+msgstr "యాడ్-ఆన్‌లు మీడియా నోటిఫికేషన్లు గంట క్లిప్‌బోర్డ్ అయస్కాంత టైలింగ్ వాతావరణం కార్యక్రమాలు వాచ్‌లిస్ట్"
+
+#. words Settings' search finds the Privacy section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:88
+msgid "updates check download version error reports"
+msgstr "నవీకరణలు తనిఖీ దించుకోవడం వెర్షన్ లోపం నివేదికలు"
+
+#. words Settings' search finds Mantiq's AI engines section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:90
+msgid "ai engines provider model key second engine claude chatgpt ollama"
+msgstr "ai ఇంజన్లు ప్రొవైడర్ మోడల్ కీ రెండవ ఇంజన్ claude chatgpt ollama"
+
+#. words Settings' search finds the Get Mantiq section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:92
+msgid "mantiq key install licence get"
+msgstr "mantiq కీ స్థాపించు లైసెన్స్ పొందు"
+
+#: extension/world/settings-panel.js:97 extension/world/settings-panel.js:98
+msgid "AI engines"
+msgstr "AI ఇంజన్లు"
+
+#: extension/world/settings-panel.js:97 extension/world/settings-panel.js:99
+msgid "Voice"
+msgstr "స్వరం"
+
+#: extension/world/settings-panel.js:97
+msgid "Mail and calendar"
+msgstr "మెయిల్, క్యాలెండర్"
+
+#: extension/world/settings-panel.js:97
+msgid "My day"
+msgstr "నా రోజు"
+
+#: extension/world/settings-panel.js:98
+msgid "Claude, ChatGPT, an API key or a model on this computer."
+msgstr "Claude, ChatGPT, API కీ లేదా ఈ కంప్యూటర్‌లో ఒక మోడల్."
+
+#: extension/world/settings-panel.js:99
+msgid "Talk to it; it can speak up when something moves."
+msgstr "దానితో మాట్లాడండి; ఏదైనా కదిలినప్పుడు అది చెప్పగలదు."
+
+#: extension/world/settings-panel.js:100
+msgid "Mail and accounts"
+msgstr "మెయిల్, ఖాతాలు"
+
+#: extension/world/settings-panel.js:100
+msgid "It watches your mailboxes and tells you what matters."
+msgstr "ఇది మీ మెయిల్‌బాక్స్‌లను గమనించి ముఖ్యమైనది చెబుతుంది."
+
+#: extension/world/settings-panel.js:101
+msgid "Routines"
+msgstr "దినచర్యలు"
+
+#: extension/world/settings-panel.js:101
+msgid "A morning brief and a weekly review."
+msgstr "ఉదయపు సంక్షిప్తం, వారపు సమీక్ష."
+
+#: extension/world/settings-panel.js:102
+msgid "Places in the world"
+msgstr "ప్రపంచంలోని ప్రదేశాలు"
+
+#: extension/world/settings-panel.js:102
+msgid "Needs you, Today, In motion, Projects, Found, Library, Memory."
+msgstr "మీ కోసం వేచి ఉన్నవి, ఈరోజు, కదలికలో, ప్రాజెక్టులు, దొరికినవి, లైబ్రరీ, జ్ఞాపకం."
+
+#: extension/world/settings-panel.js:103
+msgid "Asks before acting"
+msgstr "పని చేసే ముందు అడుగుతుంది"
+
+#: extension/world/settings-panel.js:103
+msgid "Nothing happens without your Approve."
+msgstr "మీ ఆమోదం లేకుండా ఏమీ జరగదు."
+
+#. a tag on an add-on in Settings: it shows in Now (the quick panel); keep it short
+#: extension/world/settings-panel.js:107
+msgid "NOW"
+msgstr "NOW"
+
+#. a tag on an add-on in Settings: it shows on the bar; keep it short
+#: extension/world/settings-panel.js:109
+msgid "BAR"
+msgstr "పట్టీ"
+
+#. a tag on an add-on in Settings: it works with a keyboard shortcut; keep it short
+#: extension/world/settings-panel.js:111
+msgid "KEYS"
+msgstr "కీలు"
+
+#. a tag on an add-on in Settings: it works in the zoomable world; keep it short
+#: extension/world/settings-panel.js:113
+msgid "WORLD"
+msgstr "ప్రపంచం"
+
+#. a tag on an add-on in Settings: it is a widget on Home; keep it short
+#: extension/world/settings-panel.js:115
+msgid "WIDGET"
+msgstr "విడ్జెట్"
+
+#. a tag on an add-on in Settings: it is a place in the world; keep it short
+#: extension/world/settings-panel.js:117
+msgid "PLACE"
+msgstr "ప్రదేశం"
+
+#: extension/world/settings-panel.js:136 extension/world/settings-panel.js:137
+msgid "Search settings"
+msgstr "అమరికలు వెతుకు"
+
+#: extension/world/settings-panel.js:150
+msgid "More settings above"
+msgstr "పైన మరిన్ని అమరికలు"
+
+#: extension/world/settings-panel.js:151
+msgid "More settings below"
+msgstr "కింద మరిన్ని అమరికలు"
+
+#. a heading in Settings' side list, in capitals: Stage OS's own sections (Stage OS is a name)
+#: extension/world/settings-panel.js:159
+msgid "STAGE OS · THE DESKTOP"
+msgstr "STAGE OS · డెస్క్‌టాప్"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1117
+msgid "Places"
+msgstr "ప్రదేశాలు"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1138
+msgid "Look"
+msgstr "రూపం"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1211
+msgid "Bar and apps"
+msgstr "పట్టీ, యాప్‌లు"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1689
+msgid "Touchpad"
+msgstr "టచ్‌ప్యాడ్"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1713
+msgid "Displays"
+msgstr "డిస్‌ప్లేలు"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1751
+msgid "Add-ons"
+msgstr "యాడ్-ఆన్‌లు"
+
+#: extension/world/settings-panel.js:177
+msgid "Made by Invoxity Inc."
+msgstr "Invoxity Inc. తయారుచేసింది"
+
+#: extension/world/settings-panel.js:181
+msgid "Stage OS · development copy"
+msgstr "Stage OS · డెవలప్‌మెంట్ ప్రతి"
+
+#: extension/world/settings-panel.js:192
+#, stage-format
+msgid "Write to support: {email}"
+msgstr "సహాయానికి రాయండి: {email}"
+
+#: extension/world/settings-panel.js:193
+msgid "The Invoxity website, opens a page"
+msgstr "Invoxity వెబ్‌సైట్, ఒక పేజీ తెరుస్తుంది"
+
+#: extension/world/settings-panel.js:221
+msgid "Close Settings"
+msgstr "అమరికలు మూసివేయి"
+
+#. a heading in Settings' side list, in capitals: Mantiq's sections (Mantiq is a name)
+#: extension/world/settings-panel.js:297
+msgid "MANTIQ · THE ASSISTANT"
+msgstr "MANTIQ · సహాయకుడు"
+
+#: extension/world/settings-panel.js:309 extension/world/settings-panel.js:1277
+msgid "Mantiq and AI"
+msgstr "Mantiq, AI"
+
+#: extension/world/settings-panel.js:313 extension/world/settings-panel.js:488 extension/world/world.js:136 extension/world/world.js:140 extension/world/world.js:1035
+msgid "Get Mantiq"
+msgstr "Mantiq పొందండి"
+
+#: extension/world/settings-panel.js:454
+#, stage-format
+msgid "Mantiq {version} is ready"
+msgstr "Mantiq {version} సిద్ధంగా ఉంది"
+
+#: extension/world/settings-panel.js:455
+#, stage-format
+msgid "You have {version}. Your memory, settings and licence stay."
+msgstr "మీ వద్ద {version} ఉంది. మీ జ్ఞాపకం, అమరికలు, లైసెన్స్ అలాగే ఉంటాయి."
+
+#: extension/world/settings-panel.js:456
+msgid "Your memory, settings and licence stay."
+msgstr "మీ జ్ఞాపకం, అమరికలు, లైసెన్స్ అలాగే ఉంటాయి."
+
+#: extension/world/settings-panel.js:457 extension/world/settings-panel.js:457 extension/world/settings-panel.js:481 extension/world/settings-panel.js:481
+#, stage-format
+msgid "Update Mantiq to {version}"
+msgstr "Mantiqను {version}కు నవీకరించు"
+
+#: extension/world/settings-panel.js:467
+#, stage-format
+msgid "Updating Mantiq: {pct}%"
+msgstr "Mantiq నవీకరించబడుతోంది: {pct}%"
+
+#. Mantiq's update is running (a row in Settings)
+#: extension/world/settings-panel.js:477
+msgid "Updating"
+msgstr "నవీకరిస్తోంది"
+
+#. Mantiq's update is running (a row in Settings)
+#: extension/world/settings-panel.js:477
+msgid "You can close Settings: it goes on."
+msgstr "మీరు అమరికలు మూసివేయవచ్చు: ఇది కొనసాగుతుంది."
+
+#. a button: it stops the update or install
+#: extension/world/settings-panel.js:479
+msgid "Stop updating Mantiq"
+msgstr "Mantiq నవీకరణ ఆపు"
+
+#: extension/world/settings-panel.js:489
+msgid "Mantiq isn't answering on this computer. Enter your Mantiq key to reinstall it: your memory, settings and licence stay."
+msgstr "ఈ కంప్యూటర్‌లో Mantiq సమాధానం ఇవ్వడం లేదు. తిరిగి స్థాపించడానికి మీ Mantiq కీ ఎంటర్ చేయండి: మీ జ్ఞాపకం, అమరికలు, లైసెన్స్ అలాగే ఉంటాయి."
+
+#: extension/world/settings-panel.js:490
+msgid "Your assistant, on this computer. Stage OS is free and works without it."
+msgstr "ఈ కంప్యూటర్‌లో మీ సహాయకుడు. Stage OS ఉచితం, అది లేకుండానే పనిచేస్తుంది."
+
+#: extension/world/settings-panel.js:502 extension/world/settings-panel.js:511 extension/world/settings-panel.js:511
+msgid "Reinstall Mantiq"
+msgstr "Mantiqను తిరిగి స్థాపించు"
+
+#: extension/world/settings-panel.js:502
+msgid "Have a Mantiq key?"
+msgstr "Mantiq కీ ఉందా?"
+
+#: extension/world/settings-panel.js:503
+msgid "Enter it and Mantiq installs here: downloaded from account.invoxity.com, checked, and installed for you alone, without an admin password."
+msgstr "దాన్ని ఎంటర్ చేస్తే Mantiq ఇక్కడ స్థాపించబడుతుంది: account.invoxity.com నుండి దించుకుని, తనిఖీ చేసి, నిర్వాహక సంకేతపదం లేకుండా మీకోసం మాత్రమే స్థాపించబడుతుంది."
+
+#: extension/world/settings-panel.js:510
+msgid "Downloaded from account.invoxity.com, checked, and installed for you alone, without an admin password."
+msgstr "account.invoxity.com నుండి దించుకుని, తనిఖీ చేసి, నిర్వాహక సంకేతపదం లేకుండా మీకోసం మాత్రమే స్థాపించబడుతుంది."
+
+#: extension/world/settings-panel.js:511 extension/world/settings-panel.js:511
+msgid "Install Mantiq"
+msgstr "Mantiq స్థాపించు"
+
+#: extension/world/settings-panel.js:512
+msgid "Another key"
+msgstr "మరో కీ"
+
+#: extension/world/settings-panel.js:512 extension/world/settings-panel.js:512
+msgid "Use another key"
+msgstr "మరో కీ వాడు"
+
+#: extension/world/settings-panel.js:517
+msgid "Paste your Mantiq key"
+msgstr "మీ Mantiq కీ అతికించండి"
+
+#: extension/world/settings-panel.js:517
+msgid "Mantiq key"
+msgstr "Mantiq కీ"
+
+#. a button beside the Mantiq key: it checks the key with the shop
+#: extension/world/settings-panel.js:525
+msgid "Check"
+msgstr "తనిఖీ చేయి"
+
+#. a button beside the Mantiq key: it checks the key with the shop
+#: extension/world/settings-panel.js:525
+msgid "Check this Mantiq key"
+msgstr "ఈ Mantiq కీని తనిఖీ చేయి"
+
+#: extension/world/settings-panel.js:526
+msgid "The key is checked with account.invoxity.com. It is not kept or shown here."
+msgstr "కీని account.invoxity.com వద్ద తనిఖీ చేస్తారు. ఇక్కడ దాన్ని భద్రపరచరు, చూపరు."
+
+#: extension/world/settings-panel.js:538
+#, stage-format
+msgid "Installing Mantiq: {pct}%"
+msgstr "Mantiq స్థాపించబడుతోంది: {pct}%"
+
+#. Mantiq's install is running (a row in Settings)
+#: extension/world/settings-panel.js:549
+msgid "Installing"
+msgstr "స్థాపిస్తోంది"
+
+#. Mantiq's install is running (a row in Settings)
+#: extension/world/settings-panel.js:549
+msgid "You can close Settings: it goes on, and the world shows how far it is."
+msgstr "మీరు అమరికలు మూసివేయవచ్చు: ఇది కొనసాగుతుంది, ఎంతవరకు అయిందో ప్రపంచం చూపిస్తుంది."
+
+#: extension/world/settings-panel.js:550
+msgid "Stop installing Mantiq"
+msgstr "Mantiq స్థాపన ఆపు"
+
+#: extension/world/settings-panel.js:551
+msgid "No key yet?"
+msgstr "ఇంకా కీ లేదా?"
+
+#: extension/world/settings-panel.js:551
+msgid "Mantiq keys come from account.invoxity.com."
+msgstr "Mantiq కీలు account.invoxity.com నుండి వస్తాయి."
+
+#: extension/world/settings-panel.js:552
+msgid "Get Mantiq ↗"
+msgstr "Mantiq పొందండి ↗"
+
+#: extension/world/settings-panel.js:552
+msgid "Get Mantiq, opens a page"
+msgstr "Mantiq పొందండి, ఒక పేజీ తెరుస్తుంది"
+
+#: extension/world/settings-panel.js:554
+msgid "What Mantiq adds"
+msgstr "Mantiq అదనంగా ఇచ్చేవి"
+
+#: extension/world/settings-panel.js:670 extension/world/settings-panel.js:1281
+msgid "Reading the Stage…"
+msgstr "Stage చదువుతోంది…"
+
+#: extension/world/settings-panel.js:683 extension/world/settings-panel.js:1290
+msgid "Main engine"
+msgstr "ప్రధాన ఇంజన్"
+
+#: extension/world/settings-panel.js:683
+msgid "Show the main engine"
+msgstr "ప్రధాన ఇంజన్ చూపు"
+
+#: extension/world/settings-panel.js:683
+msgid "Second engine · on"
+msgstr "రెండవ ఇంజన్ · ఆన్"
+
+#: extension/world/settings-panel.js:683
+msgid "Second engine · off"
+msgstr "రెండవ ఇంజన్ · ఆఫ్"
+
+#: extension/world/settings-panel.js:683
+msgid "Show the second engine"
+msgstr "రెండవ ఇంజన్ చూపు"
+
+#: extension/world/settings-panel.js:751
+msgid "Not saved: a number, please."
+msgstr "భద్రపరచలేదు: దయచేసి ఒక సంఖ్య ఇవ్వండి."
+
+#. the name of the − button beside a number in Settings; {setting} is the setting's name
+#: extension/world/settings-panel.js:758
+#, stage-format
+msgid "{setting}: less"
+msgstr "{setting}: తగ్గించు"
+
+#. the name of the + button beside a number in Settings; {setting} is the setting's name
+#: extension/world/settings-panel.js:762
+#, stage-format
+msgid "{setting}: more"
+msgstr "{setting}: పెంచు"
+
+#: extension/world/settings-panel.js:773 extension/world/settings-panel.js:967 extension/world/settings-panel.js:989 extension/world/settings-panel.js:1004
+#, stage-format
+msgid "Not saved: {reason}"
+msgstr "భద్రపరచలేదు: {reason}"
+
+#: extension/world/settings-panel.js:773
+msgid "Not saved: not in the right form."
+msgstr "భద్రపరచలేదు: సరైన రూపంలో లేదు."
+
+#. the hint in a time field: hours and minutes, typed as digits like 07:30
+#: extension/world/settings-panel.js:788
+msgid "HH:MM"
+msgstr "HH:MM"
+
+#: extension/world/settings-panel.js:793
+msgid "Not saved: a time as HH:MM, like 07:30."
+msgstr "భద్రపరచలేదు: సమయం HH:MM రూపంలో ఇవ్వండి, 07:30 లాగా."
+
+#: extension/world/settings-panel.js:806
+msgid "Saved. Paste a new one to replace it"
+msgstr "భద్రపరచబడింది. మార్చడానికి కొత్తది అతికించండి"
+
+#: extension/world/settings-panel.js:806
+msgid "Paste it here"
+msgstr "ఇక్కడ అతికించండి"
+
+#: extension/world/settings-panel.js:809 extension/world/settings-panel.js:1514
+#, stage-format
+msgid "Save the {name}"
+msgstr "{name}ను భద్రపరచు"
+
+#: extension/world/settings-panel.js:815
+#, stage-format
+msgid "{name}, opens a page"
+msgstr "{name}, ఒక పేజీ తెరుస్తుంది"
+
+#. the name of the button that confirms an action in Settings; {action} is the action's name (Remove, Pause…)
+#: extension/world/settings-panel.js:839
+#, stage-format
+msgid "{action}: yes"
+msgstr "{action}: అవును"
+
+#: extension/world/settings-panel.js:868
+#, stage-format
+msgid "Copy {code}"
+msgstr "{code} నకలు చేయి"
+
+#: extension/world/settings-panel.js:879 extension/world/settings-panel.js:1020
+msgid "Working…"
+msgstr "పని చేస్తోంది…"
+
+#: extension/world/settings-panel.js:882 extension/world/settings-panel.js:1025
+msgid "Did not work."
+msgstr "పని చేయలేదు."
+
+#: extension/world/settings-panel.js:882 extension/world/settings-panel.js:1025
+msgid "Done."
+msgstr "పూర్తయింది."
+
+#: extension/world/settings-panel.js:884 extension/world/settings-panel.js:1032 extension/world/settings-panel.js:1437
+#, stage-format
+msgid "Did not work: {reason}"
+msgstr "పని చేయలేదు: {reason}"
+
+#: extension/world/settings-panel.js:951
+#, stage-format
+msgid "{field}: a time as HH:MM, like 07:30."
+msgstr "{field}: సమయం HH:MM రూపంలో, 07:30 లాగా."
+
+#: extension/world/settings-panel.js:952
+#, stage-format
+msgid "{field}: not in the right form."
+msgstr "{field}: సరైన రూపంలో లేదు."
+
+#: extension/world/settings-panel.js:952
+#, stage-format
+msgid "{field}: please fill it in."
+msgstr "{field}: దయచేసి నింపండి."
+
+#: extension/world/settings-panel.js:960 extension/world/settings-panel.js:997
+msgid "Checking…"
+msgstr "తనిఖీ చేస్తోంది…"
+
+#: extension/world/settings-panel.js:965 extension/world/settings-panel.js:1001
+msgid "Saved."
+msgstr "భద్రపరచబడింది."
+
+#: extension/world/settings-panel.js:1117
+msgid "What the world shows. Switch off what you don't use; nothing is deleted."
+msgstr "ప్రపంచం చూపేవి. మీరు వాడనివి ఆఫ్ చేయండి; ఏదీ తొలగించబడదు."
+
+#. tags on a place in Settings, in capitals: it needs Mantiq / it cannot be switched off
+#: extension/world/settings-panel.js:1125
+msgid "WITH MANTIQ"
+msgstr "MANTIQతో"
+
+#. tags on a place in Settings, in capitals: it needs Mantiq / it cannot be switched off
+#: extension/world/settings-panel.js:1125
+msgid "ALWAYS ON"
+msgstr "ఎప్పుడూ ఆన్"
+
+#: extension/world/settings-panel.js:1126
+#, stage-format
+msgid "Show {place}"
+msgstr "{place} చూపు"
+
+#: extension/world/settings-panel.js:1131
+msgid "Always there"
+msgstr "ఎప్పుడూ ఉంటుంది"
+
+#: extension/world/settings-panel.js:1133
+msgid "From Mantiq"
+msgstr "Mantiq నుండి"
+
+#: extension/world/settings-panel.js:1138
+msgid "How Stage OS looks. Dark Style in Now switches it too."
+msgstr "Stage OS ఎలా కనిపిస్తుంది. Nowలోని ముదురు శైలి కూడా దాన్ని మారుస్తుంది."
+
+#: extension/world/settings-panel.js:1140
+msgid "Theme"
+msgstr "థీమ్"
+
+#. the theme's choices; Dark Style is GNOME's own switch of that name
+#: extension/world/settings-panel.js:1144
+msgid "Follow Dark Style"
+msgstr "ముదురు శైలిని అనుసరించు"
+
+#. the theme's choices; Dark Style is GNOME's own switch of that name
+#: extension/world/settings-panel.js:1144
+msgid "Light"
+msgstr "లేత"
+
+#. the theme's choices; Dark Style is GNOME's own switch of that name
+#: extension/world/settings-panel.js:1144
+msgid "Dark"
+msgstr "ముదురు"
+
+#: extension/world/settings-panel.js:1145
+#, stage-format
+msgid "Theme: {name}"
+msgstr "థీమ్: {name}"
+
+#. a card in Settings › Look: the panels' surfaces (solid or transparent)
+#: extension/world/settings-panel.js:1164
+msgid "Surfaces"
+msgstr "ఉపరితలాలు"
+
+#: extension/world/settings-panel.js:1165
+msgid "Panels"
+msgstr "ప్యానెల్‌లు"
+
+#: extension/world/settings-panel.js:1165
+msgid "Transparent: the bar, cards, Now and menus let the background show through."
+msgstr "పారదర్శకం: పట్టీ, కార్డులు, Now, మెనూలు వెనుక నేపథ్యం కనిపించనిస్తాయి."
+
+#: extension/world/settings-panel.js:1166
+msgid "Solid"
+msgstr "ఘనం"
+
+#: extension/world/settings-panel.js:1166
+msgid "Transparent"
+msgstr "పారదర్శకం"
+
+#. a card in Settings › Look: the accent colour
+#: extension/world/settings-panel.js:1169
+msgid "Accent"
+msgstr "యాస రంగు"
+
+#: extension/world/settings-panel.js:1172
+#, stage-format
+msgid "Accent: {name}"
+msgstr "యాస రంగు: {name}"
+
+#: extension/world/settings-panel.js:1182
+msgid "What the accent colours"
+msgstr "యాస రంగు వేటికి"
+
+#: extension/world/settings-panel.js:1182
+msgid "What needs you, Approve and the counts. Everything else stays grey."
+msgstr "మీ అవసరం ఉన్నవి, ఆమోదించు, లెక్కలు. మిగతావన్నీ బూడిద రంగులోనే."
+
+#: extension/world/settings-panel.js:1183
+msgid "Background"
+msgstr "నేపథ్యం"
+
+#: extension/world/settings-panel.js:1187
+#, stage-format
+msgid "Background: {name}"
+msgstr "నేపథ్యం: {name}"
+
+#: extension/world/settings-panel.js:1199
+msgid "Drifts with the world"
+msgstr "ప్రపంచంతో పాటు కదులుతుంది"
+
+#: extension/world/settings-panel.js:1199
+msgid "It moves a little as you pan and zoom."
+msgstr "మీరు కదిపినప్పుడు, జూమ్ చేసినప్పుడు కొద్దిగా కదులుతుంది."
+
+#: extension/world/settings-panel.js:1200
+msgid "Background drifts"
+msgstr "నేపథ్యం కదులుతుంది"
+
+#. a card in Settings › Look: animations
+#: extension/world/settings-panel.js:1202
+msgid "Motion"
+msgstr "కదలిక"
+
+#: extension/world/settings-panel.js:1203 extension/world/settings-panel.js:1204
+msgid "Smooth motion"
+msgstr "సాఫీ కదలిక"
+
+#: extension/world/settings-panel.js:1203
+msgid "Off: the world jumps instead of flying."
+msgstr "ఆఫ్: ప్రపంచం ఎగరకుండా ఒక్కసారిగా మారుతుంది."
+
+#: extension/world/settings-panel.js:1205
+msgid "App switch"
+msgstr "యాప్ మార్పు"
+
+#: extension/world/settings-panel.js:1205
+msgid "How the camera goes from one app to the next: flies, glides sideways, or the app comes at once."
+msgstr "ఒక యాప్ నుండి మరొకదానికి కెమెరా ఎలా వెళుతుంది: ఎగురుతుంది, పక్కకు జారుతుంది, లేదా యాప్ వెంటనే వస్తుంది."
+
+#. how the camera moves to the next app: it flies, it slides sideways, or it is there at once
+#: extension/world/settings-panel.js:1207
+msgid "Fly"
+msgstr "ఎగురు"
+
+#. how the camera moves to the next app: it flies, it slides sideways, or it is there at once
+#: extension/world/settings-panel.js:1207
+msgid "Slide"
+msgstr "జారు"
+
+#. how the camera moves to the next app: it flies, it slides sideways, or it is there at once
+#: extension/world/settings-panel.js:1207
+msgid "Instant"
+msgstr "తక్షణం"
+
+#: extension/world/settings-panel.js:1211
+msgid "The bar at the bottom and the app strip."
+msgstr "కింది పట్టీ, యాప్ స్ట్రిప్."
+
+#: extension/world/settings-panel.js:1212
+msgid "The bar"
+msgstr "పట్టీ"
+
+#: extension/world/settings-panel.js:1213
+msgid "Layout"
+msgstr "అమరిక"
+
+#: extension/world/settings-panel.js:1213
+msgid "Centred floats in the middle; edge to edge runs along the whole bottom, the ask field in its middle."
+msgstr "మధ్యలో అంటే నడుమ తేలుతుంది; అంచు నుండి అంచుకు అంటే కింద అంతటా ఉంటుంది, అడిగే పెట్టె మధ్యలో."
+
+#: extension/world/settings-panel.js:1214
+msgid "Centred"
+msgstr "మధ్యలో"
+
+#: extension/world/settings-panel.js:1214
+msgid "Edge to edge"
+msgstr "అంచు నుండి అంచుకు"
+
+#: extension/world/settings-panel.js:1215
+msgid "CPU, memory, disk and network: on the bar beside the battery (a click shows the rest), or as a live card in This laptop."
+msgstr "CPU, మెమరీ, డిస్క్, నెట్‌వర్క్: పట్టీలో బ్యాటరీ పక్కన (నొక్కితే మిగతావి), లేదా ఈ ల్యాప్‌టాప్‌లో లైవ్ కార్డుగా."
+
+#. where the system monitor shows: nowhere, on the bar, or as a card
+#: extension/world/settings-panel.js:1217
+msgid "On the bar"
+msgstr "పట్టీలో"
+
+#. where the system monitor shows: nowhere, on the bar, or as a card
+#: extension/world/settings-panel.js:1217
+msgid "A card"
+msgstr "ఒక కార్డు"
+
+#. a row in Settings › Bar and apps: which apps the app strip shows
+#: extension/world/settings-panel.js:1220
+msgid "Shows"
+msgstr "చూపేవి"
+
+#. a row in Settings › Bar and apps: which apps the app strip shows
+#: extension/world/settings-panel.js:1220
+msgid "Pinned apps stay even when closed; a mark shows which are open."
+msgstr "పిన్ చేసిన యాప్‌లు మూసినా ఉంటాయి; ఏవి తెరిచి ఉన్నాయో ఒక గుర్తు చూపుతుంది."
+
+#: extension/world/settings-panel.js:1221
+msgid "Pinned and running"
+msgstr "పిన్ చేసినవి, నడుస్తున్నవి"
+
+#: extension/world/settings-panel.js:1221
+msgid "Running only"
+msgstr "నడుస్తున్నవి మాత్రమే"
+
+#. a row in Settings › Bar and apps: where the app strip is
+#: extension/world/settings-panel.js:1223
+msgid "Where"
+msgstr "ఎక్కడ"
+
+#. a row in Settings › Bar and apps: where the app strip is
+#: extension/world/settings-panel.js:1223
+msgid "A strip at the left or right edge of the screen, or in the bar after the mark, with Ask in its middle."
+msgstr "తెర ఎడమ లేదా కుడి అంచున స్ట్రిప్, లేదా పట్టీలో గుర్తు తర్వాత, మధ్యలో అడగండి."
+
+#: extension/world/settings-panel.js:1224
+msgid "Left edge"
+msgstr "ఎడమ అంచు"
+
+#: extension/world/settings-panel.js:1224
+msgid "Right edge"
+msgstr "కుడి అంచు"
+
+#: extension/world/settings-panel.js:1224
+msgid "In the bar"
+msgstr "పట్టీలో"
+
+#: extension/world/settings-panel.js:1225
+msgid "Icon size"
+msgstr "ప్రతీకం పరిమాణం"
+
+#: extension/world/settings-panel.js:1225
+msgid "In the strip and in Applications (in the bar, at most medium)."
+msgstr "స్ట్రిప్‌లో, అనువర్తనాలలో (పట్టీలో గరిష్ఠంగా మధ్యస్థం)."
+
+#: extension/world/settings-panel.js:1226
+msgid "Small"
+msgstr "చిన్న"
+
+#: extension/world/settings-panel.js:1226
+msgid "Large"
+msgstr "పెద్ద"
+
+#: extension/world/settings-panel.js:1227
+msgid "Super key"
+msgstr "Super కీ"
+
+#: extension/world/settings-panel.js:1228
+msgid "Home while apps are open"
+msgstr "యాప్‌లు తెరిచి ఉన్నప్పుడు హోమ్"
+
+#: extension/world/settings-panel.js:1228
+msgid "Where Super goes, and where the world comes back after anything closes. A second Super goes to the other."
+msgstr "Super ఎక్కడికి వెళ్ళాలి, ఏదైనా మూసాక ప్రపంచం ఎక్కడికి తిరిగి రావాలి. రెండవ Super మరొకదానికి వెళుతుంది."
+
+#: extension/world/settings-panel.js:1229
+msgid "Stage home"
+msgstr "Stage హోమ్"
+
+#: extension/world/settings-panel.js:1277
+msgid "Which engine answers you, and the one that answers when it can't."
+msgstr "ఏ ఇంజన్ మీకు సమాధానమిస్తుంది, అది చేయలేనప్పుడు ఏది ఇస్తుంది."
+
+#: extension/world/settings-panel.js:1282
+msgid "Mantiq's Stage has not loaded its engines yet: it shows them after its next restart."
+msgstr "Mantiq Stage ఇంకా తన ఇంజన్లను లోడ్ చేయలేదు: తదుపరి పునఃప్రారంభం తర్వాత చూపిస్తుంది."
+
+#: extension/world/settings-panel.js:1283
+#, stage-format
+msgid "The Stage is not reached: {reason}"
+msgstr "Stage అందడం లేదు: {reason}"
+
+#: extension/world/settings-panel.js:1290
+msgid "Second engine"
+msgstr "రెండవ ఇంజన్"
+
+#: extension/world/settings-panel.js:1309
+msgid "Answers at once when the main engine can't: its usage limit, a sign-in that ran out, or the local model not running. It answers without tools, mail or files, and says so."
+msgstr "ప్రధాన ఇంజన్ చేయలేనప్పుడు వెంటనే సమాధానమిస్తుంది: వినియోగ పరిమితి, గడువు ముగిసిన సైన్-ఇన్, లేదా స్థానిక మోడల్ నడవకపోవడం. ఇది పనిముట్లు, మెయిల్, ఫైళ్ళు లేకుండా సమాధానమిచ్చి, ఆ విషయం చెబుతుంది."
+
+#: extension/world/settings-panel.js:1319
+#, stage-format
+msgid "→ Using {engine} ({model}), falling back to {second}."
+msgstr "→ {engine} ({model}) వాడుతోంది, ప్రత్యామ్నాయం {second}."
+
+#: extension/world/settings-panel.js:1319
+#, stage-format
+msgid "→ Using {engine} ({model}), with no fallback (the second engine is off)."
+msgstr "→ {engine} ({model}) వాడుతోంది, ప్రత్యామ్నాయం లేదు (రెండవ ఇంజన్ ఆఫ్)."
+
+#: extension/world/settings-panel.js:1320
+#, stage-format
+msgid "→ Using {engine}, falling back to {second}."
+msgstr "→ {engine} వాడుతోంది, ప్రత్యామ్నాయం {second}."
+
+#: extension/world/settings-panel.js:1320
+#, stage-format
+msgid "→ Using {engine}, with no fallback (the second engine is off)."
+msgstr "→ {engine} వాడుతోంది, ప్రత్యామ్నాయం లేదు (రెండవ ఇంజన్ ఆఫ్)."
+
+#: extension/world/settings-panel.js:1327
+#, stage-format
+msgid "Mantiq is restarting to switch to {engine}…"
+msgstr "{engine}కు మారడానికి Mantiq పునఃప్రారంభమవుతోంది…"
+
+#: extension/world/settings-panel.js:1329
+#, stage-format
+msgid "Not switched yet: {reason}."
+msgstr "ఇంకా మారలేదు: {reason}."
+
+#: extension/world/settings-panel.js:1331
+#, stage-format
+msgid "{engine} is at its usage limit until {until}. The second engine is answering for now."
+msgstr "{engine} {until} వరకు వినియోగ పరిమితిలో ఉంది. ప్రస్తుతానికి రెండవ ఇంజన్ సమాధానమిస్తోంది."
+
+#: extension/world/settings-panel.js:1332
+#, stage-format
+msgid "{engine} is at its usage limit until {until}. Messages wait until then."
+msgstr "{engine} {until} వరకు వినియోగ పరిమితిలో ఉంది. అప్పటివరకు సందేశాలు వేచి ఉంటాయి."
+
+#: extension/world/settings-panel.js:1335
+#, stage-format
+msgid "{engine}: its sign-in ran out. The second engine is answering for now."
+msgstr "{engine}: దాని సైన్-ఇన్ గడువు ముగిసింది. ప్రస్తుతానికి రెండవ ఇంజన్ సమాధానమిస్తోంది."
+
+#: extension/world/settings-panel.js:1336
+#, stage-format
+msgid "{engine}: its sign-in ran out. Messages wait for a sign-in."
+msgstr "{engine}: దాని సైన్-ఇన్ గడువు ముగిసింది. సందేశాలు సైన్-ఇన్ కోసం వేచి ఉంటాయి."
+
+#: extension/world/settings-panel.js:1338
+#, stage-format
+msgid "{engine} is answering."
+msgstr "{engine} సమాధానమిస్తోంది."
+
+#: extension/world/settings-panel.js:1346
+msgid "This Stage can't switch its main engine yet: it can after its next restart."
+msgstr "ఈ Stage ఇంకా ప్రధాన ఇంజన్‌ను మార్చలేదు: తదుపరి పునఃప్రారంభం తర్వాత చేయగలదు."
+
+#: extension/world/settings-panel.js:1347
+msgid "This Stage can't choose the second engine this way yet: it can after its next restart."
+msgstr "ఈ Stage ఇంకా రెండవ ఇంజన్‌ను ఇలా ఎంచుకోలేదు: తదుపరి పునఃప్రారంభం తర్వాత చేయగలదు."
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/world/settings-panel.js:1354
+msgid "API key"
+msgstr "API కీ"
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/world/settings-panel.js:1354
+msgid "Custom endpoint"
+msgstr "అనుకూల ఎండ్‌పాయింట్"
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/world/settings-panel.js:1354
+msgid "Local model"
+msgstr "స్థానిక మోడల్"
+
+#: extension/world/settings-panel.js:1363
+msgid "The second engine is off"
+msgstr "రెండవ ఇంజన్ ఆఫ్‌లో ఉంది"
+
+#: extension/world/settings-panel.js:1363
+msgid "A message waits for the main engine when it can't answer."
+msgstr "ప్రధాన ఇంజన్ సమాధానమివ్వలేనప్పుడు సందేశం దానికోసం వేచి ఉంటుంది."
+
+#: extension/world/settings-panel.js:1369
+msgid "This is the main engine too: it can't stand in for itself. Choose another one."
+msgstr "ఇదీ ప్రధాన ఇంజనే: తనకు తానే ప్రత్యామ్నాయం కాలేదు. మరొకటి ఎంచుకోండి."
+
+#: extension/world/settings-panel.js:1375
+msgid "Signed in with your plan"
+msgstr "మీ ప్లాన్‌తో సైన్ ఇన్ అయ్యారు"
+
+#: extension/world/settings-panel.js:1375
+#, stage-format
+msgid "Signed in with {method}"
+msgstr "{method}తో సైన్ ఇన్ అయ్యారు"
+
+#: extension/world/settings-panel.js:1376
+msgid "Not signed in"
+msgstr "సైన్ ఇన్ కాలేదు"
+
+#: extension/world/settings-panel.js:1376
+msgid "Sign-in not known"
+msgstr "సైన్-ఇన్ స్థితి తెలియదు"
+
+#. a tag, in capitals: this engine or model is the one in use
+#: extension/world/settings-panel.js:1379 extension/world/settings-panel.js:1419 extension/world/settings-panel.js:1435 extension/world/settings-panel.js:1569
+msgid "IN USE"
+msgstr "వాడుకలో"
+
+#. a button: use this engine or model
+#: extension/world/settings-panel.js:1381 extension/world/settings-panel.js:1419 extension/world/settings-panel.js:1435 extension/world/settings-panel.js:1571
+msgid "Use"
+msgstr "వాడు"
+
+#. a button: use this engine or model
+#: extension/world/settings-panel.js:1381 extension/world/settings-panel.js:1417 extension/world/settings-panel.js:1419 extension/world/settings-panel.js:1571
+#, stage-format
+msgid "Use {name}"
+msgstr "{name} వాడు"
+
+#: extension/world/settings-panel.js:1383
+msgid "Sign in"
+msgstr "సైన్ ఇన్"
+
+#: extension/world/settings-panel.js:1384
+#, stage-format
+msgid "Sign in to {name}"
+msgstr "{name}లో సైన్ ఇన్"
+
+#. a button: it opens the Codex sign-in page
+#: extension/world/settings-panel.js:1392
+msgid "Open the Codex sign-in page"
+msgstr "Codex సైన్-ఇన్ పేజీ తెరవండి"
+
+#. {code} is a code to type on the sign-in page at {url}
+#: extension/world/settings-panel.js:1395
+#, stage-format
+msgid "Codex sign-in: enter {code}"
+msgstr "Codex సైన్-ఇన్: {code} ఎంటర్ చేయండి"
+
+#. {code} is a code to type on the sign-in page at {url}
+#: extension/world/settings-panel.js:1395
+#, stage-format
+msgid "at {url}"
+msgstr "{url} వద్ద"
+
+#: extension/world/settings-panel.js:1397
+#, stage-format
+msgid "Codex sign-in did not work: {reason}"
+msgstr "Codex సైన్-ఇన్ పని చేయలేదు: {reason}"
+
+#. a heading, in capitals: the AI model to use
+#: extension/world/settings-panel.js:1401 extension/world/settings-panel.js:1412
+msgid "MODEL"
+msgstr "మోడల్"
+
+#. a heading, in capitals: the API providers to choose from and how many there are
+#: extension/world/settings-panel.js:1407
+#, stage-format
+msgid "PROVIDER · {n} AVAILABLE"
+msgid_plural "PROVIDER · {n} AVAILABLE"
+msgstr[0] "ప్రొవైడర్ · {n} అందుబాటులో"
+msgstr[1] "ప్రొవైడర్ · {n} అందుబాటులో"
+
+#. a note beside an API provider: its API key is saved on this computer
+#: extension/world/settings-panel.js:1409
+msgid "key saved"
+msgstr "కీ భద్రపరచబడింది"
+
+#. a note beside an API provider: its API key is saved on this computer
+#: extension/world/settings-panel.js:1409
+msgid "Provider"
+msgstr "ప్రొవైడర్"
+
+#: extension/world/settings-panel.js:1411
+#, stage-format
+msgid "{provider} API key"
+msgstr "{provider} API కీ"
+
+#: extension/world/settings-panel.js:1416
+#, stage-format
+msgid "Mantiq answers through {provider}"
+msgstr "Mantiq {provider} ద్వారా సమాధానమిస్తుంది"
+
+#: extension/world/settings-panel.js:1417
+#, stage-format
+msgid "Use {name} · {model}"
+msgstr "{name} · {model} వాడు"
+
+#: extension/world/settings-panel.js:1418
+msgid "Save the key first."
+msgstr "ముందు కీని భద్రపరచండి."
+
+#: extension/world/settings-panel.js:1418
+msgid "Choose a model first."
+msgstr "ముందు ఒక మోడల్ ఎంచుకోండి."
+
+#: extension/world/settings-panel.js:1418 extension/world/settings-panel.js:1434
+msgid "Mantiq switches now; the conversation starts fresh."
+msgstr "Mantiq ఇప్పుడు మారుతుంది; సంభాషణ కొత్తగా మొదలవుతుంది."
+
+#. a heading, in capitals: a custom AI endpoint's address
+#: extension/world/settings-panel.js:1425
+msgid "ENDPOINT"
+msgstr "ఎండ్‌పాయింట్"
+
+#. the hint in the endpoint address field; keep the two addresses as they are
+#: extension/world/settings-panel.js:1427
+msgid "https://…/v1  (or http://127.0.0.1:… on this laptop)"
+msgstr "https://…/v1  (లేదా ఈ ల్యాప్‌టాప్‌లో http://127.0.0.1:…)"
+
+#. the hint in the endpoint address field; keep the two addresses as they are
+#: extension/world/settings-panel.js:1427
+msgid "Endpoint address"
+msgstr "ఎండ్‌పాయింట్ చిరునామా"
+
+#. a row: which API the custom endpoint speaks (Anthropic's or OpenAI Responses)
+#: extension/world/settings-panel.js:1429
+msgid "It speaks"
+msgstr "అది మాట్లాడేది"
+
+#. a row: which API the custom endpoint speaks (Anthropic's or OpenAI Responses)
+#: extension/world/settings-panel.js:1429
+msgid "Claude Code runs an Anthropic-style endpoint; Codex runs an OpenAI Responses one."
+msgstr "Claude Code Anthropic తరహా ఎండ్‌పాయింట్‌ను నడుపుతుంది; Codex OpenAI Responses తరహాను నడుపుతుంది."
+
+#: extension/world/settings-panel.js:1431
+msgid "Model name, e.g. qwen3-coder"
+msgstr "మోడల్ పేరు, ఉదా. qwen3-coder"
+
+#: extension/world/settings-panel.js:1431 extension/world/settings-panel.js:1522 extension/world/settings-panel.js:1522
+msgid "Model name"
+msgstr "మోడల్ పేరు"
+
+#: extension/world/settings-panel.js:1432
+msgid "Endpoint key (if it needs one)"
+msgstr "ఎండ్‌పాయింట్ కీ (అవసరమైతే)"
+
+#: extension/world/settings-panel.js:1434
+msgid "Mantiq answers through this endpoint"
+msgstr "Mantiq ఈ ఎండ్‌పాయింట్ ద్వారా సమాధానమిస్తుంది"
+
+#: extension/world/settings-panel.js:1434 extension/world/settings-panel.js:1435
+msgid "Use this endpoint"
+msgstr "ఈ ఎండ్‌పాయింట్ వాడు"
+
+#: extension/world/settings-panel.js:1508
+msgid "Saved. Paste a new key to replace it"
+msgstr "భద్రపరచబడింది. మార్చడానికి కొత్త కీ అతికించండి"
+
+#: extension/world/settings-panel.js:1508
+msgid "Paste the key"
+msgstr "కీ అతికించండి"
+
+#: extension/world/settings-panel.js:1515
+#, stage-format
+msgid "Remove the {name}"
+msgstr "{name}ను తొలగించు"
+
+#: extension/world/settings-panel.js:1516
+msgid "Stored on this laptop only. Billed per token by the provider."
+msgstr "ఈ ల్యాప్‌టాప్‌లో మాత్రమే ఉంటుంది. ప్రొవైడర్ టోకెన్ లెక్కన బిల్ చేస్తారు."
+
+#: extension/world/settings-panel.js:1532
+#, stage-format
+msgid "Asking {provider} for its models…"
+msgstr "{provider}ను దాని మోడళ్ళ కోసం అడుగుతోంది…"
+
+#. a model's size in gigabytes, e.g. "4.7 GB"
+#: extension/world/settings-panel.js:1552
+#, stage-format
+msgid "{size} GB"
+msgstr "{size} GB"
+
+#: extension/world/settings-panel.js:1553
+msgid "Runs on this laptop through Ollama: nothing leaves it. A small model is slower and less sure than a plan or a provider."
+msgstr "Ollama ద్వారా ఈ ల్యాప్‌టాప్‌లో నడుస్తుంది: ఏమీ బయటకు వెళ్ళదు. ప్లాన్ లేదా ప్రొవైడర్ కంటే చిన్న మోడల్ నెమ్మదిగా, తక్కువ ఖచ్చితంగా ఉంటుంది."
+
+#: extension/world/settings-panel.js:1561
+msgid "MODELS ON THIS LAPTOP"
+msgstr "ఈ ల్యాప్‌టాప్‌లోని మోడళ్ళు"
+
+#. keep the command (systemctl --user start ollama) as it is
+#: extension/world/settings-panel.js:1564
+msgid "Ollama is not running"
+msgstr "Ollama నడవడం లేదు"
+
+#. keep the command (systemctl --user start ollama) as it is
+#: extension/world/settings-panel.js:1564
+msgid "It runs as your user: systemctl --user start ollama"
+msgstr "ఇది మీ వాడుకరిగా నడుస్తుంది: systemctl --user start ollama"
+
+#: extension/world/settings-panel.js:1566
+msgid "No model yet"
+msgstr "ఇంకా మోడల్ లేదు"
+
+#: extension/world/settings-panel.js:1566
+msgid "Find one below and download it."
+msgstr "కింద ఒకదాన్ని కనుగొని దించుకోండి."
+
+#: extension/world/settings-panel.js:1580
+#, stage-format
+msgid "Downloading {name}"
+msgstr "{name} దించుకుంటోంది"
+
+#: extension/world/settings-panel.js:1580
+#, stage-format
+msgid "Failed: {reason}"
+msgstr "విఫలమైంది: {reason}"
+
+#. a model's download; {status} is Ollama's own word for the step
+#: extension/world/settings-panel.js:1582
+#, stage-format
+msgid "{status} · {pct}% of {size}"
+msgstr "{status} · {size}లో {pct}%"
+
+#: extension/world/settings-panel.js:1593
+msgid "FIND A MODEL"
+msgstr "మోడల్ కనుగొనండి"
+
+#: extension/world/settings-panel.js:1595
+msgid "Search models, e.g. qwen, llama, gemma"
+msgstr "మోడళ్ళను వెతుకు, ఉదా. qwen, llama, gemma"
+
+#: extension/world/settings-panel.js:1603
+msgid "Searching ollama.com…"
+msgstr "ollama.comలో వెతుకుతోంది…"
+
+#: extension/world/settings-panel.js:1604
+#, stage-format
+msgid "Search did not work: {reason}"
+msgstr "వెతుకులాట పని చేయలేదు: {reason}"
+
+#: extension/world/settings-panel.js:1605
+msgid "Nothing found."
+msgstr "ఏమీ దొరకలేదు."
+
+#. tags on a model found on ollama.com: no size of it fits this laptop / it comes in one size only
+#: extension/world/settings-panel.js:1610
+msgid "too big for this laptop"
+msgstr "ఈ ల్యాప్‌టాప్‌కు చాలా పెద్దది"
+
+#. tags on a model found on ollama.com: no size of it fits this laptop / it comes in one size only
+#: extension/world/settings-panel.js:1610
+msgid "one size"
+msgstr "ఒకే పరిమాణం"
+
+#: extension/world/settings-panel.js:1613 extension/world/settings-panel.js:1617
+#, stage-format
+msgid "Download {name}"
+msgstr "{name} దించుకో"
+
+#: extension/world/settings-panel.js:1642
+msgid "Up to date."
+msgstr "తాజాగా ఉంది."
+
+#. a card for a newer Stage OS; {version} is its number ("1.2.31")
+#: extension/world/settings-panel.js:1646 extension/world/settings-panel.js:1668 extension/world/world.js:1188
+#, stage-format
+msgid "Stage OS {version} is available"
+msgstr "Stage OS {version} అందుబాటులో ఉంది"
+
+#: extension/world/settings-panel.js:1649 extension/world/settings-panel.js:1671
+#, stage-format
+msgid "Download Stage OS {version}"
+msgstr "Stage OS {version} దించుకో"
+
+#: extension/world/settings-panel.js:1652
+msgid "Open the downloaded file to install it, then log out and back in."
+msgstr "స్థాపించడానికి దించుకున్న ఫైల్ తెరవండి, తర్వాత లాగ్ అవుట్ అయి మళ్ళీ లాగిన్ అవ్వండి."
+
+#: extension/world/settings-panel.js:1660
+msgid "What Stage OS sends from this computer. Nothing, unless you turn it on here."
+msgstr "ఈ కంప్యూటర్ నుండి Stage OS పంపేవి. మీరు ఇక్కడ ఆన్ చేయనంత వరకు ఏమీ లేదు."
+
+#: extension/world/settings-panel.js:1662
+msgid "Updates"
+msgstr "నవీకరణలు"
+
+#: extension/world/settings-panel.js:1663 extension/world/settings-panel.js:1665
+msgid "Check for Stage OS updates"
+msgstr "Stage OS నవీకరణల కోసం చూడు"
+
+#: extension/world/settings-panel.js:1664
+msgid "Once a day, ask account.invoxity.com for the newest Stage OS version number. Nothing about you is sent. Stage OS never installs anything by itself."
+msgstr "రోజుకు ఒకసారి, Stage OS తాజా వెర్షన్ సంఖ్యను account.invoxity.comను అడుగుతుంది. మీ గురించి ఏమీ పంపబడదు. Stage OS తనంతట తాను ఏమీ స్థాపించదు."
+
+#: extension/world/settings-panel.js:1668
+msgid "Stage OS updates"
+msgstr "Stage OS నవీకరణలు"
+
+#: extension/world/settings-panel.js:1669
+msgid "Download it, open the downloaded file to install it, then log out and back in."
+msgstr "దించుకుని, స్థాపించడానికి ఆ ఫైల్ తెరవండి, తర్వాత లాగ్ అవుట్ అయి మళ్ళీ లాగిన్ అవ్వండి."
+
+#: extension/world/settings-panel.js:1670
+#, stage-format
+msgid "This is Stage OS {version}."
+msgstr "ఇది Stage OS {version}."
+
+#: extension/world/settings-panel.js:1670
+msgid "This is Stage OS."
+msgstr "ఇది Stage OS."
+
+#. a button in Settings › Privacy: ask now whether a newer Stage OS is out
+#: extension/world/settings-panel.js:1674
+msgid "Check now"
+msgstr "ఇప్పుడే చూడు"
+
+#. a button in Settings › Privacy: ask now whether a newer Stage OS is out
+#: extension/world/settings-panel.js:1674
+msgid "Check for a newer Stage OS now"
+msgstr "కొత్త Stage OS కోసం ఇప్పుడే చూడు"
+
+#: extension/world/settings-panel.js:1679 extension/world/settings-panel.js:1681
+msgid "Beta testing"
+msgstr "బీటా పరీక్ష"
+
+#: extension/world/settings-panel.js:1680
+msgid "Get new Stage OS versions before everyone else. They may have bugs. Turn it off to go back to the releases with the next update."
+msgstr "అందరికంటే ముందే కొత్త Stage OS వెర్షన్‌లు పొందండి. వాటిలో లోపాలు ఉండవచ్చు. తదుపరి నవీకరణతో విడుదలలకు తిరిగి వెళ్ళడానికి దీన్ని ఆఫ్ చేయండి."
+
+#: extension/world/settings-panel.js:1682
+msgid "Errors"
+msgstr "లోపాలు"
+
+#: extension/world/settings-panel.js:1683 extension/world/settings-panel.js:1685
+msgid "Send error reports"
+msgstr "లోప నివేదికలు పంపు"
+
+#: extension/world/settings-panel.js:1684
+msgid "When Stage OS fails, send the kind of error and where in Stage OS's own code it happened, and once per version which version runs here. No files, messages or names."
+msgstr "Stage OS విఫలమైనప్పుడు, లోపం రకం, Stage OS సొంత కోడ్‌లో ఎక్కడ జరిగిందో, ప్రతి వెర్షన్‌కు ఒకసారి ఇక్కడ ఏ వెర్షన్ నడుస్తోందో పంపుతుంది. ఫైళ్ళు, సందేశాలు, పేర్లు ఉండవు."
+
+#: extension/world/settings-panel.js:1689
+msgid "Three fingers. Off, GNOME's own swipes come back."
+msgstr "మూడు వేళ్ళు. ఆఫ్ చేస్తే GNOME సొంత స్వైప్‌లు తిరిగి వస్తాయి."
+
+#: extension/world/settings-panel.js:1692 extension/world/settings-panel.js:1693
+msgid "Three-finger swipes"
+msgstr "మూడు వేళ్ళ స్వైప్‌లు"
+
+#: extension/world/settings-panel.js:1692
+msgid "Stage OS reads them, on the desktop and in the world."
+msgstr "Stage OS వాటిని డెస్క్‌టాప్‌లో, ప్రపంచంలో చదువుతుంది."
+
+#: extension/world/settings-panel.js:1695
+msgid "Each swipe"
+msgstr "ప్రతి స్వైప్"
+
+#: extension/world/settings-panel.js:1713
+msgid "The Stage lives on the main display. Others hold their own apps."
+msgstr "Stage ప్రధాన డిస్‌ప్లేలో ఉంటుంది. మిగతావి తమ సొంత యాప్‌లను ఉంచుతాయి."
+
+#: extension/world/settings-panel.js:1716
+msgid "Your displays"
+msgstr "మీ డిస్‌ప్లేలు"
+
+#. a display's number on the drawing of the displays; main: the main display
+#: extension/world/settings-panel.js:1727
+#, stage-format
+msgid "{n} · main"
+msgstr "{n} · ప్రధాన"
+
+#. tags under a display, in capitals: it holds the Stage and apps / only apps
+#: extension/world/settings-panel.js:1732 extension/world/settings-panel.js:1740
+msgid "STAGE + APPS"
+msgstr "STAGE + యాప్‌లు"
+
+#. tags under a display, in capitals: it holds the Stage and apps / only apps
+#: extension/world/settings-panel.js:1732 extension/world/settings-panel.js:1740
+msgid "APPS"
+msgstr "యాప్‌లు"
+
+#: extension/world/settings-panel.js:1740
+#, stage-format
+msgid "Display {n} · main"
+msgstr "డిస్‌ప్లే {n} · ప్రధాన"
+
+#. a tag on a window shown from another screen; {n} is the screen's number
+#: extension/world/settings-panel.js:1740 extension/world/world.js:850
+#, stage-format
+msgid "Display {n}"
+msgstr "డిస్‌ప్లే {n}"
+
+#: extension/world/settings-panel.js:1742
+msgid "Main display"
+msgstr "ప్రధాన డిస్‌ప్లే"
+
+#: extension/world/settings-panel.js:1742
+msgid "Choose it in GNOME Settings › Displays."
+msgstr "GNOME అమరికలు › డిస్‌ప్లేలలో దాన్ని ఎంచుకోండి."
+
+#: extension/world/settings-panel.js:1744
+msgid "Other displays"
+msgstr "ఇతర డిస్‌ప్లేలు"
+
+#. ALWAYS is a tag, in capitals: the other displays always have this bar
+#: extension/world/settings-panel.js:1746
+msgid "Their bar"
+msgstr "వాటి పట్టీ"
+
+#. ALWAYS is a tag, in capitals: the other displays always have this bar
+#: extension/world/settings-panel.js:1746
+msgid "One bar at the bottom centre: Applications, then the apps open there."
+msgstr "కింద మధ్యలో ఒక పట్టీ: అనువర్తనాలు, తర్వాత అక్కడ తెరిచిన యాప్‌లు."
+
+#. ALWAYS is a tag, in capitals: the other displays always have this bar
+#: extension/world/settings-panel.js:1746
+msgid "ALWAYS"
+msgstr "ఎల్లప్పుడూ"
+
+#: extension/world/settings-panel.js:1751
+msgid "An add-on brings a place to the world, a widget on Home, or a row in Now."
+msgstr "ఒక యాడ్-ఆన్ ప్రపంచానికి ఒక ప్రదేశం, హోమ్‌లో విడ్జెట్, లేదా Nowలో ఒక వరుస తెస్తుంది."
+
+#. a card in Settings › Add-ons: the add-ons that work now
+#: extension/world/settings-panel.js:1754
+msgid "Ready"
+msgstr "సిద్ధం"
+
+#: extension/world/settings-panel.js:1760
+msgid "Coming later"
+msgstr "తర్వాత రానున్నవి"
+
+#. a tag, in capitals: this add-on comes in a later version
+#: extension/world/settings-panel.js:1763
+msgid "LATER"
+msgstr "తర్వాత"
+
+#. beside the Stage's three numbers over the world (3 needs you · 2 in motion · 5 done today)
+#: extension/world/topbar.js:57
+msgid "in motion"
+msgstr "కదలికలో"
+
+#. beside the Stage's three numbers over the world (3 needs you · 2 in motion · 5 done today)
+#: extension/world/topbar.js:57
+msgid "done today"
+msgstr "ఈరోజు పూర్తయినవి"
+
+#. starts a new conversation with Mantiq (the cards stay)
+#: extension/world/topbar.js:74 extension/world/topbar.js:283 extension/world/topbar.js:289
+msgid "New conversation"
+msgstr "కొత్త సంభాషణ"
+
+#. one of the Stage's three numbers over the world, read out; a click flies there
+#: extension/world/topbar.js:226
+#, stage-format
+msgid "{n} need you. Go there"
+msgid_plural "{n} need you. Go there"
+msgstr[0] "{n} మీ కోసం వేచి ఉంది. అక్కడికి వెళ్ళు"
+msgstr[1] "{n} మీ కోసం వేచి ఉన్నాయి. అక్కడికి వెళ్ళు"
+
+#: extension/world/topbar.js:227
+#, stage-format
+msgid "{n} in motion. Go there"
+msgid_plural "{n} in motion. Go there"
+msgstr[0] "{n} కదలికలో ఉంది. అక్కడికి వెళ్ళు"
+msgstr[1] "{n} కదలికలో ఉన్నాయి. అక్కడికి వెళ్ళు"
+
+#: extension/world/topbar.js:228
+#, stage-format
+msgid "{n} done today. Go there"
+msgid_plural "{n} done today. Go there"
+msgstr[0] "ఈరోజు {n} పూర్తయింది. అక్కడికి వెళ్ళు"
+msgstr[1] "ఈరోజు {n} పూర్తయ్యాయి. అక్కడికి వెళ్ళు"
+
+#: extension/world/topbar.js:279
+msgid "Click again to start fresh"
+msgstr "కొత్తగా మొదలుపెట్టడానికి మళ్ళీ నొక్కండి"
+
+#. sections of Mantiq's panel (Mantiq is a name: keep it)
+#: extension/world/topbar.js:336
+msgid "Promises"
+msgstr "వాగ్దానాలు"
+
+#: extension/world/topbar.js:337
+msgid "Nothing promised right now."
+msgstr "ప్రస్తుతం ఏ వాగ్దానమూ లేదు."
+
+#. under a promise in Mantiq's panel that waits on the user, not on Mantiq
+#: extension/world/topbar.js:346
+msgid "waits on you"
+msgstr "మీ కోసం ఆగింది"
+
+#: extension/world/topbar.js:350
+msgid "How Mantiq is doing · measured"
+msgstr "Mantiq ఎలా పనిచేస్తోంది · కొలిచినది"
+
+#: extension/world/topbar.js:351
+msgid "Not measured yet."
+msgstr "ఇంకా కొలవలేదు."
+
+#: extension/world/topbar.js:367
+msgid "Learned about you"
+msgstr "మీ గురించి నేర్చుకున్నవి"
+
+#: extension/world/topbar.js:368
+msgid "Not enough yet."
+msgstr "ఇంకా సరిపోదు."
+
+#. buttons under what Mantiq learned about the user: it is right, or correct it
+#: extension/world/topbar.js:375
+msgid "That's right"
+msgstr "అది నిజమే"
+
+#: extension/world/topbar.js:380
+msgid "Correct it"
+msgstr "సరిదిద్దు"
+
+#: extension/world/world.js:96
+msgid "Say or type anything."
+msgstr "ఏదైనా చెప్పండి లేదా టైప్ చేయండి."
+
+#: extension/world/world.js:103
+msgid "Stage: return Home"
+msgstr "Stage: హోమ్‌కు తిరిగి వెళ్ళు"
+
+#. where the view is, after "Stage ›" at the top left: Stage's home view
+#: extension/world/world.js:109 extension/world/world.js:318
+msgid "Home"
+msgstr "హోమ్"
+
+#. a chip at the top: the whole world (every place) at once
+#: extension/world/world.js:112 extension/world/world.js:251 extension/world/world.js:318
+msgid "World"
+msgstr "ప్రపంచం"
+
+#. a card in Needs you: an app's window asks for attention; {app} is the app's name
+#: extension/world/world.js:715
+#, stage-format
+msgid "{app} needs you"
+msgstr "{app}కు మీ అవసరం ఉంది"
+
+#: extension/world/world.js:716
+msgid "Open its place to see the window asking for you."
+msgstr "మిమ్మల్ని అడుగుతున్న విండో చూడటానికి దాని ప్రదేశం తెరవండి."
+
+#. a place in the world for this computer (its system monitor card); the card's title
+#: extension/world/world.js:749 extension/world/world.js:756
+msgid "This laptop"
+msgstr "ఈ ల్యాప్‌టాప్"
+
+#. the system monitor card's state, small at its top right: its numbers are live
+#: extension/world/world.js:751
+msgid "live"
+msgstr "లైవ్"
+
+#: extension/world/world.js:1034
+msgid "Enter licence key"
+msgstr "లైసెన్స్ కీ ఎంటర్ చేయండి"
+
+#: extension/world/world.js:1035
+msgid "Enter Mantiq key"
+msgstr "Mantiq కీ ఎంటర్ చేయండి"
+
+#. a line at the top of the screen; {reason} says why (from the system); Stage OS tries again by itself
+#: extension/world/world.js:1056
+#, stage-format
+msgid "Mantiq's Stage is not reached: {reason} · tried again by itself"
+msgstr "Mantiq Stage అందడం లేదు: {reason} · అదే మళ్ళీ ప్రయత్నిస్తుంది"
+
+#: extension/world/world.js:1057
+msgid "Mantiq's Stage is not reached · tried again by itself"
+msgstr "Mantiq Stage అందడం లేదు · అదే మళ్ళీ ప్రయత్నిస్తుంది"
+
+#. the user's question over Mantiq's answer, in quotation marks; use the language's own marks
+#: extension/world/world.js:1086
+#, stage-format
+msgid "“{words}”"
+msgstr "“{words}”"
+
+#: extension/world/world.js:1088
+msgid "Mantiq is thinking…"
+msgstr "Mantiq ఆలోచిస్తోంది…"
+
+#. under Mantiq's answer: what it checked for it ({what}: a list), and the time ({time}) it answered
+#: extension/world/world.js:1107
+#, stage-format
+msgid "Checked: {what} · {time}"
+msgstr "తనిఖీ చేసినవి: {what} · {time}"
+
+#. under Mantiq's answer: the time ({time}) it answered
+#: extension/world/world.js:1109
+#, stage-format
+msgid "Said {time}"
+msgstr "చెప్పింది {time}"
+
+#. buttons under Mantiq's answer: keep it as a card in the world; show more or less of it
+#: extension/world/world.js:1122
+msgid "Keep on stage"
+msgstr "Stageలో ఉంచు"
+
+#: extension/world/world.js:1126
+msgid "Read all"
+msgstr "మొత్తం చదువు"
+
+#. the state of the card for a newer Stage OS, small at its top right
+#: extension/world/world.js:1190
+msgid "update"
+msgstr "నవీకరణ"
+
+#: extension/world/world.js:1191
+msgid "Open the downloaded file to install it."
+msgstr "స్థాపించడానికి దించుకున్న ఫైల్ తెరవండి."
+
+#: extension/world/world.js:1191
+msgid "Then log out and back in."
+msgstr "తర్వాత లాగ్ అవుట్ అయి మళ్ళీ లాగిన్ అవ్వండి."
+
+#: extension/world/world.js:1477
+msgid "Loading project…"
+msgstr "ప్రాజెక్ట్ లోడ్ అవుతోంది…"
+
+#. lines in a project's card: an email ({subject}), a card ({title}) and a promise ({words}) of it
+#: extension/world/world.js:1483
+#, stage-format
+msgid "Mail: {subject}"
+msgstr "మెయిల్: {subject}"
+
+#: extension/world/world.js:1484
+#, stage-format
+msgid "Card: {title}"
+msgstr "కార్డు: {title}"
+
+#: extension/world/world.js:1484
+#, stage-format
+msgid "Promise: {words}"
+msgstr "వాగ్దానం: {words}"
+
+#: extension/world/world.js:1490
+msgid "Project details are not reachable right now."
+msgstr "ప్రాజెక్ట్ వివరాలు ప్రస్తుతం అందడం లేదు."

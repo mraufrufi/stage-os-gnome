@@ -9,6 +9,8 @@
 //   Resting     everything else
 // A window not used for `dotHours` shrinks to a dot at its place's edge, unless the user grew it back.
 
+import {_} from './i18n.js';
+
 export const DEFAULT_PROJECTS = [
     {name: 'Voxity', dirs: ['voxity'], words: ['voxity']},
     {name: 'Invoverse', dirs: ['invoverse'], words: ['invoverse']},
@@ -101,11 +103,14 @@ export function classify(wins, opts) {
         dots: list.filter(w => dotted(w)).map(w => w.id),
     });
     const out = [];
-    if (needs.length) out.push(region(NEEDS, 'Needs you', 'needs', needs, true));
-    if (motion.length) out.push(region(MOTION, 'In motion', 'motion', motion));
+    // Translators: a place in the world: windows asking for the user's attention
+    if (needs.length) out.push(region(NEEDS, _('Needs you'), 'needs', needs, true));
+    // Translators: a place in the world: windows used in the last hour
+    if (motion.length) out.push(region(MOTION, _('In motion'), 'motion', motion));
     for (const id of [...byProject.keys()].sort((a, b) => a.localeCompare(b, undefined, {sensitivity: 'base'})))
         out.push(region(id, projectOf(id), 'project', byProject.get(id)));
-    if (rest.length) out.push(region(REST, 'Resting', 'rest', rest));
+    // Translators: a place in the world: windows not used for a while
+    if (rest.length) out.push(region(REST, _('Resting'), 'rest', rest));
     return out;
 }
 

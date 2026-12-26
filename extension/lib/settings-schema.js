@@ -5,6 +5,8 @@
 // The schema is data from the Stage on this computer: it never chooses code here. Everything is plain text, capped,
 // and only the routes below are ever called from it. Pure: tested in test/unit.
 
+import {_, N_} from './i18n.js';
+
 export const TYPES = new Set(['toggle', 'choice', 'text', 'number', 'secret', 'action', 'info', 'time', 'form']);
 // where a secret may be sent (contract 1.2): the licence key, a setting, the engine's sign-in code and token; (1.4) the
 // calendar link and the off-site copy's
@@ -82,7 +84,7 @@ function cleanField(f) {
         }
         if (!inputs.length) return null;
         c.inputs = inputs;
-        c.submit = {label: text(f.submit.label, CAP.label) || 'Save', save: f.submit.save};
+        c.submit = {label: text(f.submit.label, CAP.label) || _('Save'), save: f.submit.save};
     }
     return c;
 }
@@ -155,11 +157,11 @@ export function opensTarget(s) {
 // AI engines' "Answers through" (19 Dec, the user: "put the answer through also tabbed so three tabs subscription,
 // api, custom api"): a choice drawn as tabs, with short names, as [[value, name]]; null when it is drawn otherwise.
 // Mantiq up to 0.9.11 marks nothing, so its engine modes are known by path
-const MODE_TABS = [['subscription', 'Subscription'], ['apikey', 'API'], ['custom', 'Custom API'], ['local', 'This computer']];
+const MODE_TABS = [['subscription', N_('Subscription')], ['apikey', N_('API')], ['custom', N_('Custom API')], ['local', N_('This computer')]];
 export function tabsOf(f) {
     if (f?.type !== 'choice' || f.options.length > 4) return null;
     if (/^engines\.(main|second)\.mode$/.test(f.path)) {
-        const known = MODE_TABS.filter(([v]) => f.options.some(o => o[0] === v));
+        const known = MODE_TABS.filter(([v]) => f.options.some(o => o[0] === v)).map(([v, name]) => [v, _(name)]);
         return [...known, ...f.options.filter(o => !MODE_TABS.some(([v]) => v === o[0]))];
     }
     return f.look === 'tabs' ? f.options : null;

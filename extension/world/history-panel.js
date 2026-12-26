@@ -13,6 +13,7 @@ import St from 'gi://St';
 
 import {VERTICAL} from '../compat.js';
 import {guard} from '../lib/guard.js';
+import {_, ngettext, fmt} from '../lib/i18n.js';
 import {dayTitle, findParts, historyView} from '../lib/topbar.js';
 import {withArrows} from './scroll-arrows.js';
 
@@ -49,9 +50,10 @@ class StageHistoryPanel extends St.BoxLayout {
         // ---- the side list ----
         const navCol = new St.BoxLayout({style_class: 'stage-settings-nav', ...VERTICAL, y_expand: true, x_expand: false});
         navCol.add_child(label('MANTIQ', 'stage-settings-eyebrow'));
-        navCol.add_child(label('History', 'stage-settings-title'));
-        this._searchEntry = new St.Entry({style_class: 'stage-settings-search', hint_text: 'Search every day', can_focus: true, x_expand: true,
-            accessible_name: 'Search every day', primary_icon: new St.Icon({icon_name: 'system-search-symbolic', icon_size: 14})});
+        // Translators: the History window's title: the conversations with Mantiq, day by day
+        navCol.add_child(label(_('History'), 'stage-settings-title'));
+        this._searchEntry = new St.Entry({style_class: 'stage-settings-search', hint_text: _('Search every day'), can_focus: true, x_expand: true,
+            accessible_name: _('Search every day'), primary_icon: new St.Icon({icon_name: 'system-search-symbolic', icon_size: 14})});
         this._searchEntry.clutter_text.connect('text-changed', guard(W, () => this._searchSoon()));
         navCol.add_child(this._searchEntry);
         this._navScroll = new St.ScrollView({style_class: 'stage-settings-navscroll', y_expand: true, x_expand: false,
@@ -59,10 +61,11 @@ class StageHistoryPanel extends St.BoxLayout {
         this._nav = new St.BoxLayout({style_class: 'stage-settings-navlist', ...VERTICAL, x_expand: true});
         this._navScroll.set_child(this._nav);
         const arrows = withArrows(this._navScroll, W);
-        arrows.up.accessible_name = 'More days above';
-        arrows.down.accessible_name = 'More days below';
+        arrows.up.accessible_name = _('More days above');
+        arrows.down.accessible_name = _('More days below');
         navCol.add_child(arrows.wrap);
-        const foot = label('Kept by Mantiq on this computer\nLast 14 days', 'stage-settings-version stage-history-foot');
+        // Translators: two lines under History's list of days
+        const foot = label(_('Kept by Mantiq on this computer\nLast 14 days'), 'stage-settings-version stage-history-foot');
         foot.clutter_text.line_wrap = true;
         navCol.add_child(foot);
         this.add_child(navCol);
@@ -71,13 +74,13 @@ class StageHistoryPanel extends St.BoxLayout {
         const main = new St.BoxLayout({style_class: 'stage-settings-main', ...VERTICAL, x_expand: true, y_expand: true});
         const head = new St.BoxLayout({style_class: 'stage-settings-head'});
         const words = new St.BoxLayout({...VERTICAL, x_expand: true});
-        this._title = label('History', 'stage-settings-h2');
+        this._title = label(_('History'), 'stage-settings-h2');
         this._line = label('', 'stage-settings-line');
         words.add_child(this._title);
         words.add_child(this._line);
         head.add_child(words);
-        this._findEntry = new St.Entry({style_class: 'stage-settings-search stage-history-find', hint_text: 'Find in this day', can_focus: true,
-            accessible_name: 'Find in this day', y_align: Clutter.ActorAlign.START,
+        this._findEntry = new St.Entry({style_class: 'stage-settings-search stage-history-find', hint_text: _('Find in this day'), can_focus: true,
+            accessible_name: _('Find in this day'), y_align: Clutter.ActorAlign.START,
             primary_icon: new St.Icon({icon_name: 'edit-find-symbolic', icon_size: 14})});
         this._findEntry.clutter_text.connect('text-changed', guard(W, () => {this._find = this._findEntry.text.trim(); this._paintDay(true);}));
         head.add_child(this._findEntry);
@@ -87,7 +90,7 @@ class StageHistoryPanel extends St.BoxLayout {
         fromName.clutter_text.ellipsize = 0;
         from.add_child(fromName);
         head.add_child(from);
-        const close = new St.Button({style_class: 'stage-settings-close', can_focus: true, reactive: true, accessible_name: 'Close History',
+        const close = new St.Button({style_class: 'stage-settings-close', can_focus: true, reactive: true, accessible_name: _('Close History'),
             child: new St.Icon({icon_name: 'window-close-symbolic', icon_size: 16}), y_align: Clutter.ActorAlign.START});
         close.connect('clicked', guard(W, () => this.close()));
         head.add_child(close);
@@ -98,10 +101,11 @@ class StageHistoryPanel extends St.BoxLayout {
         this._scroll.set_child(this._body);
         main.add_child(this._scroll);
         this._tail = new St.BoxLayout({style_class: 'stage-history-tail', x_expand: true});
-        this._tail.add_child(label('Carry on where you left off:', 'stage-history-hint'));
-        this._tail.add_child(this._button('Continue in the Ask bar', () => this._continue(), 'Continue in the Ask bar'));
+        this._tail.add_child(label(_('Carry on where you left off:'), 'stage-history-hint'));
+        this._tail.add_child(this._button(_('Continue in the Ask bar'), () => this._continue(), _('Continue in the Ask bar')));
         this._tail.add_child(new St.Widget({x_expand: true}));
-        this._tail.add_child(label('↑ ↓ days · Ctrl F find · Esc close', 'stage-history-hint'));
+        // Translators: History's keys: the arrow keys change the day, Ctrl F finds, Esc closes; keep the key names
+        this._tail.add_child(label(_('↑ ↓ days · Ctrl F find · Esc close'), 'stage-history-hint'));
         main.add_child(this._tail);
         this.add_child(main);
 
@@ -162,7 +166,8 @@ class StageHistoryPanel extends St.BoxLayout {
         this._nav.destroy_all_children();
         const days = this._hits ? this._days.filter(d => this._hits.get(d.day)) : this._days;
         let group = null;
-        if (this._hits && !days.length) this._nav.add_child(wrapped(this._searching ? 'Looking…' : `No day has “${this._search}”.`, 'stage-settings-navnote'));
+        // Translators: Search every day found nothing; {words} is what the user typed
+        if (this._hits && !days.length) this._nav.add_child(wrapped(this._searching ? _('Looking…') : fmt(_('No day has “{words}”.'), {words: this._search}), 'stage-settings-navnote'));
         for (const d of days) {
             if (d.group !== group && !this._hits) {
                 group = d.group;
@@ -172,7 +177,8 @@ class StageHistoryPanel extends St.BoxLayout {
                 accessible_name: `${d.label}${d.note ? ` ${d.note}` : ''}`});
             const row = new St.BoxLayout({x_expand: true});
             row.add_child(label(d.label, 'stage-settings-navname', {x_expand: true}));
-            row.add_child(label(this._hits ? `${this._hits.get(d.day)} found` : d.note, 'stage-settings-navcount'));
+            // Translators: beside a day in History's list while searching every day: how many times the words are in it
+            row.add_child(label(this._hits ? fmt(ngettext('{n} found', '{n} found', this._hits.get(d.day)), {n: this._hits.get(d.day)}) : d.note, 'stage-settings-navcount'));
             b.set_child(row);
             if (d.day === this.view?.day) b.add_style_pseudo_class('checked');
             b.connect('clicked', guard(W, () => {
@@ -190,15 +196,16 @@ class StageHistoryPanel extends St.BoxLayout {
         const found = this._find ? v.items.reduce((n, it) => n + findParts(it.text, this._find).count, 0) : 0;
         const t = dayTitle(v.day, v.items.length);
         this._title.text = t.title;
-        this._line.text = this._find ? `${t.line.split(' · ').slice(0, -1).concat(`${found} found for “${this._find}”`).join(' · ')}` : t.line;
+        // Translators: under the day's title while finding in it: how many times {words} (what the user typed) is there
+        this._line.text = this._find ? `${t.line.split(' · ').slice(0, -1).concat(fmt(ngettext('{n} found for “{words}”', '{n} found for “{words}”', found), {n: found, words: this._find})).join(' · ')}` : t.line;
         this._body.destroy_all_children();
         this._tail.visible = v.items.length > 0;
         if (!v.items.length) {
             const box = new St.BoxLayout({...VERTICAL, x_expand: true, y_expand: true, y_align: Clutter.ActorAlign.CENTER, style_class: 'stage-history-empty'});
-            box.add_child(wrapped(this._reached ? 'Nothing said on this day.' : 'Mantiq\'s Stage is not reached.', 'stage-history-hint', {x_align: Clutter.ActorAlign.CENTER}));
+            box.add_child(wrapped(this._reached ? _('Nothing said on this day.') : _('Mantiq\'s Stage is not reached.'), 'stage-history-hint', {x_align: Clutter.ActorAlign.CENTER}));
             const today = this._days[0];
             if (this._reached && today && today.day !== v.day)
-                box.add_child(this._button('Go to Today', () => this.showDay(today.day), 'Go to Today', {x_align: Clutter.ActorAlign.CENTER}));
+                box.add_child(this._button(_('Go to Today'), () => this.showDay(today.day), _('Go to Today'), {x_align: Clutter.ActorAlign.CENTER}));
             this._body.add_child(box);
             return;
         }
@@ -227,7 +234,7 @@ class StageHistoryPanel extends St.BoxLayout {
         if (it.refs.length) {
             const refs = new St.BoxLayout({style_class: 'stage-history-refs', x_align: align});
             for (const r of it.refs) {
-                const b = this._button(`↗ ${r.title}`, () => {this.close(); this._opts.flyToCard?.(r.id);}, `Go to the card ${r.title}`, {}, 'stage-history-ref');
+                const b = this._button(`↗ ${r.title}`, () => {this.close(); this._opts.flyToCard?.(r.id);}, fmt(_('Go to the card {title}'), {title: r.title}), {}, 'stage-history-ref');
                 b.reactive = !!r.id;
                 refs.add_child(b);
             }
@@ -245,14 +252,15 @@ class StageHistoryPanel extends St.BoxLayout {
         }
         // on the message, while pointed at: Copy, and for your own words Ask again
         const acts = new St.BoxLayout({style_class: 'stage-history-acts', x_align: align, opacity: 0});
-        const copy = this._button('Copy', () => {
+        // Translators: a button on a message in History: copy its words
+        const copy = this._button(_('Copy'), () => {
             St.Clipboard.get_default().set_text(St.ClipboardType.CLIPBOARD, [it.text, ...it.files].filter(Boolean).join('\n'));
-            copy.label = 'Copied';
-        }, 'Copy this message', {}, 'stage-history-act');
+            copy.label = _('Copied');
+        }, _('Copy this message'), {}, 'stage-history-act');
         acts.add_child(copy);
-        if (it.you && it.text) acts.add_child(this._button('Ask again', () => {this.close(); this._opts.ask?.(it.text);}, 'Ask this again', {}, 'stage-history-act'));
+        if (it.you && it.text) acts.add_child(this._button(_('Ask again'), () => {this.close(); this._opts.ask?.(it.text);}, _('Ask this again'), {}, 'stage-history-act'));
         msg.add_child(acts);
-        msg.connect('notify::hover', guard(W, () => {acts.opacity = msg.hover ? 255 : 0; if (!msg.hover) copy.label = 'Copy';}));
+        msg.connect('notify::hover', guard(W, () => {acts.opacity = msg.hover ? 255 : 0; if (!msg.hover) copy.label = _('Copy');}));
         return msg;
     }
 

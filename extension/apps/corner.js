@@ -7,6 +7,7 @@ import St from 'gi://St';
 
 import * as Main from 'resource:///org/gnome/shell/ui/main.js';
 import {guard} from '../lib/guard.js';
+import {_} from '../lib/i18n.js';
 
 export class FullscreenCorner {
     constructor(settings, onCorner) {
@@ -36,7 +37,7 @@ export class FullscreenCorner {
         let actor=this._actors.get(m.index);
         if (!actor) {
             actor = new St.Widget({name: 'stage-fullscreen-corner', reactive: true, width: 2, height: 2,
-                x: m.x, y: m.y, accessible_name: 'Stage: the world'});
+                x: m.x, y: m.y, accessible_name: _('Stage: the world')});
             actor.connect('enter-event', guard('apps/corner', () => {
                 this._onCorner(m.index);
             }));

@@ -1,0 +1,5131 @@
+# Stage OS in ko.
+# Copyright (C) 2026 Invoxity Inc.
+# This file is distributed under the same licence as Stage OS (GPL-3.0-or-later).
+msgid ""
+msgstr ""
+"Project-Id-Version: stage-world\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: extension/apps/corner.js:40
+msgid "Stage: the world"
+msgstr "Stage: 세계"
+
+#: extension/apps/devices.js:52
+#, stage-format
+msgid "Eject {name} safely"
+msgstr "{name} 안전하게 꺼내기"
+
+#: extension/apps/devices.js:67
+#, stage-format
+msgid "Open {name} in Files"
+msgstr "파일에서 {name} 열기"
+
+#: extension/apps/devices.js:74 extension/apps/devices.js:79
+msgid "Drives"
+msgstr "드라이브"
+
+#: extension/apps/devices.js:83
+msgid "Click a drive to open it in Files"
+msgstr "드라이브를 클릭하면 파일에서 열립니다"
+
+#: extension/apps/devices.js:158
+#, stage-format
+msgid "Drives: {names}"
+msgstr "드라이브: {names}"
+
+#: extension/apps/devices.js:179
+#, stage-format
+msgid "{size} free"
+msgstr "{size} 남음"
+
+#: extension/apps/devices.js:196
+#, stage-format
+msgid "{name} can be unplugged"
+msgstr "{name}을(를) 이제 뽑아도 됩니다"
+
+#: extension/apps/devices.js:200
+#, stage-format
+msgid "{name} is still in use: {reason}"
+msgstr "{name}을(를) 아직 사용 중입니다: {reason}"
+
+#: extension/apps/devices.js:201
+#, stage-format
+msgid "{name} was not ejected"
+msgstr "{name}을(를) 꺼내지 못했습니다"
+
+#. Settings: what a three-finger swipe does: open Applications, Now (Stage OS's panel), the notifications, or nothing
+#: extension/apps/library.js:31 extension/lib/gestures.js:20 extension/lib/settings.js:17 extension/lib/tools.js:113 extension/world/world.js:319 extension/world/world.js:778
+msgid "Applications"
+msgstr "프로그램"
+
+#: extension/apps/library.js:33
+msgid "Find an app, a file or a setting"
+msgstr "앱, 파일, 설정 찾기"
+
+#. the hint at the foot of Applications; Enter is the key on the keyboard
+#: extension/apps/library.js:51
+msgid "Type to search · Enter to open"
+msgstr "입력하여 검색 · Enter로 열기"
+
+#: extension/apps/library.js:106
+#, stage-format
+msgid "{n} application"
+msgid_plural "{n} applications"
+msgstr[0] "프로그램 {n}개"
+
+#: extension/apps/library.js:149
+#, stage-format
+msgid "Category: {name}"
+msgstr "분류: {name}"
+
+#: extension/apps/library.js:181
+#, stage-format
+msgid "Options for {app}"
+msgstr "{app} 옵션"
+
+#: extension/apps/library.js:203
+msgid "Grid view"
+msgstr "격자 보기"
+
+#: extension/apps/library.js:203
+msgid "List view"
+msgstr "목록 보기"
+
+#: extension/apps/library.js:209
+msgid "No apps here yet."
+msgstr "아직 앱이 없습니다."
+
+#. a heading in Applications: the apps that have windows open now
+#: extension/apps/library.js:231 extension/lib/app-library.js:20
+msgid "Running"
+msgstr "실행 중"
+
+#. under Running in Applications: "3 apps · 5 windows"; {apps} and {windows} are the two counts
+#: extension/apps/library.js:234
+#, stage-format
+msgid "{apps} · {windows}"
+msgstr "{apps} · {windows}"
+
+#. under Running in Applications: "3 apps · 5 windows"; {apps} and {windows} are the two counts
+#: extension/apps/library.js:234 extension/windows/magnetic.js:248 extension/windows/magnetic.js:339 extension/windows/magnetic.js:424
+#, stage-format
+msgid "{n} app"
+msgid_plural "{n} apps"
+msgstr[0] "앱 {n}개"
+
+#: extension/apps/library.js:235
+#, stage-format
+msgid "{n} window"
+msgid_plural "{n} windows"
+msgstr[0] "창 {n}개"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18 extension/lib/composer.js:212 extension/world/settings-panel.js:1218
+msgid "Apps"
+msgstr "앱"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18 extension/lib/composer.js:214
+msgid "Files"
+msgstr "파일"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18 extension/lib/apps.js:23 extension/lib/composer.js:214 extension/now/notifications.js:142 extension/world/settings-panel.js:134 extension/world/topbar.js:77
+msgid "Settings"
+msgstr "설정"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18
+msgid "Ask Mantiq"
+msgstr "Mantiq에게 묻기"
+
+#. under an app found in Applications; {when} is "today 14:05", "Monday 14:05", "5 Nov"
+#: extension/apps/search.js:115
+#, stage-format
+msgid "last opened {when}"
+msgstr "마지막 실행 {when}"
+
+#: extension/apps/search.js:122
+msgid "opens GNOME Settings at that page"
+msgstr "GNOME 설정의 해당 페이지를 엽니다"
+
+#. the last search result in Applications: {words} are the words typed, sent to Mantiq
+#: extension/apps/search.js:127
+#, stage-format
+msgid "“{words}” → ask Mantiq"
+msgstr "“{words}” → Mantiq에게 묻기"
+
+#: extension/apps/search.js:128
+msgid "for anything that is not an app, a file or a setting"
+msgstr "앱, 파일, 설정이 아닌 모든 것"
+
+#: extension/apps/widgets.js:118
+#, stage-format
+msgid "{group}: {name}"
+msgstr "{group}: {name}"
+
+#. keys on the keyboard, shown on the chosen search result (Tab asks Mantiq, Enter opens)
+#: extension/apps/widgets.js:140
+msgid "Tab"
+msgstr "Tab"
+
+#. keys on the keyboard, shown on the chosen search result (Tab asks Mantiq, Enter opens)
+#: extension/apps/widgets.js:140 extension/composer/composer.js:40 extension/composer/composer.js:40 extension/composer/composer.js:915
+msgid "Enter"
+msgstr "Enter"
+
+#. a menu item on an app: open it (a verb)
+#: extension/apps/widgets.js:205 extension/lib/cardtools.js:74 extension/now/update-bar.js:75 extension/world/card.js:281 extension/world/settings-panel.js:1392
+msgid "Open"
+msgstr "열기"
+
+#: extension/apps/widgets.js:206
+msgid "Open a new window"
+msgstr "새 창 열기"
+
+#. menu items on an app: take it off the bar, put it on the bar (verbs)
+#: extension/apps/widgets.js:208 extension/takeover/items.js:230
+msgid "Unpin"
+msgstr "고정 해제"
+
+#. menu items on an app: take it off the bar, put it on the bar (verbs)
+#: extension/apps/widgets.js:208 extension/takeover/items.js:230
+msgid "Pin"
+msgstr "고정"
+
+#: extension/apps/widgets.js:209
+msgid "Move to another group"
+msgstr "다른 그룹으로 이동"
+
+#: extension/apps/widgets.js:216
+msgid "Remove…"
+msgstr "제거…"
+
+#: extension/apps/widgets.js:230
+msgid "Stage OS never removes software itself. App Center opens on its page, where Ubuntu asks for your password."
+msgstr "Stage OS는 소프트웨어를 직접 제거하지 않습니다. 앱 센터가 해당 페이지에서 열리고, Ubuntu가 암호를 묻습니다."
+
+#: extension/apps/widgets.js:231
+msgid "Stage OS never removes software itself. Its own uninstaller opens."
+msgstr "Stage OS는 소프트웨어를 직접 제거하지 않습니다. 앱 자체의 제거 프로그램이 열립니다."
+
+#: extension/apps/widgets.js:232
+msgid "Stage OS never removes software itself. It is your own entry: Files opens its folder, so you can remove it there."
+msgstr "Stage OS는 소프트웨어를 직접 제거하지 않습니다. 직접 추가한 항목이므로 파일에서 해당 폴더가 열리며, 그곳에서 제거할 수 있습니다."
+
+#: extension/apps/widgets.js:233
+#, stage-format
+msgid "Remove {app}?"
+msgstr "{app}을(를) 제거할까요?"
+
+#. a decision's button: not yet (the decision waits)
+#: extension/apps/widgets.js:236 extension/lib/decisions.js:25 extension/lib/stagecards.js:225 extension/world/world.js:1192
+msgid "Not now"
+msgstr "나중에"
+
+#: extension/apps/widgets.js:237
+msgid "Open App Center"
+msgstr "앱 센터 열기"
+
+#: extension/apps/widgets.js:237
+msgid "Open its uninstaller"
+msgstr "제거 프로그램 열기"
+
+#: extension/apps/widgets.js:238
+msgid "Show in Files"
+msgstr "파일에서 보기"
+
+#. shown on hover over the hand in the top bar: how many things wait for the user
+#: extension/chip.js:138
+#, stage-format
+msgid "{n} needs you"
+msgid_plural "{n} need you"
+msgstr[0] "{n}건이 확인을 기다립니다"
+
+#. the Mantiq chip for screen readers; {name} is "Mantiq" or what Mantiq is doing, {n} how many things wait for the user (English says "need you" for one too)
+#: extension/chip.js:143
+#, stage-format
+msgid "{name}, {n} need you. Open the Stage"
+msgid_plural "{name}, {n} need you. Open the Stage"
+msgstr[0] "{name}, {n}건이 확인을 기다립니다. Stage 열기"
+
+#: extension/chip.js:144
+#, stage-format
+msgid "{name}. Open the Stage"
+msgstr "{name}. Stage 열기"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "send"
+msgstr "보내기"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "Shift"
+msgstr "Shift"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "new line"
+msgstr "줄 바꿈"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40 extension/lib/tools.js:114
+msgid "Esc"
+msgstr "Esc"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "back out"
+msgstr "나가기"
+
+#. the key hints under Mantiq's panel: drag or scroll (with the mouse) moves the panel's words
+#: extension/composer/composer.js:42
+msgid "drag"
+msgstr "끌기"
+
+#. the key hints under Mantiq's panel: drag or scroll (with the mouse) moves the panel's words
+#: extension/composer/composer.js:42
+msgid "scroll"
+msgstr "스크롤"
+
+#. the key hints under Mantiq's panel: drag or scroll (with the mouse) moves the panel's words
+#: extension/composer/composer.js:42
+msgid "move"
+msgstr "이동"
+
+#: extension/composer/composer.js:189 extension/composer/composer.js:369 extension/takeover/items.js:333
+msgid "Attach a picture or file for Mantiq"
+msgstr "Mantiq에게 사진이나 파일 첨부"
+
+#: extension/composer/composer.js:190 extension/composer/composer.js:371 extension/takeover/items.js:334
+msgid "Talk to Mantiq"
+msgstr "Mantiq에게 말하기"
+
+#: extension/composer/composer.js:220
+msgid "Cancel: nothing is sent"
+msgstr "취소: 아무것도 보내지 않습니다"
+
+#. the button that ends the recording and sends what was heard to Mantiq
+#: extension/composer/composer.js:226
+msgid "Done"
+msgstr "완료"
+
+#: extension/composer/composer.js:228
+msgid "Done: send what was heard to Mantiq"
+msgstr "완료: 들은 내용을 Mantiq에게 보내기"
+
+#: extension/composer/composer.js:239
+msgid "Listening…"
+msgstr "듣는 중…"
+
+#. the button that stops the microphone
+#: extension/composer/composer.js:353 extension/lib/focus.js:139 extension/world/settings-panel.js:479 extension/world/settings-panel.js:550
+msgid "Stop"
+msgstr "중지"
+
+#: extension/composer/composer.js:354
+msgid "Stop listening"
+msgstr "듣기 중지"
+
+#. the button that sends the words to Mantiq
+#: extension/composer/composer.js:389
+msgid "Send"
+msgstr "보내기"
+
+#: extension/composer/composer.js:443
+msgid "I did not hear anything. Tap the mic and try again."
+msgstr "아무것도 들리지 않았습니다. 마이크를 누르고 다시 시도하세요."
+
+#. Mantiq's panel while the microphone is on
+#: extension/composer/composer.js:479
+msgid "Listening"
+msgstr "듣는 중"
+
+#: extension/composer/composer.js:480
+msgid "Mantiq is writing down what you say"
+msgstr "Mantiq가 말씀하신 내용을 받아 적고 있습니다"
+
+#: extension/composer/composer.js:481
+msgid "The Stage is not reached: your words wait here"
+msgstr "Stage에 연결되지 않았습니다: 입력한 내용은 여기서 기다립니다"
+
+#: extension/composer/composer.js:482
+msgid "Enter sends it to Mantiq"
+msgstr "Enter를 누르면 Mantiq에게 보냅니다"
+
+#: extension/composer/composer.js:482
+msgid "ready · type, or tap the mic"
+msgstr "준비됨 · 입력하거나 마이크를 누르세요"
+
+#. a heading over the questions asked before (shown in capitals)
+#: extension/composer/composer.js:502 extension/lib/notifications.js:14 extension/lib/topbar.js:89
+msgid "Earlier"
+msgstr "이전"
+
+#: extension/composer/composer.js:508
+#, stage-format
+msgid "Earlier: {question}"
+msgstr "이전: {question}"
+
+#: extension/composer/composer.js:686
+msgid "Type anywhere, or tap the mic"
+msgstr "아무 곳에서나 입력하거나 마이크를 누르세요"
+
+#. a result's name for screen readers: its group (Apps, Files, …) and its words
+#: extension/composer/composer.js:901
+#, stage-format
+msgid "{group}: {label}"
+msgstr "{group}: {label}"
+
+#: extension/composer/composer.js:989 extension/world/settings-panel.js:1572
+#, stage-format
+msgid "Remove {name}"
+msgstr "{name} 제거"
+
+#: extension/composer/composer.js:996
+msgid "Say something about it, or press Enter to send"
+msgstr "이에 대해 말하거나 Enter를 눌러 보내세요"
+
+#. a message on screen: {value} (a calculator's answer) is on the clipboard
+#: extension/composer/composer.js:1096
+#, stage-format
+msgid "Copied {value}"
+msgstr "{value} 복사함"
+
+#: extension/composer/composer.js:1103
+msgid "Your question is copied: paste it in the Stage"
+msgstr "질문을 복사했습니다: Stage에 붙여 넣으세요"
+
+#: extension/composer/composer.js:1173 extension/takeover/items.js:326 extension/takeover/items.js:343
+msgid "Ask Mantiq, or search apps and files"
+msgstr "Mantiq에게 묻거나 앱과 파일 검색"
+
+#: extension/composer/composer.js:1173 extension/takeover/items.js:343
+msgid "Search apps and files"
+msgstr "앱과 파일 검색"
+
+#. the hint in the search field; typing ? shows the help
+#: extension/composer/composer.js:1178
+msgid "Search apps, files, settings, or ask Mantiq  ( ? for help )"
+msgstr "앱, 파일, 설정 검색 또는 Mantiq에게 묻기  ( ? 도움말 )"
+
+#. the hint in the search field; typing ? shows the help
+#: extension/composer/composer.js:1178
+msgid "Search apps, files and settings  ( ? for help )"
+msgstr "앱, 파일, 설정 검색  ( ? 도움말 )"
+
+#. the title of a reminder's notification when the reminder has none of its own
+#: extension/extension.js:110 extension/extension.js:688 extension/lib/stagecards.js:130
+msgid "Reminder"
+msgstr "미리 알림"
+
+#: extension/extension.js:210
+#, stage-format
+msgid "Updating Mantiq · {progress}%"
+msgstr "Mantiq 업데이트 중 · {progress}%"
+
+#: extension/extension.js:210
+#, stage-format
+msgid "Installing Mantiq · {progress}%"
+msgstr "Mantiq 설치 중 · {progress}%"
+
+#: extension/extension.js:584
+msgid "Mantiq did not take that answer. Try again on its page."
+msgstr "Mantiq가 그 답을 받지 않았습니다. 해당 페이지에서 다시 시도하세요."
+
+#: extension/extension.js:584 extension/extension.js:593
+msgid "Mantiq's Stage is not reached. Try again in a moment."
+msgstr "Mantiq의 Stage에 연결되지 않았습니다. 잠시 후 다시 시도하세요."
+
+#: extension/extension.js:593
+msgid "Mantiq did not take that. Try again on its page."
+msgstr "Mantiq가 그것을 받지 않았습니다. 해당 페이지에서 다시 시도하세요."
+
+#: extension/extension.js:661
+#, stage-format
+msgid "Could not open: {reason}"
+msgstr "열 수 없음: {reason}"
+
+#. stands for a card with no title, in "Removed “the card”"
+#: extension/extension.js:669
+msgid "the card"
+msgstr "카드"
+
+#: extension/extension.js:672
+#, stage-format
+msgid "Removed “{title}”"
+msgstr "“{title}” 제거함"
+
+#: extension/extension.js:672
+msgid "Undo"
+msgstr "실행 취소"
+
+#: extension/extension.js:676 extension/extension.js:843
+msgid "The Stage did not take it. Try again in a moment."
+msgstr "Stage가 받지 않았습니다. 잠시 후 다시 시도하세요."
+
+#: extension/extension.js:829
+#, stage-format
+msgid "Not sent: Mantiq's Stage is not reached ({reason}). It is tried again by itself."
+msgstr "보내지 못함: Mantiq의 Stage에 연결되지 않았습니다({reason}). 자동으로 다시 시도합니다."
+
+#: extension/extension.js:829
+msgid "no answer"
+msgstr "응답 없음"
+
+#: extension/extension.js:884
+msgid "Mantiq answered"
+msgstr "Mantiq가 답했습니다"
+
+#: extension/extension.js:898
+msgid "Listening… press the mic again to send"
+msgstr "듣는 중… 보내려면 마이크를 다시 누르세요"
+
+#: extension/extension.js:913
+msgid "I did not hear anything."
+msgstr "아무것도 들리지 않았습니다."
+
+#. the focus chip's name for screen readers: {mode} is the mode, {n} the notifications held back
+#: extension/focus/focus.js:45
+#, stage-format
+msgid "{mode}: {n} held back. Click to end"
+msgid_plural "{mode}: {n} held back. Click to end"
+msgstr[0] "{mode}: 알림 {n}개 보류됨. 클릭하여 종료"
+
+#: extension/focus/focus.js:46
+#, stage-format
+msgid "{mode}. Click to end"
+msgstr "{mode}. 클릭하여 종료"
+
+#: extension/focus/focus.js:288 extension/focus/privacy.js:31 extension/lib/sound.js:19
+msgid "An app"
+msgstr "앱"
+
+#. the name focus modes' notifications come from
+#: extension/focus/focus.js:295
+msgid "Focus"
+msgstr "집중 모드"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/focus/privacy.js:76 extension/world/settings-panel.js:162 extension/world/settings-panel.js:1660
+msgid "Privacy"
+msgstr "개인 정보"
+
+#. the privacy lights' name for screen readers: {uses} is "Microphone, Firefox; Camera, In use"
+#: extension/focus/privacy.js:96
+#, stage-format
+msgid "In use: {uses}"
+msgstr "사용 중: {uses}"
+
+#: extension/focus/privacy.js:119
+msgid "In use now"
+msgstr "지금 사용 중"
+
+#. a Stop button in Now's Happening now, read out: {action} (Stop) and {what} (Camera in use)
+#: extension/focus/privacy.js:133 extension/now/inuse.js:64
+#, stage-format
+msgid "{action}: {what}"
+msgstr "{action}: {what}"
+
+#: extension/focus/privacy.js:141
+msgid "Close the app to stop"
+msgstr "중지하려면 앱을 닫으세요"
+
+#. the mode selector's name for no focus mode (banners as usual)
+#: extension/focus/row.js:16 extension/focus/row.js:29 extension/now/now.js:192
+msgid "Normal"
+msgstr "일반"
+
+#: extension/focus/row.js:40
+msgid "Choose a mode"
+msgstr "모드 선택"
+
+#: extension/focus/row.js:52
+#, stage-format
+msgid "Mode: {mode}. {detail}"
+msgstr "모드: {mode}. {detail}"
+
+#: extension/focus/row.js:68
+#, stage-format
+msgid "Current mode: {mode}. Choose a mode"
+msgstr "현재 모드: {mode}. 모드 선택"
+
+#: extension/lib/accent.js:11
+msgid "Amber"
+msgstr "호박색"
+
+#: extension/lib/accent.js:12
+msgid "Blue"
+msgstr "파란색"
+
+#: extension/lib/accent.js:13
+msgid "Green"
+msgstr "초록색"
+
+#: extension/lib/accent.js:14
+msgid "Violet"
+msgstr "보라색"
+
+#: extension/lib/accent.js:15
+msgid "Pink"
+msgstr "분홍색"
+
+#: extension/lib/accent.js:16
+msgid "Teal"
+msgstr "청록색"
+
+#. groups of apps in Applications: apps for work (office, development), and pictures, sound and video
+#: extension/lib/app-library.js:8 extension/lib/focus.js:20 extension/now/now.js:192
+msgid "Work"
+msgstr "업무"
+
+#. groups of apps in Applications: apps for work (office, development), and pictures, sound and video
+#: extension/lib/app-library.js:8
+msgid "Media"
+msgstr "미디어"
+
+#: extension/lib/app-library.js:16 extension/lib/tools.js:138
+msgid "All apps"
+msgstr "모든 앱"
+
+#. a group in Applications: the apps pinned to the bar
+#: extension/lib/app-library.js:18 extension/lib/app-library.js:41
+msgid "Pinned"
+msgstr "고정됨"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "For now"
+msgstr "지금 쓸 앱"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "Most used this week"
+msgstr "이번 주 가장 많이 사용"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "New today"
+msgstr "오늘 설치"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "Quiet"
+msgstr "잠잠한 앱"
+
+#. in Applications, the heading over the apps that are not pinned
+#: extension/lib/app-library.js:44
+msgid "More apps"
+msgstr "다른 앱"
+
+#. the name of an app's place in the world when neither the app nor its window has a name
+#: extension/lib/appplaces.js:14 extension/windows/application-places.js:35 extension/world/world.js:715
+msgid "Application"
+msgstr "프로그램"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Development"
+msgstr "개발"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Internet"
+msgstr "인터넷"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Trading"
+msgstr "트레이딩"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Office"
+msgstr "오피스"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Graphics"
+msgstr "그래픽"
+
+#: extension/lib/apps.js:23
+msgid "Sound & Video"
+msgstr "사운드 및 비디오"
+
+#: extension/lib/apps.js:23
+msgid "Games"
+msgstr "게임"
+
+#: extension/lib/apps.js:23
+msgid "Education"
+msgstr "교육"
+
+#: extension/lib/apps.js:23
+msgid "Utilities"
+msgstr "유틸리티"
+
+#. a place in the world for this computer (its system monitor card); the card's title
+#: extension/lib/apps.js:23 extension/lib/focus.js:114 extension/lib/tools.js:138 extension/lib/tools.js:139 extension/lib/tools.js:140 extension/lib/tools.js:141 extension/lib/tools.js:142 extension/lib/tools.js:143 extension/world/world.js:749
+msgid "System"
+msgstr "시스템"
+
+#: extension/lib/apps.js:23
+msgid "Other"
+msgstr "기타"
+
+#: extension/lib/apps.js:202
+msgid "Opened lately"
+msgstr "최근에 연 앱"
+
+#: extension/lib/apps.js:203
+msgid "Not opened yet"
+msgstr "아직 열지 않음"
+
+#. how the apps in Applications are sorted: by name (A to Z), by kind, by when they were last opened
+#: extension/lib/apps.js:208
+msgid "A–Z"
+msgstr "가나다순"
+
+#. how the apps in Applications are sorted: by name (A to Z), by kind, by when they were last opened
+#: extension/lib/apps.js:208
+msgid "By kind"
+msgstr "종류별"
+
+#. how the apps in Applications are sorted: by name (A to Z), by kind, by when they were last opened
+#: extension/lib/apps.js:208 extension/tools/tools.js:187
+msgid "Recent"
+msgstr "최근 사용"
+
+#. when an app was last opened ("last opened today 14:05"); {time} is the time of day
+#: extension/lib/apps.js:235
+#, stage-format
+msgid "today {time}"
+msgstr "오늘 {time}"
+
+#. when an app was last opened ("last opened yesterday 14:05"); {time} is the time of day
+#: extension/lib/apps.js:237
+#, stage-format
+msgid "yesterday {time}"
+msgstr "어제 {time}"
+
+#. when an app was last opened ("last opened Monday 14:05"); {weekday} is a day's name
+#: extension/lib/apps.js:239
+#, stage-format
+msgid "{weekday} {time}"
+msgstr "{weekday} {time}"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat night")
+#: extension/lib/apps.js:249
+#, stage-format
+msgid "{day} night"
+msgstr "{day} 밤"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat morning")
+#: extension/lib/apps.js:251
+#, stage-format
+msgid "{day} morning"
+msgstr "{day} 아침"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat afternoon")
+#: extension/lib/apps.js:253
+#, stage-format
+msgid "{day} afternoon"
+msgstr "{day} 오후"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat evening")
+#: extension/lib/apps.js:255
+#, stage-format
+msgid "{day} evening"
+msgstr "{day} 저녁"
+
+#. the card on Home with what happened while the user was away (the items come from Mantiq)
+#: extension/lib/away.js:30
+msgid "While you were away"
+msgstr "자리를 비운 동안"
+
+#: extension/lib/away.js:31
+#, stage-format
+msgid "{n} thing happened"
+msgid_plural "{n} things happened"
+msgstr[0] "{n}가지 일이 있었습니다"
+
+#. the button on the "While you were away" card: the user has seen it
+#: extension/lib/away.js:35
+msgid "Got it"
+msgstr "확인"
+
+#. on a notification banner's top line: it came just now
+#: extension/lib/banner.js:58 extension/lib/stage.js:133
+msgid "now"
+msgstr "지금"
+
+#. on a notification banner's top line: it came {n} minutes ago (short)
+#: extension/lib/banner.js:60 extension/lib/focus.js:86 extension/lib/stage.js:135
+#, stage-format
+msgid "{n} min"
+msgid_plural "{n} min"
+msgstr[0] "{n}분"
+
+#. a time on the 12-hour clock (GNOME's clock set to AM/PM), {time} is like 9:30
+#: extension/lib/bar.js:46 extension/lib/now.js:15
+#, stage-format
+msgid "{time} AM"
+msgstr "오전 {time}"
+
+#. a time on the 12-hour clock (GNOME's clock set to AM/PM), {time} is like 9:30
+#: extension/lib/bar.js:46 extension/lib/now.js:15
+#, stage-format
+msgid "{time} PM"
+msgstr "오후 {time}"
+
+#. the Notifications panel's sections
+#: extension/lib/calendar.js:58 extension/lib/notifications.js:14 extension/lib/settings.js:10 extension/lib/topbar.js:85 extension/lib/topbar.js:97 extension/world/world.js:733
+msgid "Today"
+msgstr "오늘"
+
+#: extension/lib/calendar.js:59
+msgid "Tomorrow"
+msgstr "내일"
+
+#. in the calendar's list of a day's events, instead of a time
+#: extension/lib/calendar.js:76
+msgid "All day"
+msgstr "종일"
+
+#. an event that began on an earlier day and ends at {time} (a time like 10:00)
+#: extension/lib/calendar.js:78
+#, stage-format
+msgid "until {time}"
+msgstr "{time}까지"
+
+#. an event that begins at {time} (a time like 22:00) and ends on a later day
+#: extension/lib/calendar.js:80
+#, stage-format
+msgid "from {time}"
+msgstr "{time}부터"
+
+#. an event's start and end times, like 09:30 – 10:00
+#: extension/lib/calendar.js:83
+#, stage-format
+msgid "{start} – {end}"
+msgstr "{start} – {end}"
+
+#: extension/lib/calendar.js:84
+msgid "Untitled event"
+msgstr "제목 없는 일정"
+
+#: extension/lib/cardtools.js:18 extension/lib/cardtools.js:59
+msgid "Open Gmail"
+msgstr "Gmail 열기"
+
+#: extension/lib/cardtools.js:19
+msgid "Open GitHub"
+msgstr "GitHub 열기"
+
+#: extension/lib/cardtools.js:20
+msgid "Open YouTube"
+msgstr "YouTube 열기"
+
+#: extension/lib/cardtools.js:21 extension/now/calendar.js:109
+msgid "Open Calendar"
+msgstr "캘린더 열기"
+
+#. a card's button that opens a web site; {site} is its address, e.g. bbc.co.uk
+#: extension/lib/cardtools.js:25
+#, stage-format
+msgid "Open {site}"
+msgstr "{site} 열기"
+
+#: extension/lib/cardtools.js:52
+msgid "Open link"
+msgstr "링크 열기"
+
+#. a card's button that opens the mail app
+#: extension/lib/cardtools.js:62
+msgid "Open mail"
+msgstr "메일 열기"
+
+#. a notification card's buttons: open it, or let it go
+#: extension/lib/cardtools.js:74 extension/world/world.js:1128
+msgid "Dismiss"
+msgstr "닫기"
+
+#. a card's buttons: Less folds its details back; Ask asks Mantiq about the card
+#: extension/lib/cardtools.js:76 extension/lib/cardtools.js:78 extension/now/now.js:234 extension/world/world.js:1126
+msgid "Less"
+msgstr "접기"
+
+#. a card's buttons: Less folds its details back; Ask asks Mantiq about the card
+#: extension/lib/cardtools.js:76 extension/lib/cardtools.js:78
+msgid "Ask"
+msgstr "묻기"
+
+#. a card's buttons: Details opens its full content, Less folds it back; Ask asks Mantiq about it
+#: extension/lib/cardtools.js:78
+msgid "Details"
+msgstr "자세히"
+
+#. a card's button: the card leaves the Stage (Undo brings it back)
+#: extension/lib/cardtools.js:82 extension/world/settings-panel.js:1515
+msgid "Remove"
+msgstr "제거"
+
+#. quick actions in the composer (Stage OS's search); short, as a menu item
+#: extension/lib/composer.js:139 extension/lib/tools.js:139
+msgid "Lock the screen"
+msgstr "화면 잠금"
+
+#: extension/lib/composer.js:140
+msgid "Suspend"
+msgstr "대기"
+
+#: extension/lib/composer.js:141
+msgid "Restart…"
+msgstr "다시 시작…"
+
+#: extension/lib/composer.js:142
+msgid "Power off…"
+msgstr "전원 끄기…"
+
+#: extension/lib/composer.js:143
+msgid "Log out…"
+msgstr "로그아웃…"
+
+#: extension/lib/composer.js:144
+msgid "Turn off dark style"
+msgstr "어두운 스타일 끄기"
+
+#: extension/lib/composer.js:144
+msgid "Turn on dark style"
+msgstr "어두운 스타일 켜기"
+
+#: extension/lib/composer.js:145
+msgid "Turn off Wi-Fi"
+msgstr "Wi-Fi 끄기"
+
+#: extension/lib/composer.js:145
+msgid "Turn on Wi-Fi"
+msgstr "Wi-Fi 켜기"
+
+#: extension/lib/composer.js:146
+msgid "Turn off Do Not Disturb"
+msgstr "방해 금지 끄기"
+
+#: extension/lib/composer.js:146
+msgid "Turn on Do Not Disturb"
+msgstr "방해 금지 켜기"
+
+#: extension/lib/composer.js:148
+msgid "Turn off night light"
+msgstr "야간 조명 끄기"
+
+#: extension/lib/composer.js:148
+msgid "Turn on night light"
+msgstr "야간 조명 켜기"
+
+#: extension/lib/composer.js:149 extension/lib/composer.js:196
+msgid "Take a screenshot"
+msgstr "스크린샷 찍기"
+
+#. a quick action: opens Now (Stage OS's panel of notifications, calendar and controls)
+#: extension/lib/composer.js:151
+msgid "Open Now"
+msgstr "지금 패널 열기"
+
+#. a quick action: shows the world (Stage OS's zoomable view of everything)
+#: extension/lib/composer.js:153
+msgid "Show the world"
+msgstr "세계 보기"
+
+#: extension/lib/composer.js:154
+msgid "Show all apps"
+msgstr "모든 앱 보기"
+
+#. quick actions that turn on a focus mode
+#: extension/lib/composer.js:157
+msgid "Focus: Work"
+msgstr "집중: 업무"
+
+#: extension/lib/composer.js:158
+msgid "Focus: Sleep"
+msgstr "집중: 수면"
+
+#: extension/lib/composer.js:159
+msgid "Focus: Meeting (1 hour)"
+msgstr "집중: 회의(1시간)"
+
+#: extension/lib/composer.js:160
+msgid "Focus: Presenting"
+msgstr "집중: 발표"
+
+#: extension/lib/composer.js:161
+msgid "Mode: Travel (power saver)"
+msgstr "모드: 이동(절전)"
+
+#: extension/lib/composer.js:162
+msgid "Focus: Prayer (20 min)"
+msgstr "집중: 기도(20분)"
+
+#. a quick action that ends the focus mode; {focus} is its name (Work, Sleep, …) or the word "focus"
+#: extension/lib/composer.js:164
+#, stage-format
+msgid "End {focus}"
+msgstr "{focus} 끝내기"
+
+#. a quick action that ends the focus mode; {focus} is its name (Work, Sleep, …) or the word "focus"
+#: extension/lib/composer.js:164
+msgid "focus"
+msgstr "집중 모드"
+
+#: extension/lib/composer.js:166 extension/lib/settings.js:27 extension/lib/tools.js:117
+msgid "Clipboard history"
+msgstr "클립보드 기록"
+
+#: extension/lib/composer.js:167 extension/lib/tools.js:118 extension/tools/tools.js:260
+msgid "Emoji"
+msgstr "이모지"
+
+#: extension/lib/composer.js:168
+msgid "Keys: every shortcut"
+msgstr "키: 모든 단축키"
+
+#: extension/lib/composer.js:170
+msgid "Attach the last screenshot (for Mantiq)"
+msgstr "마지막 스크린샷 첨부(Mantiq용)"
+
+#. the composer's help (typing ? shows it): what each example does
+#: extension/lib/composer.js:189
+msgid "Open an app by a few of its letters"
+msgstr "글자 몇 개로 앱 열기"
+
+#: extension/lib/composer.js:190
+msgid "Files, settings and open windows by name"
+msgstr "이름으로 파일, 설정, 열린 창 찾기"
+
+#: extension/lib/composer.js:191
+msgid "Light or dark style"
+msgstr "밝은 스타일 또는 어두운 스타일"
+
+#: extension/lib/composer.js:192
+msgid "Wi-Fi, night light, Do Not Disturb"
+msgstr "Wi-Fi, 야간 조명, 방해 금지"
+
+#: extension/lib/composer.js:193
+msgid "A calculator (Enter copies the answer)"
+msgstr "계산기(Enter로 답 복사)"
+
+#: extension/lib/composer.js:194
+msgid "Unit conversion"
+msgstr "단위 변환"
+
+#: extension/lib/composer.js:195
+msgid "Lock, suspend, restart, power off (restart and power off ask first)"
+msgstr "잠금, 대기, 다시 시작, 전원 끄기(다시 시작과 전원 끄기는 먼저 묻습니다)"
+
+#: extension/lib/composer.js:197
+msgid "Keep where every window is, by name; type the name to bring it back"
+msgstr "모든 창의 위치를 이름으로 저장하고, 이름을 입력하면 다시 불러옵니다"
+
+#. headings of the composer's (Stage OS's search) groups of results
+#: extension/lib/composer.js:212
+msgid "Calculator"
+msgstr "계산기"
+
+#. headings of the composer's (Stage OS's search) groups of results
+#: extension/lib/composer.js:212
+msgid "Top hit"
+msgstr "최고 결과"
+
+#. headings of the composer's (Stage OS's search) groups of results
+#: extension/lib/composer.js:212 extension/lib/tools.js:121 extension/lib/tools.js:122 extension/lib/tools.js:123 extension/lib/tools.js:124 extension/lib/tools.js:125 extension/lib/tools.js:126 extension/lib/tools.js:128 extension/lib/tools.js:129 extension/lib/tools.js:130 extension/lib/tools.js:131 extension/lib/tools.js:132 extension/world/world.js:666
+msgid "Windows"
+msgstr "창"
+
+#. headings of the composer's groups of results: files, GNOME Settings, quick actions, the web, help
+#: extension/lib/composer.js:214
+msgid "Actions"
+msgstr "동작"
+
+#. headings of the composer's groups of results: files, GNOME Settings, quick actions, the web, help
+#: extension/lib/composer.js:214
+msgid "Web"
+msgstr "웹"
+
+#. headings of the composer's groups of results: files, GNOME Settings, quick actions, the web, help
+#: extension/lib/composer.js:214
+msgid "Help"
+msgstr "도움말"
+
+#. under a calculator's answer in the composer; {sum} is what was typed
+#: extension/lib/composer.js:239 extension/lib/composer.js:244
+#, stage-format
+msgid "{sum} · Enter copies it"
+msgstr "{sum} · Enter로 복사"
+
+#. under an app's name in the composer's results
+#: extension/lib/composer.js:256 extension/lib/notifications.js:54 extension/now/notifications.js:186
+msgid "App"
+msgstr "앱"
+
+#. under a window's title in the composer's results; {app} is the app's name
+#: extension/lib/composer.js:259
+#, stage-format
+msgid "{app} · open window"
+msgstr "{app} · 열린 창"
+
+#. under a window's title in the composer's results; {app} is the app's name
+#: extension/lib/composer.js:259
+msgid "Open window"
+msgstr "열린 창"
+
+#. under a quick action in the composer's results
+#: extension/lib/composer.js:270
+msgid "Action"
+msgstr "동작"
+
+#. a composer row: keeps where every window is, under the name the user typed ({name})
+#: extension/lib/composer.js:277
+#, stage-format
+msgid "Save these windows as “{name}”"
+msgstr "이 창 배치를 “{name}”(으)로 저장"
+
+#: extension/lib/composer.js:278
+msgid "Named view · replaces the one kept before"
+msgstr "이름 있는 보기 · 이전에 저장한 것을 대체합니다"
+
+#: extension/lib/composer.js:278
+msgid "Named view · where every window is now"
+msgstr "이름 있는 보기 · 지금 모든 창의 위치"
+
+#: extension/lib/composer.js:281
+#, stage-format
+msgid "Forget the view “{name}”"
+msgstr "“{name}” 보기 지우기"
+
+#: extension/lib/composer.js:282
+msgid "Named view · the windows stay where they are"
+msgstr "이름 있는 보기 · 창은 그대로 있습니다"
+
+#: extension/lib/composer.js:284
+#, stage-format
+msgid "Bring back “{name}”"
+msgstr "“{name}” 다시 불러오기"
+
+#: extension/lib/composer.js:285
+#, stage-format
+msgid "Named view · {n} window"
+msgid_plural "Named view · {n} windows"
+msgstr[0] "이름 있는 보기 · 창 {n}개"
+
+#: extension/lib/composer.js:289
+#, stage-format
+msgid "Search the web for “{words}”"
+msgstr "웹에서 “{words}” 검색"
+
+#: extension/lib/composer.js:290
+msgid "Opens your browser · nothing is sent before you choose this"
+msgstr "브라우저가 열립니다 · 이 항목을 고르기 전에는 아무것도 보내지 않습니다"
+
+#. the composer's row that sends the typed words ({words}) to Mantiq
+#: extension/lib/composer.js:293
+#, stage-format
+msgid "Ask Mantiq: {words}"
+msgstr "Mantiq에게 묻기: {words}"
+
+#: extension/lib/composer.js:294
+msgid "Mantiq answers here, in the world"
+msgstr "Mantiq가 여기, 세계 안에서 답합니다"
+
+#: extension/lib/decisions.js:27
+msgid "Open on the Stage"
+msgstr "Stage에서 열기"
+
+#: extension/lib/decisions.js:33 extension/lib/stagecards.js:224
+msgid "Install"
+msgstr "설치"
+
+#: extension/lib/decisions.js:33 extension/lib/decisions.js:45 extension/lib/stagecards.js:224
+msgid "Approve"
+msgstr "승인"
+
+#: extension/lib/decisions.js:38
+msgid "I have a question"
+msgstr "질문이 있습니다"
+
+#. a decision's button: Mantiq explains the decision before the user decides
+#: extension/lib/decisions.js:42
+msgid "Read why"
+msgstr "이유 읽기"
+
+#. a decision's button: Mantiq explains the decision before the user decides
+#: extension/lib/decisions.js:42
+msgid "Explain"
+msgstr "설명"
+
+#: extension/lib/decisions.js:44
+msgid "See the plan"
+msgstr "계획 보기"
+
+#: extension/lib/decisions.js:47
+msgid "Explain more"
+msgstr "더 설명하기"
+
+#. the steps of a decision, in a row on its card: Explanation, Plan, Decide (step 1)
+#: extension/lib/decisions.js:50
+msgid "Mantiq is explaining"
+msgstr "Mantiq가 설명하는 중"
+
+#. the steps of a decision, in a row on its card: Explanation, Plan, Decide (step 1)
+#: extension/lib/decisions.js:50
+msgid "Explanation"
+msgstr "설명"
+
+#. a decision's step 2, the plan (a noun)
+#: extension/lib/decisions.js:52
+msgid "Plan"
+msgstr "계획"
+
+#. a decision's step 3, where the user decides (a verb)
+#: extension/lib/decisions.js:54
+msgid "Decide"
+msgstr "결정하기"
+
+#. a focus mode: none is on (banners show as usual)
+#: extension/lib/focus.js:17 extension/world/settings-panel.js:1217 extension/world/settings-panel.js:1290 extension/world/settings-panel.js:1355
+msgid "Off"
+msgstr "끔"
+
+#. a focus mode: none is on (banners show as usual)
+#: extension/lib/focus.js:17
+msgid "Banners show as usual"
+msgstr "배너가 평소처럼 표시됩니다"
+
+#. GNOME's Do Not Disturb (its own name for it)
+#: extension/lib/focus.js:18 extension/now/notifications.js:101
+msgid "Do Not Disturb"
+msgstr "방해 금지"
+
+#: extension/lib/focus.js:18
+msgid "No banners; critical ones still come through"
+msgstr "배너 없음, 긴급 알림은 그대로 표시"
+
+#. a focus mode's name: working (only the work apps' banners come through)
+#: extension/lib/focus.js:20
+msgid "Only the apps on the work list"
+msgstr "업무 목록에 있는 앱만"
+
+#. a focus mode's name: in a meeting
+#: extension/lib/focus.js:22 extension/now/now.js:192
+msgid "Meeting"
+msgstr "회의"
+
+#. a focus mode's name: in a meeting
+#: extension/lib/focus.js:22
+msgid "No banners for an hour; microphone and sound on, sound at 50 %"
+msgstr "1시간 동안 배너 없음, 마이크와 소리 켜짐, 소리 50 %"
+
+#. a focus mode's name: showing the screen to others
+#: extension/lib/focus.js:25 extension/now/now.js:192
+msgid "Presenting"
+msgstr "발표"
+
+#. a focus mode's name: showing the screen to others
+#: extension/lib/focus.js:25
+msgid "Nothing pops up; the screen stays on, full bright, night light off"
+msgstr "아무것도 뜨지 않음, 화면 계속 켜짐, 최대 밝기, 야간 조명 꺼짐"
+
+#. a focus mode's name: travelling (saves battery)
+#: extension/lib/focus.js:28 extension/now/now.js:193
+msgid "Travel"
+msgstr "이동"
+
+#. a focus mode's name: travelling (saves battery)
+#: extension/lib/focus.js:28
+msgid "Saves battery: Power Saver, dimmer, Bluetooth off; banners as usual"
+msgstr "배터리 절약: 절전, 화면 어둡게, 블루투스 꺼짐, 배너는 평소대로"
+
+#. a focus mode's name: sleeping (nothing comes through)
+#: extension/lib/focus.js:31 extension/now/now.js:193
+msgid "Sleep"
+msgstr "수면"
+
+#. a focus mode's name: sleeping (nothing comes through)
+#: extension/lib/focus.js:31
+msgid "Nothing until you end it; dark, warm, quiet"
+msgstr "직접 끝낼 때까지 아무것도 없음, 어둡고 따뜻하고 조용하게"
+
+#. a focus mode's name: praying (20 minutes without notifications)
+#: extension/lib/focus.js:34 extension/now/now.js:193
+msgid "Prayer"
+msgstr "기도"
+
+#. a focus mode's name: praying (20 minutes without notifications)
+#: extension/lib/focus.js:34
+msgid "Nothing for 20 minutes, then it ends by itself"
+msgstr "20분 동안 아무것도 없고, 그 뒤 저절로 끝납니다"
+
+#. who sent notifications during a focus mode: {apps} are up to three app names, {n} how many more
+#: extension/lib/focus.js:100
+#, stage-format
+msgid "{apps} and {n} more"
+msgid_plural "{apps} and {n} more"
+msgstr[0] "{apps} 외 {n}개"
+
+#. a notification when a focus mode ends: {mode} is the mode's name, {n} how many notifications came
+#: extension/lib/focus.js:102
+#, stage-format
+msgid "While you were in {mode}: {n}"
+msgstr "{mode} 중 받은 알림: {n}"
+
+#. a notification when a focus mode ends: {mode} is the mode's name, {n} how many notifications came
+#: extension/lib/focus.js:102 extension/lib/gestures.js:20 extension/lib/settings.js:26 extension/now/notifications.js:41 extension/now/notifications.js:44 extension/now/notifications.js:73 extension/now/notifications.js:80 extension/now/notifications.js:94
+msgid "Notifications"
+msgstr "알림"
+
+#. a critical notification shown as a card in Needs you: its title when it has none, and the line above it ("Critical · Battery"); {app} is who sent it, System when nobody is named
+#: extension/lib/focus.js:113
+msgid "Critical"
+msgstr "긴급"
+
+#: extension/lib/focus.js:114
+#, stage-format
+msgid "Critical · {app}"
+msgstr "긴급 · {app}"
+
+#: extension/lib/focus.js:115
+msgid "Open the notification"
+msgstr "알림 열기"
+
+#. a privacy light's list: the microphone, camera or location is in use, by an app not named
+#: extension/lib/focus.js:129 extension/now/inuse.js:58
+msgid "In use"
+msgstr "사용 중"
+
+#. a privacy light's button: mute the microphone (a verb)
+#: extension/lib/focus.js:132 extension/lib/usual.js:19
+msgid "Microphone"
+msgstr "마이크"
+
+#. a privacy light's button: mute the microphone (a verb)
+#: extension/lib/focus.js:132
+msgid "Mute"
+msgstr "음소거"
+
+#: extension/lib/focus.js:133
+msgid "Camera"
+msgstr "카메라"
+
+#. a privacy light's button: turn location services off
+#: extension/lib/focus.js:135
+msgid "Location"
+msgstr "위치"
+
+#. a privacy light's button: turn location services off
+#: extension/lib/focus.js:135
+msgid "Turn off"
+msgstr "끄기"
+
+#: extension/lib/focus.js:136 extension/lib/tools.js:141
+msgid "Screen recording"
+msgstr "화면 녹화"
+
+#: extension/lib/focus.js:136
+msgid "Screen sharing"
+msgstr "화면 공유"
+
+#: extension/lib/focus.js:137 extension/now/inuse.js:53
+msgid "Recording the screen"
+msgstr "화면 녹화 중"
+
+#: extension/lib/focus.js:137 extension/now/inuse.js:53
+msgid "Sharing the screen"
+msgstr "화면 공유 중"
+
+#. Settings: which way three fingers swipe on the touchpad
+#: extension/lib/gestures.js:11
+msgid "Left to right"
+msgstr "왼쪽에서 오른쪽"
+
+#: extension/lib/gestures.js:12
+msgid "Right to left"
+msgstr "오른쪽에서 왼쪽"
+
+#: extension/lib/gestures.js:13
+msgid "Bottom to top"
+msgstr "아래에서 위"
+
+#: extension/lib/gestures.js:14
+msgid "Top to bottom"
+msgstr "위에서 아래"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Previous app"
+msgstr "이전 앱"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Next app"
+msgstr "다음 앱"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Show the Stage"
+msgstr "Stage 보기"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Back to the app"
+msgstr "앱으로 돌아가기"
+
+#. Settings: what a three-finger swipe does: open Applications, Now (Stage OS's panel), the notifications, or nothing
+#: extension/lib/gestures.js:20 extension/lib/topbar.js:52 extension/lib/welcome.js:18 extension/now/now.js:67 extension/now/now.js:111 extension/now/now.js:116 extension/world/topbar.js:236
+msgid "Now"
+msgstr "지금"
+
+#. Settings: what a three-finger swipe does: open Applications, Now (Stage OS's panel), the notifications, or nothing
+#: extension/lib/gestures.js:20
+msgid "Nothing"
+msgstr "없음"
+
+#: extension/lib/grounds.js:10
+msgid "Stars"
+msgstr "별"
+
+#: extension/lib/grounds.js:10
+msgid "Today's ground; they drift a little with the lens."
+msgstr "오늘의 바탕입니다. 렌즈를 따라 조금씩 움직입니다."
+
+#: extension/lib/grounds.js:11
+msgid "Plain"
+msgstr "단색"
+
+#: extension/lib/grounds.js:11
+msgid "Nothing but the ground colour."
+msgstr "바탕색만 있습니다."
+
+#: extension/lib/grounds.js:12
+msgid "Dot grid"
+msgstr "점 격자"
+
+#: extension/lib/grounds.js:12
+msgid "A quiet grid, like a cutting mat."
+msgstr "커팅 매트 같은 차분한 격자."
+
+#: extension/lib/grounds.js:13
+msgid "Graph paper"
+msgstr "모눈종이"
+
+#: extension/lib/grounds.js:13
+msgid "Fine lines, a stronger one every fifth."
+msgstr "가는 선, 다섯 칸마다 굵은 선."
+
+#: extension/lib/grounds.js:14
+msgid "Dusk"
+msgstr "황혼"
+
+#: extension/lib/grounds.js:14
+msgid "A cool sky fading into the ground."
+msgstr "바탕으로 스며드는 서늘한 하늘."
+
+#: extension/lib/grounds.js:15
+msgid "Contours"
+msgstr "등고선"
+
+#: extension/lib/grounds.js:15
+msgid "Height lines, as on a map."
+msgstr "지도처럼 높이를 나타내는 선."
+
+#: extension/lib/grounds.js:16
+msgid "Horizon"
+msgstr "지평선"
+
+#: extension/lib/grounds.js:16
+msgid "A soft light under the bar."
+msgstr "바 아래의 부드러운 빛."
+
+#: extension/lib/grounds.js:17
+msgid "Your wallpaper"
+msgstr "내 배경 화면"
+
+#: extension/lib/grounds.js:17
+msgid "GNOME's picture, blurred and dimmed."
+msgstr "GNOME 배경 그림을 흐리고 어둡게."
+
+#: extension/lib/grounds.js:19
+msgid "Aurora"
+msgstr "오로라"
+
+#: extension/lib/grounds.js:19
+msgid "Soft glows of indigo, teal and a little warmth."
+msgstr "남색과 청록색, 약간의 따스함이 부드럽게 빛납니다."
+
+#: extension/lib/grounds.js:20
+msgid "Misty ridges"
+msgstr "안개 낀 능선"
+
+#: extension/lib/grounds.js:20
+msgid "Blue mountains fading into fog, a pale moon."
+msgstr "안개 속으로 사라지는 푸른 산, 희미한 달."
+
+#: extension/lib/grounds.js:21
+msgid "Northern lights"
+msgstr "북극광"
+
+#: extension/lib/grounds.js:21
+msgid "Bands of green and violet light over a dark ridge."
+msgstr "어두운 능선 위로 초록색과 보라색 빛의 띠."
+
+#: extension/lib/grounds.js:22
+msgid "Deep ocean"
+msgstr "깊은 바다"
+
+#: extension/lib/grounds.js:22
+msgid "Teal depth with soft rays from above."
+msgstr "위에서 부드러운 빛줄기가 내리는 청록색 심해."
+
+#: extension/lib/grounds.js:23
+msgid "Night forest"
+msgstr "밤의 숲"
+
+#: extension/lib/grounds.js:23
+msgid "Rows of pines, mist between them, a moon glow."
+msgstr "늘어선 소나무, 그 사이의 안개, 은은한 달빛."
+
+#: extension/lib/grounds.js:24
+msgid "Dunes"
+msgstr "사구"
+
+#: extension/lib/grounds.js:24
+msgid "Sand curves in layers under the sky."
+msgstr "하늘 아래 층층이 휘어진 모래."
+
+#: extension/lib/grounds.js:25
+msgid "Moonlit lake"
+msgstr "달빛 호수"
+
+#: extension/lib/grounds.js:25
+msgid "Still water, a low shore, the moon's line on it."
+msgstr "잔잔한 물, 낮은 기슭, 물 위에 비친 달빛."
+
+#: extension/lib/grounds.js:26
+msgid "Morning mist"
+msgstr "아침 안개"
+
+#: extension/lib/grounds.js:26
+msgid "Pale ridges in fog and a low warm sun."
+msgstr "안개 속 옅은 능선과 낮게 뜬 따뜻한 해."
+
+#: extension/lib/grounds.js:27
+msgid "Sand"
+msgstr "모래"
+
+#: extension/lib/grounds.js:27
+msgid "Soft dune layers in warm beige."
+msgstr "따뜻한 베이지색의 부드러운 모래 언덕."
+
+#: extension/lib/grounds.js:28
+msgid "Glacier"
+msgstr "빙하"
+
+#: extension/lib/grounds.js:28
+msgid "Ice blue peaks and snow."
+msgstr "얼음빛 푸른 봉우리와 눈."
+
+#. the name shown for another extension's icon when it gives no name at all
+#: extension/lib/indicators.js:17
+msgid "Extension"
+msgstr "확장"
+
+#: extension/lib/lens.js:14 extension/lib/stagecards.js:139
+msgid "Untitled"
+msgstr "제목 없음"
+
+#. a group of cards in the world (Library, Found for you), by what they are
+#: extension/lib/lens.js:19 extension/lib/lens.js:19
+msgid "Documents"
+msgstr "문서"
+
+#. a group of cards in the world (Library, Found for you), by what they are
+#: extension/lib/lens.js:19 extension/lib/lens.js:19
+msgid "Pictures"
+msgstr "사진"
+
+#. a group of cards in the world (Library, Found for you), by what they are
+#: extension/lib/lens.js:19
+msgid "Videos"
+msgstr "동영상"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Notes"
+msgstr "메모"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Tables"
+msgstr "표"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Comparisons"
+msgstr "비교"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Connections"
+msgstr "연결"
+
+#. a group of cards in the world: what fits no other group
+#: extension/lib/lens.js:23
+msgid "Reference"
+msgstr "참고 자료"
+
+#. a card's earlier values, oldest first: 'History: 3 → 5 → 4'
+#: extension/lib/lens.js:34
+#, stage-format
+msgid "History: {values}"
+msgstr "기록: {values}"
+
+#. a line between two linked cards on the Map, when the link has no name of its own
+#: extension/lib/lens.js:69
+msgid "linked"
+msgstr "연결됨"
+
+#: extension/lib/lens.js:98
+#, stage-format
+msgid "{n} item"
+msgid_plural "{n} items"
+msgstr[0] "항목 {n}개"
+
+#: extension/lib/lens.js:136
+msgid "Project"
+msgstr "프로젝트"
+
+#: extension/lib/lens.js:137
+#, stage-format
+msgid "{n} related card"
+msgid_plural "{n} related cards"
+msgstr[0] "관련 카드 {n}개"
+
+#: extension/lib/lens.js:145
+msgid "Product"
+msgstr "제품"
+
+#: extension/lib/lens.js:146
+#, stage-format
+msgid "Last commit: {when}"
+msgstr "마지막 커밋: {when}"
+
+#: extension/lib/lens.js:153
+msgid "Completed"
+msgstr "완료됨"
+
+#: extension/lib/lens.js:352 extension/lib/settings.js:16 extension/world/settings-panel.js:1229 extension/world/world.js:319
+msgid "Running apps"
+msgstr "실행 중인 앱"
+
+#. the parts of Mantiq's memory, as the Memory place shows them
+#: extension/lib/lens.js:375
+msgid "Mantiq's mind"
+msgstr "Mantiq의 생각"
+
+#. the parts of Mantiq's memory, as the Memory place shows them
+#: extension/lib/lens.js:375
+msgid "Work and projects"
+msgstr "업무와 프로젝트"
+
+#. the parts of Mantiq's memory: the user's documents, the archive, conversations with Mantiq
+#: extension/lib/lens.js:377
+msgid "Your documents"
+msgstr "내 문서"
+
+#. the parts of Mantiq's memory: the user's documents, the archive, conversations with Mantiq
+#: extension/lib/lens.js:377
+msgid "Archive"
+msgstr "보관함"
+
+#. the parts of Mantiq's memory: the user's documents, the archive, conversations with Mantiq
+#: extension/lib/lens.js:377
+msgid "Conversations"
+msgstr "대화"
+
+#: extension/lib/licence.js:67
+msgid "Mantiq isn't set up on this computer"
+msgstr "이 컴퓨터에 Mantiq가 설정되지 않았습니다"
+
+#: extension/lib/licence.js:68
+msgid "Mantiq isn't set up on this computer."
+msgstr "이 컴퓨터에 Mantiq가 설정되지 않았습니다."
+
+#: extension/lib/licence.js:70
+msgid "Mantiq needs its licence key"
+msgstr "Mantiq 라이선스 키가 필요합니다"
+
+#: extension/lib/licence.js:71
+msgid "Mantiq needs its licence key: enter it in Settings › Licence."
+msgstr "Mantiq 라이선스 키가 필요합니다: 설정 › 라이선스에서 입력하세요."
+
+#: extension/lib/licence.js:73
+msgid "Mantiq is newer than this Stage OS · update needed"
+msgstr "Mantiq가 이 Stage OS보다 새 버전입니다 · 업데이트 필요"
+
+#: extension/lib/licence.js:74
+msgid "Mantiq is newer than this Stage OS: update Stage OS to answer here."
+msgstr "Mantiq가 이 Stage OS보다 새 버전입니다: 여기서 답을 받으려면 Stage OS를 업데이트하세요."
+
+#: extension/lib/mantiq-install.js:46
+msgid "This key is not valid for Mantiq."
+msgstr "이 키는 Mantiq에 유효하지 않습니다."
+
+#: extension/lib/mantiq-install.js:47
+msgid "Mantiq is not ready to download yet. Try again later."
+msgstr "Mantiq를 아직 다운로드할 수 없습니다. 나중에 다시 시도하세요."
+
+#: extension/lib/mantiq-install.js:48
+#, stage-format
+msgid "The shop did not answer as expected (HTTP {status}). Try again later."
+msgstr "상점이 예상대로 응답하지 않았습니다(HTTP {status}). 나중에 다시 시도하세요."
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113
+msgid "Low"
+msgstr "낮음"
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113 extension/world/settings-panel.js:1226
+msgid "Medium"
+msgstr "보통"
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113
+msgid "High"
+msgstr "높음"
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113
+msgid "Urgent"
+msgstr "급함"
+
+#. the Notifications panel's sections
+#: extension/lib/notifications.js:14
+msgid "Needs attention"
+msgstr "주의 필요"
+
+#. the Notifications panel's sections
+#: extension/lib/notifications.js:14 extension/lib/topbar.js:85 extension/lib/topbar.js:86 extension/lib/topbar.js:87
+msgid "This week"
+msgstr "이번 주"
+
+#. the first filter in the Notifications panel: every app's notifications
+#: extension/lib/notifications.js:60
+msgid "All"
+msgstr "전체"
+
+#. under a row of several notifications from one app folded into one
+#: extension/lib/notifications.js:80
+#, stage-format
+msgid "{app} · {n} more"
+msgid_plural "{app} · {n} more"
+msgstr[0] "{app} · {n}개 더"
+
+#. in Now's week, instead of a time beside an event that lasts the whole day
+#: extension/lib/now.js:114
+msgid "all day"
+msgstr "종일"
+
+#. a place in the world: windows asking for the user's attention
+#: extension/lib/places.js:107 extension/lib/settings.js:9 extension/lib/stage.js:150 extension/lib/stage.js:152 extension/lib/stagecards.js:130 extension/world/world.js:719 extension/world/world.js:740
+msgid "Needs you"
+msgstr "확인 필요"
+
+#. a place in the world: windows used in the last hour
+#: extension/lib/places.js:109 extension/lib/settings.js:11 extension/world/world.js:732
+msgid "In motion"
+msgstr "활동 중"
+
+#. a place in the world: windows not used for a while
+#: extension/lib/places.js:113
+msgid "Resting"
+msgstr "쉬는 중"
+
+#: extension/lib/settings-schema.js:87 extension/world/settings-panel.js:809 extension/world/settings-panel.js:1514
+msgid "Save"
+msgstr "저장"
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/lib/settings-schema.js:160 extension/world/settings-panel.js:1354
+msgid "Subscription"
+msgstr "구독"
+
+#: extension/lib/settings-schema.js:160
+msgid "API"
+msgstr "API"
+
+#: extension/lib/settings-schema.js:160
+msgid "Custom API"
+msgstr "사용자 지정 API"
+
+#: extension/lib/settings-schema.js:160
+msgid "This computer"
+msgstr "이 컴퓨터"
+
+#: extension/lib/settings.js:9
+msgid "Mantiq asks before acting: approvals and questions."
+msgstr "Mantiq는 행동하기 전에 묻습니다: 승인과 질문."
+
+#: extension/lib/settings.js:10
+msgid "What is due today and what got done."
+msgstr "오늘 할 일과 끝낸 일."
+
+#: extension/lib/settings.js:11
+msgid "What Mantiq is working on now."
+msgstr "Mantiq가 지금 하고 있는 일."
+
+#: extension/lib/settings.js:12 extension/world/world.js:736
+msgid "Projects"
+msgstr "프로젝트"
+
+#: extension/lib/settings.js:12
+msgid "One hub per project and product."
+msgstr "프로젝트와 제품마다 하나의 허브."
+
+#: extension/lib/settings.js:13 extension/world/world.js:734
+msgid "Found for you"
+msgstr "찾아 드린 것"
+
+#: extension/lib/settings.js:13
+msgid "New things from the last day."
+msgstr "지난 하루 동안의 새 소식."
+
+#: extension/lib/settings.js:14 extension/world/world.js:735
+msgid "Library"
+msgstr "라이브러리"
+
+#: extension/lib/settings.js:14
+msgid "Everything kept, by topic."
+msgstr "보관한 모든 것을 주제별로."
+
+#. a place in the world: what Mantiq remembers
+#: extension/lib/settings.js:15 extension/sysmon.js:242 extension/world/world.js:769
+msgid "Memory"
+msgstr "기억"
+
+#: extension/lib/settings.js:15
+msgid "The memory map and its search."
+msgstr "기억 지도와 검색."
+
+#: extension/lib/settings.js:16
+msgid "Your open apps, side by side."
+msgstr "열린 앱을 나란히."
+
+#: extension/lib/settings.js:17
+msgid "Every app, pinned first."
+msgstr "모든 앱, 고정한 앱이 먼저."
+
+#: extension/lib/settings.js:25
+msgid "Media controls"
+msgstr "미디어 제어"
+
+#: extension/lib/settings.js:25
+msgid "Play, pause and skip in Now."
+msgstr "지금 패널에서 재생, 일시 정지, 건너뛰기."
+
+#: extension/lib/settings.js:26
+msgid "The bell and its panel."
+msgstr "종 아이콘과 그 패널."
+
+#: extension/lib/settings.js:27
+msgid "Copied things kept for Super+V."
+msgstr "Super+V로 쓸 수 있도록 복사한 항목 보관."
+
+#: extension/lib/settings.js:28
+msgid "Magnetic tiling"
+msgstr "자석 타일링"
+
+#: extension/lib/settings.js:28
+msgid "Drop an app on another to tile them."
+msgstr "앱을 다른 앱 위에 놓으면 타일로 배치합니다."
+
+#: extension/lib/settings.js:29
+msgid "Weather"
+msgstr "날씨"
+
+#: extension/lib/settings.js:29
+msgid "Today and tomorrow on Home."
+msgstr "홈에 오늘과 내일 날씨."
+
+#: extension/lib/settings.js:30
+msgid "Agenda"
+msgstr "일정"
+
+#: extension/lib/settings.js:30
+msgid "Your calendar as a place."
+msgstr "캘린더를 하나의 장소로."
+
+#: extension/lib/settings.js:31 extension/sysmon.js:285 extension/world/settings-panel.js:1215
+msgid "System monitor"
+msgstr "시스템 모니터"
+
+#: extension/lib/settings.js:31
+msgid "CPU, memory and battery."
+msgstr "CPU, 메모리, 배터리."
+
+#: extension/lib/settings.js:32
+msgid "Watchlist"
+msgstr "관심 종목"
+
+#: extension/lib/settings.js:32
+msgid "Prices you follow, as a place."
+msgstr "지켜보는 가격을 하나의 장소로."
+
+#. the Mantiq chip in the top bar while Mantiq works
+#: extension/lib/stage.js:109
+msgid "Mantiq · working"
+msgstr "Mantiq · 작업 중"
+
+#. how long ago, on a card: hours (short)
+#: extension/lib/stage.js:138
+#, stage-format
+msgid "{n} h"
+msgid_plural "{n} h"
+msgstr[0] "{n}시간"
+
+#. how long ago, on a card: days (short)
+#: extension/lib/stage.js:140
+#, stage-format
+msgid "{n} d"
+msgid_plural "{n} d"
+msgstr[0] "{n}일"
+
+#: extension/lib/stage.js:152
+msgid "Needs you · important"
+msgstr "확인 필요 · 중요"
+
+#: extension/lib/stage.js:158 extension/lib/stagecards.js:193
+msgid "A decision"
+msgstr "결정할 일"
+
+#: extension/lib/stage.js:160
+msgid "Decision"
+msgstr "결정"
+
+#. a card's state, in small letters on the card (Needs you, working, waiting, done, reference)
+#: extension/lib/stagecards.js:118
+msgctxt "card state"
+msgid "needs you"
+msgstr "확인 필요"
+
+#: extension/lib/stagecards.js:119
+msgctxt "card state"
+msgid "working"
+msgstr "작업 중"
+
+#: extension/lib/stagecards.js:120
+msgctxt "card state"
+msgid "waiting"
+msgstr "대기 중"
+
+#: extension/lib/stagecards.js:121
+msgctxt "card state"
+msgid "done"
+msgstr "완료"
+
+#: extension/lib/stagecards.js:122
+msgctxt "card state"
+msgid "reference"
+msgstr "참고"
+
+#. the small line above a card's title: a reminder that has rung, or a card that needs the user
+#: extension/lib/stagecards.js:130
+msgid "Card"
+msgstr "카드"
+
+#. where a card comes from, on the card: the user's own files (Mantiq's memory)
+#: extension/lib/stagecards.js:137
+msgid "your files"
+msgstr "내 파일"
+
+#: extension/lib/stagecards.js:195
+msgid "Decision · needs you"
+msgstr "결정 · 확인 필요"
+
+#. the system monitor: the free space on the disk; {size} is a number ("20.1"), GB gigabytes
+#: extension/lib/sysmon.js:91
+#, stage-format
+msgid "{size} GB left"
+msgstr "{size} GB 남음"
+
+#: extension/lib/tools.js:88
+msgctxt "keyboard label"
+msgid "Ctrl"
+msgstr "Ctrl"
+
+#: extension/lib/tools.js:88
+msgctxt "keyboard label"
+msgid "Super"
+msgstr "Super"
+
+#: extension/lib/tools.js:91
+msgctxt "keyboard label"
+msgid "Shift"
+msgstr "Shift"
+
+#: extension/lib/tools.js:92
+msgctxt "keyboard label"
+msgid "Alt"
+msgstr "Alt"
+
+#: extension/lib/tools.js:96
+msgctxt "keyboard label"
+msgid "Space"
+msgstr "Space"
+
+#: extension/lib/tools.js:96
+msgctxt "keyboard label"
+msgid "Enter"
+msgstr "Enter"
+
+#: extension/lib/tools.js:97
+msgctxt "keyboard label"
+msgid "Esc"
+msgstr "Esc"
+
+#: extension/lib/tools.js:97
+msgctxt "keyboard label"
+msgid "Print"
+msgstr "Print"
+
+#: extension/lib/tools.js:98
+msgctxt "keyboard label"
+msgid "Page Up"
+msgstr "Page Up"
+
+#: extension/lib/tools.js:98
+msgctxt "keyboard label"
+msgid "Page Down"
+msgstr "Page Down"
+
+#: extension/lib/tools.js:99
+msgctxt "keyboard label"
+msgid "Tab"
+msgstr "Tab"
+
+#: extension/lib/tools.js:100
+msgctxt "keyboard label"
+msgid "Backspace"
+msgstr "Backspace"
+
+#: extension/lib/tools.js:100
+msgctxt "keyboard label"
+msgid "Delete"
+msgstr "Delete"
+
+#: extension/lib/tools.js:101
+msgctxt "keyboard label"
+msgid "Home"
+msgstr "Home"
+
+#: extension/lib/tools.js:101
+msgctxt "keyboard label"
+msgid "End"
+msgstr "End"
+
+#. the keys sheet: what a key does, and the key (Super is the key with the logo on it)
+#: extension/lib/tools.js:111
+msgid "Return to Stage home"
+msgstr "Stage 홈으로 돌아가기"
+
+#. the keys sheet: what a key does, and the key (Super is the key with the logo on it)
+#: extension/lib/tools.js:111
+msgid "Super"
+msgstr "Super"
+
+#. the keys sheet: press Super twice
+#: extension/lib/tools.js:113
+msgid "Super, Super"
+msgstr "Super, Super"
+
+#: extension/lib/tools.js:114
+msgid "Back from a card or place; home / whole canvas"
+msgstr "카드나 장소에서 뒤로, 홈 / 전체 캔버스"
+
+#: extension/lib/tools.js:115
+msgid "Now: notifications, controls, time"
+msgstr "지금: 알림, 제어, 시간"
+
+#: extension/lib/tools.js:116
+msgid "Search: type in the world, or click the bar's field"
+msgstr "검색: 세계에서 입력하거나 바의 입력란 클릭"
+
+#: extension/lib/tools.js:116
+msgid "type anything in the world"
+msgstr "세계에서 아무거나 입력"
+
+#: extension/lib/tools.js:119
+msgid "This sheet"
+msgstr "이 안내"
+
+#. the keys sheet: a group of keys for the windows on the screen (not Microsoft Windows)
+#: extension/lib/tools.js:121
+msgid "Window switcher (hold Alt)"
+msgstr "창 전환기(Alt 누른 채)"
+
+#: extension/lib/tools.js:122
+msgid "Switch apps"
+msgstr "앱 전환"
+
+#: extension/lib/tools.js:123
+msgid "Snap layouts"
+msgstr "스냅 레이아웃"
+
+#: extension/lib/tools.js:124
+msgid "Maximise"
+msgstr "최대화"
+
+#: extension/lib/tools.js:125
+msgid "Restore"
+msgstr "복원"
+
+#: extension/lib/tools.js:126
+msgid "Minimise"
+msgstr "최소화"
+
+#. the keys sheet: close the window (a verb)
+#: extension/lib/tools.js:128 extension/now/banner.js:85 extension/world/topbar.js:131
+msgid "Close"
+msgstr "닫기"
+
+#: extension/lib/tools.js:129
+msgid "Full screen"
+msgstr "전체 화면"
+
+#: extension/lib/tools.js:130
+msgid "Window menu"
+msgstr "창 메뉴"
+
+#: extension/lib/tools.js:131
+msgid "Left half"
+msgstr "왼쪽 절반"
+
+#: extension/lib/tools.js:132
+msgid "Right half"
+msgstr "오른쪽 절반"
+
+#. the keys sheet: keys used in Stage OS's zoomable world (the tiles, the cards)
+#: extension/lib/tools.js:134 extension/lib/tools.js:135 extension/lib/tools.js:137
+msgid "In the world"
+msgstr "세계에서"
+
+#. the keys sheet: keys used in Stage OS's zoomable world (the tiles, the cards)
+#: extension/lib/tools.js:134
+msgid "Step through tiles"
+msgstr "타일 차례로 이동"
+
+#. the keys sheet: keys used in Stage OS's zoomable world (the tiles, the cards)
+#: extension/lib/tools.js:134
+msgid "Tab · Shift+Tab · F6"
+msgstr "Tab · Shift+Tab · F6"
+
+#: extension/lib/tools.js:135
+msgid "Move, open"
+msgstr "이동, 열기"
+
+#: extension/lib/tools.js:135
+msgid "Arrows · Enter"
+msgstr "화살표 · Enter"
+
+#. the keys sheet: + zooms in, − zooms out, 0 goes back home
+#: extension/lib/tools.js:137
+msgid "Zoom"
+msgstr "확대/축소"
+
+#. the keys sheet: + zooms in, − zooms out, 0 goes back home
+#: extension/lib/tools.js:137
+msgid "+ · − · 0 for home"
+msgstr "+ · − · 0은 홈"
+
+#: extension/lib/tools.js:140
+msgid "Screenshot"
+msgstr "스크린샷"
+
+#: extension/lib/tools.js:142
+msgid "Run a command"
+msgstr "명령 실행"
+
+#: extension/lib/tools.js:143
+msgid "Next input source"
+msgstr "다음 입력 소스"
+
+#. the Stage's strip over the world: what Mantiq runs now, or what comes next
+#: extension/lib/topbar.js:52
+msgid "Next"
+msgstr "다음"
+
+#. on the Mantiq chip over the world: how many promises Mantiq has open
+#: extension/lib/topbar.js:60
+#, stage-format
+msgid "{n} promise"
+msgid_plural "{n} promises"
+msgstr[0] "약속 {n}개"
+
+#: extension/lib/topbar.js:86 extension/lib/topbar.js:97
+msgid "Yesterday"
+msgstr "어제"
+
+#. the History window's title: the conversations with Mantiq, day by day
+#: extension/lib/topbar.js:94 extension/world/history-panel.js:54 extension/world/history-panel.js:77 extension/world/topbar.js:75
+msgid "History"
+msgstr "기록"
+
+#. under History's title: how many messages that day's conversation has
+#: extension/lib/topbar.js:99
+#, stage-format
+msgid "{n} message"
+msgid_plural "{n} messages"
+msgstr[0] "메시지 {n}개"
+
+#. under History's title: how many messages that day's conversation has
+#: extension/lib/topbar.js:99
+msgid "Nothing said"
+msgstr "대화 없음"
+
+#. who said it, over a message in History (You · 12:00; Mantiq · 12:01)
+#: extension/lib/topbar.js:123
+#, stage-format
+msgid "You · {time}"
+msgstr "나 · {time}"
+
+#. a switch's state in Now's "Not usual" (Wi-Fi off · usually on)
+#: extension/lib/usual.js:11 extension/lib/usual.js:13
+msgctxt "switch"
+msgid "on"
+msgstr "켜짐"
+
+#. a switch's state in Now's "Not usual" (Wi-Fi off · usually on)
+#: extension/lib/usual.js:11
+msgctxt "switch"
+msgid "off"
+msgstr "꺼짐"
+
+#. the sound's or the microphone's state in Now's "Not usual" (Sound muted · usually on)
+#: extension/lib/usual.js:13
+msgctxt "switch"
+msgid "muted"
+msgstr "음소거됨"
+
+#: extension/lib/usual.js:15
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: extension/lib/usual.js:16
+msgid "Airplane mode"
+msgstr "비행기 모드"
+
+#: extension/lib/usual.js:17
+msgid "Bluetooth"
+msgstr "블루투스"
+
+#: extension/lib/usual.js:18
+msgid "Sound"
+msgstr "소리"
+
+#. GNOME's power modes, as GNOME's quick settings name them
+#: extension/lib/usual.js:21
+msgid "Power mode"
+msgstr "전원 모드"
+
+#. GNOME's power modes, as GNOME's quick settings name them
+#: extension/lib/usual.js:21
+msgid "Power Saver"
+msgstr "절전"
+
+#. GNOME's power modes, as GNOME's quick settings name them
+#: extension/lib/usual.js:21
+msgid "Balanced"
+msgstr "균형"
+
+#: extension/lib/usual.js:22
+msgid "Performance"
+msgstr "성능"
+
+#: extension/lib/usual.js:23
+msgid "Night Light"
+msgstr "야간 조명"
+
+#: extension/lib/usual.js:24
+msgid "Dark style"
+msgstr "어두운 스타일"
+
+#. a row in Now's "Not usual": {setting} (Night Light) is {state} (off) though the mode on, {mode} (Sleep), has it {wanted} (on)
+#: extension/lib/usual.js:66
+#, stage-format
+msgid "{setting} {state} · {mode} has it {wanted}"
+msgstr "{setting} {state} · {mode}에서는 {wanted}"
+
+#. a row in Now's "Not usual": {setting} (Night Light) is {state} (off) though the mode on, {mode} (Sleep), has it {wanted} (on)
+#: extension/lib/usual.js:66
+msgid "the mode"
+msgstr "현재 모드"
+
+#. a row in Now's "Not usual": {setting} (Wi-Fi) is {state} (off), and usually {wanted} (on)
+#: extension/lib/usual.js:68
+#, stage-format
+msgid "{setting} {state} · usually {wanted}"
+msgstr "{setting} {state} · 평소에는 {wanted}"
+
+#. Settings › About: a test build of Stage OS; {n} is its number, {date} when it was built, {commit} its git commit
+#: extension/lib/version.js:15
+#, stage-format
+msgid "Build {n} · {date} · {commit}"
+msgstr "빌드 {n} · {date} · {commit}"
+
+#: extension/lib/welcome.js:12 extension/takeover/welcome-card.js:44
+msgid "Welcome to Stage OS"
+msgstr "Stage OS에 오신 것을 환영합니다"
+
+#: extension/lib/welcome.js:13
+msgid "Your whole desktop as one world: your apps, your files and what Mantiq is working on, each in its own place. Zoom out to see everything, zoom in to work."
+msgstr "데스크톱 전체가 하나의 세계가 됩니다: 앱, 파일, Mantiq가 작업 중인 일이 각자의 자리에 있습니다. 축소하면 모든 것이 보이고, 확대하면 작업할 수 있습니다."
+
+#: extension/lib/welcome.js:14
+msgid "One bar for everything"
+msgstr "하나의 막대로 모든 것을"
+
+#: extension/lib/welcome.js:15
+msgid "Type to search apps, files and settings, or ask Mantiq. Your open apps sit beside it; right-click one to pin or close it. The time and Now are at its end."
+msgstr "입력해서 앱, 파일, 설정을 검색하거나 Mantiq에게 물어보세요. 열린 앱은 그 옆에 있습니다. 하나를 오른쪽 클릭하면 고정하거나 닫을 수 있습니다. 시간과 지금은 끝에 있습니다."
+
+#: extension/lib/welcome.js:16
+msgid "The world is home"
+msgstr "세계가 홈입니다"
+
+#: extension/lib/welcome.js:17
+msgid "Press Super to fly home. Running apps, Applications, Memory and Projects each have a place around it; scroll or pinch to move between them."
+msgstr "Super 키를 누르면 홈으로 날아갑니다. 실행 중인 앱, 프로그램, 기억, 프로젝트가 각각 그 주위에 자리를 차지합니다. 스크롤하거나 핀치해서 그 사이를 이동하세요."
+
+#: extension/lib/welcome.js:19
+msgid "Wi-Fi, sound, brightness, focus modes and notifications in one panel. Choose Work or Do not disturb when you need quiet."
+msgstr "Wi-Fi, 소리, 밝기, 집중 모드, 알림을 하나의 패널에서. 조용함이 필요할 때는 업무나 방해 금지를 선택하세요."
+
+#: extension/lib/welcome.js:20
+msgid "Mantiq, when you want it"
+msgstr "Mantiq, 원할 때"
+
+#: extension/lib/welcome.js:21
+msgid "Stage OS is free and works on its own. With a Mantiq key your assistant joins in: enter it in Settings › Mantiq."
+msgstr "Stage OS는 무료이며 단독으로 작동합니다. Mantiq 키가 있으면 어시스턴트가 함께합니다: 설정 › Mantiq에서 입력하세요."
+
+#: extension/lib/welcome.js:22
+msgid "GNOME is one switch away"
+msgstr "GNOME은 스위치 하나 거리"
+
+#: extension/lib/welcome.js:23
+msgid "Turn Stage OS off in Extensions and GNOME comes back exactly as it was, at once. Turn it on again whenever you like."
+msgstr "확장에서 Stage OS를 끄면 GNOME이 즉시 원래 그대로 돌아옵니다. 언제든 다시 켤 수 있습니다."
+
+#: extension/lib/welcome.js:29
+msgid "Drives, as an icon"
+msgstr "드라이브를 아이콘으로"
+
+#: extension/lib/welcome.js:30
+msgid "A drive now shows as one icon in the bar, without its long name. Click it for the Drives panel: open a drive in Files, or eject it safely."
+msgstr "이제 드라이브가 긴 이름 없이 막대에 아이콘 하나로 표시됩니다. 클릭하면 드라이브 패널이 열립니다: 파일에서 드라이브를 열거나 안전하게 꺼내세요."
+
+#: extension/lib/welcome.js:31
+msgid "Stage OS speaks your language"
+msgstr "Stage OS가 여러분의 언어로"
+
+#: extension/lib/welcome.js:32
+msgid "Stage OS follows GNOME’s language: 95 languages, with dates and day names to match. Urdu, Arabic, Persian and Hebrew turn the layout right to left."
+msgstr "Stage OS는 GNOME의 언어를 따릅니다: 95개 언어와 그에 맞는 날짜 및 요일 이름. 우르두어, 아랍어, 페르시아어, 히브리어에서는 배치가 오른쪽에서 왼쪽으로 바뀝니다."
+
+#: extension/lib/welcome.js:33
+msgid "Every window, at a glance"
+msgstr "모든 창을 한눈에"
+
+#: extension/lib/welcome.js:34
+msgid "Rest the pointer on an app with several windows to see them all; click the one you want. Right-click an app to pin it, unpin it or close its windows."
+msgstr "창이 여러 개인 앱에 포인터를 올려 두면 모두 볼 수 있습니다. 원하는 창을 클릭하세요. 앱을 오른쪽 클릭하면 고정, 고정 해제 또는 창 닫기를 할 수 있습니다."
+
+#: extension/lib/welcome.js:35
+msgid "Mantiq updates, one after another"
+msgstr "Mantiq 업데이트를 연이어"
+
+#: extension/lib/welcome.js:36
+msgid "After a Mantiq update, Settings offers the next one straight away, without logging out."
+msgstr "Mantiq를 업데이트한 뒤 설정에서 로그아웃 없이 바로 다음 업데이트를 제안합니다."
+
+#: extension/lib/windows.js:24
+#, stage-format
+msgid "Snap group · {n} window"
+msgid_plural "Snap group · {n} windows"
+msgstr[0] "스냅 그룹 · 창 {n}개"
+
+#. a snap layout (Super+Z): two windows side by side
+#: extension/lib/windows.js:51
+msgid "Halves"
+msgstr "절반씩"
+
+#. a snap layout (Super+Z): two windows side by side
+#: extension/lib/windows.js:51 extension/lib/windows.js:60
+msgid "left half"
+msgstr "왼쪽 절반"
+
+#. a snap layout (Super+Z): two windows side by side
+#: extension/lib/windows.js:51
+msgid "right half"
+msgstr "오른쪽 절반"
+
+#. a snap layout (Super+Z): one window two thirds wide, another one third
+#: extension/lib/windows.js:53
+msgid "Two thirds and one third"
+msgstr "3분의 2와 3분의 1"
+
+#: extension/lib/windows.js:54
+msgid "left two thirds"
+msgstr "왼쪽 3분의 2"
+
+#: extension/lib/windows.js:54 extension/lib/windows.js:57
+msgid "right third"
+msgstr "오른쪽 3분의 1"
+
+#. a snap layout (Super+Z): three windows side by side
+#: extension/lib/windows.js:56
+msgid "Thirds"
+msgstr "3등분"
+
+#: extension/lib/windows.js:57
+msgid "left third"
+msgstr "왼쪽 3분의 1"
+
+#: extension/lib/windows.js:57
+msgid "middle third"
+msgstr "가운데 3분의 1"
+
+#. a snap layout (Super+Z): one big window on the left, two stacked on the right
+#: extension/lib/windows.js:59
+msgid "One big, two stacked"
+msgstr "큰 창 하나, 쌓인 창 둘"
+
+#: extension/lib/windows.js:60 extension/lib/windows.js:63
+msgid "top right"
+msgstr "오른쪽 위"
+
+#: extension/lib/windows.js:60 extension/lib/windows.js:63
+msgid "bottom right"
+msgstr "오른쪽 아래"
+
+#. a snap layout (Super+Z): four windows, one in each corner
+#: extension/lib/windows.js:62
+msgid "Quarters"
+msgstr "4등분"
+
+#: extension/lib/windows.js:63
+msgid "top left"
+msgstr "왼쪽 위"
+
+#: extension/lib/windows.js:63
+msgid "bottom left"
+msgstr "왼쪽 아래"
+
+#. a snap zone's name: {layout} is the layout (Halves, Thirds, …), {zone} where in it (left half, top right, …)
+#: extension/lib/windows.js:86
+#, stage-format
+msgid "{layout}: {zone}"
+msgstr "{layout}: {zone}"
+
+#: extension/now/apps-volume.js:27
+msgid "APPS PLAYING SOUND"
+msgstr "소리를 내는 앱"
+
+#. an app's own volume slider in Now, {app} its name
+#: extension/now/apps-volume.js:106
+#, stage-format
+msgid "{app} volume"
+msgstr "{app} 음량"
+
+#. an app's mute button in Now, {app} its name
+#: extension/now/apps-volume.js:110
+#, stage-format
+msgid "Mute {app}"
+msgstr "{app} 음소거"
+
+#. the top line of Mantiq's amber banner when it needs the user (Mantiq is a name: keep it)
+#: extension/now/banner.js:62 extension/now/banner.js:258
+msgid "Notification"
+msgstr "알림"
+
+#. the top line of Mantiq's amber banner when it needs the user (Mantiq is a name: keep it)
+#: extension/now/banner.js:258
+msgid "Mantiq · needs you"
+msgstr "Mantiq · 확인 필요"
+
+#. on the banner: {n} more notifications from the same app are folded into it
+#: extension/now/banner.js:288 extension/now/now.js:901 extension/now/now.js:929
+#, stage-format
+msgid "+{n} more"
+msgid_plural "+{n} more"
+msgstr[0] "+{n}개 더"
+
+#: extension/now/banner.js:290
+#, stage-format
+msgid "{n} more from {app}: open the list"
+msgid_plural "{n} more from {app}: open the list"
+msgstr[0] "{app}에서 {n}개 더: 목록 열기"
+
+#: extension/now/banner.js:291
+#, stage-format
+msgid "{n} more from this app: open the list"
+msgid_plural "{n} more from this app: open the list"
+msgstr[0] "이 앱에서 {n}개 더: 목록 열기"
+
+#. on the banner: this is the first of {total} notifications waiting their turn
+#: extension/now/banner.js:295
+#, stage-format
+msgid "1 of {total}"
+msgstr "1/{total}"
+
+#: extension/now/calendar.js:40 extension/now/calendar.js:46 extension/now/calendar.js:58
+msgid "Calendar"
+msgstr "캘린더"
+
+#: extension/now/calendar.js:78
+msgid "Previous month"
+msgstr "이전 달"
+
+#: extension/now/calendar.js:81
+msgid "Next month"
+msgstr "다음 달"
+
+#. the caption over tomorrow's events in the calendar, in capitals where the language has them
+#: extension/now/calendar.js:96
+msgid "TOMORROW"
+msgstr "내일"
+
+#: extension/now/calendar.js:102
+msgid "Add Google, Microsoft or Nextcloud in Online Accounts, and their events show here."
+msgstr "온라인 계정에서 Google, Microsoft, Nextcloud를 추가하면 일정이 여기에 표시됩니다."
+
+#. the button that opens GNOME Settings' Online Accounts (GNOME's own name for it)
+#: extension/now/calendar.js:113
+msgid "Online Accounts"
+msgstr "온라인 계정"
+
+#. the month's button over the calendar (a click goes back to today); {month} is like December
+#: extension/now/calendar.js:183
+#, stage-format
+msgid "{month}: back to today"
+msgstr "{month}: 오늘로 돌아가기"
+
+#. a day in the calendar's month, {day} like Tuesday 22 December
+#: extension/now/calendar.js:197
+#, stage-format
+msgid "{day}, has events"
+msgstr "{day}, 일정 있음"
+
+#: extension/now/calendar.js:217
+msgid "Nothing on the calendar"
+msgstr "캘린더에 일정 없음"
+
+#. an event in the calendar's list that is happening at this moment: {time}, {event} (its title)
+#: extension/now/calendar.js:231
+#, stage-format
+msgid "{time}, {event}, now"
+msgstr "{time}, {event}, 진행 중"
+
+#. beside an event in the calendar that is happening at this moment
+#: extension/now/calendar.js:240
+msgctxt "event"
+msgid "now"
+msgstr "진행 중"
+
+#: extension/now/devices.js:24
+msgid "Brightness unavailable: this display does not expose a brightness control"
+msgstr "밝기 사용 불가: 이 디스플레이는 밝기 조절을 제공하지 않습니다"
+
+#: extension/now/devices.js:29
+msgid "Brightness unavailable"
+msgstr "밝기 사용 불가"
+
+#. the back button over a quick setting's menu in Now (back to Now's Device section)
+#: extension/now/devices.js:140
+msgid "Device"
+msgstr "장치"
+
+#: extension/now/devices.js:142
+msgid "Back to device controls"
+msgstr "장치 제어로 돌아가기"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Microphone in use"
+msgstr "마이크 사용 중"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Camera in use"
+msgstr "카메라 사용 중"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Location in use"
+msgstr "위치 사용 중"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Screen"
+msgstr "화면"
+
+#. a media player's buttons in Now: the previous track, play, the next track
+#: extension/now/media.js:86
+msgctxt "media"
+msgid "Previous"
+msgstr "이전"
+
+#: extension/now/media.js:87 extension/now/media.js:122
+msgid "Play"
+msgstr "재생"
+
+#: extension/now/media.js:89
+msgctxt "media"
+msgid "Next"
+msgstr "다음"
+
+#. a media player's line in Now when it names no track and no app
+#: extension/now/media.js:118
+msgid "Playing"
+msgstr "재생 중"
+
+#: extension/now/media.js:122
+msgid "Pause"
+msgstr "일시 정지"
+
+#. the bell on the bar, read out: {n} notifications not yet seen
+#: extension/now/notifications.js:73
+#, stage-format
+msgid "Notifications, {n} new"
+msgid_plural "Notifications, {n} new"
+msgstr[0] "알림, 새 알림 {n}개"
+
+#: extension/now/notifications.js:98 extension/now/notifications.js:108
+msgid "Search notifications"
+msgstr "알림 검색"
+
+#: extension/now/notifications.js:103
+msgid "Close notifications"
+msgstr "알림 닫기"
+
+#: extension/now/notifications.js:112
+msgid "Do Not Disturb is on · banners wait here, urgent ones still come"
+msgstr "방해 금지 켜짐 · 배너는 여기서 기다리고, 급한 알림은 그대로 옵니다"
+
+#: extension/now/notifications.js:131
+msgid "All caught up"
+msgstr "모두 확인했습니다"
+
+#: extension/now/notifications.js:132
+msgid "New notifications will show up here."
+msgstr "새 알림이 여기에 표시됩니다."
+
+#: extension/now/notifications.js:137
+msgid "Mark all as read"
+msgstr "모두 읽음으로 표시"
+
+#: extension/now/notifications.js:139
+msgid "Clear all"
+msgstr "모두 지우기"
+
+#. beside the Notifications panel's title: {n} not yet seen
+#: extension/now/notifications.js:276
+#, stage-format
+msgid "{n} new"
+msgid_plural "{n} new"
+msgstr[0] "새 알림 {n}개"
+
+#. a section's heading in the Notifications panel, read out: {section} (Today), {n} notifications in it, and what a click does
+#: extension/now/notifications.js:307
+#, stage-format
+msgid "{section}, {n}, fold"
+msgstr "{section}, {n}, 접기"
+
+#. a section's heading in the Notifications panel, read out: {section} (Today), {n} notifications in it, and what a click does
+#: extension/now/notifications.js:307
+#, stage-format
+msgid "{section}, {n}, unfold"
+msgstr "{section}, {n}, 펼치기"
+
+#. the close button on a row of {n} notifications from {app}, or on one ({name}: its title)
+#: extension/now/notifications.js:357
+#, stage-format
+msgid "Dismiss the {n} notification from {app}"
+msgid_plural "Dismiss the {n} notifications from {app}"
+msgstr[0] "{app}의 알림 {n}개 닫기"
+
+#: extension/now/notifications.js:358
+#, stage-format
+msgid "Dismiss {name}"
+msgstr "{name} 닫기"
+
+#: extension/now/now.js:69
+msgid "Now: controls and modes"
+msgstr "지금: 제어와 모드"
+
+#: extension/now/now.js:118
+msgid "Close Now"
+msgstr "지금 패널 닫기"
+
+#. section captions in Now, in capitals where the language has them
+#: extension/now/now.js:125
+msgid "HAPPENING NOW"
+msgstr "진행 중"
+
+#. a section caption in Now (the focus mode: Normal, Do not disturb, Work, …)
+#: extension/now/now.js:140
+msgid "MODE"
+msgstr "모드"
+
+#. a section caption in Now (sound, brightness, Wi-Fi, Bluetooth: this computer's controls)
+#: extension/now/now.js:144
+msgid "DEVICE"
+msgstr "장치"
+
+#. the focus modes, on chips in Now
+#: extension/now/now.js:192
+msgid "Do not disturb"
+msgstr "방해 금지"
+
+#. a mode's chip in Now, read out: {mode} (Work) and what it does, {description}
+#: extension/now/now.js:197
+#, stage-format
+msgid "Mode: {mode}. {description}"
+msgstr "모드: {mode}. {description}"
+
+#. the chip after the modes in Now that shows them all (then Less folds them)
+#: extension/now/now.js:208 extension/now/now.js:234
+msgid "More"
+msgstr "더 보기"
+
+#: extension/now/now.js:209 extension/now/now.js:241
+msgid "More modes"
+msgstr "모드 더 보기"
+
+#: extension/now/now.js:241
+msgid "Fewer modes"
+msgstr "모드 적게 보기"
+
+#: extension/now/now.js:318
+msgid "Stage OS Settings"
+msgstr "Stage OS 설정"
+
+#. over Now's day strip: today's whole-day events, {events} their titles
+#: extension/now/now.js:871
+#, stage-format
+msgid "All day: {events}"
+msgstr "종일: {events}"
+
+#. over Now's day strip: today's whole-day events, {events} their titles
+#: extension/now/now.js:871
+msgid "Nothing on the calendar today"
+msgstr "오늘 캘린더에 일정 없음"
+
+#. a dot on Now's day strip: {n} notifications came in the hour {hour} (like 09)
+#: extension/now/now.js:891
+#, stage-format
+msgid "{n} notification at {hour}"
+msgid_plural "{n} notifications at {hour}"
+msgstr[0] "{hour}시 알림 {n}개"
+
+#. a download's size in megabytes, e.g. "12.5 MB"
+#: extension/now/update-bar.js:28
+#, stage-format
+msgid "{size} MB"
+msgstr "{size} MB"
+
+#: extension/now/update-bar.js:40
+msgid "Stage OS update"
+msgstr "Stage OS 업데이트"
+
+#. a button on the update bar; it lists what is new in the newer Stage OS
+#: extension/now/update-bar.js:69
+msgid "What's new"
+msgstr "새로운 기능"
+
+#. a button on the update bar; it lists what is new in the newer Stage OS
+#: extension/now/update-bar.js:69
+msgid "What's new in this Stage OS"
+msgstr "이 Stage OS의 새로운 기능"
+
+#. a button on the update bar; it downloads the newer Stage OS
+#: extension/now/update-bar.js:71 extension/world/settings-panel.js:1617 extension/world/settings-panel.js:1649 extension/world/settings-panel.js:1671 extension/world/world.js:1192
+msgid "Download"
+msgstr "다운로드"
+
+#. a button on the update bar; it downloads the newer Stage OS
+#: extension/now/update-bar.js:71
+msgid "Download the new Stage OS"
+msgstr "새 Stage OS 다운로드"
+
+#. a button on the update bar; it stops the download
+#: extension/now/update-bar.js:73 extension/world/settings-panel.js:840 extension/world/settings-panel.js:840 extension/world/settings-panel.js:1393
+msgid "Cancel"
+msgstr "취소"
+
+#. a button on the update bar; it stops the download
+#: extension/now/update-bar.js:73
+msgid "Cancel the download"
+msgstr "다운로드 취소"
+
+#. a button on the update bar; it opens the downloaded file to install it
+#: extension/now/update-bar.js:75
+msgid "Open the downloaded Stage OS to install it"
+msgstr "다운로드한 Stage OS를 열어 설치"
+
+#: extension/now/update-bar.js:79 extension/world/settings-panel.js:480 extension/world/settings-panel.js:1583
+msgid "Try again"
+msgstr "다시 시도"
+
+#: extension/now/update-bar.js:79
+msgid "Download the new Stage OS again"
+msgstr "새 Stage OS 다시 다운로드"
+
+#: extension/now/update-bar.js:80
+msgid "Fold the update bar"
+msgstr "업데이트 바 접기"
+
+#: extension/now/update-bar.js:89
+msgid "A new Stage OS is ready: open the update bar"
+msgstr "새 Stage OS가 준비되었습니다: 업데이트 바 열기"
+
+#: extension/now/update-bar.js:140
+#, stage-format
+msgid "What's new in Stage OS {version}"
+msgstr "Stage OS {version}의 새로운 기능"
+
+#: extension/now/update-bar.js:173
+#, stage-format
+msgid "Stage OS {version} is ready"
+msgstr "Stage OS {version} 준비됨"
+
+#: extension/now/update-bar.js:190
+#, stage-format
+msgid "Downloading… {got} of {total}"
+msgstr "다운로드 중… {got} / {total}"
+
+#: extension/now/update-bar.js:191
+#, stage-format
+msgid "Downloading… {got}"
+msgstr "다운로드 중… {got}"
+
+#: extension/now/update-bar.js:195
+msgid "Downloaded. Open it to install, then log out and back in."
+msgstr "다운로드했습니다. 열어서 설치한 뒤 로그아웃했다가 다시 로그인하세요."
+
+#: extension/now/update-bar.js:197
+msgid "The download did not finish. Try again."
+msgstr "다운로드가 끝나지 않았습니다. 다시 시도하세요."
+
+#: extension/now/update-bar.js:200
+msgid "A newer Stage OS is ready to download."
+msgstr "새 Stage OS를 다운로드할 수 있습니다."
+
+#. a section caption in Now: the switches that are not as the user usually has them
+#: extension/now/usual.js:86
+msgid "NOT USUAL"
+msgstr "평소와 다름"
+
+#: extension/now/usual.js:88
+msgid "Everything as usual."
+msgstr "모두 평소와 같습니다."
+
+#. a button in Now's "Not usual": puts the switch back as usual
+#: extension/now/usual.js:131
+msgid "Set back"
+msgstr "되돌리기"
+
+#. {setting} like Wi-Fi, {state} like on
+#: extension/now/usual.js:133
+#, stage-format
+msgid "Set {setting} back to {state}"
+msgstr "{setting}을(를) {state}(으)로 되돌리기"
+
+#. a button in Now's "Not usual": what the switch is now becomes the usual
+#: extension/now/usual.js:139
+msgid "Keep as usual"
+msgstr "평소 설정으로 유지"
+
+#. {setting} like Wi-Fi, {state} like off
+#: extension/now/usual.js:141
+#, stage-format
+msgid "Keep {setting} {state} as usual"
+msgstr "{setting} {state} 상태를 평소 설정으로 유지"
+
+#. the title of the file chooser that picks a file to send to Mantiq
+#: extension/stage/attach.js:93
+msgid "Attach for Mantiq"
+msgstr "Mantiq에게 첨부"
+
+#. Mantiq's install was stopped by the user
+#: extension/stage/installer.js:55 extension/stage/installer.js:285
+msgid "Stopped."
+msgstr "중지했습니다."
+
+#. Mantiq's install was stopped by the user
+#: extension/stage/installer.js:55
+msgid "The shop is not reached. Check the internet connection and try again."
+msgstr "상점에 연결할 수 없습니다. 인터넷 연결을 확인하고 다시 시도하세요."
+
+#: extension/stage/installer.js:62
+msgid "The shop's answer could not be used (no signature, or not as expected). Nothing was installed."
+msgstr "상점의 응답을 사용할 수 없습니다(서명이 없거나 예상과 다름). 아무것도 설치하지 않았습니다."
+
+#: extension/stage/installer.js:68
+msgid "The shop address in Stage OS's settings is not allowed."
+msgstr "Stage OS 설정의 상점 주소는 허용되지 않습니다."
+
+#: extension/stage/installer.js:80
+msgid "Checking the key…"
+msgstr "키 확인 중…"
+
+#: extension/stage/installer.js:85
+#, stage-format
+msgid "Mantiq {version} is ready to install ({mb} MB)."
+msgstr "Mantiq {version}을(를) 설치할 준비가 되었습니다({mb} MB)."
+
+#: extension/stage/installer.js:86
+#, stage-format
+msgid "Mantiq is ready to install ({mb} MB)."
+msgstr "Mantiq를 설치할 준비가 되었습니다({mb} MB)."
+
+#: extension/stage/installer.js:90
+msgid "The key could not be checked. Try again."
+msgstr "키를 확인할 수 없습니다. 다시 시도하세요."
+
+#: extension/stage/installer.js:120
+msgid "Asking the shop for Mantiq…"
+msgstr "상점에 Mantiq를 요청하는 중…"
+
+#: extension/stage/installer.js:123
+msgid "Mantiq is on."
+msgstr "Mantiq가 켜졌습니다."
+
+#: extension/stage/installer.js:123
+msgid "Mantiq is installed but has not answered yet. It may need a moment, or a log out and in."
+msgstr "Mantiq를 설치했지만 아직 응답이 없습니다. 잠시 기다리거나 로그아웃했다가 다시 로그인해야 할 수 있습니다."
+
+#: extension/stage/installer.js:132
+msgid "Asking Mantiq for the update…"
+msgstr "Mantiq에 업데이트를 요청하는 중…"
+
+#: extension/stage/installer.js:137
+msgid "Mantiq could not get the update from the shop. Try again later."
+msgstr "Mantiq가 상점에서 업데이트를 받지 못했습니다. 나중에 다시 시도하세요."
+
+#: extension/stage/installer.js:140
+msgid "The update could not be used (no signature, or not as expected). Nothing was changed."
+msgstr "업데이트를 사용할 수 없습니다(서명이 없거나 예상과 다름). 아무것도 바꾸지 않았습니다."
+
+#: extension/stage/installer.js:143
+msgid "Mantiq is updated."
+msgstr "Mantiq를 업데이트했습니다."
+
+#: extension/stage/installer.js:143
+msgid "Mantiq is updated but has not answered yet. It may need a moment."
+msgstr "Mantiq를 업데이트했지만 아직 응답이 없습니다. 잠시 기다려야 할 수 있습니다."
+
+#: extension/stage/installer.js:163
+msgid "Unpacking…"
+msgstr "압축 푸는 중…"
+
+#: extension/stage/installer.js:165
+msgid "The package is not as expected: nothing was installed."
+msgstr "패키지가 예상과 다릅니다: 아무것도 설치하지 않았습니다."
+
+#: extension/stage/installer.js:173
+msgid "Mantiq is updated. Starting it…"
+msgstr "Mantiq를 업데이트했습니다. 시작하는 중…"
+
+#: extension/stage/installer.js:173
+msgid "Mantiq is installed. Starting it…"
+msgstr "Mantiq를 설치했습니다. 시작하는 중…"
+
+#: extension/stage/installer.js:175
+#, stage-format
+msgid "Mantiq is updated to {version}."
+msgstr "Mantiq를 {version}(으)로 업데이트했습니다."
+
+#: extension/stage/installer.js:181
+msgid "The update stopped. Try again."
+msgstr "업데이트가 중단되었습니다. 다시 시도하세요."
+
+#: extension/stage/installer.js:181
+msgid "The install stopped. Nothing more was changed. Try again."
+msgstr "설치가 중단되었습니다. 더 이상 바뀐 것은 없습니다. 다시 시도하세요."
+
+#: extension/stage/installer.js:193
+#, stage-format
+msgid "Downloading Mantiq {version}…"
+msgstr "Mantiq {version} 다운로드 중…"
+
+#: extension/stage/installer.js:193
+msgid "Downloading Mantiq…"
+msgstr "Mantiq 다운로드 중…"
+
+#: extension/stage/installer.js:199
+msgid "The download did not start. Try again."
+msgstr "다운로드가 시작되지 않았습니다. 다시 시도하세요."
+
+#: extension/stage/installer.js:202
+msgid "The download link ran out. Try again."
+msgstr "다운로드 링크가 만료되었습니다. 다시 시도하세요."
+
+#: extension/stage/installer.js:202
+#, stage-format
+msgid "The download did not start (HTTP {status}). Try again."
+msgstr "다운로드가 시작되지 않았습니다(HTTP {status}). 다시 시도하세요."
+
+#: extension/stage/installer.js:212
+msgid "The download is bigger than the shop said: nothing was installed."
+msgstr "다운로드가 상점에서 알려 준 크기보다 큽니다: 아무것도 설치하지 않았습니다."
+
+#: extension/stage/installer.js:218
+#, stage-format
+msgid "Downloading Mantiq… {pct}%"
+msgstr "Mantiq 다운로드 중… {pct}%"
+
+#: extension/stage/installer.js:225
+msgid "Checking the download…"
+msgstr "다운로드 확인 중…"
+
+#: extension/stage/installer.js:227
+msgid "The download did not match its checksum: nothing was installed. Try again."
+msgstr "다운로드가 체크섬과 일치하지 않습니다: 아무것도 설치하지 않았습니다. 다시 시도하세요."
+
+#: extension/stage/installer.js:233
+msgid "Checking Mantiq's signature…"
+msgstr "Mantiq 서명 확인 중…"
+
+#: extension/stage/installer.js:237
+msgid "Stage OS has no key to check Mantiq's signature: nothing was installed."
+msgstr "Stage OS에 Mantiq 서명을 확인할 키가 없습니다: 아무것도 설치하지 않았습니다."
+
+#: extension/stage/installer.js:247
+msgid "Mantiq's signature did not check out: nothing was installed."
+msgstr "Mantiq 서명이 올바르지 않습니다: 아무것도 설치하지 않았습니다."
+
+#: extension/stage/installer.js:252
+msgid "The package has no installer: nothing was installed."
+msgstr "패키지에 설치 프로그램이 없습니다: 아무것도 설치하지 않았습니다."
+
+#: extension/stage/installer.js:253 extension/stage/installer.js:276
+msgid "Installing Mantiq…"
+msgstr "Mantiq 설치 중…"
+
+#: extension/stage/installer.js:274
+msgid "Mantiq's installer stopped."
+msgstr "Mantiq 설치 프로그램이 멈췄습니다."
+
+#: extension/stage/installer.js:285
+msgid "Mantiq's installer stopped before the end. Try again."
+msgstr "Mantiq 설치 프로그램이 끝나기 전에 멈췄습니다. 다시 시도하세요."
+
+#: extension/stage/stage-update.js:80
+msgid "The shop did not answer. Try again later."
+msgstr "상점이 응답하지 않았습니다. 나중에 다시 시도하세요."
+
+#: extension/stage/stage-update.js:84
+msgid "The shop's answer could not be read. Try again later."
+msgstr "상점의 응답을 읽을 수 없습니다. 나중에 다시 시도하세요."
+
+#: extension/stage/stage-update.js:87
+#, stage-format
+msgid "Stage OS {version} is the newest."
+msgstr "Stage OS {version}이(가) 최신 버전입니다."
+
+#: extension/stage/stage-update.js:91 extension/stage/stage-update.js:166
+msgid "The shop is not reached. Check the internet connection."
+msgstr "상점에 연결할 수 없습니다. 인터넷 연결을 확인하세요."
+
+#: extension/stage/stage-update.js:141
+msgid "The shop did not give the file. Try again later."
+msgstr "상점이 파일을 주지 않았습니다. 나중에 다시 시도하세요."
+
+#: extension/stage/stage-update.js:158
+msgid "The download was damaged. Try again."
+msgstr "다운로드한 파일이 손상되었습니다. 다시 시도하세요."
+
+#. the system monitor's rows: the processor (CPU), the memory, the disk and the network
+#: extension/sysmon.js:240 extension/sysmon.js:290
+msgid "CPU"
+msgstr "CPU"
+
+#: extension/sysmon.js:244
+msgid "Disk"
+msgstr "디스크"
+
+#. the system monitor's network row; Net is its short form on a small card
+#: extension/sysmon.js:248
+msgid "Net"
+msgstr "네트워크"
+
+#. the system monitor's network row; Net is its short form on a small card
+#: extension/sysmon.js:248
+msgid "Network"
+msgstr "네트워크"
+
+#. the system monitor's ring on the bar: the memory in use (RAM)
+#: extension/sysmon.js:292
+msgid "RAM"
+msgstr "RAM"
+
+#. the system monitor on the bar, for screen readers; {cpu} and {memory} are percentages
+#: extension/sysmon.js:314
+#, stage-format
+msgid "System: CPU {cpu}%, memory {memory}%. Open for details"
+msgstr "시스템: CPU {cpu}%, 메모리 {memory}%. 자세히 보려면 여세요"
+
+#: extension/takeover/displays.js:43
+msgid "Open apps on this display, or Applications"
+msgstr "이 디스플레이의 열린 앱 또는 프로그램"
+
+#: extension/takeover/items.js:62
+msgid "Stage: Applications"
+msgstr "Stage: 프로그램"
+
+#. on an app's menu in the bar: closes all its {n} windows here (one window says "Close window")
+#: extension/takeover/items.js:236 extension/takeover/previews.js:155 extension/world/tile.js:59
+msgid "Close window"
+msgstr "창 닫기"
+
+#. on an app's menu in the bar: closes all its {n} windows here (one window says "Close window")
+#: extension/takeover/items.js:236
+#, stage-format
+msgid "Close {n} window"
+msgid_plural "Close {n} windows"
+msgstr[0] "창 {n}개 닫기"
+
+#: extension/takeover/items.js:301
+msgid "Search apps, files, settings, or ask Mantiq"
+msgstr "앱, 파일, 설정 검색 또는 Mantiq에게 묻기"
+
+#: extension/takeover/items.js:304
+msgid "Search apps, files, settings"
+msgstr "앱, 파일, 설정 검색"
+
+#: extension/takeover/items.js:331 extension/takeover/items.js:344
+msgid "Ask Mantiq, or search apps, files and settings; or just start typing"
+msgstr "Mantiq에게 묻거나 앱, 파일, 설정 검색, 또는 그냥 입력을 시작하세요"
+
+#: extension/takeover/items.js:344
+msgid "Search apps, files and settings"
+msgstr "앱, 파일, 설정 검색"
+
+#: extension/takeover/previews.js:105
+#, stage-format
+msgid "Windows of {app}"
+msgstr "{app} 창"
+
+#: extension/takeover/split-bar.js:128
+msgid "Super: Stage home; double click for Applications"
+msgstr "Super: Stage 홈, 두 번 클릭하면 프로그램"
+
+#: extension/takeover/split-bar.js:230 extension/takeover/split-bar.js:259
+msgid "Other extensions"
+msgstr "다른 확장"
+
+#: extension/takeover/split-bar.js:255
+#, stage-format
+msgid "Other extensions: {n}"
+msgstr "다른 확장: {n}"
+
+#: extension/takeover/split-bar.js:292
+#, stage-format
+msgid "Unpin {name} from the bar"
+msgstr "바에서 {name} 고정 해제"
+
+#: extension/takeover/split-bar.js:292
+#, stage-format
+msgid "Pin {name} to the bar"
+msgstr "바에 {name} 고정"
+
+#: extension/takeover/split-bar.js:339
+#, stage-format
+msgid "{n} pinned to the bar: unpin one to pin another"
+msgid_plural "{n} pinned to the bar: unpin one to pin another"
+msgstr[0] "바에 {n}개 고정됨: 다른 앱을 고정하려면 하나를 해제하세요"
+
+#: extension/takeover/split-bar.js:340
+#, stage-format
+msgid "Pin up to {n} to sit in the bar"
+msgid_plural "Pin up to {n} to sit in the bar"
+msgstr[0] "바에 최대 {n}개까지 고정할 수 있습니다"
+
+#: extension/takeover/welcome-card.js:44
+#, stage-format
+msgid "What’s new in Stage OS {version}"
+msgstr "Stage OS {version}의 새로운 기능"
+
+#. the welcome or what's-new card: the previous slide
+#: extension/takeover/welcome-card.js:68
+msgid "Back"
+msgstr "뒤로"
+
+#. over the welcome card's picture: which slide this is ("Welcome · 2 of 6"), in capitals as shown
+#: extension/takeover/welcome-card.js:112
+#, stage-format
+msgid "Welcome · {n} of {total}"
+msgstr "환영합니다 · {n}/{total}"
+
+#. over the what's-new card's picture ("What's new in 1.2.30 · 2 of 4"), in capitals as shown
+#: extension/takeover/welcome-card.js:114
+#, stage-format
+msgid "What’s new in {version} · {n} of {total}"
+msgstr "{version}의 새로운 기능 · {n}/{total}"
+
+#. the welcome card's last button (after the first install, after an update): it closes the card for good
+#: extension/takeover/welcome-card.js:121
+msgid "Start using Stage OS"
+msgstr "Stage OS 사용 시작"
+
+#. the welcome card's last button (after the first install, after an update): it closes the card for good
+#: extension/takeover/welcome-card.js:121
+msgid "Finish"
+msgstr "마침"
+
+#. the welcome card's button to the next slide
+#: extension/takeover/welcome-card.js:123
+msgctxt "button"
+msgid "Next"
+msgstr "다음"
+
+#. clipboard-history is the setting's name: keep it as it is
+#: extension/tools/tools.js:118
+msgid "Clipboard history is off (the setting clipboard-history)"
+msgstr "클립보드 기록이 꺼져 있습니다(clipboard-history 설정)"
+
+#: extension/tools/tools.js:121
+msgid "Nothing copied has those words"
+msgstr "그 단어가 들어간 복사 항목이 없습니다"
+
+#: extension/tools/tools.js:121
+msgid "Nothing copied yet. Copy something and it shows here"
+msgstr "아직 복사한 항목이 없습니다. 무언가를 복사하면 여기에 표시됩니다"
+
+#: extension/tools/tools.js:175
+msgid "No emoji by that name"
+msgstr "그 이름의 이모지가 없습니다"
+
+#: extension/tools/tools.js:175
+#, stage-format
+msgid "No emoji list on this computer ({file})"
+msgstr "이 컴퓨터에 이모지 목록이 없습니다({file})"
+
+#: extension/tools/tools.js:189
+msgid "Smileys and people"
+msgstr "스마일리 및 사람"
+
+#: extension/tools/tools.js:230
+msgid "No keys with those words"
+msgstr "그 단어가 들어간 키가 없습니다"
+
+#: extension/tools/tools.js:256
+msgid "Clipboard"
+msgstr "클립보드"
+
+#: extension/tools/tools.js:256
+msgid "Search what you copied"
+msgstr "복사한 항목 검색"
+
+#. the clipboard history's hint: the keys and what they do (Ctrl+P pins the chosen copy)
+#: extension/tools/tools.js:258
+msgid "Enter pastes · Ctrl+P pins · Delete forgets · Esc closes"
+msgstr "Enter 붙여넣기 · Ctrl+P 고정 · Delete 지우기 · Esc 닫기"
+
+#. the emoji picker's search field; emoji are found by their English names (Unicode's)
+#: extension/tools/tools.js:262
+msgid "Search emoji: heart, thumbs up, moon"
+msgstr "이모지 검색(영어 이름): heart, thumbs up, moon"
+
+#. the keys sheet: a list of the keyboard shortcuts
+#: extension/tools/tools.js:265
+msgid "Keys"
+msgstr "키"
+
+#. the keys sheet: a list of the keyboard shortcuts
+#: extension/tools/tools.js:265
+msgid "Search the keys"
+msgstr "키 검색"
+
+#. Settings → Keyboard is GNOME Settings' Keyboard page: use GNOME's own words for it
+#: extension/tools/tools.js:267
+msgid "The keys as they are set now; change GNOME's in Settings → Keyboard"
+msgstr "현재 설정된 키입니다. GNOME 키는 설정 → 키보드에서 바꾸세요"
+
+#. the names of Stage OS's player window (a video) and of its viewer window (documents, pictures)
+#: extension/viewer/app.js:51 extension/viewer/app.js:54 extension/viewer/app.js:129 extension/windows/application-places.js:32
+msgid "Now playing"
+msgstr "지금 재생 중"
+
+#. the names of Stage OS's player window (a video) and of its viewer window (documents, pictures)
+#: extension/viewer/app.js:51 extension/viewer/app.js:54
+msgid "Stage viewer"
+msgstr "Stage 뷰어"
+
+#. the player window's title; {title} is the video's title
+#: extension/viewer/app.js:129
+#, stage-format
+msgid "Now playing · {title}"
+msgstr "지금 재생 중 · {title}"
+
+#: extension/windows/magnetic.js:234
+msgid "The tiles are still arranging."
+msgstr "타일을 아직 배치하는 중입니다."
+
+#: extension/windows/magnetic.js:236
+msgid "No room for more tiles."
+msgstr "타일을 더 놓을 공간이 없습니다."
+
+#: extension/windows/magnetic.js:237
+msgid "One of those windows is no longer available."
+msgstr "그 창 중 하나를 더 이상 사용할 수 없습니다."
+
+#: extension/windows/magnetic.js:238
+msgid "Separate this window before attaching it elsewhere."
+msgstr "다른 곳에 붙이기 전에 이 창을 분리하세요."
+
+#: extension/windows/magnetic.js:261
+msgid "The drag was canceled."
+msgstr "끌기를 취소했습니다."
+
+#: extension/windows/magnetic.js:265
+msgid "These apps need more room to tile together."
+msgstr "이 앱들을 함께 타일로 배치하려면 공간이 더 필요합니다."
+
+#: extension/windows/magnetic.js:451
+#, stage-format
+msgid "{name} needs more room; its windows were restored"
+msgstr "{name}에 공간이 더 필요해 창을 복원했습니다"
+
+#: extension/windows/magnetic.js:488
+msgid "Drag tiled apps to another display"
+msgstr "타일로 배치한 앱을 다른 디스플레이로 끌기"
+
+#: extension/windows/magnetic.js:511
+msgid "Resize columns between tiled apps; use arrow keys"
+msgstr "타일 앱 사이의 열 크기 조절, 화살표 키 사용"
+
+#: extension/windows/magnetic.js:511
+msgid "Resize rows between tiled apps; use arrow keys"
+msgstr "타일 앱 사이의 행 크기 조절, 화살표 키 사용"
+
+#: extension/windows/magnetic.js:548
+msgid "These apps need more room"
+msgstr "이 앱들에는 공간이 더 필요합니다"
+
+#. stands for a window with no name, in "Snap “this window”"
+#: extension/windows/snap.js:113
+msgid "this window"
+msgstr "이 창"
+
+#: extension/windows/snap.js:149
+msgid "Focus a window first, then snap it"
+msgstr "먼저 창을 선택한 뒤 스냅하세요"
+
+#: extension/windows/snap.js:152
+#, stage-format
+msgid "Snap “{name}”"
+msgstr "“{name}” 스냅"
+
+#: extension/windows/snap.js:153
+msgid "Pick where it goes. The other places are filled next."
+msgstr "놓을 곳을 고르세요. 나머지 자리는 다음에 채웁니다."
+
+#. snap assist's question; {zone} is where the window goes (left half, top right, …)
+#: extension/windows/snap.js:193
+#, stage-format
+msgid "Choose a window for the {zone}"
+msgstr "{zone}에 둘 창을 고르세요"
+
+#. snap assist's question; {zone} is where the window goes (left half, top right, …)
+#: extension/windows/snap.js:193
+msgid "Esc leaves it empty"
+msgstr "Esc를 누르면 비워 둡니다"
+
+#: extension/windows/views.js:83
+#, stage-format
+msgid "Saved “{name}” · {n} window"
+msgid_plural "Saved “{name}” · {n} windows"
+msgstr[0] "“{name}” 저장함 · 창 {n}개"
+
+#: extension/windows/views.js:89
+#, stage-format
+msgid "Forgot “{name}”"
+msgstr "“{name}” 지움"
+
+#. a saved window view being brought back: its name in quotation marks (use your language's own)
+#: extension/windows/views.js:122
+#, stage-format
+msgid "“{name}”"
+msgstr "“{name}”"
+
+#. a card's footer: how long it has waited for the user; {time} is a short time ("2 h")
+#: extension/world/card.js:142
+#, stage-format
+msgid "waiting {time}"
+msgstr "{time} 대기 중"
+
+#. a card's state, small at its top right: it waits for the user ("needs you") or is only there to read ("reference")
+#: extension/world/card.js:146 extension/world/topbar.js:57
+msgid "needs you"
+msgstr "확인 필요"
+
+#. a card's state, small at its top right: it waits for the user ("needs you") or is only there to read ("reference")
+#: extension/world/card.js:146
+msgid "reference"
+msgstr "참고"
+
+#. a screen reader's name for an item a summary card lists; {item} is its words
+#: extension/world/card.js:190
+#, stage-format
+msgid "Open: {item}"
+msgstr "열기: {item}"
+
+#. a card's progress: {done} of its {n} steps are done ("6 / 8 steps")
+#: extension/world/card.js:231
+#, stage-format
+msgid "{done} / {n} steps"
+msgid_plural "{done} / {n} steps"
+msgstr[0] "{done} / {n}단계"
+
+#. a card's current step, under its progress; {step} is the step's words (from Mantiq)
+#: extension/world/card.js:236
+#, stage-format
+msgid "blocked: {step}"
+msgstr "막힘: {step}"
+
+#. a card's current step, under its progress; {step} is the step's words (from Mantiq)
+#: extension/world/card.js:236
+#, stage-format
+msgid "now: {step}"
+msgstr "지금: {step}"
+
+#. a card's button back to the summary card it was opened from; keep the ‹ arrow
+#: extension/world/card.js:264
+msgid "‹  Back"
+msgstr "‹  뒤로"
+
+#. a card's button once its tap has gone to Mantiq; keep the ✓ at the start
+#: extension/world/card.js:385
+msgid "✓ Sent"
+msgstr "✓ 보냄"
+
+#. a screen reader's name for an old card shown as a dot; {title} is the card's title, {age} how old it is; a click grows the dot back into its card
+#: extension/world/card.js:468
+#, stage-format
+msgid "{title}, {age}. Grow it back"
+msgstr "{title}, {age}. 다시 키우기"
+
+#. a chip at the screen's edge that flies the view to a place; {place} is its name
+#: extension/world/compass.js:38
+#, stage-format
+msgid "Fly to {place}, {n} items"
+msgid_plural "Fly to {place}, {n} items"
+msgstr[0] "{place}(으)로 이동, 항목 {n}개"
+
+#: extension/world/compass.js:39
+#, stage-format
+msgid "Fly to {place}"
+msgstr "{place}(으)로 이동"
+
+#: extension/world/displays.js:192
+msgid "Move to this display"
+msgstr "이 디스플레이로 이동"
+
+#: extension/world/displays.js:192
+#, stage-format
+msgid "Move to display {n}"
+msgstr "디스플레이 {n}(으)로 이동"
+
+#: extension/world/history-panel.js:55 extension/world/history-panel.js:56
+msgid "Search every day"
+msgstr "모든 날짜 검색"
+
+#: extension/world/history-panel.js:64
+msgid "More days above"
+msgstr "위에 날짜 더 있음"
+
+#: extension/world/history-panel.js:65
+msgid "More days below"
+msgstr "아래에 날짜 더 있음"
+
+#. two lines under History's list of days
+#: extension/world/history-panel.js:68
+msgid ""
+"Kept by Mantiq on this computer\n"
+"Last 14 days"
+msgstr ""
+"이 컴퓨터에 Mantiq가 보관\n"
+"최근 14일"
+
+#: extension/world/history-panel.js:82 extension/world/history-panel.js:83
+msgid "Find in this day"
+msgstr "이 날짜에서 찾기"
+
+#: extension/world/history-panel.js:93
+msgid "Close History"
+msgstr "기록 닫기"
+
+#: extension/world/history-panel.js:104
+msgid "Carry on where you left off:"
+msgstr "하던 일을 이어서 하세요:"
+
+#: extension/world/history-panel.js:105 extension/world/history-panel.js:105
+msgid "Continue in the Ask bar"
+msgstr "묻기 바에서 계속하기"
+
+#. History's keys: the arrow keys change the day, Ctrl F finds, Esc closes; keep the key names
+#: extension/world/history-panel.js:108
+msgid "↑ ↓ days · Ctrl F find · Esc close"
+msgstr "↑ ↓ 날짜 · Ctrl F 찾기 · Esc 닫기"
+
+#. Search every day found nothing; {words} is what the user typed
+#: extension/world/history-panel.js:170
+msgid "Looking…"
+msgstr "찾는 중…"
+
+#. Search every day found nothing; {words} is what the user typed
+#: extension/world/history-panel.js:170
+#, stage-format
+msgid "No day has “{words}”."
+msgstr "“{words}”이(가) 있는 날이 없습니다."
+
+#. beside a day in History's list while searching every day: how many times the words are in it
+#: extension/world/history-panel.js:181
+#, stage-format
+msgid "{n} found"
+msgid_plural "{n} found"
+msgstr[0] "{n}개 찾음"
+
+#: extension/world/history-panel.js:205
+msgid "Nothing said on this day."
+msgstr "이날은 대화가 없었습니다."
+
+#: extension/world/history-panel.js:205
+msgid "Mantiq's Stage is not reached."
+msgstr "Mantiq의 Stage에 연결할 수 없습니다."
+
+#: extension/world/history-panel.js:208 extension/world/history-panel.js:208
+msgid "Go to Today"
+msgstr "오늘로 이동"
+
+#: extension/world/history-panel.js:237
+#, stage-format
+msgid "Go to the card {title}"
+msgstr "{title} 카드로 이동"
+
+#. a button on a message in History: copy its words
+#: extension/world/history-panel.js:256 extension/world/history-panel.js:263 extension/world/settings-panel.js:864
+msgid "Copy"
+msgstr "복사"
+
+#. the Copy button once the code is on the clipboard
+#: extension/world/history-panel.js:258 extension/world/settings-panel.js:867
+msgid "Copied"
+msgstr "복사함"
+
+#: extension/world/history-panel.js:259
+msgid "Copy this message"
+msgstr "이 메시지 복사"
+
+#: extension/world/history-panel.js:261
+msgid "Ask again"
+msgstr "다시 묻기"
+
+#: extension/world/history-panel.js:261
+msgid "Ask this again"
+msgstr "이것을 다시 묻기"
+
+#. the Memory place's heading, in capitals (what Mantiq remembers)
+#: extension/world/memory.js:35
+msgid "MEMORY"
+msgstr "기억"
+
+#: extension/world/memory.js:37 extension/world/memory.js:37
+msgid "Search what I remember"
+msgstr "내가 기억하는 것 검색"
+
+#. a button: search Mantiq's memory for the words typed
+#: extension/world/memory.js:47 extension/world/settings-panel.js:1600
+msgid "Search"
+msgstr "검색"
+
+#: extension/world/memory.js:55
+msgid "Loading memory…"
+msgstr "기억 불러오는 중…"
+
+#: extension/world/memory.js:70
+#, stage-format
+msgid "{n} things remembered"
+msgid_plural "{n} things remembered"
+msgstr[0] "기억한 것 {n}개"
+
+#: extension/world/memory.js:70
+msgid "Nothing remembered yet"
+msgstr "아직 기억한 것이 없습니다"
+
+#: extension/world/memory.js:75
+msgid "Memory is not reachable. Reopen this place to try again."
+msgstr "기억에 연결할 수 없습니다. 이 장소를 다시 열어 보세요."
+
+#. a heading in the Memory place, in capitals: a small map of what Mantiq remembers
+#: extension/world/memory.js:84
+msgid "THE MAP"
+msgstr "지도"
+
+#. a screen reader's name for an area of the memory map; {zone} is its name
+#: extension/world/memory.js:111
+#, stage-format
+msgid "{zone}: {n} things. Open the map"
+msgid_plural "{zone}: {n} things. Open the map"
+msgstr[0] "{zone}: {n}개. 지도 열기"
+
+#. headings in the Memory place, in capitals: what Mantiq learned lately, and the people it knows
+#: extension/world/memory.js:116
+msgid "LEARNED LATELY"
+msgstr "최근에 배운 것"
+
+#. headings in the Memory place, in capitals: what Mantiq learned lately, and the people it knows
+#: extension/world/memory.js:116
+msgid "Nothing dated yet"
+msgstr "아직 날짜가 있는 항목이 없습니다"
+
+#: extension/world/memory.js:117
+msgid "PEOPLE"
+msgstr "사람"
+
+#: extension/world/memory.js:117
+msgid "No people yet"
+msgstr "아직 사람이 없습니다"
+
+#: extension/world/memory.js:131
+msgid "Searching…"
+msgstr "검색 중…"
+
+#. a heading in capitals over what a memory search found; {words} is what the user typed
+#: extension/world/memory.js:141
+#, stage-format
+msgid "RESULTS · {words}"
+msgstr "결과 · {words}"
+
+#: extension/world/memory.js:143
+msgid "Memory search is not reachable"
+msgstr "기억 검색에 연결할 수 없습니다"
+
+#: extension/world/memory.js:143
+msgid "No matching memories"
+msgstr "일치하는 기억이 없습니다"
+
+#. a small arrow over a list that scrolls (its name for screen readers): more rows above
+#: extension/world/scroll-arrows.js:39
+msgid "More above"
+msgstr "위에 더 있음"
+
+#. a small arrow over a list that scrolls (its name for screen readers): more rows below
+#: extension/world/scroll-arrows.js:41
+msgid "More below"
+msgstr "아래에 더 있음"
+
+#. words Settings' search finds the Places section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:76
+msgid "needs you today in motion projects found library memory running apps applications world"
+msgstr "확인 필요 오늘 활동 중 프로젝트 찾음 라이브러리 기억 실행 중 앱 프로그램 세계"
+
+#. words Settings' search finds the Look section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:78
+msgid "theme dark light panels transparent solid accent colour color background wallpaper stars drift motion animation app switch fly slide"
+msgstr "테마 어두운 밝은 패널 투명 불투명 강조 색상 색 배경 배경화면 별 흐름 움직임 애니메이션 앱 전환 날기 슬라이드"
+
+#. words Settings' search finds the Bar and apps section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:80
+msgid "bar layout centred edge system monitor cpu memory app strip dock pinned running side icon size super key home"
+msgstr "바 레이아웃 가운데 가장자리 시스템 모니터 cpu 메모리 앱 줄 독 고정 실행 중 옆 아이콘 크기 슈퍼 키 홈"
+
+#. words Settings' search finds the Touchpad section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:82
+msgid "swipe three fingers gestures"
+msgstr "밀기 세 손가락 제스처"
+
+#. words Settings' search finds the Displays section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:84
+msgid "monitor screen main second other"
+msgstr "모니터 화면 주 두 번째 기타"
+
+#. words Settings' search finds the Add-ons section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:86
+msgid "add-ons media notifications bell clipboard magnetic tiling weather agenda watchlist"
+msgstr "추가 기능 미디어 알림 종 클립보드 자석 타일링 날씨 일정 관심 종목"
+
+#. words Settings' search finds the Privacy section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:88
+msgid "updates check download version error reports"
+msgstr "업데이트 확인 다운로드 버전 오류 보고"
+
+#. words Settings' search finds Mantiq's AI engines section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:90
+msgid "ai engines provider model key second engine claude chatgpt ollama"
+msgstr "ai 엔진 제공자 모델 키 두 번째 엔진 claude chatgpt ollama"
+
+#. words Settings' search finds the Get Mantiq section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:92
+msgid "mantiq key install licence get"
+msgstr "mantiq 키 설치 라이선스 받기"
+
+#: extension/world/settings-panel.js:97 extension/world/settings-panel.js:98
+msgid "AI engines"
+msgstr "AI 엔진"
+
+#: extension/world/settings-panel.js:97 extension/world/settings-panel.js:99
+msgid "Voice"
+msgstr "음성"
+
+#: extension/world/settings-panel.js:97
+msgid "Mail and calendar"
+msgstr "메일과 캘린더"
+
+#: extension/world/settings-panel.js:97
+msgid "My day"
+msgstr "나의 하루"
+
+#: extension/world/settings-panel.js:98
+msgid "Claude, ChatGPT, an API key or a model on this computer."
+msgstr "Claude, ChatGPT, API 키 또는 이 컴퓨터의 모델."
+
+#: extension/world/settings-panel.js:99
+msgid "Talk to it; it can speak up when something moves."
+msgstr "말로 대화하세요. 무언가 바뀌면 먼저 말을 걸 수도 있습니다."
+
+#: extension/world/settings-panel.js:100
+msgid "Mail and accounts"
+msgstr "메일과 계정"
+
+#: extension/world/settings-panel.js:100
+msgid "It watches your mailboxes and tells you what matters."
+msgstr "메일함을 지켜보고 중요한 것을 알려 줍니다."
+
+#: extension/world/settings-panel.js:101
+msgid "Routines"
+msgstr "루틴"
+
+#: extension/world/settings-panel.js:101
+msgid "A morning brief and a weekly review."
+msgstr "아침 브리핑과 주간 검토."
+
+#: extension/world/settings-panel.js:102
+msgid "Places in the world"
+msgstr "세계 속 장소"
+
+#: extension/world/settings-panel.js:102
+msgid "Needs you, Today, In motion, Projects, Found, Library, Memory."
+msgstr "확인 필요, 오늘, 활동 중, 프로젝트, 찾은 것, 라이브러리, 기억."
+
+#: extension/world/settings-panel.js:103
+msgid "Asks before acting"
+msgstr "행동하기 전에 묻기"
+
+#: extension/world/settings-panel.js:103
+msgid "Nothing happens without your Approve."
+msgstr "승인 없이는 아무 일도 일어나지 않습니다."
+
+#. a tag on an add-on in Settings: it shows in Now (the quick panel); keep it short
+#: extension/world/settings-panel.js:107
+msgid "NOW"
+msgstr "지금"
+
+#. a tag on an add-on in Settings: it shows on the bar; keep it short
+#: extension/world/settings-panel.js:109
+msgid "BAR"
+msgstr "바"
+
+#. a tag on an add-on in Settings: it works with a keyboard shortcut; keep it short
+#: extension/world/settings-panel.js:111
+msgid "KEYS"
+msgstr "키"
+
+#. a tag on an add-on in Settings: it works in the zoomable world; keep it short
+#: extension/world/settings-panel.js:113
+msgid "WORLD"
+msgstr "세계"
+
+#. a tag on an add-on in Settings: it is a widget on Home; keep it short
+#: extension/world/settings-panel.js:115
+msgid "WIDGET"
+msgstr "위젯"
+
+#. a tag on an add-on in Settings: it is a place in the world; keep it short
+#: extension/world/settings-panel.js:117
+msgid "PLACE"
+msgstr "장소"
+
+#: extension/world/settings-panel.js:136 extension/world/settings-panel.js:137
+msgid "Search settings"
+msgstr "설정 검색"
+
+#: extension/world/settings-panel.js:150
+msgid "More settings above"
+msgstr "위에 설정 더 있음"
+
+#: extension/world/settings-panel.js:151
+msgid "More settings below"
+msgstr "아래에 설정 더 있음"
+
+#. a heading in Settings' side list, in capitals: Stage OS's own sections (Stage OS is a name)
+#: extension/world/settings-panel.js:159
+msgid "STAGE OS · THE DESKTOP"
+msgstr "STAGE OS · 데스크톱"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1117
+msgid "Places"
+msgstr "장소"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1138
+msgid "Look"
+msgstr "모양"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1211
+msgid "Bar and apps"
+msgstr "바와 앱"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1689
+msgid "Touchpad"
+msgstr "터치패드"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1713
+msgid "Displays"
+msgstr "디스플레이"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1751
+msgid "Add-ons"
+msgstr "추가 기능"
+
+#: extension/world/settings-panel.js:177
+msgid "Made by Invoxity Inc."
+msgstr "Invoxity Inc. 제작"
+
+#: extension/world/settings-panel.js:181
+msgid "Stage OS · development copy"
+msgstr "Stage OS · 개발용 사본"
+
+#: extension/world/settings-panel.js:192
+#, stage-format
+msgid "Write to support: {email}"
+msgstr "지원팀에 메일 보내기: {email}"
+
+#: extension/world/settings-panel.js:193
+msgid "The Invoxity website, opens a page"
+msgstr "Invoxity 웹사이트, 페이지가 열립니다"
+
+#: extension/world/settings-panel.js:221
+msgid "Close Settings"
+msgstr "설정 닫기"
+
+#. a heading in Settings' side list, in capitals: Mantiq's sections (Mantiq is a name)
+#: extension/world/settings-panel.js:297
+msgid "MANTIQ · THE ASSISTANT"
+msgstr "MANTIQ · 도우미"
+
+#: extension/world/settings-panel.js:309 extension/world/settings-panel.js:1277
+msgid "Mantiq and AI"
+msgstr "Mantiq와 AI"
+
+#: extension/world/settings-panel.js:313 extension/world/settings-panel.js:488 extension/world/world.js:136 extension/world/world.js:140 extension/world/world.js:1035
+msgid "Get Mantiq"
+msgstr "Mantiq 받기"
+
+#: extension/world/settings-panel.js:454
+#, stage-format
+msgid "Mantiq {version} is ready"
+msgstr "Mantiq {version} 준비됨"
+
+#: extension/world/settings-panel.js:455
+#, stage-format
+msgid "You have {version}. Your memory, settings and licence stay."
+msgstr "현재 {version}입니다. 기억, 설정, 라이선스는 그대로 유지됩니다."
+
+#: extension/world/settings-panel.js:456
+msgid "Your memory, settings and licence stay."
+msgstr "기억, 설정, 라이선스는 그대로 유지됩니다."
+
+#: extension/world/settings-panel.js:457 extension/world/settings-panel.js:457 extension/world/settings-panel.js:481 extension/world/settings-panel.js:481
+#, stage-format
+msgid "Update Mantiq to {version}"
+msgstr "Mantiq를 {version}(으)로 업데이트"
+
+#: extension/world/settings-panel.js:467
+#, stage-format
+msgid "Updating Mantiq: {pct}%"
+msgstr "Mantiq 업데이트 중: {pct}%"
+
+#. Mantiq's update is running (a row in Settings)
+#: extension/world/settings-panel.js:477
+msgid "Updating"
+msgstr "업데이트 중"
+
+#. Mantiq's update is running (a row in Settings)
+#: extension/world/settings-panel.js:477
+msgid "You can close Settings: it goes on."
+msgstr "설정을 닫아도 계속 진행됩니다."
+
+#. a button: it stops the update or install
+#: extension/world/settings-panel.js:479
+msgid "Stop updating Mantiq"
+msgstr "Mantiq 업데이트 중지"
+
+#: extension/world/settings-panel.js:489
+msgid "Mantiq isn't answering on this computer. Enter your Mantiq key to reinstall it: your memory, settings and licence stay."
+msgstr "이 컴퓨터에서 Mantiq가 응답하지 않습니다. 다시 설치하려면 Mantiq 키를 입력하세요. 기억, 설정, 라이선스는 그대로 유지됩니다."
+
+#: extension/world/settings-panel.js:490
+msgid "Your assistant, on this computer. Stage OS is free and works without it."
+msgstr "이 컴퓨터에 있는 나만의 도우미입니다. Stage OS는 무료이며 Mantiq 없이도 작동합니다."
+
+#: extension/world/settings-panel.js:502 extension/world/settings-panel.js:511 extension/world/settings-panel.js:511
+msgid "Reinstall Mantiq"
+msgstr "Mantiq 다시 설치"
+
+#: extension/world/settings-panel.js:502
+msgid "Have a Mantiq key?"
+msgstr "Mantiq 키가 있나요?"
+
+#: extension/world/settings-panel.js:503
+msgid "Enter it and Mantiq installs here: downloaded from account.invoxity.com, checked, and installed for you alone, without an admin password."
+msgstr "키를 입력하면 Mantiq가 여기에 설치됩니다. account.invoxity.com에서 내려받아 확인한 뒤, 관리자 암호 없이 나에게만 설치합니다."
+
+#: extension/world/settings-panel.js:510
+msgid "Downloaded from account.invoxity.com, checked, and installed for you alone, without an admin password."
+msgstr "account.invoxity.com에서 내려받아 확인한 뒤, 관리자 암호 없이 나에게만 설치합니다."
+
+#: extension/world/settings-panel.js:511 extension/world/settings-panel.js:511
+msgid "Install Mantiq"
+msgstr "Mantiq 설치"
+
+#: extension/world/settings-panel.js:512
+msgid "Another key"
+msgstr "다른 키"
+
+#: extension/world/settings-panel.js:512 extension/world/settings-panel.js:512
+msgid "Use another key"
+msgstr "다른 키 사용"
+
+#: extension/world/settings-panel.js:517
+msgid "Paste your Mantiq key"
+msgstr "Mantiq 키를 붙여 넣으세요"
+
+#: extension/world/settings-panel.js:517
+msgid "Mantiq key"
+msgstr "Mantiq 키"
+
+#. a button beside the Mantiq key: it checks the key with the shop
+#: extension/world/settings-panel.js:525
+msgid "Check"
+msgstr "확인"
+
+#. a button beside the Mantiq key: it checks the key with the shop
+#: extension/world/settings-panel.js:525
+msgid "Check this Mantiq key"
+msgstr "이 Mantiq 키 확인"
+
+#: extension/world/settings-panel.js:526
+msgid "The key is checked with account.invoxity.com. It is not kept or shown here."
+msgstr "키는 account.invoxity.com에서 확인합니다. 여기에 보관하거나 표시하지 않습니다."
+
+#: extension/world/settings-panel.js:538
+#, stage-format
+msgid "Installing Mantiq: {pct}%"
+msgstr "Mantiq 설치 중: {pct}%"
+
+#. Mantiq's install is running (a row in Settings)
+#: extension/world/settings-panel.js:549
+msgid "Installing"
+msgstr "설치 중"
+
+#. Mantiq's install is running (a row in Settings)
+#: extension/world/settings-panel.js:549
+msgid "You can close Settings: it goes on, and the world shows how far it is."
+msgstr "설정을 닫아도 계속 진행되며, 세계에서 진행 상황을 볼 수 있습니다."
+
+#: extension/world/settings-panel.js:550
+msgid "Stop installing Mantiq"
+msgstr "Mantiq 설치 중지"
+
+#: extension/world/settings-panel.js:551
+msgid "No key yet?"
+msgstr "아직 키가 없나요?"
+
+#: extension/world/settings-panel.js:551
+msgid "Mantiq keys come from account.invoxity.com."
+msgstr "Mantiq 키는 account.invoxity.com에서 받을 수 있습니다."
+
+#: extension/world/settings-panel.js:552
+msgid "Get Mantiq ↗"
+msgstr "Mantiq 받기 ↗"
+
+#: extension/world/settings-panel.js:552
+msgid "Get Mantiq, opens a page"
+msgstr "Mantiq 받기, 페이지가 열립니다"
+
+#: extension/world/settings-panel.js:554
+msgid "What Mantiq adds"
+msgstr "Mantiq가 더해 주는 것"
+
+#: extension/world/settings-panel.js:670 extension/world/settings-panel.js:1281
+msgid "Reading the Stage…"
+msgstr "Stage 읽는 중…"
+
+#: extension/world/settings-panel.js:683 extension/world/settings-panel.js:1290
+msgid "Main engine"
+msgstr "주 엔진"
+
+#: extension/world/settings-panel.js:683
+msgid "Show the main engine"
+msgstr "주 엔진 보기"
+
+#: extension/world/settings-panel.js:683
+msgid "Second engine · on"
+msgstr "보조 엔진 · 켜짐"
+
+#: extension/world/settings-panel.js:683
+msgid "Second engine · off"
+msgstr "보조 엔진 · 꺼짐"
+
+#: extension/world/settings-panel.js:683
+msgid "Show the second engine"
+msgstr "보조 엔진 보기"
+
+#: extension/world/settings-panel.js:751
+msgid "Not saved: a number, please."
+msgstr "저장하지 않음: 숫자를 입력하세요."
+
+#. the name of the − button beside a number in Settings; {setting} is the setting's name
+#: extension/world/settings-panel.js:758
+#, stage-format
+msgid "{setting}: less"
+msgstr "{setting}: 줄이기"
+
+#. the name of the + button beside a number in Settings; {setting} is the setting's name
+#: extension/world/settings-panel.js:762
+#, stage-format
+msgid "{setting}: more"
+msgstr "{setting}: 늘리기"
+
+#: extension/world/settings-panel.js:773 extension/world/settings-panel.js:967 extension/world/settings-panel.js:989 extension/world/settings-panel.js:1004
+#, stage-format
+msgid "Not saved: {reason}"
+msgstr "저장하지 않음: {reason}"
+
+#: extension/world/settings-panel.js:773
+msgid "Not saved: not in the right form."
+msgstr "저장하지 않음: 형식이 올바르지 않습니다."
+
+#. the hint in a time field: hours and minutes, typed as digits like 07:30
+#: extension/world/settings-panel.js:788
+msgid "HH:MM"
+msgstr "HH:MM"
+
+#: extension/world/settings-panel.js:793
+msgid "Not saved: a time as HH:MM, like 07:30."
+msgstr "저장하지 않음: 07:30처럼 HH:MM 형식으로 시간을 입력하세요."
+
+#: extension/world/settings-panel.js:806
+msgid "Saved. Paste a new one to replace it"
+msgstr "저장했습니다. 바꾸려면 새 값을 붙여 넣으세요"
+
+#: extension/world/settings-panel.js:806
+msgid "Paste it here"
+msgstr "여기에 붙여 넣으세요"
+
+#: extension/world/settings-panel.js:809 extension/world/settings-panel.js:1514
+#, stage-format
+msgid "Save the {name}"
+msgstr "{name} 저장"
+
+#: extension/world/settings-panel.js:815
+#, stage-format
+msgid "{name}, opens a page"
+msgstr "{name}, 페이지가 열립니다"
+
+#. the name of the button that confirms an action in Settings; {action} is the action's name (Remove, Pause…)
+#: extension/world/settings-panel.js:839
+#, stage-format
+msgid "{action}: yes"
+msgstr "{action}: 예"
+
+#: extension/world/settings-panel.js:868
+#, stage-format
+msgid "Copy {code}"
+msgstr "{code} 복사"
+
+#: extension/world/settings-panel.js:879 extension/world/settings-panel.js:1020
+msgid "Working…"
+msgstr "작업 중…"
+
+#: extension/world/settings-panel.js:882 extension/world/settings-panel.js:1025
+msgid "Did not work."
+msgstr "실패했습니다."
+
+#: extension/world/settings-panel.js:882 extension/world/settings-panel.js:1025
+msgid "Done."
+msgstr "완료했습니다."
+
+#: extension/world/settings-panel.js:884 extension/world/settings-panel.js:1032 extension/world/settings-panel.js:1437
+#, stage-format
+msgid "Did not work: {reason}"
+msgstr "실패했습니다: {reason}"
+
+#: extension/world/settings-panel.js:951
+#, stage-format
+msgid "{field}: a time as HH:MM, like 07:30."
+msgstr "{field}: 07:30처럼 HH:MM 형식으로 시간을 입력하세요."
+
+#: extension/world/settings-panel.js:952
+#, stage-format
+msgid "{field}: not in the right form."
+msgstr "{field}: 형식이 올바르지 않습니다."
+
+#: extension/world/settings-panel.js:952
+#, stage-format
+msgid "{field}: please fill it in."
+msgstr "{field}: 입력해 주세요."
+
+#: extension/world/settings-panel.js:960 extension/world/settings-panel.js:997
+msgid "Checking…"
+msgstr "확인 중…"
+
+#: extension/world/settings-panel.js:965 extension/world/settings-panel.js:1001
+msgid "Saved."
+msgstr "저장했습니다."
+
+#: extension/world/settings-panel.js:1117
+msgid "What the world shows. Switch off what you don't use; nothing is deleted."
+msgstr "세계에 보이는 것. 쓰지 않는 것은 끄세요. 아무것도 삭제되지 않습니다."
+
+#. tags on a place in Settings, in capitals: it needs Mantiq / it cannot be switched off
+#: extension/world/settings-panel.js:1125
+msgid "WITH MANTIQ"
+msgstr "MANTIQ 필요"
+
+#. tags on a place in Settings, in capitals: it needs Mantiq / it cannot be switched off
+#: extension/world/settings-panel.js:1125
+msgid "ALWAYS ON"
+msgstr "항상 켜짐"
+
+#: extension/world/settings-panel.js:1126
+#, stage-format
+msgid "Show {place}"
+msgstr "{place} 보기"
+
+#: extension/world/settings-panel.js:1131
+msgid "Always there"
+msgstr "항상 있음"
+
+#: extension/world/settings-panel.js:1133
+msgid "From Mantiq"
+msgstr "Mantiq 제공"
+
+#: extension/world/settings-panel.js:1138
+msgid "How Stage OS looks. Dark Style in Now switches it too."
+msgstr "Stage OS의 모양입니다. 지금 패널의 어두운 스타일로도 바꿀 수 있습니다."
+
+#: extension/world/settings-panel.js:1140
+msgid "Theme"
+msgstr "테마"
+
+#. the theme's choices; Dark Style is GNOME's own switch of that name
+#: extension/world/settings-panel.js:1144
+msgid "Follow Dark Style"
+msgstr "어두운 스타일 따르기"
+
+#. the theme's choices; Dark Style is GNOME's own switch of that name
+#: extension/world/settings-panel.js:1144
+msgid "Light"
+msgstr "밝게"
+
+#. the theme's choices; Dark Style is GNOME's own switch of that name
+#: extension/world/settings-panel.js:1144
+msgid "Dark"
+msgstr "어둡게"
+
+#: extension/world/settings-panel.js:1145
+#, stage-format
+msgid "Theme: {name}"
+msgstr "테마: {name}"
+
+#. a card in Settings › Look: the panels' surfaces (solid or transparent)
+#: extension/world/settings-panel.js:1164
+msgid "Surfaces"
+msgstr "표면"
+
+#: extension/world/settings-panel.js:1165
+msgid "Panels"
+msgstr "패널"
+
+#: extension/world/settings-panel.js:1165
+msgid "Transparent: the bar, cards, Now and menus let the background show through."
+msgstr "투명: 바, 카드, 지금 패널, 메뉴 뒤로 배경이 비칩니다."
+
+#: extension/world/settings-panel.js:1166
+msgid "Solid"
+msgstr "불투명"
+
+#: extension/world/settings-panel.js:1166
+msgid "Transparent"
+msgstr "투명"
+
+#. a card in Settings › Look: the accent colour
+#: extension/world/settings-panel.js:1169
+msgid "Accent"
+msgstr "강조"
+
+#: extension/world/settings-panel.js:1172
+#, stage-format
+msgid "Accent: {name}"
+msgstr "강조: {name}"
+
+#: extension/world/settings-panel.js:1182
+msgid "What the accent colours"
+msgstr "강조색이 칠하는 것"
+
+#: extension/world/settings-panel.js:1182
+msgid "What needs you, Approve and the counts. Everything else stays grey."
+msgstr "확인이 필요한 항목, 승인, 숫자. 나머지는 모두 회색으로 남습니다."
+
+#: extension/world/settings-panel.js:1183
+msgid "Background"
+msgstr "배경"
+
+#: extension/world/settings-panel.js:1187
+#, stage-format
+msgid "Background: {name}"
+msgstr "배경: {name}"
+
+#: extension/world/settings-panel.js:1199
+msgid "Drifts with the world"
+msgstr "세계와 함께 움직임"
+
+#: extension/world/settings-panel.js:1199
+msgid "It moves a little as you pan and zoom."
+msgstr "화면을 옮기거나 확대/축소하면 조금 움직입니다."
+
+#: extension/world/settings-panel.js:1200
+msgid "Background drifts"
+msgstr "배경 움직임"
+
+#. a card in Settings › Look: animations
+#: extension/world/settings-panel.js:1202
+msgid "Motion"
+msgstr "움직임"
+
+#: extension/world/settings-panel.js:1203 extension/world/settings-panel.js:1204
+msgid "Smooth motion"
+msgstr "부드러운 움직임"
+
+#: extension/world/settings-panel.js:1203
+msgid "Off: the world jumps instead of flying."
+msgstr "끄면 세계가 날아가는 대신 바로 바뀝니다."
+
+#: extension/world/settings-panel.js:1205
+msgid "App switch"
+msgstr "앱 전환"
+
+#: extension/world/settings-panel.js:1205
+msgid "How the camera goes from one app to the next: flies, glides sideways, or the app comes at once."
+msgstr "한 앱에서 다음 앱으로 카메라가 이동하는 방식: 날아가기, 옆으로 미끄러지기, 또는 바로 나타나기."
+
+#. how the camera moves to the next app: it flies, it slides sideways, or it is there at once
+#: extension/world/settings-panel.js:1207
+msgid "Fly"
+msgstr "날아가기"
+
+#. how the camera moves to the next app: it flies, it slides sideways, or it is there at once
+#: extension/world/settings-panel.js:1207
+msgid "Slide"
+msgstr "미끄러지기"
+
+#. how the camera moves to the next app: it flies, it slides sideways, or it is there at once
+#: extension/world/settings-panel.js:1207
+msgid "Instant"
+msgstr "즉시"
+
+#: extension/world/settings-panel.js:1211
+msgid "The bar at the bottom and the app strip."
+msgstr "아래쪽 바와 앱 줄."
+
+#: extension/world/settings-panel.js:1212
+msgid "The bar"
+msgstr "바"
+
+#: extension/world/settings-panel.js:1213
+msgid "Layout"
+msgstr "레이아웃"
+
+#: extension/world/settings-panel.js:1213
+msgid "Centred floats in the middle; edge to edge runs along the whole bottom, the ask field in its middle."
+msgstr "가운데는 화면 가운데에 떠 있고, 가장자리까지는 아래쪽 전체를 따라 이어지며 가운데에 묻기 입력란이 있습니다."
+
+#: extension/world/settings-panel.js:1214
+msgid "Centred"
+msgstr "가운데"
+
+#: extension/world/settings-panel.js:1214
+msgid "Edge to edge"
+msgstr "가장자리까지"
+
+#: extension/world/settings-panel.js:1215
+msgid "CPU, memory, disk and network: on the bar beside the battery (a click shows the rest), or as a live card in This laptop."
+msgstr "CPU, 메모리, 디스크, 네트워크: 배터리 옆 바에 표시(클릭하면 나머지 표시)하거나 이 노트북에 실시간 카드로 표시."
+
+#. where the system monitor shows: nowhere, on the bar, or as a card
+#: extension/world/settings-panel.js:1217
+msgid "On the bar"
+msgstr "바에 표시"
+
+#. where the system monitor shows: nowhere, on the bar, or as a card
+#: extension/world/settings-panel.js:1217
+msgid "A card"
+msgstr "카드"
+
+#. a row in Settings › Bar and apps: which apps the app strip shows
+#: extension/world/settings-panel.js:1220
+msgid "Shows"
+msgstr "표시"
+
+#. a row in Settings › Bar and apps: which apps the app strip shows
+#: extension/world/settings-panel.js:1220
+msgid "Pinned apps stay even when closed; a mark shows which are open."
+msgstr "고정한 앱은 닫혀도 남아 있고, 표시로 열린 앱을 알려 줍니다."
+
+#: extension/world/settings-panel.js:1221
+msgid "Pinned and running"
+msgstr "고정 및 실행 중"
+
+#: extension/world/settings-panel.js:1221
+msgid "Running only"
+msgstr "실행 중만"
+
+#. a row in Settings › Bar and apps: where the app strip is
+#: extension/world/settings-panel.js:1223
+msgid "Where"
+msgstr "위치"
+
+#. a row in Settings › Bar and apps: where the app strip is
+#: extension/world/settings-panel.js:1223
+msgid "A strip at the left or right edge of the screen, or in the bar after the mark, with Ask in its middle."
+msgstr "화면 왼쪽이나 오른쪽 가장자리의 줄, 또는 바 안의 표시 뒤에 두며, 가운데에 묻기가 있습니다."
+
+#: extension/world/settings-panel.js:1224
+msgid "Left edge"
+msgstr "왼쪽 가장자리"
+
+#: extension/world/settings-panel.js:1224
+msgid "Right edge"
+msgstr "오른쪽 가장자리"
+
+#: extension/world/settings-panel.js:1224
+msgid "In the bar"
+msgstr "바 안에"
+
+#: extension/world/settings-panel.js:1225
+msgid "Icon size"
+msgstr "아이콘 크기"
+
+#: extension/world/settings-panel.js:1225
+msgid "In the strip and in Applications (in the bar, at most medium)."
+msgstr "앱 줄과 프로그램에서(바 안에서는 최대 중간)."
+
+#: extension/world/settings-panel.js:1226
+msgid "Small"
+msgstr "작게"
+
+#: extension/world/settings-panel.js:1226
+msgid "Large"
+msgstr "크게"
+
+#: extension/world/settings-panel.js:1227
+msgid "Super key"
+msgstr "슈퍼 키"
+
+#: extension/world/settings-panel.js:1228
+msgid "Home while apps are open"
+msgstr "앱이 열려 있을 때의 홈"
+
+#: extension/world/settings-panel.js:1228
+msgid "Where Super goes, and where the world comes back after anything closes. A second Super goes to the other."
+msgstr "Super가 가는 곳이자, 무언가를 닫은 뒤 세계가 돌아오는 곳입니다. Super를 한 번 더 누르면 다른 쪽으로 갑니다."
+
+#: extension/world/settings-panel.js:1229
+msgid "Stage home"
+msgstr "Stage 홈"
+
+#: extension/world/settings-panel.js:1277
+msgid "Which engine answers you, and the one that answers when it can't."
+msgstr "어떤 엔진이 답할지, 그리고 그 엔진이 답할 수 없을 때 답할 엔진."
+
+#: extension/world/settings-panel.js:1282
+msgid "Mantiq's Stage has not loaded its engines yet: it shows them after its next restart."
+msgstr "Mantiq의 Stage가 아직 엔진을 불러오지 않았습니다: 다음에 다시 시작한 뒤 표시됩니다."
+
+#: extension/world/settings-panel.js:1283
+#, stage-format
+msgid "The Stage is not reached: {reason}"
+msgstr "Stage에 연결할 수 없습니다: {reason}"
+
+#: extension/world/settings-panel.js:1290
+msgid "Second engine"
+msgstr "보조 엔진"
+
+#: extension/world/settings-panel.js:1309
+msgid "Answers at once when the main engine can't: its usage limit, a sign-in that ran out, or the local model not running. It answers without tools, mail or files, and says so."
+msgstr "주 엔진이 답할 수 없을 때(사용 한도, 로그인 만료, 로컬 모델 미실행) 바로 대신 답합니다. 도구, 메일, 파일 없이 답하며, 그렇다고 알려 줍니다."
+
+#: extension/world/settings-panel.js:1319
+#, stage-format
+msgid "→ Using {engine} ({model}), falling back to {second}."
+msgstr "→ {engine}({model}) 사용 중, 대체 엔진은 {second}."
+
+#: extension/world/settings-panel.js:1319
+#, stage-format
+msgid "→ Using {engine} ({model}), with no fallback (the second engine is off)."
+msgstr "→ {engine}({model}) 사용 중, 대체 엔진 없음(보조 엔진 꺼짐)."
+
+#: extension/world/settings-panel.js:1320
+#, stage-format
+msgid "→ Using {engine}, falling back to {second}."
+msgstr "→ {engine} 사용 중, 대체 엔진은 {second}."
+
+#: extension/world/settings-panel.js:1320
+#, stage-format
+msgid "→ Using {engine}, with no fallback (the second engine is off)."
+msgstr "→ {engine} 사용 중, 대체 엔진 없음(보조 엔진 꺼짐)."
+
+#: extension/world/settings-panel.js:1327
+#, stage-format
+msgid "Mantiq is restarting to switch to {engine}…"
+msgstr "Mantiq가 {engine}(으)로 바꾸기 위해 다시 시작하는 중…"
+
+#: extension/world/settings-panel.js:1329
+#, stage-format
+msgid "Not switched yet: {reason}."
+msgstr "아직 바뀌지 않음: {reason}."
+
+#: extension/world/settings-panel.js:1331
+#, stage-format
+msgid "{engine} is at its usage limit until {until}. The second engine is answering for now."
+msgstr "{engine}이(가) {until}까지 사용 한도에 도달했습니다. 지금은 보조 엔진이 답합니다."
+
+#: extension/world/settings-panel.js:1332
+#, stage-format
+msgid "{engine} is at its usage limit until {until}. Messages wait until then."
+msgstr "{engine}이(가) {until}까지 사용 한도에 도달했습니다. 그때까지 메시지는 기다립니다."
+
+#: extension/world/settings-panel.js:1335
+#, stage-format
+msgid "{engine}: its sign-in ran out. The second engine is answering for now."
+msgstr "{engine}: 로그인이 만료되었습니다. 지금은 보조 엔진이 답합니다."
+
+#: extension/world/settings-panel.js:1336
+#, stage-format
+msgid "{engine}: its sign-in ran out. Messages wait for a sign-in."
+msgstr "{engine}: 로그인이 만료되었습니다. 메시지는 로그인할 때까지 기다립니다."
+
+#: extension/world/settings-panel.js:1338
+#, stage-format
+msgid "{engine} is answering."
+msgstr "{engine}이(가) 답하는 중입니다."
+
+#: extension/world/settings-panel.js:1346
+msgid "This Stage can't switch its main engine yet: it can after its next restart."
+msgstr "이 Stage는 아직 주 엔진을 바꿀 수 없습니다: 다음에 다시 시작한 뒤 바꿀 수 있습니다."
+
+#: extension/world/settings-panel.js:1347
+msgid "This Stage can't choose the second engine this way yet: it can after its next restart."
+msgstr "이 Stage는 아직 이 방법으로 보조 엔진을 고를 수 없습니다: 다음에 다시 시작한 뒤 고를 수 있습니다."
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/world/settings-panel.js:1354
+msgid "API key"
+msgstr "API 키"
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/world/settings-panel.js:1354
+msgid "Custom endpoint"
+msgstr "사용자 지정 엔드포인트"
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/world/settings-panel.js:1354
+msgid "Local model"
+msgstr "로컬 모델"
+
+#: extension/world/settings-panel.js:1363
+msgid "The second engine is off"
+msgstr "보조 엔진이 꺼져 있습니다"
+
+#: extension/world/settings-panel.js:1363
+msgid "A message waits for the main engine when it can't answer."
+msgstr "주 엔진이 답할 수 없으면 메시지는 주 엔진을 기다립니다."
+
+#: extension/world/settings-panel.js:1369
+msgid "This is the main engine too: it can't stand in for itself. Choose another one."
+msgstr "이것은 주 엔진이기도 합니다: 자기 자신을 대신할 수 없습니다. 다른 엔진을 고르세요."
+
+#: extension/world/settings-panel.js:1375
+msgid "Signed in with your plan"
+msgstr "요금제로 로그인됨"
+
+#: extension/world/settings-panel.js:1375
+#, stage-format
+msgid "Signed in with {method}"
+msgstr "{method}(으)로 로그인됨"
+
+#: extension/world/settings-panel.js:1376
+msgid "Not signed in"
+msgstr "로그인 안 됨"
+
+#: extension/world/settings-panel.js:1376
+msgid "Sign-in not known"
+msgstr "로그인 상태 알 수 없음"
+
+#. a tag, in capitals: this engine or model is the one in use
+#: extension/world/settings-panel.js:1379 extension/world/settings-panel.js:1419 extension/world/settings-panel.js:1435 extension/world/settings-panel.js:1569
+msgid "IN USE"
+msgstr "사용 중"
+
+#. a button: use this engine or model
+#: extension/world/settings-panel.js:1381 extension/world/settings-panel.js:1419 extension/world/settings-panel.js:1435 extension/world/settings-panel.js:1571
+msgid "Use"
+msgstr "사용"
+
+#. a button: use this engine or model
+#: extension/world/settings-panel.js:1381 extension/world/settings-panel.js:1417 extension/world/settings-panel.js:1419 extension/world/settings-panel.js:1571
+#, stage-format
+msgid "Use {name}"
+msgstr "{name} 사용"
+
+#: extension/world/settings-panel.js:1383
+msgid "Sign in"
+msgstr "로그인"
+
+#: extension/world/settings-panel.js:1384
+#, stage-format
+msgid "Sign in to {name}"
+msgstr "{name}에 로그인"
+
+#. a button: it opens the Codex sign-in page
+#: extension/world/settings-panel.js:1392
+msgid "Open the Codex sign-in page"
+msgstr "Codex 로그인 페이지 열기"
+
+#. {code} is a code to type on the sign-in page at {url}
+#: extension/world/settings-panel.js:1395
+#, stage-format
+msgid "Codex sign-in: enter {code}"
+msgstr "Codex 로그인: {code} 입력"
+
+#. {code} is a code to type on the sign-in page at {url}
+#: extension/world/settings-panel.js:1395
+#, stage-format
+msgid "at {url}"
+msgstr "{url}에서"
+
+#: extension/world/settings-panel.js:1397
+#, stage-format
+msgid "Codex sign-in did not work: {reason}"
+msgstr "Codex 로그인 실패: {reason}"
+
+#. a heading, in capitals: the AI model to use
+#: extension/world/settings-panel.js:1401 extension/world/settings-panel.js:1412
+msgid "MODEL"
+msgstr "모델"
+
+#. a heading, in capitals: the API providers to choose from and how many there are
+#: extension/world/settings-panel.js:1407
+#, stage-format
+msgid "PROVIDER · {n} AVAILABLE"
+msgid_plural "PROVIDER · {n} AVAILABLE"
+msgstr[0] "제공자 · {n}개 사용 가능"
+
+#. a note beside an API provider: its API key is saved on this computer
+#: extension/world/settings-panel.js:1409
+msgid "key saved"
+msgstr "키 저장됨"
+
+#. a note beside an API provider: its API key is saved on this computer
+#: extension/world/settings-panel.js:1409
+msgid "Provider"
+msgstr "제공자"
+
+#: extension/world/settings-panel.js:1411
+#, stage-format
+msgid "{provider} API key"
+msgstr "{provider} API 키"
+
+#: extension/world/settings-panel.js:1416
+#, stage-format
+msgid "Mantiq answers through {provider}"
+msgstr "Mantiq가 {provider}을(를) 통해 답합니다"
+
+#: extension/world/settings-panel.js:1417
+#, stage-format
+msgid "Use {name} · {model}"
+msgstr "{name} · {model} 사용"
+
+#: extension/world/settings-panel.js:1418
+msgid "Save the key first."
+msgstr "먼저 키를 저장하세요."
+
+#: extension/world/settings-panel.js:1418
+msgid "Choose a model first."
+msgstr "먼저 모델을 고르세요."
+
+#: extension/world/settings-panel.js:1418 extension/world/settings-panel.js:1434
+msgid "Mantiq switches now; the conversation starts fresh."
+msgstr "Mantiq가 지금 바꿉니다. 대화는 새로 시작합니다."
+
+#. a heading, in capitals: a custom AI endpoint's address
+#: extension/world/settings-panel.js:1425
+msgid "ENDPOINT"
+msgstr "엔드포인트"
+
+#. the hint in the endpoint address field; keep the two addresses as they are
+#: extension/world/settings-panel.js:1427
+msgid "https://…/v1  (or http://127.0.0.1:… on this laptop)"
+msgstr "https://…/v1  (또는 이 노트북에서는 http://127.0.0.1:…)"
+
+#. the hint in the endpoint address field; keep the two addresses as they are
+#: extension/world/settings-panel.js:1427
+msgid "Endpoint address"
+msgstr "엔드포인트 주소"
+
+#. a row: which API the custom endpoint speaks (Anthropic's or OpenAI Responses)
+#: extension/world/settings-panel.js:1429
+msgid "It speaks"
+msgstr "사용하는 API"
+
+#. a row: which API the custom endpoint speaks (Anthropic's or OpenAI Responses)
+#: extension/world/settings-panel.js:1429
+msgid "Claude Code runs an Anthropic-style endpoint; Codex runs an OpenAI Responses one."
+msgstr "Claude Code는 Anthropic 방식 엔드포인트를, Codex는 OpenAI Responses 방식 엔드포인트를 실행합니다."
+
+#: extension/world/settings-panel.js:1431
+msgid "Model name, e.g. qwen3-coder"
+msgstr "모델 이름, 예: qwen3-coder"
+
+#: extension/world/settings-panel.js:1431 extension/world/settings-panel.js:1522 extension/world/settings-panel.js:1522
+msgid "Model name"
+msgstr "모델 이름"
+
+#: extension/world/settings-panel.js:1432
+msgid "Endpoint key (if it needs one)"
+msgstr "엔드포인트 키(필요한 경우)"
+
+#: extension/world/settings-panel.js:1434
+msgid "Mantiq answers through this endpoint"
+msgstr "Mantiq가 이 엔드포인트를 통해 답합니다"
+
+#: extension/world/settings-panel.js:1434 extension/world/settings-panel.js:1435
+msgid "Use this endpoint"
+msgstr "이 엔드포인트 사용"
+
+#: extension/world/settings-panel.js:1508
+msgid "Saved. Paste a new key to replace it"
+msgstr "저장했습니다. 바꾸려면 새 키를 붙여 넣으세요"
+
+#: extension/world/settings-panel.js:1508
+msgid "Paste the key"
+msgstr "키를 붙여 넣으세요"
+
+#: extension/world/settings-panel.js:1515
+#, stage-format
+msgid "Remove the {name}"
+msgstr "{name} 제거"
+
+#: extension/world/settings-panel.js:1516
+msgid "Stored on this laptop only. Billed per token by the provider."
+msgstr "이 노트북에만 저장됩니다. 제공자가 토큰 단위로 요금을 청구합니다."
+
+#: extension/world/settings-panel.js:1532
+#, stage-format
+msgid "Asking {provider} for its models…"
+msgstr "{provider}에 모델 목록을 요청하는 중…"
+
+#. a model's size in gigabytes, e.g. "4.7 GB"
+#: extension/world/settings-panel.js:1552
+#, stage-format
+msgid "{size} GB"
+msgstr "{size} GB"
+
+#: extension/world/settings-panel.js:1553
+msgid "Runs on this laptop through Ollama: nothing leaves it. A small model is slower and less sure than a plan or a provider."
+msgstr "Ollama를 통해 이 노트북에서 실행되며, 아무것도 밖으로 나가지 않습니다. 작은 모델은 요금제나 제공자보다 느리고 정확도가 낮습니다."
+
+#: extension/world/settings-panel.js:1561
+msgid "MODELS ON THIS LAPTOP"
+msgstr "이 노트북의 모델"
+
+#. keep the command (systemctl --user start ollama) as it is
+#: extension/world/settings-panel.js:1564
+msgid "Ollama is not running"
+msgstr "Ollama가 실행 중이 아닙니다"
+
+#. keep the command (systemctl --user start ollama) as it is
+#: extension/world/settings-panel.js:1564
+msgid "It runs as your user: systemctl --user start ollama"
+msgstr "사용자 계정으로 실행합니다: systemctl --user start ollama"
+
+#: extension/world/settings-panel.js:1566
+msgid "No model yet"
+msgstr "아직 모델이 없습니다"
+
+#: extension/world/settings-panel.js:1566
+msgid "Find one below and download it."
+msgstr "아래에서 찾아 다운로드하세요."
+
+#: extension/world/settings-panel.js:1580
+#, stage-format
+msgid "Downloading {name}"
+msgstr "{name} 다운로드 중"
+
+#: extension/world/settings-panel.js:1580
+#, stage-format
+msgid "Failed: {reason}"
+msgstr "실패: {reason}"
+
+#. a model's download; {status} is Ollama's own word for the step
+#: extension/world/settings-panel.js:1582
+#, stage-format
+msgid "{status} · {pct}% of {size}"
+msgstr "{status} · {size} 중 {pct}%"
+
+#: extension/world/settings-panel.js:1593
+msgid "FIND A MODEL"
+msgstr "모델 찾기"
+
+#: extension/world/settings-panel.js:1595
+msgid "Search models, e.g. qwen, llama, gemma"
+msgstr "모델 검색, 예: qwen, llama, gemma"
+
+#: extension/world/settings-panel.js:1603
+msgid "Searching ollama.com…"
+msgstr "ollama.com 검색 중…"
+
+#: extension/world/settings-panel.js:1604
+#, stage-format
+msgid "Search did not work: {reason}"
+msgstr "검색 실패: {reason}"
+
+#: extension/world/settings-panel.js:1605
+msgid "Nothing found."
+msgstr "찾은 것이 없습니다."
+
+#. tags on a model found on ollama.com: no size of it fits this laptop / it comes in one size only
+#: extension/world/settings-panel.js:1610
+msgid "too big for this laptop"
+msgstr "이 노트북에는 너무 큼"
+
+#. tags on a model found on ollama.com: no size of it fits this laptop / it comes in one size only
+#: extension/world/settings-panel.js:1610
+msgid "one size"
+msgstr "한 가지 크기"
+
+#: extension/world/settings-panel.js:1613 extension/world/settings-panel.js:1617
+#, stage-format
+msgid "Download {name}"
+msgstr "{name} 다운로드"
+
+#: extension/world/settings-panel.js:1642
+msgid "Up to date."
+msgstr "최신 상태입니다."
+
+#. a card for a newer Stage OS; {version} is its number ("1.2.31")
+#: extension/world/settings-panel.js:1646 extension/world/settings-panel.js:1668 extension/world/world.js:1188
+#, stage-format
+msgid "Stage OS {version} is available"
+msgstr "Stage OS {version} 사용 가능"
+
+#: extension/world/settings-panel.js:1649 extension/world/settings-panel.js:1671
+#, stage-format
+msgid "Download Stage OS {version}"
+msgstr "Stage OS {version} 다운로드"
+
+#: extension/world/settings-panel.js:1652
+msgid "Open the downloaded file to install it, then log out and back in."
+msgstr "다운로드한 파일을 열어 설치한 뒤 로그아웃했다가 다시 로그인하세요."
+
+#: extension/world/settings-panel.js:1660
+msgid "What Stage OS sends from this computer. Nothing, unless you turn it on here."
+msgstr "Stage OS가 이 컴퓨터에서 보내는 것. 여기서 켜지 않으면 아무것도 보내지 않습니다."
+
+#: extension/world/settings-panel.js:1662
+msgid "Updates"
+msgstr "업데이트"
+
+#: extension/world/settings-panel.js:1663 extension/world/settings-panel.js:1665
+msgid "Check for Stage OS updates"
+msgstr "Stage OS 업데이트 확인"
+
+#: extension/world/settings-panel.js:1664
+msgid "Once a day, ask account.invoxity.com for the newest Stage OS version number. Nothing about you is sent. Stage OS never installs anything by itself."
+msgstr "하루에 한 번 account.invoxity.com에 최신 Stage OS 버전 번호를 묻습니다. 사용자에 대한 정보는 보내지 않습니다. Stage OS는 스스로 아무것도 설치하지 않습니다."
+
+#: extension/world/settings-panel.js:1668
+msgid "Stage OS updates"
+msgstr "Stage OS 업데이트"
+
+#: extension/world/settings-panel.js:1669
+msgid "Download it, open the downloaded file to install it, then log out and back in."
+msgstr "다운로드하고, 다운로드한 파일을 열어 설치한 뒤 로그아웃했다가 다시 로그인하세요."
+
+#: extension/world/settings-panel.js:1670
+#, stage-format
+msgid "This is Stage OS {version}."
+msgstr "Stage OS {version}입니다."
+
+#: extension/world/settings-panel.js:1670
+msgid "This is Stage OS."
+msgstr "Stage OS입니다."
+
+#. a button in Settings › Privacy: ask now whether a newer Stage OS is out
+#: extension/world/settings-panel.js:1674
+msgid "Check now"
+msgstr "지금 확인"
+
+#. a button in Settings › Privacy: ask now whether a newer Stage OS is out
+#: extension/world/settings-panel.js:1674
+msgid "Check for a newer Stage OS now"
+msgstr "새 Stage OS가 있는지 지금 확인"
+
+#: extension/world/settings-panel.js:1679 extension/world/settings-panel.js:1681
+msgid "Beta testing"
+msgstr "베타 테스트"
+
+#: extension/world/settings-panel.js:1680
+msgid "Get new Stage OS versions before everyone else. They may have bugs. Turn it off to go back to the releases with the next update."
+msgstr "새 Stage OS 버전을 누구보다 먼저 받습니다. 버그가 있을 수 있습니다. 끄면 다음 업데이트 때 정식 버전으로 돌아갑니다."
+
+#: extension/world/settings-panel.js:1682
+msgid "Errors"
+msgstr "오류"
+
+#: extension/world/settings-panel.js:1683 extension/world/settings-panel.js:1685
+msgid "Send error reports"
+msgstr "오류 보고서 보내기"
+
+#: extension/world/settings-panel.js:1684
+msgid "When Stage OS fails, send the kind of error and where in Stage OS's own code it happened, and once per version which version runs here. No files, messages or names."
+msgstr "Stage OS에 오류가 생기면 오류 종류와 Stage OS 코드의 발생 위치를, 그리고 버전마다 한 번 여기서 실행 중인 버전을 보냅니다. 파일, 메시지, 이름은 보내지 않습니다."
+
+#: extension/world/settings-panel.js:1689
+msgid "Three fingers. Off, GNOME's own swipes come back."
+msgstr "세 손가락. 끄면 GNOME 자체의 밀기 동작이 돌아옵니다."
+
+#: extension/world/settings-panel.js:1692 extension/world/settings-panel.js:1693
+msgid "Three-finger swipes"
+msgstr "세 손가락 밀기"
+
+#: extension/world/settings-panel.js:1692
+msgid "Stage OS reads them, on the desktop and in the world."
+msgstr "데스크톱과 세계에서 Stage OS가 이 동작을 읽습니다."
+
+#: extension/world/settings-panel.js:1695
+msgid "Each swipe"
+msgstr "각 밀기 동작"
+
+#: extension/world/settings-panel.js:1713
+msgid "The Stage lives on the main display. Others hold their own apps."
+msgstr "Stage는 주 디스플레이에 있습니다. 다른 디스플레이에는 각자의 앱이 있습니다."
+
+#: extension/world/settings-panel.js:1716
+msgid "Your displays"
+msgstr "내 디스플레이"
+
+#. a display's number on the drawing of the displays; main: the main display
+#: extension/world/settings-panel.js:1727
+#, stage-format
+msgid "{n} · main"
+msgstr "{n} · 주"
+
+#. tags under a display, in capitals: it holds the Stage and apps / only apps
+#: extension/world/settings-panel.js:1732 extension/world/settings-panel.js:1740
+msgid "STAGE + APPS"
+msgstr "STAGE + 앱"
+
+#. tags under a display, in capitals: it holds the Stage and apps / only apps
+#: extension/world/settings-panel.js:1732 extension/world/settings-panel.js:1740
+msgid "APPS"
+msgstr "앱"
+
+#: extension/world/settings-panel.js:1740
+#, stage-format
+msgid "Display {n} · main"
+msgstr "디스플레이 {n} · 주"
+
+#. a tag on a window shown from another screen; {n} is the screen's number
+#: extension/world/settings-panel.js:1740 extension/world/world.js:850
+#, stage-format
+msgid "Display {n}"
+msgstr "디스플레이 {n}"
+
+#: extension/world/settings-panel.js:1742
+msgid "Main display"
+msgstr "주 디스플레이"
+
+#: extension/world/settings-panel.js:1742
+msgid "Choose it in GNOME Settings › Displays."
+msgstr "GNOME 설정 › 디스플레이에서 고르세요."
+
+#: extension/world/settings-panel.js:1744
+msgid "Other displays"
+msgstr "다른 디스플레이"
+
+#. ALWAYS is a tag, in capitals: the other displays always have this bar
+#: extension/world/settings-panel.js:1746
+msgid "Their bar"
+msgstr "다른 디스플레이의 바"
+
+#. ALWAYS is a tag, in capitals: the other displays always have this bar
+#: extension/world/settings-panel.js:1746
+msgid "One bar at the bottom centre: Applications, then the apps open there."
+msgstr "아래쪽 가운데에 바 하나: 프로그램, 그리고 그곳에서 열린 앱."
+
+#. ALWAYS is a tag, in capitals: the other displays always have this bar
+#: extension/world/settings-panel.js:1746
+msgid "ALWAYS"
+msgstr "항상"
+
+#: extension/world/settings-panel.js:1751
+msgid "An add-on brings a place to the world, a widget on Home, or a row in Now."
+msgstr "추가 기능은 세계에 장소를, 홈에 위젯을, 또는 지금 패널에 행을 더합니다."
+
+#. a card in Settings › Add-ons: the add-ons that work now
+#: extension/world/settings-panel.js:1754
+msgid "Ready"
+msgstr "준비됨"
+
+#: extension/world/settings-panel.js:1760
+msgid "Coming later"
+msgstr "나중에 제공"
+
+#. a tag, in capitals: this add-on comes in a later version
+#: extension/world/settings-panel.js:1763
+msgid "LATER"
+msgstr "나중에"
+
+#. beside the Stage's three numbers over the world (3 needs you · 2 in motion · 5 done today)
+#: extension/world/topbar.js:57
+msgid "in motion"
+msgstr "활동 중"
+
+#. beside the Stage's three numbers over the world (3 needs you · 2 in motion · 5 done today)
+#: extension/world/topbar.js:57
+msgid "done today"
+msgstr "오늘 완료"
+
+#. starts a new conversation with Mantiq (the cards stay)
+#: extension/world/topbar.js:74 extension/world/topbar.js:283 extension/world/topbar.js:289
+msgid "New conversation"
+msgstr "새 대화"
+
+#. one of the Stage's three numbers over the world, read out; a click flies there
+#: extension/world/topbar.js:226
+#, stage-format
+msgid "{n} need you. Go there"
+msgid_plural "{n} need you. Go there"
+msgstr[0] "{n}건이 확인을 기다립니다. 이동"
+
+#: extension/world/topbar.js:227
+#, stage-format
+msgid "{n} in motion. Go there"
+msgid_plural "{n} in motion. Go there"
+msgstr[0] "{n}건 활동 중. 이동"
+
+#: extension/world/topbar.js:228
+#, stage-format
+msgid "{n} done today. Go there"
+msgid_plural "{n} done today. Go there"
+msgstr[0] "오늘 {n}건 완료. 이동"
+
+#: extension/world/topbar.js:279
+msgid "Click again to start fresh"
+msgstr "새로 시작하려면 다시 클릭하세요"
+
+#. sections of Mantiq's panel (Mantiq is a name: keep it)
+#: extension/world/topbar.js:336
+msgid "Promises"
+msgstr "약속"
+
+#: extension/world/topbar.js:337
+msgid "Nothing promised right now."
+msgstr "지금은 약속한 것이 없습니다."
+
+#. under a promise in Mantiq's panel that waits on the user, not on Mantiq
+#: extension/world/topbar.js:346
+msgid "waits on you"
+msgstr "나를 기다리는 중"
+
+#: extension/world/topbar.js:350
+msgid "How Mantiq is doing · measured"
+msgstr "Mantiq의 성과 · 측정값"
+
+#: extension/world/topbar.js:351
+msgid "Not measured yet."
+msgstr "아직 측정하지 않았습니다."
+
+#: extension/world/topbar.js:367
+msgid "Learned about you"
+msgstr "나에 대해 배운 것"
+
+#: extension/world/topbar.js:368
+msgid "Not enough yet."
+msgstr "아직 충분하지 않습니다."
+
+#. buttons under what Mantiq learned about the user: it is right, or correct it
+#: extension/world/topbar.js:375
+msgid "That's right"
+msgstr "맞아요"
+
+#: extension/world/topbar.js:380
+msgid "Correct it"
+msgstr "고치기"
+
+#: extension/world/world.js:96
+msgid "Say or type anything."
+msgstr "무엇이든 말하거나 입력하세요."
+
+#: extension/world/world.js:103
+msgid "Stage: return Home"
+msgstr "Stage: 홈으로 돌아가기"
+
+#. where the view is, after "Stage ›" at the top left: Stage's home view
+#: extension/world/world.js:109 extension/world/world.js:318
+msgid "Home"
+msgstr "홈"
+
+#. a chip at the top: the whole world (every place) at once
+#: extension/world/world.js:112 extension/world/world.js:251 extension/world/world.js:318
+msgid "World"
+msgstr "세계"
+
+#. a card in Needs you: an app's window asks for attention; {app} is the app's name
+#: extension/world/world.js:715
+#, stage-format
+msgid "{app} needs you"
+msgstr "{app}이(가) 확인을 기다립니다"
+
+#: extension/world/world.js:716
+msgid "Open its place to see the window asking for you."
+msgstr "확인을 요청하는 창을 보려면 해당 장소를 여세요."
+
+#. a place in the world for this computer (its system monitor card); the card's title
+#: extension/world/world.js:749 extension/world/world.js:756
+msgid "This laptop"
+msgstr "이 노트북"
+
+#. the system monitor card's state, small at its top right: its numbers are live
+#: extension/world/world.js:751
+msgid "live"
+msgstr "실시간"
+
+#: extension/world/world.js:1034
+msgid "Enter licence key"
+msgstr "라이선스 키 입력"
+
+#: extension/world/world.js:1035
+msgid "Enter Mantiq key"
+msgstr "Mantiq 키 입력"
+
+#. a line at the top of the screen; {reason} says why (from the system); Stage OS tries again by itself
+#: extension/world/world.js:1056
+#, stage-format
+msgid "Mantiq's Stage is not reached: {reason} · tried again by itself"
+msgstr "Mantiq의 Stage에 연결할 수 없습니다: {reason} · 자동으로 다시 시도합니다"
+
+#: extension/world/world.js:1057
+msgid "Mantiq's Stage is not reached · tried again by itself"
+msgstr "Mantiq의 Stage에 연결할 수 없습니다 · 자동으로 다시 시도합니다"
+
+#. the user's question over Mantiq's answer, in quotation marks; use the language's own marks
+#: extension/world/world.js:1086
+#, stage-format
+msgid "“{words}”"
+msgstr "“{words}”"
+
+#: extension/world/world.js:1088
+msgid "Mantiq is thinking…"
+msgstr "Mantiq가 생각하는 중…"
+
+#. under Mantiq's answer: what it checked for it ({what}: a list), and the time ({time}) it answered
+#: extension/world/world.js:1107
+#, stage-format
+msgid "Checked: {what} · {time}"
+msgstr "확인한 것: {what} · {time}"
+
+#. under Mantiq's answer: the time ({time}) it answered
+#: extension/world/world.js:1109
+#, stage-format
+msgid "Said {time}"
+msgstr "{time}에 답함"
+
+#. buttons under Mantiq's answer: keep it as a card in the world; show more or less of it
+#: extension/world/world.js:1122
+msgid "Keep on stage"
+msgstr "세계에 남기기"
+
+#: extension/world/world.js:1126
+msgid "Read all"
+msgstr "모두 읽기"
+
+#. the state of the card for a newer Stage OS, small at its top right
+#: extension/world/world.js:1190
+msgid "update"
+msgstr "업데이트"
+
+#: extension/world/world.js:1191
+msgid "Open the downloaded file to install it."
+msgstr "다운로드한 파일을 열어 설치하세요."
+
+#: extension/world/world.js:1191
+msgid "Then log out and back in."
+msgstr "그런 다음 로그아웃했다가 다시 로그인하세요."
+
+#: extension/world/world.js:1477
+msgid "Loading project…"
+msgstr "프로젝트 불러오는 중…"
+
+#. lines in a project's card: an email ({subject}), a card ({title}) and a promise ({words}) of it
+#: extension/world/world.js:1483
+#, stage-format
+msgid "Mail: {subject}"
+msgstr "메일: {subject}"
+
+#: extension/world/world.js:1484
+#, stage-format
+msgid "Card: {title}"
+msgstr "카드: {title}"
+
+#: extension/world/world.js:1484
+#, stage-format
+msgid "Promise: {words}"
+msgstr "약속: {words}"
+
+#: extension/world/world.js:1490
+msgid "Project details are not reachable right now."
+msgstr "지금은 프로젝트 정보에 연결할 수 없습니다."

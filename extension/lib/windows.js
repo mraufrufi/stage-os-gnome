@@ -2,6 +2,7 @@
 // Copyright (C) 2026 Invoxity Inc.
 // Windows, without GNOME: what the switcher lists, snap layouts and their zones, and named views. Pure: no GNOME
 // imports, tested in test/unit.
+import {_, ngettext, N_, fmt} from './i18n.js';
 
 // ---------- the switcher (hold Alt, press `) ----------
 
@@ -20,7 +21,7 @@ export function switcherEntries(wins, groups = []) {
             const ids = [...g.ids].sort((a, b) => wins.indexOf(byId.get(a)) - wins.indexOf(byId.get(b)));
             ids.forEach(id => used.add(id));
             out.push({ids, group: true, label: ids.map(id => byId.get(id).app || byId.get(id).title).join(' + '),
-                sub: `Snap group · ${ids.length} windows`});
+                sub: fmt(ngettext('Snap group · {n} window', 'Snap group · {n} windows', ids.length), {n: ids.length})});
         } else {
             used.add(w.id);
             out.push({ids: [w.id], group: false, label: w.app || w.title, sub: w.title && w.title !== w.app ? w.title : ''});
@@ -44,16 +45,22 @@ export function readingOrder(boxes) {
 // ---------- snap layouts (Super+Z) ----------
 
 // zones as fractions of the work area: [x, y, w, h]; names say where, for the assist's question and screen readers
+// (marked with N_: translated with _() where they are shown, as zoneLabel does)
 export const LAYOUTS = {
-    halves: {label: 'Halves', zones: [[0, 0, .5, 1], [.5, 0, .5, 1]], names: ['left half', 'right half']},
-    twothirds: {label: 'Two thirds and one third', zones: [[0, 0, 2 / 3, 1], [2 / 3, 0, 1 / 3, 1]],
-        names: ['left two thirds', 'right third']},
-    thirds: {label: 'Thirds', zones: [[0, 0, 1 / 3, 1], [1 / 3, 0, 1 / 3, 1], [2 / 3, 0, 1 / 3, 1]],
-        names: ['left third', 'middle third', 'right third']},
-    mainstack: {label: 'One big, two stacked', zones: [[0, 0, .5, 1], [.5, 0, .5, .5], [.5, .5, .5, .5]],
-        names: ['left half', 'top right', 'bottom right']},
-    quarters: {label: 'Quarters', zones: [[0, 0, .5, .5], [.5, 0, .5, .5], [0, .5, .5, .5], [.5, .5, .5, .5]],
-        names: ['top left', 'top right', 'bottom left', 'bottom right']},
+    // Translators: a snap layout (Super+Z): two windows side by side
+    halves: {label: N_('Halves'), zones: [[0, 0, .5, 1], [.5, 0, .5, 1]], names: [N_('left half'), N_('right half')]},
+    // Translators: a snap layout (Super+Z): one window two thirds wide, another one third
+    twothirds: {label: N_('Two thirds and one third'), zones: [[0, 0, 2 / 3, 1], [2 / 3, 0, 1 / 3, 1]],
+        names: [N_('left two thirds'), N_('right third')]},
+    // Translators: a snap layout (Super+Z): three windows side by side
+    thirds: {label: N_('Thirds'), zones: [[0, 0, 1 / 3, 1], [1 / 3, 0, 1 / 3, 1], [2 / 3, 0, 1 / 3, 1]],
+        names: [N_('left third'), N_('middle third'), N_('right third')]},
+    // Translators: a snap layout (Super+Z): one big window on the left, two stacked on the right
+    mainstack: {label: N_('One big, two stacked'), zones: [[0, 0, .5, 1], [.5, 0, .5, .5], [.5, .5, .5, .5]],
+        names: [N_('left half'), N_('top right'), N_('bottom right')]},
+    // Translators: a snap layout (Super+Z): four windows, one in each corner
+    quarters: {label: N_('Quarters'), zones: [[0, 0, .5, .5], [.5, 0, .5, .5], [0, .5, .5, .5], [.5, .5, .5, .5]],
+        names: [N_('top left'), N_('top right'), N_('bottom left'), N_('bottom right')]},
 };
 export const SNAP_GAP = 8;   // pixels between snapped windows and around them
 
@@ -68,8 +75,15 @@ export function zoneRect(layout, i, area, gap = SNAP_GAP) {
 
 // Every zone of every layout, in the picker's order (layout by layout, zone by zone): what the arrows step through.
 export function allZones() {
-    return Object.entries(LAYOUTS).flatMap(([layout, L]) => L.zones.map((_, zone) => ({layout, zone,
-        label: `${L.label}: ${L.names[zone]}`})));
+    return Object.entries(LAYOUTS).flatMap(([layout, L]) => L.zones.map((_z, zone) => ({layout, zone,
+        label: zoneLabel(layout, zone)})));
+}
+
+// a zone's name for people (the picker's buttons, screen readers): "Halves: left half", in the user's language
+export function zoneLabel(layout, zone) {
+    const L = LAYOUTS[layout];
+    // Translators: a snap zone's name: {layout} is the layout (Halves, Thirds, …), {zone} where in it (left half, top right, …)
+    return fmt(_('{layout}: {zone}'), {layout: _(L.label), zone: _(L.names[zone])});
 }
 
 // zones: window ids per zone (null = empty). The first empty zone (snap assist asks for it), or -1.

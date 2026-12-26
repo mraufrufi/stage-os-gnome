@@ -2,6 +2,7 @@
 // Copyright (C) 2026 Invoxity Inc.
 // The system monitor's arithmetic (the user, 16 Dec: "add system monitor widget", on the bar in his B style or as a card
 // in the world): what /proc and /sys say, turned into the figures shown. No GNOME imports, so the unit tests run it.
+import {_, fmt} from './i18n.js';
 
 // /proc/stat's first line: the CPU's time so far, busy and in all
 export function parseStat(text) {
@@ -86,7 +87,8 @@ export function view(s) {
         mem: s.mem ? `${gb(s.mem.used)} / ${gb(s.mem.total)} GB` : '—',
         memLow: memPct !== null && memPct >= MEM_LOW,
         diskPct,
-        disk: s.disk ? `${gb(s.disk.free)} GB left` : '—',
+        // Translators: the system monitor: the free space on the disk; {size} is a number ("20.1"), GB gigabytes
+        disk: s.disk ? fmt(_('{size} GB left'), {size: gb(s.disk.free)}) : '—',
         diskLow: diskPct !== null && diskPct >= DISK_LOW,
         down: shortRate(s.net?.rx ?? 0),
         up: shortRate(s.net?.tx ?? 0),

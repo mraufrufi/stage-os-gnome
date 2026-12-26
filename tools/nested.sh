@@ -66,6 +66,8 @@ case "${1:-}" in
     ours="$XDG_DATA_HOME/gnome-shell/extensions/$UUID"
     [ -L "$ours" ] || rm -rf "$ours"
     ln -sfn "$ROOT/extension" "$ours"
+    # the languages, as a release carries them (extension/locale is built, not kept in git)
+    rm -rf "$ROOT/extension/locale"; python3 "$ROOT/tools/i18n/po.py" compile "$ROOT/extension/locale" >/dev/null || echo "languages: not compiled (po.py)" >&2
     if [ -d "$ROOT/extension/fonts" ]; then
       mkdir -p "$XDG_DATA_HOME/fonts"
       ln -sfn "$ROOT/extension/fonts" "$XDG_DATA_HOME/fonts/stage-world"
@@ -124,6 +126,10 @@ case "${1:-}" in
     # names its own fake one (STAGE_SETTINGS below)
     gsettings --schemadir "$ROOT/extension/schemas" set org.gnome.shell.extensions.stage-world check-stage-updates false
     gsettings --schemadir "$ROOT/extension/schemas" set org.gnome.shell.extensions.stage-world mantiq-shop-url 'http://127.0.0.1:9'
+    # the welcome or what's-new card (lib/welcome.js) holds the keyboard: tests see it only when they ask for it
+    # (test/e2e-welcome.mjs resets this through STAGE_SETTINGS)
+    gsettings --schemadir "$ROOT/extension/schemas" set org.gnome.shell.extensions.stage-world seen-version \
+      "$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["version-name"])' "$ROOT/extension/metadata.json")"
     [ -n "${STAGE_SETTINGS:-}" ] && eval "$STAGE_SETTINGS"
     # STAGE_SHELL_MODE=ubuntu: Ubuntu's session (its Yaru theme, orange accent and own extensions), as a usual Ubuntu login
     mode=""

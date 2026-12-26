@@ -3,6 +3,8 @@
 // Other extensions' icons on the bar (19 Dec 2026, the user: "how to show other extensions if there?"): pure rules, tested
 // in test/unit. GNOME's own panel items are never "other"; up to PIN_MAX of the others sit in the bar itself, the rest
 // behind the Extensions button.
+import {_} from './i18n.js';
+
 export const GNOME_ROLES = new Set(['activities', 'quickSettings', 'dateMenu', 'a11y', 'keyboard', 'dwellClick',
     'screenRecording', 'screenSharing']);
 export const PIN_MAX = 3;
@@ -11,7 +13,8 @@ export const PIN_MAX = 3;
 // "clipboardIndicator" → "Clipboard indicator"
 export function prettyRole(role) {
     const s = String(role ?? '').replace(/@.*$/, '').replace(/([a-z])([A-Z])/g, '$1 $2').replace(/[-_.]+/g, ' ').trim().toLowerCase();
-    return s ? s[0].toUpperCase() + s.slice(1) : 'Extension';
+    // Translators: the name shown for another extension's icon when it gives no name at all
+    return s ? s[0].toUpperCase() + s.slice(1) : _('Extension');
 }
 
 // what a pin is kept by: the same icon after a log-in. Ubuntu's app indicators are named after the D-Bus connection

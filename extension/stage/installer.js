@@ -11,6 +11,7 @@ import Soup from 'gi://Soup?version=3.0';
 
 import {overall, readPackage, readStep, refusalLine, safeNames, shopBase} from '../lib/mantiq-install.js';
 import {guard} from '../lib/guard.js';
+import {_, fmt} from '../lib/i18n.js';
 
 Gio._promisify(Soup.Session.prototype, 'send_async');
 Gio._promisify(Soup.Session.prototype, 'send_and_read_async');
@@ -50,20 +51,21 @@ export class MantiqInstaller {
         try {
             bytes = await this._session.send_and_read_async(msg, GLib.PRIORITY_DEFAULT, this._cancel);
         } catch (e) {
-            this._fail(this._cancel?.is_cancelled() ? 'Stopped.' : 'The shop is not reached. Check the internet connection and try again.');
+            // Translators: Mantiq's install was stopped by the user
+            this._fail(this._cancel?.is_cancelled() ? _('Stopped.') : _('The shop is not reached. Check the internet connection and try again.'));
         }
         let data = null;
         try {data = JSON.parse(new TextDecoder().decode(bytes.get_data() ?? new Uint8Array()));} catch {}
         const status = msg.get_status();
         if (status !== 200) this._fail(refusalLine(status, data));
         const pkg = readPackage(data, base);
-        if (!pkg) this._fail('The shop\'s answer could not be used (no signature, or not as expected). Nothing was installed.');
+        if (!pkg) this._fail(_('The shop\'s answer could not be used (no signature, or not as expected). Nothing was installed.'));
         return pkg;
     }
 
     _base() {
         const base = shopBase(this._settings.get_string('mantiq-shop-url'));
-        if (!base) this._fail('The shop address in Stage OS\'s settings is not allowed.');
+        if (!base) this._fail(_('The shop address in Stage OS\'s settings is not allowed.'));
         return base;
     }
 
@@ -75,16 +77,17 @@ export class MantiqInstaller {
         this._updating = false;
         this._cancel = new Gio.Cancellable();
         try {
-            this._set('asking', 'Checking the key…');
+            this._set('asking', _('Checking the key…'));
             const pkg = await this._ask(key, this._base());
             this._key = key;
             const mb = Math.max(1, Math.round(pkg.size / 1024 ** 2));
             this.state = {phase: 'ready', progress: 0, bad: false, version: pkg.version, mb,
-                line: `Mantiq ${pkg.version} is ready to install (${mb} MB).`.replace('Mantiq  is', 'Mantiq is')};
+                line: pkg.version ? fmt(_('Mantiq {version} is ready to install ({mb} MB).'), {version: pkg.version, mb})
+                    : fmt(_('Mantiq is ready to install ({mb} MB).'), {mb})};
             this._onChange?.(this.state);
             return true;
         } catch (e) {
-            if (!(e instanceof Stop)) this._set('failed', 'The key could not be checked. Try again.', 0, true);
+            if (!(e instanceof Stop)) this._set('failed', _('The key could not be checked. Try again.'), 0, true);
             return false;
         } finally {
             this._cancel = null;
@@ -114,10 +117,10 @@ export class MantiqInstaller {
         const key = this._key;
         if (this.busy || this.state.phase !== 'ready' || !key) return false;
         return this._installFrom(async base => {
-            this._set('asking', 'Asking the shop for Mantiq…');
+            this._set('asking', _('Asking the shop for Mantiq…'));
             return this._ask(key, base);   // its link lasts 15 minutes: asked now, not at Check
         }, key, () => this._waitLicensed?.() ?? Promise.resolve(false),
-        {done: 'Mantiq is on.', late: 'Mantiq is installed but has not answered yet. It may need a moment, or a log out and in.'});
+        {done: _('Mantiq is on.'), late: _('Mantiq is installed but has not answered yet. It may need a moment, or a log out and in.')});
     }
 
     // Update (contract 1.2): Mantiq asks the shop with its own key and hands over the shop's answer (ticket()); Stage OS
@@ -126,18 +129,18 @@ export class MantiqInstaller {
         if (this.busy || typeof ticket !== 'function') return false;
         this._key = null;
         return this._installFrom(async base => {
-            this._set('asking', 'Asking Mantiq for the update…');
+            this._set('asking', _('Asking Mantiq for the update…'));
             let data;
             try {
                 data = await ticket();
             } catch (e) {
-                this._fail(e?.reason ?? e?.body?.line ?? 'Mantiq could not get the update from the shop. Try again later.');
+                this._fail(e?.reason ?? e?.body?.line ?? _('Mantiq could not get the update from the shop. Try again later.'));
             }
             const pkg = readPackage(data, base);
-            if (!pkg) this._fail('The update could not be used (no signature, or not as expected). Nothing was changed.');
+            if (!pkg) this._fail(_('The update could not be used (no signature, or not as expected). Nothing was changed.'));
             return pkg;
         }, null, () => waitUpdated?.(this._target) ?? Promise.resolve(false),
-        {done: 'Mantiq is updated.', late: 'Mantiq is updated but has not answered yet. It may need a moment.', update: true});
+        {done: _('Mantiq is updated.'), late: _('Mantiq is updated but has not answered yet. It may need a moment.'), update: true});
     }
 
     async _installFrom(getPkg, key, waitOn, words) {
@@ -157,9 +160,9 @@ export class MantiqInstaller {
             await this._verify(pkg, file, dir, base);
 
             // 3. unpacked: only one folder, mantiq/, and nothing outside it
-            this._set('unpacking', 'Unpacking…');
+            this._set('unpacking', _('Unpacking…'));
             const names = (await this._run(['tar', '-tzf', file], dir)).split('\n').filter(Boolean);
-            if (!safeNames(names)) this._fail('The package is not as expected: nothing was installed.');
+            if (!safeNames(names)) this._fail(_('The package is not as expected: nothing was installed.'));
             await this._run(['tar', '-xzf', file, '-C', dir, '--no-same-owner'], dir);
 
             // 4. Mantiq's own installer, as the user (an update: no key, Mantiq keeps its own)
@@ -167,15 +170,15 @@ export class MantiqInstaller {
             key = null;
 
             // 5. Mantiq answers again: Stage OS switches to it
-            this._set('starting', words.update ? 'Mantiq is updated. Starting it…' : 'Mantiq is installed. Starting it…');
+            this._set('starting', words.update ? _('Mantiq is updated. Starting it…') : _('Mantiq is installed. Starting it…'));
             const on = await waitOn();
-            if (on) this._set('done', words.update && pkg.version ? `Mantiq is updated to ${pkg.version}.` : words.done);
+            if (on) this._set('done', words.update && pkg.version ? fmt(_('Mantiq is updated to {version}.'), {version: pkg.version}) : words.done);
             else this._set('failed', words.late, 0, true);
             return on;
         } catch (e) {
             if (!(e instanceof Stop)) {
                 console.warn(`stage-world: Mantiq install: ${e.message}`);   // never the key: it is in no message here
-                this._set('failed', words.update ? 'The update stopped. Try again.' : 'The install stopped. Nothing more was changed. Try again.', 0, true);
+                this._set('failed', words.update ? _('The update stopped. Try again.') : _('The install stopped. Nothing more was changed. Try again.'), 0, true);
             }
             return false;
         } finally {
@@ -187,16 +190,16 @@ export class MantiqInstaller {
     }
 
     async _download(pkg, path) {
-        this._set('downloading', `Downloading Mantiq ${pkg.version}…`.replace(' …', '…'));
+        this._set('downloading', pkg.version ? fmt(_('Downloading Mantiq {version}…'), {version: pkg.version}) : _('Downloading Mantiq…'));
         const msg = Soup.Message.new('GET', pkg.url);
         let input;
         try {
             input = await this._session.send_async(msg, GLib.PRIORITY_DEFAULT, this._cancel);
         } catch {
-            this._fail('The download did not start. Try again.');
+            this._fail(_('The download did not start. Try again.'));
         }
         if (msg.get_status() !== 200) this._fail(msg.get_status() === 403 || msg.get_status() === 410
-            ? 'The download link ran out. Try again.' : `The download did not start (HTTP ${msg.get_status()}). Try again.`);
+            ? _('The download link ran out. Try again.') : fmt(_('The download did not start (HTTP {status}). Try again.'), {status: msg.get_status()}));
         const out = Gio.File.new_for_path(path).replace(null, false, Gio.FileCreateFlags.PRIVATE, null);
         const sum = new GLib.Checksum(GLib.ChecksumType.SHA256);
         let got = 0, shown = -1;
@@ -206,32 +209,32 @@ export class MantiqInstaller {
                 const n = chunk.get_size();
                 if (!n) break;
                 got += n;
-                if (got > pkg.size) this._fail('The download is bigger than the shop said: nothing was installed.');
+                if (got > pkg.size) this._fail(_('The download is bigger than the shop said: nothing was installed.'));
                 sum.update(chunk.get_data());
                 await out.write_bytes_async(chunk, GLib.PRIORITY_DEFAULT, this._cancel);
                 const pct = Math.floor(got / pkg.size * 100);
                 if (pct !== shown) {
                     shown = pct;
-                    this._set('downloading', `Downloading Mantiq… ${pct}%`, got / pkg.size);
+                    this._set('downloading', fmt(_('Downloading Mantiq… {pct}%'), {pct}), got / pkg.size);
                 }
             }
         } finally {
             out.close(null);
             input.close(null);
         }
-        this._set('checking', 'Checking the download…');
+        this._set('checking', _('Checking the download…'));
         if (got !== pkg.size || sum.get_string() !== pkg.sha256)
-            this._fail('The download did not match its checksum: nothing was installed. Try again.');
+            this._fail(_('The download did not match its checksum: nothing was installed. Try again.'));
     }
 
     // Mantiq's signature over the download, with the public key Stage OS carries: nothing unsigned runs. A shop on this
     // computer (the tests) may name its own test key in mantiq-shop-key; the real shop never can
     async _verify(pkg, file, dir, base) {
-        this._set('checking', 'Checking Mantiq\'s signature…');
+        this._set('checking', _('Checking Mantiq\'s signature…'));
         let pub = Gio.File.new_for_uri(import.meta.url).get_parent().get_parent().get_child('keys').get_child('mantiq-release.pem').get_path();
         const testKey = this._settings.get_string('mantiq-shop-key');
         if (testKey && base.startsWith('http://127.0.0.1:')) pub = testKey;
-        if (!GLib.file_test(pub, GLib.FileTest.IS_REGULAR)) this._fail('Stage OS has no key to check Mantiq\'s signature: nothing was installed.');
+        if (!GLib.file_test(pub, GLib.FileTest.IS_REGULAR)) this._fail(_('Stage OS has no key to check Mantiq\'s signature: nothing was installed.'));
         const sigFile = GLib.build_filenamev([dir, 'mantiq.sig']);
         GLib.file_set_contents(sigFile, GLib.base64_decode(pkg.sig));
         let ok = false;
@@ -241,13 +244,13 @@ export class MantiqInstaller {
         } catch {
             ok = false;
         }
-        if (!ok) this._fail('Mantiq\'s signature did not check out: nothing was installed.');
+        if (!ok) this._fail(_('Mantiq\'s signature did not check out: nothing was installed.'));
     }
 
     async _installScript(cwd, key) {
         if (!GLib.file_test(GLib.build_filenamev([cwd, 'install.sh']), GLib.FileTest.IS_REGULAR))
-            this._fail('The package has no installer: nothing was installed.');
-        this._set('installing', 'Installing Mantiq…');
+            this._fail(_('The package has no installer: nothing was installed.'));
+        this._set('installing', _('Installing Mantiq…'));
         const l = new Gio.SubprocessLauncher({flags: Gio.SubprocessFlags.STDOUT_PIPE | Gio.SubprocessFlags.STDERR_SILENCE});
         l.set_cwd(cwd);
         if (key) l.setenv('MANTIQ_LICENCE_KEY', key, true);
@@ -268,9 +271,9 @@ export class MantiqInstaller {
                 const s = readStep(new TextDecoder().decode(raw));
                 if (!s) continue;
                 if (s.step === 'done') {done = true; continue;}
-                if (s.step === 'failed') {failed = s.line ?? 'Mantiq\'s installer stopped.'; continue;}
+                if (s.step === 'failed') {failed = s.line ?? _('Mantiq\'s installer stopped.'); continue;}
                 last = s.line ?? last;
-                this._set('installing', last ?? 'Installing Mantiq…', (s.progress ?? 0) / 100);
+                this._set('installing', last ?? _('Installing Mantiq…'), (s.progress ?? 0) / 100);
             }
             await p.wait_async(null);
         } finally {
@@ -279,7 +282,7 @@ export class MantiqInstaller {
         }
         if (failed) this._fail(failed);
         if (!done || !p.get_if_exited() || p.get_exit_status() !== 0)
-            this._fail(this._cancel.is_cancelled() ? 'Stopped.' : 'Mantiq\'s installer stopped before the end. Try again.');
+            this._fail(this._cancel.is_cancelled() ? _('Stopped.') : _('Mantiq\'s installer stopped before the end. Try again.'));
     }
 
     // a short program (tar, rm): its output, or an error when it fails

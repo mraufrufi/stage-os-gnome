@@ -17,6 +17,7 @@ import * as Mpris from 'resource:///org/gnome/shell/ui/mpris.js';
 
 import {VERTICAL} from '../compat.js';
 import {guard} from '../lib/guard.js';
+import {_, pgettext} from '../lib/i18n.js';
 
 const button = (icon_name, accessible_name, onClick) => {
     const b = new St.Button({style_class: 'stage-media-button', can_focus: true, accessible_name,
@@ -81,10 +82,11 @@ class StageNowMedia extends St.BoxLayout {
             this._onRaise?.();
         }));
         row.add_child(text);
-        row.prev = button('media-skip-backward-symbolic', 'Previous', () => player.previous());
-        row.play = button('media-playback-start-symbolic', 'Play', () => player.playPause());
+        // Translators: a media player's buttons in Now: the previous track, play, the next track
+        row.prev = button('media-skip-backward-symbolic', pgettext('media', 'Previous'), () => player.previous());
+        row.play = button('media-playback-start-symbolic', _('Play'), () => player.playPause());
         row.play.add_style_class_name('main');
-        row.next = button('media-skip-forward-symbolic', 'Next', () => player.next());
+        row.next = button('media-skip-forward-symbolic', pgettext('media', 'Next'), () => player.next());
         for (const b of [row.prev, row.play, row.next]) row.add_child(b);
         row.player = player;
         this._rows.set(player, row);
@@ -112,11 +114,12 @@ class StageNowMedia extends St.BoxLayout {
     _update(row) {
         const p = row.player;
         const app = p.app;
-        row.title.text = p.trackTitle || app?.get_name?.() || 'Playing';
+        // Translators: a media player's line in Now when it names no track and no app
+        row.title.text = p.trackTitle || app?.get_name?.() || _('Playing');
         row.artist.text = [(p.trackArtists ?? []).join(', '), app?.get_name?.()].filter(Boolean).join(' · ');
         const playing = p.status === 'Playing';
         row.play.child.icon_name = playing ? 'media-playback-pause-symbolic' : 'media-playback-start-symbolic';
-        row.play.accessible_name = playing ? 'Pause' : 'Play';
+        row.play.accessible_name = playing ? _('Pause') : _('Play');
         if (playing) row.add_style_class_name('playing'); else row.remove_style_class_name('playing');
         for (const [b, can] of [[row.prev, p.canGoPrevious], [row.next, p.canGoNext]]) {
             b.reactive = !!can;

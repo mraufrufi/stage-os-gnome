@@ -11,8 +11,11 @@ import * as Main from 'resource:///org/gnome/shell/ui/main.js';
 import {searchApps, whenText} from '../lib/apps.js';
 import {remoteGroup} from '../lib/composer.js';
 import {guard} from '../lib/guard.js';
+import {_, N_, fmt} from '../lib/i18n.js';
 
-export const GROUPS = ['Apps', 'Files', 'Settings', 'Ask Mantiq'];
+// the groups stay English in the rows (they are compared); the results list shows them with _(group)
+// Translators: the headings of the search results in Applications
+export const GROUPS = [N_('Apps'), N_('Files'), N_('Settings'), N_('Ask Mantiq')];
 const DELAY_MS = 120, BUDGET_MS = 3000, PER = 4;
 
 function within(promise, ms) {
@@ -108,19 +111,21 @@ export class AppsSearch {
             for (const e of searchApps(q, this._catalog.entries, 6)) {
                 const last = this._catalog.lastOpened(e.id);
                 rows.push({group: 'Apps', kind: 'app', id: e.id, entry: e, label: e.name,
-                    sub: [e.kind, last ? `last opened ${whenText(last, now)}` : e.generic || e.description]
+                    // Translators: under an app found in Applications; {when} is "today 14:05", "Monday 14:05", "5 Nov"
+                    sub: [_(e.kind), last ? fmt(_('last opened {when}'), {when: whenText(last, now)}) : e.generic || e.description]
                         .filter(Boolean).join(' · ')});
             }
             for (const group of ['Files', 'Settings']) {
                 const r = this._remote.get(group);
                 for (const it of r?.items ?? []) {
                     rows.push({group, kind: group === 'Files' ? 'file' : 'setting', id: it.id, label: it.name,
-                        sub: it.description || (group === 'Settings' ? 'opens GNOME Settings at that page' : ''),
+                        sub: it.description || (group === 'Settings' ? _('opens GNOME Settings at that page') : ''),
                         provider: r.provider, terms: r.terms, meta: r.metas.get(it.id)});
                 }
             }
-            rows.push({group: 'Ask Mantiq', kind: 'ask', id: q, label: `“${q}” → ask Mantiq`,
-                sub: 'for anything that is not an app, a file or a setting'});
+            // Translators: the last search result in Applications: {words} are the words typed, sent to Mantiq
+            rows.push({group: 'Ask Mantiq', kind: 'ask', id: q, label: fmt(_('“{words}” → ask Mantiq'), {words: q}),
+                sub: _('for anything that is not an app, a file or a setting')});
         }
         this.rows = rows;
         this._onRows?.(rows);

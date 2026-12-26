@@ -2,27 +2,30 @@
 // Copyright (C) 2026 Invoxity Inc.
 // The Stage's backgrounds (Settings › Look, 11 Dec): what each is called and how it is drawn, in plain numbers so
 // world/stars.js paints them with Cairo and the tests can check them. Calm greys only; amber stays for needs-you.
+import {N_} from './i18n.js';
 
+// name and line are shown with _(…) (Settings › Look)
+// Translators: the Stage's backgrounds in Settings › Look: each one's name and a line about it
 export const GROUNDS = [
-    {id: 'stars', name: 'Stars', line: 'Today\'s ground; they drift a little with the lens.'},
-    {id: 'plain', name: 'Plain', line: 'Nothing but the ground colour.'},
-    {id: 'dots', name: 'Dot grid', line: 'A quiet grid, like a cutting mat.'},
-    {id: 'paper', name: 'Graph paper', line: 'Fine lines, a stronger one every fifth.'},
-    {id: 'dusk', name: 'Dusk', line: 'A cool sky fading into the ground.'},
-    {id: 'contours', name: 'Contours', line: 'Height lines, as on a map.'},
-    {id: 'horizon', name: 'Horizon', line: 'A soft light under the bar.'},
-    {id: 'wallpaper', name: 'Your wallpaper', line: 'GNOME\'s picture, blurred and dimmed.'},
+    {id: 'stars', name: N_('Stars'), line: N_('Today\'s ground; they drift a little with the lens.')},
+    {id: 'plain', name: N_('Plain'), line: N_('Nothing but the ground colour.')},
+    {id: 'dots', name: N_('Dot grid'), line: N_('A quiet grid, like a cutting mat.')},
+    {id: 'paper', name: N_('Graph paper'), line: N_('Fine lines, a stronger one every fifth.')},
+    {id: 'dusk', name: N_('Dusk'), line: N_('A cool sky fading into the ground.')},
+    {id: 'contours', name: N_('Contours'), line: N_('Height lines, as on a map.')},
+    {id: 'horizon', name: N_('Horizon'), line: N_('A soft light under the bar.')},
+    {id: 'wallpaper', name: N_('Your wallpaper'), line: N_('GNOME\'s picture, blurred and dimmed.')},
     // natural: drawn shapes, a dark and a light version each (lib/scenes.js)
-    {id: 'aurora', name: 'Aurora', line: 'Soft glows of indigo, teal and a little warmth.'},
-    {id: 'ridges', name: 'Misty ridges', line: 'Blue mountains fading into fog, a pale moon.'},
-    {id: 'northern', name: 'Northern lights', line: 'Bands of green and violet light over a dark ridge.'},
-    {id: 'ocean', name: 'Deep ocean', line: 'Teal depth with soft rays from above.'},
-    {id: 'forest', name: 'Night forest', line: 'Rows of pines, mist between them, a moon glow.'},
-    {id: 'dunes', name: 'Dunes', line: 'Sand curves in layers under the sky.'},
-    {id: 'lake', name: 'Moonlit lake', line: 'Still water, a low shore, the moon\'s line on it.'},
-    {id: 'mist', name: 'Morning mist', line: 'Pale ridges in fog and a low warm sun.'},
-    {id: 'sand', name: 'Sand', line: 'Soft dune layers in warm beige.'},
-    {id: 'glacier', name: 'Glacier', line: 'Ice blue peaks and snow.'},
+    {id: 'aurora', name: N_('Aurora'), line: N_('Soft glows of indigo, teal and a little warmth.')},
+    {id: 'ridges', name: N_('Misty ridges'), line: N_('Blue mountains fading into fog, a pale moon.')},
+    {id: 'northern', name: N_('Northern lights'), line: N_('Bands of green and violet light over a dark ridge.')},
+    {id: 'ocean', name: N_('Deep ocean'), line: N_('Teal depth with soft rays from above.')},
+    {id: 'forest', name: N_('Night forest'), line: N_('Rows of pines, mist between them, a moon glow.')},
+    {id: 'dunes', name: N_('Dunes'), line: N_('Sand curves in layers under the sky.')},
+    {id: 'lake', name: N_('Moonlit lake'), line: N_('Still water, a low shore, the moon\'s line on it.')},
+    {id: 'mist', name: N_('Morning mist'), line: N_('Pale ridges in fog and a low warm sun.')},
+    {id: 'sand', name: N_('Sand'), line: N_('Soft dune layers in warm beige.')},
+    {id: 'glacier', name: N_('Glacier'), line: N_('Ice blue peaks and snow.')},
 ];
 export const groundIds = GROUNDS.map(g => g.id);
 export const groundOf = id => (groundIds.includes(id) ? id : 'stars');

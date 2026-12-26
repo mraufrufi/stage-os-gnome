@@ -2,6 +2,7 @@
 // Copyright (C) 2026 Invoxity Inc.
 // Everyday tools, without GNOME: clipboard history, the emoji picker's list and search, the keys sheet. Pure: no
 // GNOME imports, tested in test/unit.
+import {N_, pgettext} from './i18n.js';
 
 // ---------- clipboard history ----------
 
@@ -83,50 +84,63 @@ export const useEmoji = (recent, e, max = 24) => [e, ...recent.filter(x => x !==
 export function formatAccel(accel) {
     if (!accel) return '';
     const mods = [];
-    let rest = String(accel).replace(/<([^>]+)>/g, (_, m) => {
+    // the keys' names in the user's language (the same "keyboard label" context as GTK's own)
+    const ctrl = pgettext('keyboard label', 'Ctrl'), sup = pgettext('keyboard label', 'Super');
+    let rest = String(accel).replace(/<([^>]+)>/g, (_x, m) => {
         const k = m.toLowerCase();
-        mods.push({primary: 'Ctrl', control: 'Ctrl', ctrl: 'Ctrl', shift: 'Shift', alt: 'Alt', super: 'Super',
-            mod4: 'Super', meta: 'Super'}[k] ?? m);
+        mods.push({primary: ctrl, control: ctrl, ctrl, shift: pgettext('keyboard label', 'Shift'),
+            alt: pgettext('keyboard label', 'Alt'), super: sup, mod4: sup, meta: sup}[k] ?? m);
         return '';
     });
-    const names = {Above_Tab: '`', grave: '`', slash: '/', question: '?', period: '.', comma: ',', space: 'Space',
-        Return: 'Enter', Escape: 'Esc', Print: 'Print', Page_Up: 'Page Up', Page_Down: 'Page Down', Left: '←',
-        Right: '→', Up: '↑', Down: '↓', Tab: 'Tab', BackSpace: 'Backspace', Delete: 'Delete', Home: 'Home', End: 'End'};
+    const names = {Above_Tab: '`', grave: '`', slash: '/', question: '?', period: '.', comma: ',',
+        space: pgettext('keyboard label', 'Space'), Return: pgettext('keyboard label', 'Enter'),
+        Escape: pgettext('keyboard label', 'Esc'), Print: pgettext('keyboard label', 'Print'),
+        Page_Up: pgettext('keyboard label', 'Page Up'), Page_Down: pgettext('keyboard label', 'Page Down'), Left: '←',
+        Right: '→', Up: '↑', Down: '↓', Tab: pgettext('keyboard label', 'Tab'),
+        BackSpace: pgettext('keyboard label', 'Backspace'), Delete: pgettext('keyboard label', 'Delete'),
+        Home: pgettext('keyboard label', 'Home'), End: pgettext('keyboard label', 'End')};
     rest = names[rest] ?? (rest.length === 1 ? rest.toUpperCase() : rest.replace(/^XF86/, ''));
     return [...new Set(mods), rest].join('+');
 }
 
 // The sheet's rows: [group, what, where the keys are] with where = {schema, key} (GNOME's own setting, read live),
 // {ours: key} (our setting) or {fixed: 'text'} (keys that are not settings).
+// The group, the words and the fixed keys are shown with _(…) (tools/tools.js keyRows()); Stage OS is a name.
 export const KEY_ROWS = [
-    ['Stage OS', 'Return to Stage home', {fixed: 'Super'}],
-    ['Stage OS', 'Applications', {fixed: 'Super, Super'}],
-    ['Stage OS', 'Back from a card or place; home / whole canvas', {fixed: 'Esc'}],
-    ['Stage OS', 'Now: notifications, controls, time', {ours: 'now-key'}],
-    ['Stage OS', 'Search: type in the world, or click the bar\'s field', {fixed: 'type anything in the world'}],
-    ['Stage OS', 'Clipboard history', {ours: 'clipboard-key'}],
-    ['Stage OS', 'Emoji', {ours: 'emoji-key'}],
-    ['Stage OS', 'This sheet', {ours: 'keys-key'}],
-    ['Windows', 'Window switcher (hold Alt)', {schema: 'org.gnome.desktop.wm.keybindings', key: 'switch-group'}],
-    ['Windows', 'Switch apps', {schema: 'org.gnome.desktop.wm.keybindings', key: 'switch-applications'}],
-    ['Windows', 'Snap layouts', {ours: 'snap-layouts'}],
-    ['Windows', 'Maximise', {schema: 'org.gnome.desktop.wm.keybindings', key: 'maximize'}],
-    ['Windows', 'Restore', {schema: 'org.gnome.desktop.wm.keybindings', key: 'unmaximize'}],
-    ['Windows', 'Minimise', {schema: 'org.gnome.desktop.wm.keybindings', key: 'minimize'}],
-    ['Windows', 'Close', {schema: 'org.gnome.desktop.wm.keybindings', key: 'close'}],
-    ['Windows', 'Full screen', {schema: 'org.gnome.desktop.wm.keybindings', key: 'toggle-fullscreen'}],
-    ['Windows', 'Window menu', {schema: 'org.gnome.desktop.wm.keybindings', key: 'activate-window-menu'}],
-    ['Windows', 'Left half', {schema: 'org.gnome.mutter.keybindings', key: 'toggle-tiled-left'}],
-    ['Windows', 'Right half', {schema: 'org.gnome.mutter.keybindings', key: 'toggle-tiled-right'}],
-    ['In the world', 'Step through tiles', {fixed: 'Tab · Shift+Tab · F6'}],
-    ['In the world', 'Move, open', {fixed: 'Arrows · Enter'}],
-    ['In the world', 'Zoom', {fixed: '+ · − · 0 for home'}],
-    ['System', 'All apps', {schema: 'org.gnome.shell.keybindings', key: 'toggle-application-view'}],
-    ['System', 'Lock the screen', {schema: 'org.gnome.settings-daemon.plugins.media-keys', key: 'screensaver'}],
-    ['System', 'Screenshot', {schema: 'org.gnome.shell.keybindings', key: 'show-screenshot-ui'}],
-    ['System', 'Screen recording', {schema: 'org.gnome.shell.keybindings', key: 'show-screen-recording-ui'}],
-    ['System', 'Run a command', {schema: 'org.gnome.desktop.wm.keybindings', key: 'panel-run-dialog'}],
-    ['System', 'Next input source', {schema: 'org.gnome.desktop.wm.keybindings', key: 'switch-input-source'}],
+    // Translators: the keys sheet: what a key does, and the key (Super is the key with the logo on it)
+    ['Stage OS', N_('Return to Stage home'), {fixed: N_('Super')}],
+    // Translators: the keys sheet: press Super twice
+    ['Stage OS', N_('Applications'), {fixed: N_('Super, Super')}],
+    ['Stage OS', N_('Back from a card or place; home / whole canvas'), {fixed: N_('Esc')}],
+    ['Stage OS', N_('Now: notifications, controls, time'), {ours: 'now-key'}],
+    ['Stage OS', N_('Search: type in the world, or click the bar\'s field'), {fixed: N_('type anything in the world')}],
+    ['Stage OS', N_('Clipboard history'), {ours: 'clipboard-key'}],
+    ['Stage OS', N_('Emoji'), {ours: 'emoji-key'}],
+    ['Stage OS', N_('This sheet'), {ours: 'keys-key'}],
+    // Translators: the keys sheet: a group of keys for the windows on the screen (not Microsoft Windows)
+    [N_('Windows'), N_('Window switcher (hold Alt)'), {schema: 'org.gnome.desktop.wm.keybindings', key: 'switch-group'}],
+    [N_('Windows'), N_('Switch apps'), {schema: 'org.gnome.desktop.wm.keybindings', key: 'switch-applications'}],
+    [N_('Windows'), N_('Snap layouts'), {ours: 'snap-layouts'}],
+    [N_('Windows'), N_('Maximise'), {schema: 'org.gnome.desktop.wm.keybindings', key: 'maximize'}],
+    [N_('Windows'), N_('Restore'), {schema: 'org.gnome.desktop.wm.keybindings', key: 'unmaximize'}],
+    [N_('Windows'), N_('Minimise'), {schema: 'org.gnome.desktop.wm.keybindings', key: 'minimize'}],
+    // Translators: the keys sheet: close the window (a verb)
+    [N_('Windows'), N_('Close'), {schema: 'org.gnome.desktop.wm.keybindings', key: 'close'}],
+    [N_('Windows'), N_('Full screen'), {schema: 'org.gnome.desktop.wm.keybindings', key: 'toggle-fullscreen'}],
+    [N_('Windows'), N_('Window menu'), {schema: 'org.gnome.desktop.wm.keybindings', key: 'activate-window-menu'}],
+    [N_('Windows'), N_('Left half'), {schema: 'org.gnome.mutter.keybindings', key: 'toggle-tiled-left'}],
+    [N_('Windows'), N_('Right half'), {schema: 'org.gnome.mutter.keybindings', key: 'toggle-tiled-right'}],
+    // Translators: the keys sheet: keys used in Stage OS's zoomable world (the tiles, the cards)
+    [N_('In the world'), N_('Step through tiles'), {fixed: N_('Tab · Shift+Tab · F6')}],
+    [N_('In the world'), N_('Move, open'), {fixed: N_('Arrows · Enter')}],
+    // Translators: the keys sheet: + zooms in, − zooms out, 0 goes back home
+    [N_('In the world'), N_('Zoom'), {fixed: N_('+ · − · 0 for home')}],
+    [N_('System'), N_('All apps'), {schema: 'org.gnome.shell.keybindings', key: 'toggle-application-view'}],
+    [N_('System'), N_('Lock the screen'), {schema: 'org.gnome.settings-daemon.plugins.media-keys', key: 'screensaver'}],
+    [N_('System'), N_('Screenshot'), {schema: 'org.gnome.shell.keybindings', key: 'show-screenshot-ui'}],
+    [N_('System'), N_('Screen recording'), {schema: 'org.gnome.shell.keybindings', key: 'show-screen-recording-ui'}],
+    [N_('System'), N_('Run a command'), {schema: 'org.gnome.desktop.wm.keybindings', key: 'panel-run-dialog'}],
+    [N_('System'), N_('Next input source'), {schema: 'org.gnome.desktop.wm.keybindings', key: 'switch-input-source'}],
 ];
 
 // rows: [{group, what, keys: ['Super+A', ...]}] -> the sheet's groups, words narrowing them; a row without keys

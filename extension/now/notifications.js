@@ -22,6 +22,7 @@ import * as Util from 'resource:///org/gnome/shell/misc/util.js';
 import {VERTICAL} from '../compat.js';
 import {notificationView} from '../lib/notifications.js';
 import {guard} from '../lib/guard.js';
+import {_, fmt, ngettext} from '../lib/i18n.js';
 
 const HUES = 6;
 const hueOf = id => {let h = 0; for (const ch of String(id)) h = (h * 31 + ch.charCodeAt(0)) >>> 0; return h % HUES;};
@@ -37,10 +38,10 @@ const iconButton = (name, accessible_name, style_class = 'stage-notes-icon-butto
 export const NotificationsButton = GObject.registerClass(
 class StageNotificationsButton extends PanelMenu.Button {
     _init(now) {
-        super._init(0.5, 'Notifications', false);
+        super._init(0.5, _('Notifications'), false);
         this._now = now;
         this.add_style_class_name('stage-bell-button');
-        this.accessible_name = 'Notifications';
+        this.accessible_name = _('Notifications');
         this.bell = new St.BoxLayout({style_class: 'stage-bell', y_align: Clutter.ActorAlign.CENTER});
         this.bell.add_child(icon('preferences-system-notifications-symbolic', 14, 'stage-bell-icon'));
         this.count = new St.Label({style_class: 'stage-bell-count', y_align: Clutter.ActorAlign.CENTER, visible: false});
@@ -68,14 +69,15 @@ class StageNotificationsButton extends PanelMenu.Button {
         this.count.text = String(unread);
         this.count.visible = unread > 0;
         if (unread) this.bell.add_style_class_name('unread'); else this.bell.remove_style_class_name('unread');
-        this.accessible_name = unread ? `Notifications, ${unread} new` : 'Notifications';
+        // Translators: the bell on the bar, read out: {n} notifications not yet seen
+        this.accessible_name = unread ? fmt(ngettext('Notifications, {n} new', 'Notifications, {n} new', unread), {n: unread}) : _('Notifications');
     }
 });
 
 const NotificationsPanel = GObject.registerClass(
 class StageNotificationsPanel extends St.BoxLayout {
     _init(button) {
-        super._init({style_class: 'stage-notes-panel', ...VERTICAL, accessible_name: 'Notifications'});
+        super._init({style_class: 'stage-notes-panel', ...VERTICAL, accessible_name: _('Notifications')});
         this._button = button;
         this.state = {filter: 'all', query: '', closed: new Set(), opened: new Set(), expanded: new Set()};
         this._ids = new WeakMap();
@@ -89,24 +91,25 @@ class StageNotificationsPanel extends St.BoxLayout {
 
         // ---- the header: title, how many are new, search, Do Not Disturb, close ----
         const head = new St.BoxLayout({style_class: 'stage-notes-head'});
-        head.add_child(label('Notifications', 'stage-notes-title'));
+        head.add_child(label(_('Notifications'), 'stage-notes-title'));
         this.newPill = label('', 'stage-notes-new');
         head.add_child(this.newPill);
         head.add_child(new St.Widget({x_expand: true}));
-        this.searchButton = iconButton('system-search-symbolic', 'Search notifications');
+        this.searchButton = iconButton('system-search-symbolic', _('Search notifications'));
         this.searchButton.connect('clicked', guard('now/notifications', () => this.toggleSearch()));
-        this.dndButton = iconButton('notifications-disabled-symbolic', 'Do Not Disturb');
+        // Translators: GNOME's Do Not Disturb (its own name for it)
+        this.dndButton = iconButton('notifications-disabled-symbolic', _('Do Not Disturb'));
         this.dndButton.connect('clicked', guard('now/notifications', () => this._notifSettings.set_boolean('show-banners', !this._notifSettings.get_boolean('show-banners'))));
-        const close = iconButton('window-close-symbolic', 'Close notifications');
+        const close = iconButton('window-close-symbolic', _('Close notifications'));
         close.connect('clicked', guard('now/notifications', () => button.menu.close()));
         for (const b of [this.searchButton, this.dndButton, close]) head.add_child(b);
         this.add_child(head);
 
-        this.search = new St.Entry({style_class: 'stage-notes-search', hint_text: 'Search notifications', can_focus: true,
+        this.search = new St.Entry({style_class: 'stage-notes-search', hint_text: _('Search notifications'), can_focus: true,
             visible: false, x_expand: true, primary_icon: icon('system-search-symbolic', 15)});
         this.search.clutter_text.connect('text-changed', guard('now/notifications', () => {this.state.query = this.search.text; this.render();}));
         this.add_child(this.search);
-        this.dndStrip = label('Do Not Disturb is on · banners wait here, urgent ones still come', 'stage-notes-dnd', {visible: false});
+        this.dndStrip = label(_('Do Not Disturb is on · banners wait here, urgent ones still come'), 'stage-notes-dnd', {visible: false});
         this.add_child(this.dndStrip);
         this._notifSettings.connectObject('changed::show-banners', guard('now/notifications', () => this._syncDnd()), this);
         this._syncDnd();
@@ -125,17 +128,18 @@ class StageNotificationsPanel extends St.BoxLayout {
         this.emptyState = new St.BoxLayout({...VERTICAL, style_class: 'stage-notes-empty', visible: false,
             x_align: Clutter.ActorAlign.CENTER});
         this.emptyState.add_child(icon('preferences-system-notifications-symbolic', 30, 'stage-notes-empty-icon'));
-        this.emptyState.add_child(label('All caught up', 'stage-notes-empty-title', {x_align: Clutter.ActorAlign.CENTER}));
-        this.emptyState.add_child(label('New notifications will show up here.', 'stage-notes-empty-sub', {x_align: Clutter.ActorAlign.CENTER}));
+        this.emptyState.add_child(label(_('All caught up'), 'stage-notes-empty-title', {x_align: Clutter.ActorAlign.CENTER}));
+        this.emptyState.add_child(label(_('New notifications will show up here.'), 'stage-notes-empty-sub', {x_align: Clutter.ActorAlign.CENTER}));
         this.add_child(this.emptyState);
 
         // ---- the foot ----
         const foot = new St.BoxLayout({style_class: 'stage-notes-foot'});
-        this.readAllButton = new St.Button({label: 'Mark all as read', style_class: 'stage-notes-action strong', can_focus: true});
+        this.readAllButton = new St.Button({label: _('Mark all as read'), style_class: 'stage-notes-action strong', can_focus: true});
         this.readAllButton.connect('clicked', guard('now/notifications', () => {this.forEach(n => this._seen.add(n)); this.render();}));
-        this.clearButton = new St.Button({label: 'Clear all', style_class: 'stage-notes-action', can_focus: true});
+        this.clearButton = new St.Button({label: _('Clear all'), style_class: 'stage-notes-action', can_focus: true});
         this.clearButton.connect('clicked', guard('now/notifications', () => this.clearAll()));
-        const settings = new St.Button({label: 'Settings', style_class: 'stage-notes-action quiet', can_focus: true});
+        // Translators: opens GNOME Settings' Notifications page
+        const settings = new St.Button({label: _('Settings'), style_class: 'stage-notes-action quiet', can_focus: true});
         settings.connect('clicked', guard('now/notifications', () => {
             button.menu.close();
             try {
@@ -179,7 +183,7 @@ class StageNotificationsPanel extends St.BoxLayout {
             const at = n.datetime ? n.datetime.to_unix() * 1000 : Date.now();
             // an app's own policy names it; sources without an app (GNOME's generic policy) by their title
             const policy = s.policy?.id;
-            out.push({id, appId: policy && policy !== 'generic' ? policy : s.title || 'app', app: s.title || 'App', title: n.title ?? '', body: n.body ?? '',
+            out.push({id, appId: policy && policy !== 'generic' ? policy : s.title || 'app', app: s.title || _('App'), title: n.title ?? '', body: n.body ?? '',
                 at, urgency: n.urgency ?? 1, unread: !this._seen.has(n)});
         });
         return out;
@@ -268,7 +272,8 @@ class StageNotificationsPanel extends St.BoxLayout {
         const items = this.items();
         const v = this.view = notificationView(items, {...this.state});
         this.state.filter = v.filter;
-        this.newPill.text = `${v.unread} new`;
+        // Translators: beside the Notifications panel's title: {n} not yet seen
+        this.newPill.text = fmt(ngettext('{n} new', '{n} new', v.unread), {n: v.unread});
         this.newPill.visible = v.unread > 0;
         this._button.sync(v.unread);
         this.chips.destroy_all_children();
@@ -297,7 +302,9 @@ class StageNotificationsPanel extends St.BoxLayout {
     _section(sec) {
         const box = new St.BoxLayout({style_class: `stage-notes-section ${sec.id}`, ...VERTICAL});
         const head = new St.Button({style_class: 'stage-notes-section-head', can_focus: true, x_expand: true,
-            accessible_name: `${sec.title}, ${sec.n}, ${sec.open ? 'fold' : 'unfold'}`});
+            // Translators: a section's heading in the Notifications panel, read out: {section} (Today), {n} notifications in
+            // it, and what a click does
+            accessible_name: fmt(sec.open ? _('{section}, {n}, fold') : _('{section}, {n}, unfold'), {section: sec.title, n: sec.n})});
         const row = new St.BoxLayout({x_expand: true});
         row.add_child(new St.Widget({style_class: `stage-notes-section-dot ${sec.id}`, y_align: Clutter.ActorAlign.CENTER}));
         row.add_child(label(sec.title, 'stage-notes-section-title'));
@@ -323,7 +330,8 @@ class StageNotificationsPanel extends St.BoxLayout {
     _row(r, i) {
         const first = this._byId.get(r.ids[0]);
         const b = new St.Button({style_class: `stage-notes-row${i ? ' sep' : ''}${r.unread ? ' unread' : ''}`, can_focus: true, x_expand: true,
-            accessible_name: `${r.title}. ${r.sub}. ${r.time}. ${r.label}${r.kind === 'group' ? `. ${r.count} notifications, open the group` : ''}`});
+            // Translators: a row of {n} notifications from one app, folded into one, read out after its title
+            accessible_name: `${r.title}. ${r.sub}. ${r.time}. ${r.label}${r.kind === 'group' ? `. ${fmt(ngettext('{n} notification, open the group', '{n} notifications, open the group', r.count), {n: r.count})}` : ''}`});
         const row = new St.BoxLayout({style_class: 'stage-notes-row-box', x_expand: true});
         const tile = new St.Bin({style_class: `stage-notes-tile hue-${hueOf(r.appId)}`, y_align: Clutter.ActorAlign.CENTER});
         const gicon = first?.n.gicon ?? first?.s.icon ?? null;
@@ -345,7 +353,9 @@ class StageNotificationsPanel extends St.BoxLayout {
         // dismiss this one (a group: all of it), as GNOME's own close button does
         const dismiss = new St.Button({style_class: 'stage-notes-dismiss', can_focus: true, reactive: true,
             y_align: Clutter.ActorAlign.CENTER, child: icon('window-close-symbolic', 12),
-            accessible_name: r.kind === 'group' ? `Dismiss the ${r.count} notifications from ${r.app}` : `Dismiss ${r.title || r.app}`});
+            // Translators: the close button on a row of {n} notifications from {app}, or on one ({name}: its title)
+            accessible_name: r.kind === 'group' ? fmt(ngettext('Dismiss the {n} notification from {app}', 'Dismiss the {n} notifications from {app}', r.count), {n: r.count, app: r.app})
+                : fmt(_('Dismiss {name}'), {name: r.title || r.app})});
         dismiss.connect('clicked', guard('now/notifications', () => this.dismiss(r.ids)));
         row.add_child(dismiss);
         b.set_child(row);

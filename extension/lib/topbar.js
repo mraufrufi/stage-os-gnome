@@ -4,6 +4,8 @@
 // the three numbers (needs you · in motion · done today), the NOW / NEXT strip, the Mantiq chip and History.
 // Pure: no GNOME imports, unit-tested by Node.
 
+import {_, dateText, fmt, monthName, ngettext, weekdayName} from './i18n.js';
+
 const isBuild = c => !!c && c.kind === 'task' && /^build-/.test(String(c.id || ''));
 const needsYou = c => !!c && (c.status === 'needs-you' || (c.kind === 'reminder' && !!c.fired));
 
@@ -46,14 +48,16 @@ export function nowStrip(n) {
             progress: r.kind === 'install' && r.progress ? Math.max(4, Math.min(100, Number(r.progress) || 0)) : null})),
         ...next.slice(0, run.length ? 1 : 3).map(x => ({run: false, text: String(x.text), at: x.at ? String(x.at) : ''})),
     ];
-    return {label: run.length ? 'Now' : 'Next', items};
+    // Translators: the Stage's strip over the world: what Mantiq runs now, or what comes next
+    return {label: run.length ? _('Now') : _('Next'), items};
 }
 
 // mind.js: "50/60 · 5 promises" (the score only on a narrow screen), else "Mantiq"
 export function mindChipText(chip, narrow = false) {
     const c = chip || {};
     const n = Number(c.promises) || 0;
-    return [c.score, !narrow && n ? `${n} promise${n === 1 ? '' : 's'}` : ''].filter(Boolean).join(' · ') || 'Mantiq';
+    // Translators: on the Mantiq chip over the world: how many promises Mantiq has open
+    return [c.score, !narrow && n ? fmt(ngettext('{n} promise', '{n} promises', n), {n}) : ''].filter(Boolean).join(' · ') || 'Mantiq';
 }
 
 const pad = n => String(n).padStart(2, '0');
@@ -69,8 +73,6 @@ export const localDay = (t = Date.now()) => {
 // History (a window like Settings, 18 Dec): a day's conversation. data: GET /history[?day=] ->
 // {day, days, items: [{role, text, at, refs}]} -> {day, days: [{day, label, note, group, on}] (fourteen at most),
 // items: [{you, who, at, sep, text, raw, files, refs: [{id, title}]}]}
-const WEEKDAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
-const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const DAY_RE = /^\d{4}-\d{2}-\d{2}$/;
 const dateOf = day => {const [y, m, d] = day.split('-').map(Number); return new Date(y, m - 1, d);};
 const daysAgo = (day, now) => Math.round((dateOf(localDay(now)) - dateOf(day)) / 864e5);
@@ -78,20 +80,25 @@ const daysAgo = (day, now) => Math.round((dateOf(localDay(now)) - dateOf(day)) /
 // a day in the side list: Today, Yesterday, this week's weekdays (with the date beside), then dates
 export function dayLabel(day, now = Date.now()) {
     const d = dateOf(day), ago = daysAgo(day, now);
-    const wd = WEEKDAYS[d.getDay()], short = `${wd.slice(0, 3)} ${d.getDate()}`;
-    if (ago === 0) return {label: 'Today', note: short, group: 'This week'};
-    if (ago === 1) return {label: 'Yesterday', note: short, group: 'This week'};
-    if (ago > 1 && ago < 7) return {label: wd, note: String(d.getDate()), group: 'This week'};
-    return {label: `${wd} ${d.getDate()} ${MONTHS[d.getMonth()].slice(0, 3)}`, note: '', group: 'Earlier'};
+    const wd = weekdayName(d), short = dateText(d, {weekday: 'short', day: 'numeric'}, x => `${weekdayName(x, 'short')} ${x.getDate()}`);
+    // Translators: History's list of days, grouped under This week and Earlier
+    if (ago === 0) return {label: _('Today'), note: short, group: _('This week')};
+    if (ago === 1) return {label: _('Yesterday'), note: short, group: _('This week')};
+    if (ago > 1 && ago < 7) return {label: wd, note: String(d.getDate()), group: _('This week')};
+    return {label: dateText(d, {weekday: 'long', day: 'numeric', month: 'short'}, x => `${wd} ${x.getDate()} ${monthName(x, 'short')}`),
+        note: '', group: _('Earlier')};
 }
 
 // the window's title and the line under it: "Today", "Friday 18 December · 9 messages"
 export function dayTitle(day, count, now = Date.now()) {
-    if (!DAY_RE.test(String(day))) return {title: 'History', line: ''};
+    if (!DAY_RE.test(String(day))) return {title: _('History'), line: ''};
     const d = dateOf(day), ago = daysAgo(day, now);
-    const full = `${WEEKDAYS[d.getDay()]} ${d.getDate()} ${MONTHS[d.getMonth()]}`;
-    const title = ago === 0 ? 'Today' : ago === 1 ? 'Yesterday' : full;
-    return {title, line: `${ago <= 1 ? `${full} · ` : ''}${count ? `${count} message${count === 1 ? '' : 's'}` : 'Nothing said'}`};
+    const full = dateText(d, {weekday: 'long', day: 'numeric', month: 'long'}, x => `${weekdayName(x)} ${x.getDate()} ${monthName(x)}`);
+    const title = ago === 0 ? _('Today') : ago === 1 ? _('Yesterday') : full;
+    // Translators: under History's title: how many messages that day's conversation has
+    const said = count ? fmt(ngettext('{n} message', '{n} messages', count), {n: count}) : _('Nothing said');
+    // (the parts stay joined by " · ": the History window replaces the last one while it finds a word)
+    return {title, line: `${ago <= 1 ? `${full} · ` : ''}${said}`};
 }
 
 const GAP_MS = 30 * 60e3;   // a pause this long gets a time mark
@@ -112,7 +119,8 @@ export function historyView(data, now = Date.now()) {
         const at = Number(it.at) || 0;
         const sep = at && (last === null || at - last >= GAP_MS) ? hhmm(at) : '';
         if (at) last = at;
-        return {you, at, sep, who: `${you ? 'You' : 'Mantiq'} · ${hhmm(at)}`, text, raw: text, files,
+        // Translators: who said it, over a message in History (You · 12:00; Mantiq · 12:01)
+        return {you, at, sep, who: you ? fmt(_('You · {time}'), {time: hhmm(at)}) : `Mantiq · ${hhmm(at)}`, text, raw: text, files,
             refs: you && Array.isArray(it.refs) ? it.refs.map(r => ({id: String(r?.id ?? ''), title: String(r?.title || r?.id || '')})).filter(r => r.title) : []};
     });
     return {day, days, items};

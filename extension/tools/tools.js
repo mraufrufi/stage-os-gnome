@@ -19,6 +19,7 @@ import {KEY_ROWS, clipLine, forget, formatAccel, keySheet, listClips, looksSecre
 import {Undo} from '../lib/undo.js';
 import {Picker} from './picker.js';
 import {guard} from '../lib/guard.js';
+import {_, fmt} from '../lib/i18n.js';
 
 const EMOJI_FILE = '/usr/share/unicode/emoji/emoji-test.txt';
 const TEXT_TYPES = ['text/plain;charset=utf-8', 'text/plain', 'UTF8_STRING', 'STRING', 'TEXT'];
@@ -113,10 +114,11 @@ export class Tools {
 
     _clipItems(q) {
         if (!this._settings.get_boolean('clipboard-history') && !this.history.length) {
-            this.picker?.setEmpty('Clipboard history is off (the setting clipboard-history)');
+            // Translators: clipboard-history is the setting's name: keep it as it is
+            this.picker?.setEmpty(_('Clipboard history is off (the setting clipboard-history)'));
             return [];
         }
-        this.picker?.setEmpty(q ? 'Nothing copied has those words' : 'Nothing copied yet. Copy something and it shows here');
+        this.picker?.setEmpty(q ? _('Nothing copied has those words') : _('Nothing copied yet. Copy something and it shows here'));
         const now = Date.now();
         return listClips(this.history, q).map(h => {
             const b = new St.Button({style_class: 'stage-picker-row', x_expand: true, can_focus: false});
@@ -170,7 +172,7 @@ export class Tools {
 
     _emojiItems(q) {
         const list = this.emoji;
-        this.picker?.setEmpty(list.length ? 'No emoji by that name' : `No emoji list on this computer (${EMOJI_FILE})`);
+        this.picker?.setEmpty(list.length ? _('No emoji by that name') : fmt(_('No emoji list on this computer ({file})'), {file: EMOJI_FILE}));
         const byE = new Map(list.map(x => [x.e, x]));
         const button = x => {
             const b = new St.Button({style_class: 'stage-picker-emoji', label: x.e, can_focus: false});
@@ -181,9 +183,10 @@ export class Tools {
         if (!q) {
             const recent = this._settings.get_strv('emoji-recent').map(e => byE.get(e) ?? {e, name: '', group: ''});
             if (recent.length) {
-                out.push({actor: label('Recent', 'stage-picker-head')});
+                // Translators: a heading in the emoji picker: the emoji used lately
+                out.push({actor: label(_('Recent'), 'stage-picker-head')});
                 out.push(...recent.map(button));
-                out.push({actor: label('Smileys and people', 'stage-picker-head')});
+                out.push({actor: label(_('Smileys and people'), 'stage-picker-head')});
             }
         }
         out.push(...searchEmoji(list, q, q ? 80 : 60).map(button));
@@ -212,19 +215,19 @@ export class Tools {
         return KEY_ROWS.map(([group, what, where]) => {
             let keys = [];
             if (where.fixed) {
-                keys = [where.fixed];
+                keys = [_(where.fixed)];
             } else if (where.ours) {
                 keys = this._settings.get_strv(where.ours).map(formatAccel);
             } else {
                 const s = gs(where.schema);
                 if (s?.settings_schema.has_key(where.key)) keys = s.get_strv(where.key).map(formatAccel);
             }
-            return {group, what, keys: keys.filter(Boolean)};
+            return {group: _(group), what: _(what), keys: keys.filter(Boolean)};
         });
     }
 
     _keyItems(q) {
-        this.picker?.setEmpty('No keys with those words');
+        this.picker?.setEmpty(_('No keys with those words'));
         const out = [];
         for (const g of keySheet(this.keyRows(), q)) {
             out.push({actor: label(g.group, 'stage-picker-head')});
@@ -250,13 +253,18 @@ export class Tools {
         }
         if (Main.modalCount > 0 && !Main.overview.visible) return null;
         const opts = {
-            clipboard: {name: 'stage-clipboard', title: 'Clipboard', placeholder: 'Search what you copied',
-                hint: 'Enter pastes · Ctrl+P pins · Delete forgets · Esc closes', fill: q => this._clipItems(q),
+            clipboard: {name: 'stage-clipboard', title: _('Clipboard'), placeholder: _('Search what you copied'),
+                // Translators: the clipboard history's hint: the keys and what they do (Ctrl+P pins the chosen copy)
+                hint: _('Enter pastes · Ctrl+P pins · Delete forgets · Esc closes'), fill: q => this._clipItems(q),
                 onKey: (e, p) => this._clipKey(e, p)},
-            emoji: {name: 'stage-emoji', title: 'Emoji', placeholder: 'Search emoji: heart, thumbs up, moon',
+            emoji: {name: 'stage-emoji', title: _('Emoji'),
+                // Translators: the emoji picker's search field; emoji are found by their English names (Unicode's)
+                placeholder: _('Search emoji: heart, thumbs up, moon'),
                 cols: 10, width: 520, fill: q => this._emojiItems(q), describe: it => it?.emoji.name ?? ''},
-            keys: {name: 'stage-keys', title: 'Keys', placeholder: 'Search the keys', width: 620,
-                hint: 'The keys as they are set now; change GNOME\'s in Settings → Keyboard',
+            // Translators: the keys sheet: a list of the keyboard shortcuts
+            keys: {name: 'stage-keys', title: _('Keys'), placeholder: _('Search the keys'), width: 620,
+                // Translators: Settings → Keyboard is GNOME Settings' Keyboard page: use GNOME's own words for it
+                hint: _('The keys as they are set now; change GNOME\'s in Settings → Keyboard'),
                 fill: q => this._keyItems(q)},
         }[kind];
         if (!opts) return null;

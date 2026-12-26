@@ -14,6 +14,7 @@ import {ensureActorVisibleInScrollView} from 'resource:///org/gnome/shell/misc/a
 
 import {drawMark} from '../takeover/items.js';
 import {guard} from '../lib/guard.js';
+import {_, fmt} from '../lib/i18n.js';
 
 export const label = (text, style, {wrap = false, expand = false} = {}) => {
     const l = new St.Label({text: text ?? '', style_class: style, x_expand: expand, y_align: Clutter.ActorAlign.CENTER});
@@ -104,7 +105,7 @@ export class ResultsList {
         this.rows.forEach((r, i) => {
             if (r.group !== group) {
                 group = r.group;
-                this.list.add_child(caption(group));
+                this.list.add_child(caption(_(group)));
             }
             this.list.add_child(this._row(r, i));
         });
@@ -114,7 +115,7 @@ export class ResultsList {
 
     _row(r, i) {
         const b = new St.Button({style_class: `stage-apps-res${r.kind === 'ask' ? ' ask' : ''}`, x_expand: true,
-            reactive: true, track_hover: true, can_focus: false, accessible_name: `${r.group}: ${r.label}`});
+            reactive: true, track_hover: true, can_focus: false, accessible_name: fmt(_('{group}: {name}'), {group: _(r.group), name: r.label})});
         const box = hbox('stage-apps-res-box', {x_expand: true});
         let icon;
         if (r.kind === 'app') {
@@ -135,7 +136,8 @@ export class ResultsList {
         words.add_child(label(r.label, 'stage-apps-res-title'));
         if (r.sub) words.add_child(label(r.sub, 'stage-apps-res-sub'));
         box.add_child(words);
-        const kbd = label(r.kind === 'ask' ? 'Tab' : 'Enter', 'stage-apps-kbd');
+        // Translators: keys on the keyboard, shown on the chosen search result (Tab asks Mantiq, Enter opens)
+        const kbd = label(r.kind === 'ask' ? _('Tab') : _('Enter'), 'stage-apps-kbd');
         kbd.visible = false;
         box.add_child(kbd);
         b._kbd = kbd;
@@ -199,17 +201,19 @@ export function openAppMenu(ctl, entry, source) {
     const manager = new PopupMenu.PopupMenuManager(source);
     manager.addMenu(menu);
     const item = (text, fn) => menu.addAction(text, () => fn());
-    item('Open', () => ctl.launch(entry));
-    if (entry.app.can_open_new_window?.()) item('Open a new window', () => ctl.launch(entry, {newWindow: true}));
-    item(ctl.catalog.isPinned(entry.id) ? 'Unpin' : 'Pin', () => ctl.catalog.pin(entry.id));
-    const move = new PopupMenu.PopupSubMenuMenuItem('Move to another group');
+    // Translators: a menu item on an app: open it (a verb)
+    item(_('Open'), () => ctl.launch(entry));
+    if (entry.app.can_open_new_window?.()) item(_('Open a new window'), () => ctl.launch(entry, {newWindow: true}));
+    // Translators: menu items on an app: take it off the bar, put it on the bar (verbs)
+    item(ctl.catalog.isPinned(entry.id) ? _('Unpin') : _('Pin'), () => ctl.catalog.pin(entry.id));
+    const move = new PopupMenu.PopupSubMenuMenuItem(_('Move to another group'));
     for (const g of ctl.groupNames()) {
-        const it = move.menu.addAction(g, () => ctl.moveTo(entry, g));
+        const it = move.menu.addAction(_(g), () => ctl.moveTo(entry, g));
         if (g === entry.kind) it.setOrnament(PopupMenu.Ornament.CHECK);
     }
     menu.addMenuItem(move);
     menu.addMenuItem(new PopupMenu.PopupSeparatorMenuItem());
-    item('Remove…', () => ctl.askRemove(entry));
+    item(_('Remove…'), () => ctl.askRemove(entry));
     menu.connect('open-state-changed', guard('apps/widgets', (m, open) => {
         if (open) return;
         ctl.menuClosed(menu);
@@ -222,15 +226,16 @@ export function openAppMenu(ctl, entry, source) {
 // Remove… asks every time; Yes only opens App Center on the app (or its own uninstaller, or its folder)
 export function askRemove(entry, target, onYes) {
     const d = new ModalDialog.ModalDialog({styleClass: 'stage-apps-remove'});
-    const where = target.how === 'app-center' ? 'App Center opens on its page, where Ubuntu asks for your password.'
-        : target.how === 'uninstaller' ? 'Its own uninstaller opens.'
-            : 'It is your own entry: Files opens its folder, so you can remove it there.';
-    d.contentLayout.add_child(new Dialog.MessageDialogContent({title: `Remove ${entry.name}?`,
-        description: `Stage OS never removes software itself. ${where}`}));
+    const description = target.how === 'app-center'
+        ? _('Stage OS never removes software itself. App Center opens on its page, where Ubuntu asks for your password.')
+        : target.how === 'uninstaller' ? _('Stage OS never removes software itself. Its own uninstaller opens.')
+            : _('Stage OS never removes software itself. It is your own entry: Files opens its folder, so you can remove it there.');
+    d.contentLayout.add_child(new Dialog.MessageDialogContent({title: fmt(_('Remove {app}?'), {app: entry.name}),
+        description}));
     d.setButtons([
-        {label: 'Not now', action: () => d.close(), key: Clutter.KEY_Escape},
-        {label: target.how === 'app-center' ? 'Open App Center' : target.how === 'uninstaller' ? 'Open its uninstaller'
-            : 'Show in Files', action: () => {
+        {label: _('Not now'), action: () => d.close(), key: Clutter.KEY_Escape},
+        {label: target.how === 'app-center' ? _('Open App Center') : target.how === 'uninstaller' ? _('Open its uninstaller')
+            : _('Show in Files'), action: () => {
             d.close();
             onYes();
         }, default: true},

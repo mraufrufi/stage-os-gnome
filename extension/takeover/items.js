@@ -11,11 +11,29 @@ import Shell from 'gi://Shell';
 import St from 'gi://St';
 
 import * as AppFavorites from 'resource:///org/gnome/shell/ui/appFavorites.js';
+import * as BoxPointer from 'resource:///org/gnome/shell/ui/boxpointer.js';
 import * as Main from 'resource:///org/gnome/shell/ui/main.js';
+import * as PopupMenu from 'resource:///org/gnome/shell/ui/popupMenu.js';
 
 import {barApps, barClick, clockLines, clockText} from '../lib/bar.js';
 import {isWorldWindow} from '../world/world.js';
 import {guard} from '../lib/guard.js';
+import {_, fmt, ngettext} from '../lib/i18n.js';
+import {WindowPreviews} from './previews.js';
+
+// pinned in one place, pinned everywhere (GNOME's favourites: the dock, the app grid, the Library), without GNOME's
+// "pinned to the dash" note (it would show in the hidden overview)
+function pinApp(f, id, on) {
+    if (on === f.isFavorite(id)) return;
+    if (on) {
+        if (f._addFavorite) f._addFavorite(id, -1);
+        else f.addFavorite(id);
+    } else if (f._removeFavorite) {
+        f._removeFavorite(id);
+    } else {
+        f.removeFavorite(id);
+    }
+}
 
 // The mark's drawing on a drawing area (also the Ask Mantiq row's icon in Applications)
 export function drawMark(area) {
@@ -41,7 +59,7 @@ export function drawMark(area) {
 export const StageMark = GObject.registerClass(
 class StageMark extends St.Button {
     _init(onClick) {
-        super._init({style_class: 'stage-mark', can_focus: true, accessible_name: 'Stage: Applications',
+        super._init({style_class: 'stage-mark', can_focus: true, accessible_name: _('Stage: Applications'),
             y_align: Clutter.ActorAlign.CENTER, reactive: true, track_hover: true});
         this._area = new St.DrawingArea({style_class: 'stage-mark-art'});
         this._area.connect('repaint', guard('takeover/items', a => this._draw(a)));
@@ -56,6 +74,8 @@ class StageMark extends St.Button {
 
 // The open apps of this workspace, one button each: the focused one underlined, minimized ones faint.
 // A click brings the app forward (or minimizes it when it is in front); the middle button opens a new window.
+// A right click (or the Menu key) opens its menu: Pin or Unpin, and Close its windows. The pointer resting on an app
+// with two windows or more shows them as pictures; a click on one brings that window forward (26 Dec).
 export const BarApps = GObject.registerClass(
 class StageBarApps extends St.BoxLayout {
     _init(actions = {}) {
@@ -72,9 +92,13 @@ class StageBarApps extends St.BoxLayout {
         this._favorites = AppFavorites.getAppFavorites();
         this._favorites.connectObject('changed', guard('takeover/items', q), this);
         global.settings.connectObject('changed::favorite-apps', guard('takeover/items', q), this);
+        this.previews = new WindowPreviews({onWindow: w => (this._actions.onWindow ? this._actions.onWindow(w) : Main.activateWindow(w))});
+        this.menu = null;
         this.connect('destroy', guard('takeover/items', () => {
             if (this._queued) GLib.source_remove(this._queued);
             this._queued = 0;
+            this.previews.destroy();
+            this._closeMenu();
         }));
         this.sync();
     }
@@ -105,6 +129,8 @@ class StageBarApps extends St.BoxLayout {
 
     // the icon size changed: every button again
     resize() {
+        this.previews.hide();
+        this._closeMenu();
         this.destroy_all_children();
         this.sync();
     }
@@ -137,12 +163,24 @@ class StageBarApps extends St.BoxLayout {
             b._mark[vertical ? 'add_style_class_name' : 'remove_style_class_name']('vertical');
             b._mark.visible = !!a.windows;
         });
-        for (const b of old.values()) b.destroy();
+        for (const b of old.values()) {
+            if (this.previews.button === b) this.previews.hide();
+            if (this.menu?.button === b) this._closeMenu();
+            b.destroy();
+        }
+        this.previews.refresh();
+    }
+
+    // its windows that this button stands for: this workspace, this monitor (the strip's or the bar's), oldest first
+    _mine(app) {
+        const ws = global.workspace_manager.get_active_workspace();
+        const mon = this._actions.monitor?.();
+        return app.get_windows().filter(w => w.get_workspace() === ws && isWorldWindow(w) && (mon === undefined || w.get_monitor() === mon));
     }
 
     _button(app) {
         const b = new St.Button({style_class: 'stage-bar-app', can_focus: true, reactive: true, track_hover: true,
-            button_mask: St.ButtonMask.ONE | St.ButtonMask.TWO, accessible_name: app.get_name(),
+            button_mask: St.ButtonMask.ONE | St.ButtonMask.TWO | St.ButtonMask.THREE, accessible_name: app.get_name(),
             y_align: Clutter.ActorAlign.CENTER});
         b._app = app;
         // the icon, and a running mark beside it (11 Dec: with pinned apps in the strip, open ones must stand out)
@@ -157,19 +195,85 @@ class StageBarApps extends St.BoxLayout {
         face.add_child(b._mark);
         b.set_child(face);
         b.connect('clicked', guard('takeover/items', (btn, button) => this._click(b, button)));
+        b.connect('popup-menu', guard('takeover/items', () => this._menu(b)));
+        b.connect('destroy', () => {
+            b._destroyed = true;
+        });
+        b.connect('notify::hover', guard('takeover/items', () => {
+            if (this.menu) return;
+            if (b.hover) this.previews.hover(b, () => this._mine(b._app).sort((x, y) => x.get_stable_sequence() - y.get_stable_sequence()));
+            else this.previews.later();
+        }));
         return b;
+    }
+
+    // the app's menu by its icon: Pin / Unpin (not for a window without an app of its own), Close its windows
+    _menu(b) {
+        const app = b._app, id = app.get_id();
+        this.previews.hide();
+        this._closeMenu();
+        const [bx, by] = b.get_transformed_position();
+        const [bw, bh] = b.get_transformed_size();
+        const m = Main.layoutManager.findMonitorForActor(b) ?? Main.layoutManager.primaryMonitor;
+        const side = this.orientation === Clutter.Orientation.VERTICAL
+            ? (bx + bw / 2 < m.x + m.width / 2 ? St.Side.LEFT : St.Side.RIGHT)
+            : (by + bh / 2 > m.y + m.height / 2 ? St.Side.BOTTOM : St.Side.TOP);
+        const menu = new PopupMenu.PopupMenu(b, 0.5, side);
+        menu.actor.add_style_class_name('stage-app-menu');
+        Main.uiGroup.add_child(menu.actor);
+        const manager = new PopupMenu.PopupMenuManager(b);
+        manager.addMenu(menu);
+        const head = new PopupMenu.PopupMenuItem(app.get_name(), {reactive: false, can_focus: false, style_class: 'stage-app-menu-head'});
+        menu.addMenuItem(head);
+        if (!app.is_window_backed()) {
+            const pinned = this._favorites.isFavorite(id);
+            menu.addAction(pinned ? _('Unpin') : _('Pin'), () => pinApp(this._favorites, id, !pinned));
+        }
+        const wins = this._mine(app);
+        if (wins.length) {
+            menu.addMenuItem(new PopupMenu.PopupSeparatorMenuItem());
+            // Translators: on an app's menu in the bar: closes all its {n} windows here (one window says "Close window")
+            menu.addAction(wins.length === 1 ? _('Close window') : fmt(ngettext('Close {n} window', 'Close {n} windows', wins.length), {n: wins.length}),
+                () => {
+                    const t = global.get_current_time();
+                    for (const w of wins) w.delete(t);
+                });
+        }
+        menu.connect('open-state-changed', guard('takeover/items', (mm, open) => {
+            b[open ? 'add_style_pseudo_class' : 'remove_style_pseudo_class']('checked');
+            if (open) return;
+            GLib.idle_add(GLib.PRIORITY_DEFAULT, guard('takeover/items', () => {
+                if (this.menu?.menu === menu) this._closeMenu();
+                return GLib.SOURCE_REMOVE;
+            }));
+        }));
+        this.menu = {menu, manager, button: b};
+        menu.open(BoxPointer.PopupAnimation.FULL);
+        return menu;
+    }
+
+    _closeMenu() {
+        const m = this.menu;
+        if (!m) return;
+        this.menu = null;
+        m.manager.removeMenu(m.menu);
+        m.menu.destroy();
+        if (!m.button._destroyed) m.button.remove_style_pseudo_class('checked');
     }
 
     _click(b, button) {
         const app = b._app;
+        if (button === 3) {
+            this._menu(b);
+            return;
+        }
+        this.previews.hide();
         if (button === 2) {
             this._actions.onLaunch?.(app);
             app.open_new_window(-1);
             return;
         }
-        const ws = global.workspace_manager.get_active_workspace();
-        const mine = app.get_windows().filter(w => w.get_workspace() === ws && isWorldWindow(w)&&
-            (this._actions.monitor?.()===undefined||w.get_monitor()===this._actions.monitor()));
+        const mine = this._mine(app);
         const what = barClick({...b._state, focused:this._actions.inWorld?.()?false:b._state.focused, windows: mine.length});
         if (what === 'launch') {
             const elsewhere=app.get_windows().find(isWorldWindow);
@@ -194,10 +298,10 @@ export const ComposerField = GObject.registerClass(
 class StageComposerField extends St.Button {
     _init(onOpen) {
         super._init({style_class: 'stage-composer-field', can_focus: true, reactive: true, track_hover: true,
-            accessible_name: 'Search apps, files, settings, or ask Mantiq', y_align: Clutter.ActorAlign.CENTER});
+            accessible_name: _('Search apps, files, settings, or ask Mantiq'), y_align: Clutter.ActorAlign.CENTER});
         const box = new St.BoxLayout({y_align: Clutter.ActorAlign.CENTER, x_expand: true});
         box.add_child(new St.Icon({icon_name: 'system-search-symbolic', style_class: 'stage-composer-icon'}));
-        box.add_child(new St.Label({text: 'Search apps, files, settings', style_class: 'stage-composer-hint',
+        box.add_child(new St.Label({text: _('Search apps, files, settings'), style_class: 'stage-composer-hint',
             y_align: Clutter.ActorAlign.CENTER}));
         this.set_child(box);
         this.connect('clicked', guard('takeover/items', () => onOpen()));
@@ -219,15 +323,15 @@ class StageAskField extends St.BoxLayout {
             b.connect('clicked', guard('takeover/items', () => fn()));
             return b;
         };
-        this.hint = new St.Label({text: 'Ask Mantiq, or search apps and files', style_class: 'stage-ask-hint',
+        this.hint = new St.Label({text: _('Ask Mantiq, or search apps and files'), style_class: 'stage-ask-hint',
             y_align: Clutter.ActorAlign.CENTER, x_expand: true});
         this.hint.clutter_text.ellipsize = Pango.EllipsizeMode.END;
         this.field = new St.Button({style_class: 'stage-ask-words', can_focus: true, reactive: true, track_hover: true,
             x_expand: true, x_align: Clutter.ActorAlign.FILL, y_align: Clutter.ActorAlign.CENTER,
-            accessible_name: 'Ask Mantiq, or search apps, files and settings; or just start typing', child: this.hint});
+            accessible_name: _('Ask Mantiq, or search apps, files and settings; or just start typing'), child: this.hint});
         this.field.connect('clicked', guard('takeover/items', () => onOpen()));
-        this.clip = round('mail-attachment-symbolic', 'Attach a picture or file for Mantiq', onClip, 'stage-ask-round stage-ask-clip');
-        this.mic = round('audio-input-microphone-symbolic', 'Talk to Mantiq', onMic, 'stage-ask-round stage-ask-mic');
+        this.clip = round('mail-attachment-symbolic', _('Attach a picture or file for Mantiq'), onClip, 'stage-ask-round stage-ask-clip');
+        this.mic = round('audio-input-microphone-symbolic', _('Talk to Mantiq'), onMic, 'stage-ask-round stage-ask-mic');
         // the user's ask bar (16 Dec): a rounded field with the search mark first, the paperclip and mic inside it
         this.add_child(new St.Icon({icon_name: 'system-search-symbolic', style_class: 'stage-ask-search',
             y_align: Clutter.ActorAlign.CENTER}));
@@ -236,8 +340,8 @@ class StageAskField extends St.BoxLayout {
 
     // a Mantiq licence (stage/licence.js): without one the field only searches; the paperclip and mic are Mantiq's
     setMantiq(on) {
-        this.hint.text = on ? 'Ask Mantiq, or search apps and files' : 'Search apps and files';
-        this.field.accessible_name = on ? 'Ask Mantiq, or search apps, files and settings; or just start typing' : 'Search apps, files and settings';
+        this.hint.text = on ? _('Ask Mantiq, or search apps and files') : _('Search apps and files');
+        this.field.accessible_name = on ? _('Ask Mantiq, or search apps, files and settings; or just start typing') : _('Search apps, files and settings');
         this.clip.visible = on;
         this.mic.visible = on;
     }

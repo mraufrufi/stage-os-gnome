@@ -19,6 +19,7 @@ import {mindChipText, nowStrip, stageCounts} from '../lib/topbar.js';
 import {SettingsPanel} from './settings-panel.js';
 import {HistoryPanel} from './history-panel.js';
 import {guard} from '../lib/guard.js';
+import {_, fmt, ngettext} from '../lib/i18n.js';
 
 const label = (text, style_class, props = {}) => {
     const l = new St.Label({text, style_class, y_align: Clutter.ActorAlign.CENTER, ...props});
@@ -52,7 +53,8 @@ class StageTopBar extends St.Widget {
         this.right = new St.BoxLayout({style_class: 'stage-top-right'});
         this.counts = new St.BoxLayout({style_class: 'stage-top-counts'});
         this._count = {};
-        for (const [key, words, where] of [['needs', 'needs you', 'needs'], ['motion', 'in motion', 'motion'], ['done', 'done today', 'motion']]) {
+        // Translators: beside the Stage's three numbers over the world (3 needs you · 2 in motion · 5 done today)
+        for (const [key, words, where] of [['needs', _('needs you'), 'needs'], ['motion', _('in motion'), 'motion'], ['done', _('done today'), 'motion']]) {
             const b = new St.Button({style_class: 'stage-top-count', can_focus: true, reactive: true});
             b.stageOwnInput = true;
             const row = new St.BoxLayout({style_class: 'stage-top-count-row'});
@@ -68,10 +70,11 @@ class StageTopBar extends St.Widget {
         this.tbar = new St.BoxLayout({style_class: 'stage-top-tbar'});
         this.conn = new St.Widget({style_class: 'stage-top-conn', y_align: Clutter.ActorAlign.CENTER});
         this.tbar.add_child(this.conn);
-        this.fresh = button('New conversation', 'stage-top-btn', () => this._fresh());
-        this.historyButton = button('History', 'stage-top-btn', () => this.toggleHistory());
+        // Translators: starts a new conversation with Mantiq (the cards stay)
+        this.fresh = button(_('New conversation'), 'stage-top-btn', () => this._fresh());
+        this.historyButton = button(_('History'), 'stage-top-btn', () => this.toggleHistory());
         // Settings: Stage OS's own panel (11 Dec); Mantiq's settings open from its last row, on the Stage
-        this.settingsButton = button('Settings', 'stage-top-btn', () => (this.settingsPanel ? this.toggleSettings() : opts.openSettings()));
+        this.settingsButton = button(_('Settings'), 'stage-top-btn', () => (this.settingsPanel ? this.toggleSettings() : opts.openSettings()));
         for (const b of [this.fresh, this.historyButton, this.settingsButton]) this.tbar.add_child(b);
         this.right.add_child(this.tbar);
         this.add_child(this.right);
@@ -125,7 +128,7 @@ class StageTopBar extends St.Widget {
         p._head = new St.BoxLayout({style_class: 'stage-top-panel-head'});
         p._title = label('', 'stage-top-panel-title', {x_expand: true});
         p._head.add_child(p._title);
-        p._close = button('Close', 'stage-top-btn', () => this.closePanels());
+        p._close = button(_('Close'), 'stage-top-btn', () => this.closePanels());
         p._head.add_child(p._close);
         p.add_child(p._head);
         p._scroll = new St.ScrollView({style_class: 'stage-top-panel-scroll', x_expand: true, y_expand: true,
@@ -219,7 +222,10 @@ class StageTopBar extends St.Widget {
         for (const [key, v] of [['needs', n.needs], ['motion', n.motion], ['done', n.doneToday]]) {
             const b = this._count[key];
             b._num.text = String(v);
-            b.accessible_name = `${v} ${key === 'needs' ? 'need you' : key === 'motion' ? 'in motion' : 'done today'}. Go there`;
+            // Translators: one of the Stage's three numbers over the world, read out; a click flies there
+            b.accessible_name = key === 'needs' ? fmt(ngettext('{n} need you. Go there', '{n} need you. Go there', v), {n: v})
+                : key === 'motion' ? fmt(ngettext('{n} in motion. Go there', '{n} in motion. Go there', v), {n: v})
+                    : fmt(ngettext('{n} done today. Go there', '{n} done today. Go there', v), {n: v});
         }
         if (n.needs) this._count.needs.add_style_class_name('amber'); else this._count.needs.remove_style_class_name('amber');
         this.counts.visible = online && this._geom?.primary !== false;
@@ -227,7 +233,7 @@ class StageTopBar extends St.Widget {
         let strip = online ? nowStrip(s?.nowBar) : null;
         // while Mantiq works and the Stage names nothing running, his own line is what runs now
         if (online && view?.state === 'working' && !strip?.items.some(i => i.run))
-            strip = {label: 'Now', items: [{run: true, text: view.text, step: ''}, ...(strip?.items ?? []).slice(0, 1)]};
+            strip = {label: _('Now'), items: [{run: true, text: view.text, step: ''}, ...(strip?.items ?? []).slice(0, 1)]};
         this._paintNow(strip);
     }
 
@@ -270,17 +276,17 @@ class StageTopBar extends St.Widget {
         const l = this.fresh.get_child();
         if (Date.now() - this._freshArmed > 4000) {
             this._freshArmed = Date.now();
-            l.text = 'Click again to start fresh';
+            l.text = _('Click again to start fresh');
             if (this._freshId) GLib.source_remove(this._freshId);
             this._freshId = GLib.timeout_add(GLib.PRIORITY_DEFAULT, 4000, guard('world/topbar', () => {
                 this._freshId = 0;
-                l.text = 'New conversation';
+                l.text = _('New conversation');
                 return GLib.SOURCE_REMOVE;
             }));
             return;
         }
         this._freshArmed = 0;
-        l.text = 'New conversation';
+        l.text = _('New conversation');
         this._opts.post('/fresh', {}).catch(e => console.warn(`stage-world: /fresh: ${e.message}`));
         this._opts.freshDone?.();
     }
@@ -326,8 +332,9 @@ class StageTopBar extends St.Widget {
         const p = this.mindPanel, d = this.mind ?? {}, body = p._body;
         p._title.text = 'Mantiq';
         body.destroy_all_children();
-        this._section(body, 'Promises');
-        if (!(d.promises ?? []).length) body.add_child(wrapped('Nothing promised right now.', 'stage-top-panel-empty'));
+        // Translators: sections of Mantiq's panel (Mantiq is a name: keep it)
+        this._section(body, _('Promises'));
+        if (!(d.promises ?? []).length) body.add_child(wrapped(_('Nothing promised right now.'), 'stage-top-panel-empty'));
         for (const it of d.promises ?? []) {
             // a promise that waits on the user, not on Mantiq (Mantiq names the user; Stage OS does not)
             const yours = !!it.who && it.who !== 'Mantiq';
@@ -335,12 +342,13 @@ class StageTopBar extends St.Widget {
             row.add_child(label(String(it.when ?? ''), 'stage-mind-when', {y_align: Clutter.ActorAlign.START}));
             const col = new St.BoxLayout({...VERTICAL, x_expand: true});
             col.add_child(wrapped(String(it.what ?? ''), 'stage-mind-what'));
-            col.add_child(wrapped(yours ? 'waits on you' : String(it.state ?? ''), 'stage-mind-who'));
+            // Translators: under a promise in Mantiq's panel that waits on the user, not on Mantiq
+            col.add_child(wrapped(yours ? _('waits on you') : String(it.state ?? ''), 'stage-mind-who'));
             row.add_child(col);
             body.add_child(row);
         }
-        this._section(body, 'How Mantiq is doing · measured');
-        if (!(d.doing ?? []).length) body.add_child(wrapped('Not measured yet.', 'stage-top-panel-empty'));
+        this._section(body, _('How Mantiq is doing · measured'));
+        if (!(d.doing ?? []).length) body.add_child(wrapped(_('Not measured yet.'), 'stage-top-panel-empty'));
         for (const m of d.doing ?? []) {
             const box = new St.BoxLayout({style_class: 'stage-mind-meter', ...VERTICAL});
             const row = new St.BoxLayout();
@@ -356,19 +364,20 @@ class StageTopBar extends St.Widget {
             if (m.note) box.add_child(wrapped(String(m.note), 'stage-mind-note'));
             body.add_child(box);
         }
-        this._section(body, 'Learned about you');
-        if (!(d.learned ?? []).length) body.add_child(wrapped('Not enough yet.', 'stage-top-panel-empty'));
+        this._section(body, _('Learned about you'));
+        if (!(d.learned ?? []).length) body.add_child(wrapped(_('Not enough yet.'), 'stage-top-panel-empty'));
         for (const it of d.learned ?? []) {
             const box = new St.BoxLayout({style_class: 'stage-mind-learn', ...VERTICAL});
             box.add_child(wrapped(String(it.text ?? ''), 'stage-mind-what'));
             if (it.evidence) box.add_child(wrapped(String(it.evidence), 'stage-mind-note'));
             const acts = new St.BoxLayout({style_class: 'stage-mind-acts'});
-            const ok = button("That's right", 'stage-top-btn small', b => {
+            // Translators: buttons under what Mantiq learned about the user: it is right, or correct it
+            const ok = button(_("That's right"), 'stage-top-btn small', b => {
                 this._opts.say(`That's right: "${it.text}" (confirmed by the user).`);   // Mantiq decides where it keeps it
                 b.reactive = false; b.add_style_pseudo_class('insensitive');
             });
             // the page asks for the right words in a prompt; here the composer takes them
-            const no = button('Correct it', 'stage-top-btn small', () => {
+            const no = button(_('Correct it'), 'stage-top-btn small', () => {
                 this.closePanels();
                 this._opts.ask(`Correction to what you learned about me: "${it.text}". Right: `);
             });

@@ -6,6 +6,7 @@
 // leaves the laptop until the web row is chosen.
 
 import {findView, viewCommand} from './windows.js';
+import {_, N_, ngettext, fmt} from './i18n.js';
 
 // 0..1: exact > prefix > word start > substring > in-order letters (better when they start a word and sit close)
 export function fuzzy(q, s) {
@@ -132,35 +133,41 @@ export function formatNumber(v) {
 
 // The quick actions: [id, label (or a function of the state), words]. Only those the state says are there show:
 // the system ones follow GNOME's lockdown (state.can), Wi-Fi only with a Wi-Fi device.
+// (the labels are N_: compose() translates them when it shows them; the words stay English, for matching)
 export const ACTIONS = [
-    ['lock', 'Lock the screen', 'lock screen away'],
-    ['suspend', 'Suspend', 'sleep suspend'],
-    ['restart', 'Restart…', 'restart reboot'],
-    ['poweroff', 'Power off…', 'power off shut down shutdown'],
-    ['logout', 'Log out…', 'log out sign out logout'],
-    ['dark', s => s.dark ? 'Turn off dark style' : 'Turn on dark style', 'dark light style theme mode'],
-    ['wifi', s => s.wifi ? 'Turn off Wi-Fi' : 'Turn on Wi-Fi', 'wifi wi-fi wireless network internet'],
-    ['dnd', s => s.dnd ? 'Turn off Do Not Disturb' : 'Turn on Do Not Disturb',
+    // Translators: quick actions in the composer (Stage OS's search); short, as a menu item
+    ['lock', N_('Lock the screen'), 'lock screen away'],
+    ['suspend', N_('Suspend'), 'sleep suspend'],
+    ['restart', N_('Restart…'), 'restart reboot'],
+    ['poweroff', N_('Power off…'), 'power off shut down shutdown'],
+    ['logout', N_('Log out…'), 'log out sign out logout'],
+    ['dark', s => s.dark ? _('Turn off dark style') : _('Turn on dark style'), 'dark light style theme mode'],
+    ['wifi', s => s.wifi ? _('Turn off Wi-Fi') : _('Turn on Wi-Fi'), 'wifi wi-fi wireless network internet'],
+    ['dnd', s => s.dnd ? _('Turn off Do Not Disturb') : _('Turn on Do Not Disturb'),
         'do not disturb dnd quiet notifications banners'],
-    ['night', s => s.night ? 'Turn off night light' : 'Turn on night light', 'night light warm'],
-    ['screenshot', 'Take a screenshot', 'screenshot print screen capture'],
-    ['now', 'Open Now', 'now notifications calendar controls quick settings'],
-    ['world', 'Show the world', 'world overview windows home stage'],
-    ['apps', 'Show all apps', 'apps grid all applications show apps'],
+    ['night', s => s.night ? _('Turn off night light') : _('Turn on night light'), 'night light warm'],
+    ['screenshot', N_('Take a screenshot'), 'screenshot print screen capture'],
+    // Translators: a quick action: opens Now (Stage OS's panel of notifications, calendar and controls)
+    ['now', N_('Open Now'), 'now notifications calendar controls quick settings'],
+    // Translators: a quick action: shows the world (Stage OS's zoomable view of everything)
+    ['world', N_('Show the world'), 'world overview windows home stage'],
+    ['apps', N_('Show all apps'), 'apps grid all applications show apps'],
     // focus modes (with the Focus there: state.focus is the mode)
-    ['focus-work', 'Focus: Work', 'focus work mode concentrate'],
-    ['focus-sleep', 'Focus: Sleep', 'focus sleep night bed'],
-    ['focus-meeting', 'Focus: Meeting (1 hour)', 'focus meeting call'],
-    ['focus-presenting', 'Focus: Presenting', 'focus presenting presentation slides screen on'],
-    ['focus-travel', 'Mode: Travel (power saver)', 'mode travel trip battery power saver'],
-    ['focus-prayer', 'Focus: Prayer (20 min)', 'focus prayer salah namaz'],
-    ['focus-off', s => `End ${s.focusLabel ?? 'focus'}`, 'focus end off stop'],
+    // Translators: quick actions that turn on a focus mode
+    ['focus-work', N_('Focus: Work'), 'focus work mode concentrate'],
+    ['focus-sleep', N_('Focus: Sleep'), 'focus sleep night bed'],
+    ['focus-meeting', N_('Focus: Meeting (1 hour)'), 'focus meeting call'],
+    ['focus-presenting', N_('Focus: Presenting'), 'focus presenting presentation slides screen on'],
+    ['focus-travel', N_('Mode: Travel (power saver)'), 'mode travel trip battery power saver'],
+    ['focus-prayer', N_('Focus: Prayer (20 min)'), 'focus prayer salah namaz'],
+    // Translators: a quick action that ends the focus mode; {focus} is its name (Work, Sleep, …) or the word "focus"
+    ['focus-off', s => fmt(_('End {focus}'), {focus: s.focusLabel ?? _('focus')}), 'focus end off stop'],
     // the tools (with the Tools there: state.tools)
-    ['clipboard', 'Clipboard history', 'clipboard history paste copied'],
-    ['emoji', 'Emoji', 'emoji smiley emoticon'],
-    ['keys', 'Keys: every shortcut', 'keys keyboard shortcuts hotkeys'],
+    ['clipboard', N_('Clipboard history'), 'clipboard history paste copied'],
+    ['emoji', N_('Emoji'), 'emoji smiley emoticon'],
+    ['keys', N_('Keys: every shortcut'), 'keys keyboard shortcuts hotkeys'],
     // a picture for Mantiq (with the Attachments there: state.attach)
-    ['attach-shot', 'Attach the last screenshot (for Mantiq)', 'attach screenshot picture image photo last screenshot paperclip'],
+    ['attach-shot', N_('Attach the last screenshot (for Mantiq)'), 'attach screenshot picture image photo last screenshot paperclip'],
 ];
 
 export function actionAvailable(id, state = {}) {
@@ -176,16 +183,18 @@ export function actionAvailable(id, state = {}) {
     return true;
 }
 
+// [what to type (as typed: not translated), what it does]
 export const HELP = [
-    ['frfx', 'Open an app by a few of its letters'],
-    ['notes', 'Files, settings and open windows by name'],
-    ['dark', 'Light or dark style'],
-    ['wifi', 'Wi-Fi, night light, Do Not Disturb'],
-    ['12*7', 'A calculator (Enter copies the answer)'],
-    ['5 km in miles', 'Unit conversion'],
-    ['lock', 'Lock, suspend, restart, power off (restart and power off ask first)'],
-    ['screenshot', 'Take a screenshot'],
-    ['save this as morning', 'Keep where every window is, by name; type the name to bring it back'],
+    // Translators: the composer's help (typing ? shows it): what each example does
+    ['frfx', N_('Open an app by a few of its letters')],
+    ['notes', N_('Files, settings and open windows by name')],
+    ['dark', N_('Light or dark style')],
+    ['wifi', N_('Wi-Fi, night light, Do Not Disturb')],
+    ['12*7', N_('A calculator (Enter copies the answer)')],
+    ['5 km in miles', N_('Unit conversion')],
+    ['lock', N_('Lock, suspend, restart, power off (restart and power off ask first)')],
+    ['screenshot', N_('Take a screenshot')],
+    ['save this as morning', N_('Keep where every window is, by name; type the name to bring it back')],
 ];
 
 export const isHelp = q => /^(\?|help|what can you do\??)$/i.test(String(q).trim());
@@ -197,6 +206,13 @@ export function webUrl(q, template = 'https://duckduckgo.com/?q=%s') {
 }
 
 export const GROUPS = ['Calculator', 'Top hit', 'Apps', 'Windows', 'Files', 'Settings', 'Actions', '*', 'Web', 'Mantiq'];
+// the groups' headings in the user's language (a group is compared in code, so it stays English; another app's
+// providers are grouped under the app's own name, which stays as it is)
+// Translators: headings of the composer's (Stage OS's search) groups of results
+const GROUP_NAMES = {Calculator: N_('Calculator'), 'Top hit': N_('Top hit'), Apps: N_('Apps'), Windows: N_('Windows'),
+    // Translators: headings of the composer's groups of results: files, GNOME Settings, quick actions, the web, help
+    Files: N_('Files'), Settings: N_('Settings'), Actions: N_('Actions'), Web: N_('Web'), Help: N_('Help')};
+export const groupLabel = g => (Object.hasOwn(GROUP_NAMES, g) ? _(GROUP_NAMES[g]) : g);
 const groupOrder = g => {
     const i = GROUPS.indexOf(g);
     return i >= 0 ? i : GROUPS.indexOf('*');
@@ -214,17 +230,18 @@ export function compose(query, {apps = [], windows = [], remote = [], state = {}
     const q = String(query ?? '').trim();
     if (!q) return [];
     if (isHelp(q))
-        return HELP.map(([ex, what]) => ({group: 'Help', kind: 'fill', id: ex, label: ex, sub: what, score: 0.5}));
+        return HELP.map(([ex, what]) => ({group: 'Help', kind: 'fill', id: ex, label: ex, sub: _(what), score: 0.5}));
     const out = [];
     const c = calc(q);
     if (c !== null) {
         out.push({group: 'Calculator', kind: 'copy', id: String(c), label: `= ${formatNumber(c)}`,
-            sub: `${q} · Enter copies it`, score: 1.2});
+            // Translators: under a calculator's answer in the composer; {sum} is what was typed
+            sub: fmt(_('{sum} · Enter copies it'), {sum: q}), score: 1.2});
     }
     const u = convert(q);
     if (u) {
         out.push({group: 'Calculator', kind: 'copy', id: String(u.value), label: `= ${formatNumber(u.value)}`,
-            sub: `${u.text} · Enter copies it`, score: 1.2});
+            sub: fmt(_('{sum} · Enter copies it'), {sum: u.text}), score: 1.2});
     }
     const add = (group, items) => out.push(...items.filter(x => x.score > 0.28)
         .sort((a, b) => b.score - a.score).slice(0, limit).map(x => ({...x, group})));
@@ -235,41 +252,46 @@ export function compose(query, {apps = [], windows = [], remote = [], state = {}
         const f = fuzzy(q, w);
         return f >= 0.7 ? f * k : 0;
     };
-    add('Apps', apps.map(a => ({kind: 'app', id: a.id, label: a.name, sub: 'App',
+    // Translators: under an app's name in the composer's results
+    add('Apps', apps.map(a => ({kind: 'app', id: a.id, label: a.name, sub: _('App'),
         score: Math.max(fuzzy(q, a.name), inWords(a.words, 0.8))})));
-    add('Windows', windows.map(w => ({kind: 'window', id: w.id, label: w.title || w.app, sub: w.app ? `${w.app} · open window` : 'Open window',
+    // Translators: under a window's title in the composer's results; {app} is the app's name
+    add('Windows', windows.map(w => ({kind: 'window', id: w.id, label: w.title || w.app, sub: w.app ? fmt(_('{app} · open window'), {app: w.app}) : _('Open window'),
         score: Math.max(fuzzy(q, w.app) * 0.92, fuzzy(q, w.title) * 0.8)})));
     // GNOME's providers already matched by their own rules: their order counts, our matching only lifts
     for (const r of remote) {
         if (r.group === 'Calculator' && c !== null) continue;   // ours answered already
         add(r.group, r.items.map((it, i) => ({kind: 'remote', id: it.id, provider: r.provider, label: it.name,
-            sub: it.description || r.group, score: Math.max(fuzzy(q, it.name) * 0.9, 0.5 - i * 0.02)})));
+            sub: it.description || groupLabel(r.group), score: Math.max(fuzzy(q, it.name) * 0.9, 0.5 - i * 0.02)})));
     }
     add('Actions', ACTIONS.filter(([id]) => actionAvailable(id, state)).map(([id, label, words]) => {
-        const l = typeof label === 'function' ? label(state) : label;
-        return {kind: 'action', id, label: l, sub: 'Action', score: Math.max(fuzzy(q, l), inWords(words, 0.85))};
+        const l = typeof label === 'function' ? label(state) : _(label);
+        // Translators: under a quick action in the composer's results
+        return {kind: 'action', id, label: l, sub: _('Action'), score: Math.max(fuzzy(q, l), inWords(words, 0.85))};
     }));
     // named views: "save this as morning" keeps where the windows are; "morning" brings it back
     const vc = viewCommand(q);
     if (vc?.save) {
         const had = findView(views, vc.save);
-        out.push({group: 'Actions', kind: 'view-save', id: vc.save, label: `Save these windows as “${vc.save}”`,
-            sub: had ? 'Named view · replaces the one kept before' : 'Named view · where every window is now', score: 1.1});
+        // Translators: a composer row: keeps where every window is, under the name the user typed ({name})
+        out.push({group: 'Actions', kind: 'view-save', id: vc.save, label: fmt(_('Save these windows as “{name}”'), {name: vc.save}),
+            sub: had ? _('Named view · replaces the one kept before') : _('Named view · where every window is now'), score: 1.1});
     } else if (vc?.forget && findView(views, vc.forget)) {
         const v = findView(views, vc.forget);
-        out.push({group: 'Actions', kind: 'view-forget', id: v.name, label: `Forget the view “${v.name}”`,
-            sub: 'Named view · the windows stay where they are', score: 1.05});
+        out.push({group: 'Actions', kind: 'view-forget', id: v.name, label: fmt(_('Forget the view “{name}”'), {name: v.name}),
+            sub: _('Named view · the windows stay where they are'), score: 1.05});
     } else {
-        add('Actions', views.map(v => ({kind: 'view', id: v.name, label: `Bring back “${v.name}”`,
-            sub: `Named view · ${v.count} window${v.count === 1 ? '' : 's'}`,
+        add('Actions', views.map(v => ({kind: 'view', id: v.name, label: fmt(_('Bring back “{name}”'), {name: v.name}),
+            sub: fmt(ngettext('Named view · {n} window', 'Named view · {n} windows', v.count), {n: v.count}),
             score: Math.max(fuzzy(q, v.name), inWords(`view ${v.name}`, 0.85))})));
     }
     if (q.length > 1) {
-        out.push({group: 'Web', kind: 'web', id: webUrl(q, web), label: `Search the web for “${q}”`,
-            sub: 'Opens your browser · nothing is sent before you choose this', score: 0.2});
+        out.push({group: 'Web', kind: 'web', id: webUrl(q, web), label: fmt(_('Search the web for “{words}”'), {words: q}),
+            sub: _('Opens your browser · nothing is sent before you choose this'), score: 0.2});
     }
-    out.push({group: 'Mantiq', kind: 'ask', id: q, label: `Ask Mantiq: ${q}`,
-        sub: 'Mantiq answers here, in the world', score: 0.25});
+    // Translators: the composer's row that sends the typed words ({words}) to Mantiq
+    out.push({group: 'Mantiq', kind: 'ask', id: q, label: fmt(_('Ask Mantiq: {words}'), {words: q}),
+        sub: _('Mantiq answers here, in the world'), score: 0.25});
 
     // the strongest match leads as "Top hit" when it is clearly the one (one word that matches one thing well
     // counts too: "frfx" is Firefox; a sentence goes to Mantiq)

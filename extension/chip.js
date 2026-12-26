@@ -13,6 +13,7 @@ import * as PanelMenu from 'resource:///org/gnome/shell/ui/panelMenu.js';
 
 import {cardLink, isLocalUrl, stageCommand} from './lib/stage.js';
 import {guard} from './lib/guard.js';
+import {_, ngettext, fmt} from './lib/i18n.js';
 
 
 const STAGE_DESKTOP = 'assistant-stage.desktop';   // the user's own Stage launcher (a Chrome app window)
@@ -128,14 +129,19 @@ class StageMantiqChip extends PanelMenu.Button {
         this._count.text = String(v.count);
         this._count.visible = v.count > 0;
         this._dot.visible = !this._needsOnly;
+        // (in the ask bar this label is hidden: the words show on hover, as _needsWords)
         this._label.text = this._needsOnly ? (v.count === 1 ? 'needs you' : 'need you') : v.text;
         // the ask bar: the hand and the number, the words only on hover
         this._hand.visible = this._needsOnly;
         this._label.visible = !this._needsOnly;
-        this._needsWords = `${v.count} ${v.count === 1 ? 'needs you' : 'need you'}`;
+        // Translators: shown on hover over the hand in the top bar: how many things wait for the user
+        this._needsWords = fmt(ngettext('{n} needs you', '{n} need you', v.count), {n: v.count});
         this._syncTip();
         if (this.container) this.container.visible = !this._needsOnly || v.count > 0;
-        this.accessible_name = v.count > 0 ? `${v.text}, ${v.count} need you. Open the Stage` : `${v.text}. Open the Stage`;
+        // Translators: the Mantiq chip for screen readers; {name} is "Mantiq" or what Mantiq is doing, {n} how many
+        // things wait for the user (English says "need you" for one too)
+        this.accessible_name = v.count > 0 ? fmt(ngettext('{name}, {n} need you. Open the Stage', '{name}, {n} need you. Open the Stage', v.count), {name: v.text, n: v.count})
+            : fmt(_('{name}. Open the Stage'), {name: v.text});
     }
 
     _syncTip() {

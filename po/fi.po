@@ -1,0 +1,5169 @@
+# Stage OS in fi.
+# Copyright (C) 2026 Invoxity Inc.
+# This file is distributed under the same licence as Stage OS (GPL-3.0-or-later).
+msgid ""
+msgstr ""
+"Project-Id-Version: stage-world\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: extension/apps/corner.js:40
+msgid "Stage: the world"
+msgstr "Stage: maailma"
+
+#: extension/apps/devices.js:52
+#, stage-format
+msgid "Eject {name} safely"
+msgstr "Poista {name} turvallisesti"
+
+#: extension/apps/devices.js:67
+#, stage-format
+msgid "Open {name} in Files"
+msgstr "Avaa {name} Tiedostoissa"
+
+#: extension/apps/devices.js:74 extension/apps/devices.js:79
+msgid "Drives"
+msgstr "Asemat"
+
+#: extension/apps/devices.js:83
+msgid "Click a drive to open it in Files"
+msgstr "Avaa asema Tiedostoissa napsauttamalla sitä"
+
+#: extension/apps/devices.js:158
+#, stage-format
+msgid "Drives: {names}"
+msgstr "Asemat: {names}"
+
+#: extension/apps/devices.js:179
+#, stage-format
+msgid "{size} free"
+msgstr "{size} vapaana"
+
+#: extension/apps/devices.js:196
+#, stage-format
+msgid "{name} can be unplugged"
+msgstr "{name} voidaan irrottaa"
+
+#: extension/apps/devices.js:200
+#, stage-format
+msgid "{name} is still in use: {reason}"
+msgstr "{name} on yhä käytössä: {reason}"
+
+#: extension/apps/devices.js:201
+#, stage-format
+msgid "{name} was not ejected"
+msgstr "Laitetta {name} ei poistettu"
+
+#. Settings: what a three-finger swipe does: open Applications, Now (Stage OS's panel), the notifications, or nothing
+#: extension/apps/library.js:31 extension/lib/gestures.js:20 extension/lib/settings.js:17 extension/lib/tools.js:113 extension/world/world.js:319 extension/world/world.js:778
+msgid "Applications"
+msgstr "Sovellukset"
+
+#: extension/apps/library.js:33
+msgid "Find an app, a file or a setting"
+msgstr "Etsi sovellus, tiedosto tai asetus"
+
+#. the hint at the foot of Applications; Enter is the key on the keyboard
+#: extension/apps/library.js:51
+msgid "Type to search · Enter to open"
+msgstr "Kirjoita hakeaksesi · Enter avaa"
+
+#: extension/apps/library.js:106
+#, stage-format
+msgid "{n} application"
+msgid_plural "{n} applications"
+msgstr[0] "{n} sovellus"
+msgstr[1] "{n} sovellusta"
+
+#: extension/apps/library.js:149
+#, stage-format
+msgid "Category: {name}"
+msgstr "Luokka: {name}"
+
+#: extension/apps/library.js:181
+#, stage-format
+msgid "Options for {app}"
+msgstr "Valinnat: {app}"
+
+#: extension/apps/library.js:203
+msgid "Grid view"
+msgstr "Ruudukkonäkymä"
+
+#: extension/apps/library.js:203
+msgid "List view"
+msgstr "Luettelonäkymä"
+
+#: extension/apps/library.js:209
+msgid "No apps here yet."
+msgstr "Täällä ei ole vielä sovelluksia."
+
+#. a heading in Applications: the apps that have windows open now
+#: extension/apps/library.js:231 extension/lib/app-library.js:20
+msgid "Running"
+msgstr "Käynnissä"
+
+#. under Running in Applications: "3 apps · 5 windows"; {apps} and {windows} are the two counts
+#: extension/apps/library.js:234
+#, stage-format
+msgid "{apps} · {windows}"
+msgstr "{apps} · {windows}"
+
+#. under Running in Applications: "3 apps · 5 windows"; {apps} and {windows} are the two counts
+#: extension/apps/library.js:234 extension/windows/magnetic.js:248 extension/windows/magnetic.js:339 extension/windows/magnetic.js:424
+#, stage-format
+msgid "{n} app"
+msgid_plural "{n} apps"
+msgstr[0] "{n} sovellus"
+msgstr[1] "{n} sovellusta"
+
+#: extension/apps/library.js:235
+#, stage-format
+msgid "{n} window"
+msgid_plural "{n} windows"
+msgstr[0] "{n} ikkuna"
+msgstr[1] "{n} ikkunaa"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18 extension/lib/composer.js:212 extension/world/settings-panel.js:1218
+msgid "Apps"
+msgstr "Sovellukset"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18 extension/lib/composer.js:214
+msgid "Files"
+msgstr "Tiedostot"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18 extension/lib/apps.js:23 extension/lib/composer.js:214 extension/now/notifications.js:142 extension/world/settings-panel.js:134 extension/world/topbar.js:77
+msgid "Settings"
+msgstr "Asetukset"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18
+msgid "Ask Mantiq"
+msgstr "Kysy Mantiqilta"
+
+#. under an app found in Applications; {when} is "today 14:05", "Monday 14:05", "5 Nov"
+#: extension/apps/search.js:115
+#, stage-format
+msgid "last opened {when}"
+msgstr "avattu viimeksi {when}"
+
+#: extension/apps/search.js:122
+msgid "opens GNOME Settings at that page"
+msgstr "avaa Gnomen asetukset tälle sivulle"
+
+#. the last search result in Applications: {words} are the words typed, sent to Mantiq
+#: extension/apps/search.js:127
+#, stage-format
+msgid "“{words}” → ask Mantiq"
+msgstr "”{words}” → kysy Mantiqilta"
+
+#: extension/apps/search.js:128
+msgid "for anything that is not an app, a file or a setting"
+msgstr "kaikkeen, mikä ei ole sovellus, tiedosto tai asetus"
+
+#: extension/apps/widgets.js:118
+#, stage-format
+msgid "{group}: {name}"
+msgstr "{group}: {name}"
+
+#. keys on the keyboard, shown on the chosen search result (Tab asks Mantiq, Enter opens)
+#: extension/apps/widgets.js:140
+msgid "Tab"
+msgstr "Sarkain"
+
+#. keys on the keyboard, shown on the chosen search result (Tab asks Mantiq, Enter opens)
+#: extension/apps/widgets.js:140 extension/composer/composer.js:40 extension/composer/composer.js:40 extension/composer/composer.js:915
+msgid "Enter"
+msgstr "Enter"
+
+#. a menu item on an app: open it (a verb)
+#: extension/apps/widgets.js:205 extension/lib/cardtools.js:74 extension/now/update-bar.js:75 extension/world/card.js:281 extension/world/settings-panel.js:1392
+msgid "Open"
+msgstr "Avaa"
+
+#: extension/apps/widgets.js:206
+msgid "Open a new window"
+msgstr "Avaa uusi ikkuna"
+
+#. menu items on an app: take it off the bar, put it on the bar (verbs)
+#: extension/apps/widgets.js:208 extension/takeover/items.js:230
+msgid "Unpin"
+msgstr "Irrota"
+
+#. menu items on an app: take it off the bar, put it on the bar (verbs)
+#: extension/apps/widgets.js:208 extension/takeover/items.js:230
+msgid "Pin"
+msgstr "Kiinnitä"
+
+#: extension/apps/widgets.js:209
+msgid "Move to another group"
+msgstr "Siirrä toiseen ryhmään"
+
+#: extension/apps/widgets.js:216
+msgid "Remove…"
+msgstr "Poista…"
+
+#: extension/apps/widgets.js:230
+msgid "Stage OS never removes software itself. App Center opens on its page, where Ubuntu asks for your password."
+msgstr "Stage OS ei koskaan poista ohjelmistoja itse. App Center avautuu sovelluksen sivulle, jossa Ubuntu pyytää salasanaasi."
+
+#: extension/apps/widgets.js:231
+msgid "Stage OS never removes software itself. Its own uninstaller opens."
+msgstr "Stage OS ei koskaan poista ohjelmistoja itse. Sovelluksen oma asennuksen poisto-ohjelma avautuu."
+
+#: extension/apps/widgets.js:232
+msgid "Stage OS never removes software itself. It is your own entry: Files opens its folder, so you can remove it there."
+msgstr "Stage OS ei koskaan poista ohjelmistoja itse. Tämä on oma merkintäsi: Tiedostot avaa sen kansion, jotta voit poistaa sen siellä."
+
+#: extension/apps/widgets.js:233
+#, stage-format
+msgid "Remove {app}?"
+msgstr "Poistetaanko {app}?"
+
+#. a decision's button: not yet (the decision waits)
+#: extension/apps/widgets.js:236 extension/lib/decisions.js:25 extension/lib/stagecards.js:225 extension/world/world.js:1192
+msgid "Not now"
+msgstr "Ei nyt"
+
+#: extension/apps/widgets.js:237
+msgid "Open App Center"
+msgstr "Avaa App Center"
+
+#: extension/apps/widgets.js:237
+msgid "Open its uninstaller"
+msgstr "Avaa asennuksen poisto-ohjelma"
+
+#: extension/apps/widgets.js:238
+msgid "Show in Files"
+msgstr "Näytä Tiedostoissa"
+
+#. shown on hover over the hand in the top bar: how many things wait for the user
+#: extension/chip.js:138
+#, stage-format
+msgid "{n} needs you"
+msgid_plural "{n} need you"
+msgstr[0] "{n} tarvitsee sinua"
+msgstr[1] "{n} tarvitsee sinua"
+
+#. the Mantiq chip for screen readers; {name} is "Mantiq" or what Mantiq is doing, {n} how many things wait for the user (English says "need you" for one too)
+#: extension/chip.js:143
+#, stage-format
+msgid "{name}, {n} need you. Open the Stage"
+msgid_plural "{name}, {n} need you. Open the Stage"
+msgstr[0] "{name}, {n} tarvitsee sinua. Avaa Stage"
+msgstr[1] "{name}, {n} tarvitsee sinua. Avaa Stage"
+
+#: extension/chip.js:144
+#, stage-format
+msgid "{name}. Open the Stage"
+msgstr "{name}. Avaa Stage"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "send"
+msgstr "lähetä"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "Shift"
+msgstr "Vaihto"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "new line"
+msgstr "uusi rivi"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40 extension/lib/tools.js:114
+msgid "Esc"
+msgstr "Esc"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "back out"
+msgstr "peruuta"
+
+#. the key hints under Mantiq's panel: drag or scroll (with the mouse) moves the panel's words
+#: extension/composer/composer.js:42
+msgid "drag"
+msgstr "vedä"
+
+#. the key hints under Mantiq's panel: drag or scroll (with the mouse) moves the panel's words
+#: extension/composer/composer.js:42
+msgid "scroll"
+msgstr "vieritä"
+
+#. the key hints under Mantiq's panel: drag or scroll (with the mouse) moves the panel's words
+#: extension/composer/composer.js:42
+msgid "move"
+msgstr "siirrä"
+
+#: extension/composer/composer.js:189 extension/composer/composer.js:369 extension/takeover/items.js:333
+msgid "Attach a picture or file for Mantiq"
+msgstr "Liitä kuva tai tiedosto Mantiqille"
+
+#: extension/composer/composer.js:190 extension/composer/composer.js:371 extension/takeover/items.js:334
+msgid "Talk to Mantiq"
+msgstr "Puhu Mantiqille"
+
+#: extension/composer/composer.js:220
+msgid "Cancel: nothing is sent"
+msgstr "Peruuta: mitään ei lähetetä"
+
+#. the button that ends the recording and sends what was heard to Mantiq
+#: extension/composer/composer.js:226
+msgid "Done"
+msgstr "Valmis"
+
+#: extension/composer/composer.js:228
+msgid "Done: send what was heard to Mantiq"
+msgstr "Valmis: lähetä kuultu Mantiqille"
+
+#: extension/composer/composer.js:239
+msgid "Listening…"
+msgstr "Kuunnellaan…"
+
+#. the button that stops the microphone
+#: extension/composer/composer.js:353 extension/lib/focus.js:139 extension/world/settings-panel.js:479 extension/world/settings-panel.js:550
+msgid "Stop"
+msgstr "Lopeta"
+
+#: extension/composer/composer.js:354
+msgid "Stop listening"
+msgstr "Lopeta kuuntelu"
+
+#. the button that sends the words to Mantiq
+#: extension/composer/composer.js:389
+msgid "Send"
+msgstr "Lähetä"
+
+#: extension/composer/composer.js:443
+msgid "I did not hear anything. Tap the mic and try again."
+msgstr "En kuullut mitään. Napauta mikrofonia ja yritä uudelleen."
+
+#. Mantiq's panel while the microphone is on
+#: extension/composer/composer.js:479
+msgid "Listening"
+msgstr "Kuunnellaan"
+
+#: extension/composer/composer.js:480
+msgid "Mantiq is writing down what you say"
+msgstr "Mantiq kirjoittaa puheesi tekstiksi"
+
+#: extension/composer/composer.js:481
+msgid "The Stage is not reached: your words wait here"
+msgstr "Stageen ei saada yhteyttä: sanasi odottavat täällä"
+
+#: extension/composer/composer.js:482
+msgid "Enter sends it to Mantiq"
+msgstr "Enter lähettää sen Mantiqille"
+
+#: extension/composer/composer.js:482
+msgid "ready · type, or tap the mic"
+msgstr "valmis · kirjoita tai napauta mikrofonia"
+
+#. a heading over the questions asked before (shown in capitals)
+#: extension/composer/composer.js:502 extension/lib/notifications.js:14 extension/lib/topbar.js:89
+msgid "Earlier"
+msgstr "Aiemmat"
+
+#: extension/composer/composer.js:508
+#, stage-format
+msgid "Earlier: {question}"
+msgstr "Aiemmin: {question}"
+
+#: extension/composer/composer.js:686
+msgid "Type anywhere, or tap the mic"
+msgstr "Kirjoita missä tahansa tai napauta mikrofonia"
+
+#. a result's name for screen readers: its group (Apps, Files, …) and its words
+#: extension/composer/composer.js:901
+#, stage-format
+msgid "{group}: {label}"
+msgstr "{group}: {label}"
+
+#: extension/composer/composer.js:989 extension/world/settings-panel.js:1572
+#, stage-format
+msgid "Remove {name}"
+msgstr "Poista {name}"
+
+#: extension/composer/composer.js:996
+msgid "Say something about it, or press Enter to send"
+msgstr "Kerro siitä jotain tai lähetä painamalla Enter"
+
+#. a message on screen: {value} (a calculator's answer) is on the clipboard
+#: extension/composer/composer.js:1096
+#, stage-format
+msgid "Copied {value}"
+msgstr "Kopioitu {value}"
+
+#: extension/composer/composer.js:1103
+msgid "Your question is copied: paste it in the Stage"
+msgstr "Kysymyksesi on kopioitu: liitä se Stageen"
+
+#: extension/composer/composer.js:1173 extension/takeover/items.js:326 extension/takeover/items.js:343
+msgid "Ask Mantiq, or search apps and files"
+msgstr "Kysy Mantiqilta tai hae sovelluksia ja tiedostoja"
+
+#: extension/composer/composer.js:1173 extension/takeover/items.js:343
+msgid "Search apps and files"
+msgstr "Hae sovelluksia ja tiedostoja"
+
+#. the hint in the search field; typing ? shows the help
+#: extension/composer/composer.js:1178
+msgid "Search apps, files, settings, or ask Mantiq  ( ? for help )"
+msgstr "Hae sovelluksia, tiedostoja, asetuksia tai kysy Mantiqilta  ( ? = ohje )"
+
+#. the hint in the search field; typing ? shows the help
+#: extension/composer/composer.js:1178
+msgid "Search apps, files and settings  ( ? for help )"
+msgstr "Hae sovelluksia, tiedostoja ja asetuksia  ( ? = ohje )"
+
+#. the title of a reminder's notification when the reminder has none of its own
+#: extension/extension.js:110 extension/extension.js:688 extension/lib/stagecards.js:130
+msgid "Reminder"
+msgstr "Muistutus"
+
+#: extension/extension.js:210
+#, stage-format
+msgid "Updating Mantiq · {progress}%"
+msgstr "Päivitetään Mantiqia · {progress} %"
+
+#: extension/extension.js:210
+#, stage-format
+msgid "Installing Mantiq · {progress}%"
+msgstr "Asennetaan Mantiqia · {progress} %"
+
+#: extension/extension.js:584
+msgid "Mantiq did not take that answer. Try again on its page."
+msgstr "Mantiq ei ottanut vastausta vastaan. Yritä uudelleen sen sivulla."
+
+#: extension/extension.js:584 extension/extension.js:593
+msgid "Mantiq's Stage is not reached. Try again in a moment."
+msgstr "Mantiqin Stageen ei saada yhteyttä. Yritä hetken kuluttua uudelleen."
+
+#: extension/extension.js:593
+msgid "Mantiq did not take that. Try again on its page."
+msgstr "Mantiq ei ottanut sitä vastaan. Yritä uudelleen sen sivulla."
+
+#: extension/extension.js:661
+#, stage-format
+msgid "Could not open: {reason}"
+msgstr "Avaaminen ei onnistunut: {reason}"
+
+#. stands for a card with no title, in "Removed “the card”"
+#: extension/extension.js:669
+msgid "the card"
+msgstr "kortti"
+
+#: extension/extension.js:672
+#, stage-format
+msgid "Removed “{title}”"
+msgstr "Poistettu ”{title}”"
+
+#: extension/extension.js:672
+msgid "Undo"
+msgstr "Kumoa"
+
+#: extension/extension.js:676 extension/extension.js:843
+msgid "The Stage did not take it. Try again in a moment."
+msgstr "Stage ei ottanut sitä vastaan. Yritä hetken kuluttua uudelleen."
+
+#: extension/extension.js:829
+#, stage-format
+msgid "Not sent: Mantiq's Stage is not reached ({reason}). It is tried again by itself."
+msgstr "Ei lähetetty: Mantiqin Stageen ei saada yhteyttä ({reason}). Yritetään automaattisesti uudelleen."
+
+#: extension/extension.js:829
+msgid "no answer"
+msgstr "ei vastausta"
+
+#: extension/extension.js:884
+msgid "Mantiq answered"
+msgstr "Mantiq vastasi"
+
+#: extension/extension.js:898
+msgid "Listening… press the mic again to send"
+msgstr "Kuunnellaan… lähetä painamalla mikrofonia uudelleen"
+
+#: extension/extension.js:913
+msgid "I did not hear anything."
+msgstr "En kuullut mitään."
+
+#. the focus chip's name for screen readers: {mode} is the mode, {n} the notifications held back
+#: extension/focus/focus.js:45
+#, stage-format
+msgid "{mode}: {n} held back. Click to end"
+msgid_plural "{mode}: {n} held back. Click to end"
+msgstr[0] "{mode}: {n} pidätetty. Lopeta napsauttamalla"
+msgstr[1] "{mode}: {n} pidätetty. Lopeta napsauttamalla"
+
+#: extension/focus/focus.js:46
+#, stage-format
+msgid "{mode}. Click to end"
+msgstr "{mode}. Lopeta napsauttamalla"
+
+#: extension/focus/focus.js:288 extension/focus/privacy.js:31 extension/lib/sound.js:19
+msgid "An app"
+msgstr "Sovellus"
+
+#. the name focus modes' notifications come from
+#: extension/focus/focus.js:295
+msgid "Focus"
+msgstr "Keskittyminen"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/focus/privacy.js:76 extension/world/settings-panel.js:162 extension/world/settings-panel.js:1660
+msgid "Privacy"
+msgstr "Yksityisyys"
+
+#. the privacy lights' name for screen readers: {uses} is "Microphone, Firefox; Camera, In use"
+#: extension/focus/privacy.js:96
+#, stage-format
+msgid "In use: {uses}"
+msgstr "Käytössä: {uses}"
+
+#: extension/focus/privacy.js:119
+msgid "In use now"
+msgstr "Käytössä nyt"
+
+#. a Stop button in Now's Happening now, read out: {action} (Stop) and {what} (Camera in use)
+#: extension/focus/privacy.js:133 extension/now/inuse.js:64
+#, stage-format
+msgid "{action}: {what}"
+msgstr "{action}: {what}"
+
+#: extension/focus/privacy.js:141
+msgid "Close the app to stop"
+msgstr "Lopeta sulkemalla sovellus"
+
+#. the mode selector's name for no focus mode (banners as usual)
+#: extension/focus/row.js:16 extension/focus/row.js:29 extension/now/now.js:192
+msgid "Normal"
+msgstr "Tavallinen"
+
+#: extension/focus/row.js:40
+msgid "Choose a mode"
+msgstr "Valitse tila"
+
+#: extension/focus/row.js:52
+#, stage-format
+msgid "Mode: {mode}. {detail}"
+msgstr "Tila: {mode}. {detail}"
+
+#: extension/focus/row.js:68
+#, stage-format
+msgid "Current mode: {mode}. Choose a mode"
+msgstr "Nykyinen tila: {mode}. Valitse tila"
+
+#: extension/lib/accent.js:11
+msgid "Amber"
+msgstr "Meripihka"
+
+#: extension/lib/accent.js:12
+msgid "Blue"
+msgstr "Sininen"
+
+#: extension/lib/accent.js:13
+msgid "Green"
+msgstr "Vihreä"
+
+#: extension/lib/accent.js:14
+msgid "Violet"
+msgstr "Violetti"
+
+#: extension/lib/accent.js:15
+msgid "Pink"
+msgstr "Pinkki"
+
+#: extension/lib/accent.js:16
+msgid "Teal"
+msgstr "Sinivihreä"
+
+#. groups of apps in Applications: apps for work (office, development), and pictures, sound and video
+#: extension/lib/app-library.js:8 extension/lib/focus.js:20 extension/now/now.js:192
+msgid "Work"
+msgstr "Työ"
+
+#. groups of apps in Applications: apps for work (office, development), and pictures, sound and video
+#: extension/lib/app-library.js:8
+msgid "Media"
+msgstr "Media"
+
+#: extension/lib/app-library.js:16 extension/lib/tools.js:138
+msgid "All apps"
+msgstr "Kaikki sovellukset"
+
+#. a group in Applications: the apps pinned to the bar
+#: extension/lib/app-library.js:18 extension/lib/app-library.js:41
+msgid "Pinned"
+msgstr "Kiinnitetyt"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "For now"
+msgstr "Juuri nyt"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "Most used this week"
+msgstr "Viikon käytetyimmät"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "New today"
+msgstr "Uudet tänään"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "Quiet"
+msgstr "Hiljaiset"
+
+#. in Applications, the heading over the apps that are not pinned
+#: extension/lib/app-library.js:44
+msgid "More apps"
+msgstr "Lisää sovelluksia"
+
+#. the name of an app's place in the world when neither the app nor its window has a name
+#: extension/lib/appplaces.js:14 extension/windows/application-places.js:35 extension/world/world.js:715
+msgid "Application"
+msgstr "Sovellus"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Development"
+msgstr "Ohjelmistokehitys"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Internet"
+msgstr "Internet"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Trading"
+msgstr "Kaupankäynti"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Office"
+msgstr "Toimisto"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Graphics"
+msgstr "Grafiikka"
+
+#: extension/lib/apps.js:23
+msgid "Sound & Video"
+msgstr "Ääni ja video"
+
+#: extension/lib/apps.js:23
+msgid "Games"
+msgstr "Pelit"
+
+#: extension/lib/apps.js:23
+msgid "Education"
+msgstr "Opetus"
+
+#: extension/lib/apps.js:23
+msgid "Utilities"
+msgstr "Apuohjelmat"
+
+#. a place in the world for this computer (its system monitor card); the card's title
+#: extension/lib/apps.js:23 extension/lib/focus.js:114 extension/lib/tools.js:138 extension/lib/tools.js:139 extension/lib/tools.js:140 extension/lib/tools.js:141 extension/lib/tools.js:142 extension/lib/tools.js:143 extension/world/world.js:749
+msgid "System"
+msgstr "Järjestelmä"
+
+#: extension/lib/apps.js:23
+msgid "Other"
+msgstr "Muut"
+
+#: extension/lib/apps.js:202
+msgid "Opened lately"
+msgstr "Äskettäin avatut"
+
+#: extension/lib/apps.js:203
+msgid "Not opened yet"
+msgstr "Ei vielä avatut"
+
+#. how the apps in Applications are sorted: by name (A to Z), by kind, by when they were last opened
+#: extension/lib/apps.js:208
+msgid "A–Z"
+msgstr "A–Ö"
+
+#. how the apps in Applications are sorted: by name (A to Z), by kind, by when they were last opened
+#: extension/lib/apps.js:208
+msgid "By kind"
+msgstr "Tyypin mukaan"
+
+#. how the apps in Applications are sorted: by name (A to Z), by kind, by when they were last opened
+#: extension/lib/apps.js:208 extension/tools/tools.js:187
+msgid "Recent"
+msgstr "Viimeisimmät"
+
+#. when an app was last opened ("last opened today 14:05"); {time} is the time of day
+#: extension/lib/apps.js:235
+#, stage-format
+msgid "today {time}"
+msgstr "tänään {time}"
+
+#. when an app was last opened ("last opened yesterday 14:05"); {time} is the time of day
+#: extension/lib/apps.js:237
+#, stage-format
+msgid "yesterday {time}"
+msgstr "eilen {time}"
+
+#. when an app was last opened ("last opened Monday 14:05"); {weekday} is a day's name
+#: extension/lib/apps.js:239
+#, stage-format
+msgid "{weekday} {time}"
+msgstr "{weekday} {time}"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat night")
+#: extension/lib/apps.js:249
+#, stage-format
+msgid "{day} night"
+msgstr "{day} yö"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat morning")
+#: extension/lib/apps.js:251
+#, stage-format
+msgid "{day} morning"
+msgstr "{day} aamu"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat afternoon")
+#: extension/lib/apps.js:253
+#, stage-format
+msgid "{day} afternoon"
+msgstr "{day} iltapäivä"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat evening")
+#: extension/lib/apps.js:255
+#, stage-format
+msgid "{day} evening"
+msgstr "{day} ilta"
+
+#. the card on Home with what happened while the user was away (the items come from Mantiq)
+#: extension/lib/away.js:30
+msgid "While you were away"
+msgstr "Poissa ollessasi"
+
+#: extension/lib/away.js:31
+#, stage-format
+msgid "{n} thing happened"
+msgid_plural "{n} things happened"
+msgstr[0] "{n} asia tapahtui"
+msgstr[1] "{n} asiaa tapahtui"
+
+#. the button on the "While you were away" card: the user has seen it
+#: extension/lib/away.js:35
+msgid "Got it"
+msgstr "Selvä"
+
+#. on a notification banner's top line: it came just now
+#: extension/lib/banner.js:58 extension/lib/stage.js:133
+msgid "now"
+msgstr "nyt"
+
+#. on a notification banner's top line: it came {n} minutes ago (short)
+#: extension/lib/banner.js:60 extension/lib/focus.js:86 extension/lib/stage.js:135
+#, stage-format
+msgid "{n} min"
+msgid_plural "{n} min"
+msgstr[0] "{n} min"
+msgstr[1] "{n} min"
+
+#. a time on the 12-hour clock (GNOME's clock set to AM/PM), {time} is like 9:30
+#: extension/lib/bar.js:46 extension/lib/now.js:15
+#, stage-format
+msgid "{time} AM"
+msgstr "{time} ap."
+
+#. a time on the 12-hour clock (GNOME's clock set to AM/PM), {time} is like 9:30
+#: extension/lib/bar.js:46 extension/lib/now.js:15
+#, stage-format
+msgid "{time} PM"
+msgstr "{time} ip."
+
+#. the Notifications panel's sections
+#: extension/lib/calendar.js:58 extension/lib/notifications.js:14 extension/lib/settings.js:10 extension/lib/topbar.js:85 extension/lib/topbar.js:97 extension/world/world.js:733
+msgid "Today"
+msgstr "Tänään"
+
+#: extension/lib/calendar.js:59
+msgid "Tomorrow"
+msgstr "Huomenna"
+
+#. in the calendar's list of a day's events, instead of a time
+#: extension/lib/calendar.js:76
+msgid "All day"
+msgstr "Koko päivä"
+
+#. an event that began on an earlier day and ends at {time} (a time like 10:00)
+#: extension/lib/calendar.js:78
+#, stage-format
+msgid "until {time}"
+msgstr "{time} asti"
+
+#. an event that begins at {time} (a time like 22:00) and ends on a later day
+#: extension/lib/calendar.js:80
+#, stage-format
+msgid "from {time}"
+msgstr "{time} alkaen"
+
+#. an event's start and end times, like 09:30 – 10:00
+#: extension/lib/calendar.js:83
+#, stage-format
+msgid "{start} – {end}"
+msgstr "{start} – {end}"
+
+#: extension/lib/calendar.js:84
+msgid "Untitled event"
+msgstr "Nimetön tapahtuma"
+
+#: extension/lib/cardtools.js:18 extension/lib/cardtools.js:59
+msgid "Open Gmail"
+msgstr "Avaa Gmail"
+
+#: extension/lib/cardtools.js:19
+msgid "Open GitHub"
+msgstr "Avaa GitHub"
+
+#: extension/lib/cardtools.js:20
+msgid "Open YouTube"
+msgstr "Avaa YouTube"
+
+#: extension/lib/cardtools.js:21 extension/now/calendar.js:109
+msgid "Open Calendar"
+msgstr "Avaa Kalenteri"
+
+#. a card's button that opens a web site; {site} is its address, e.g. bbc.co.uk
+#: extension/lib/cardtools.js:25
+#, stage-format
+msgid "Open {site}"
+msgstr "Avaa {site}"
+
+#: extension/lib/cardtools.js:52
+msgid "Open link"
+msgstr "Avaa linkki"
+
+#. a card's button that opens the mail app
+#: extension/lib/cardtools.js:62
+msgid "Open mail"
+msgstr "Avaa sähköposti"
+
+#. a notification card's buttons: open it, or let it go
+#: extension/lib/cardtools.js:74 extension/world/world.js:1128
+msgid "Dismiss"
+msgstr "Hylkää"
+
+#. a card's buttons: Less folds its details back; Ask asks Mantiq about the card
+#: extension/lib/cardtools.js:76 extension/lib/cardtools.js:78 extension/now/now.js:234 extension/world/world.js:1126
+msgid "Less"
+msgstr "Vähemmän"
+
+#. a card's buttons: Less folds its details back; Ask asks Mantiq about the card
+#: extension/lib/cardtools.js:76 extension/lib/cardtools.js:78
+msgid "Ask"
+msgstr "Kysy"
+
+#. a card's buttons: Details opens its full content, Less folds it back; Ask asks Mantiq about it
+#: extension/lib/cardtools.js:78
+msgid "Details"
+msgstr "Tiedot"
+
+#. a card's button: the card leaves the Stage (Undo brings it back)
+#: extension/lib/cardtools.js:82 extension/world/settings-panel.js:1515
+msgid "Remove"
+msgstr "Poista"
+
+#. quick actions in the composer (Stage OS's search); short, as a menu item
+#: extension/lib/composer.js:139 extension/lib/tools.js:139
+msgid "Lock the screen"
+msgstr "Lukitse näyttö"
+
+#: extension/lib/composer.js:140
+msgid "Suspend"
+msgstr "Valmiustila"
+
+#: extension/lib/composer.js:141
+msgid "Restart…"
+msgstr "Käynnistä uudelleen…"
+
+#: extension/lib/composer.js:142
+msgid "Power off…"
+msgstr "Sammuta…"
+
+#: extension/lib/composer.js:143
+msgid "Log out…"
+msgstr "Kirjaudu ulos…"
+
+#: extension/lib/composer.js:144
+msgid "Turn off dark style"
+msgstr "Poista tumma tyyli käytöstä"
+
+#: extension/lib/composer.js:144
+msgid "Turn on dark style"
+msgstr "Ota tumma tyyli käyttöön"
+
+#: extension/lib/composer.js:145
+msgid "Turn off Wi-Fi"
+msgstr "Poista Wi-Fi käytöstä"
+
+#: extension/lib/composer.js:145
+msgid "Turn on Wi-Fi"
+msgstr "Ota Wi-Fi käyttöön"
+
+#: extension/lib/composer.js:146
+msgid "Turn off Do Not Disturb"
+msgstr "Poista Älä häiritse käytöstä"
+
+#: extension/lib/composer.js:146
+msgid "Turn on Do Not Disturb"
+msgstr "Ota Älä häiritse käyttöön"
+
+#: extension/lib/composer.js:148
+msgid "Turn off night light"
+msgstr "Poista yövalo käytöstä"
+
+#: extension/lib/composer.js:148
+msgid "Turn on night light"
+msgstr "Ota yövalo käyttöön"
+
+#: extension/lib/composer.js:149 extension/lib/composer.js:196
+msgid "Take a screenshot"
+msgstr "Ota kuvakaappaus"
+
+#. a quick action: opens Now (Stage OS's panel of notifications, calendar and controls)
+#: extension/lib/composer.js:151
+msgid "Open Now"
+msgstr "Avaa Now"
+
+#. a quick action: shows the world (Stage OS's zoomable view of everything)
+#: extension/lib/composer.js:153
+msgid "Show the world"
+msgstr "Näytä maailma"
+
+#: extension/lib/composer.js:154
+msgid "Show all apps"
+msgstr "Näytä kaikki sovellukset"
+
+#. quick actions that turn on a focus mode
+#: extension/lib/composer.js:157
+msgid "Focus: Work"
+msgstr "Keskittyminen: Työ"
+
+#: extension/lib/composer.js:158
+msgid "Focus: Sleep"
+msgstr "Keskittyminen: Uni"
+
+#: extension/lib/composer.js:159
+msgid "Focus: Meeting (1 hour)"
+msgstr "Keskittyminen: Kokous (1 tunti)"
+
+#: extension/lib/composer.js:160
+msgid "Focus: Presenting"
+msgstr "Keskittyminen: Esitys"
+
+#: extension/lib/composer.js:161
+msgid "Mode: Travel (power saver)"
+msgstr "Tila: Matka (virransäästö)"
+
+#: extension/lib/composer.js:162
+msgid "Focus: Prayer (20 min)"
+msgstr "Keskittyminen: Rukous (20 min)"
+
+#. a quick action that ends the focus mode; {focus} is its name (Work, Sleep, …) or the word "focus"
+#: extension/lib/composer.js:164
+#, stage-format
+msgid "End {focus}"
+msgstr "Lopeta {focus}"
+
+#. a quick action that ends the focus mode; {focus} is its name (Work, Sleep, …) or the word "focus"
+#: extension/lib/composer.js:164
+msgid "focus"
+msgstr "keskittyminen"
+
+#: extension/lib/composer.js:166 extension/lib/settings.js:27 extension/lib/tools.js:117
+msgid "Clipboard history"
+msgstr "Leikepöydän historia"
+
+#: extension/lib/composer.js:167 extension/lib/tools.js:118 extension/tools/tools.js:260
+msgid "Emoji"
+msgstr "Emoji"
+
+#: extension/lib/composer.js:168
+msgid "Keys: every shortcut"
+msgstr "Näppäimet: kaikki pikanäppäimet"
+
+#: extension/lib/composer.js:170
+msgid "Attach the last screenshot (for Mantiq)"
+msgstr "Liitä viimeisin kuvakaappaus (Mantiqille)"
+
+#. the composer's help (typing ? shows it): what each example does
+#: extension/lib/composer.js:189
+msgid "Open an app by a few of its letters"
+msgstr "Avaa sovellus muutamalla sen kirjaimella"
+
+#: extension/lib/composer.js:190
+msgid "Files, settings and open windows by name"
+msgstr "Tiedostot, asetukset ja avoimet ikkunat nimellä"
+
+#: extension/lib/composer.js:191
+msgid "Light or dark style"
+msgstr "Vaalea tai tumma tyyli"
+
+#: extension/lib/composer.js:192
+msgid "Wi-Fi, night light, Do Not Disturb"
+msgstr "Wi-Fi, yövalo, Älä häiritse"
+
+#: extension/lib/composer.js:193
+msgid "A calculator (Enter copies the answer)"
+msgstr "Laskin (Enter kopioi vastauksen)"
+
+#: extension/lib/composer.js:194
+msgid "Unit conversion"
+msgstr "Yksikkömuunnos"
+
+#: extension/lib/composer.js:195
+msgid "Lock, suspend, restart, power off (restart and power off ask first)"
+msgstr "Lukitus, valmiustila, uudelleenkäynnistys, sammutus (kaksi viimeistä kysyvät ensin)"
+
+#: extension/lib/composer.js:197
+msgid "Keep where every window is, by name; type the name to bring it back"
+msgstr "Tallenna ikkunoiden paikat nimellä; palauta ne kirjoittamalla nimi"
+
+#. headings of the composer's (Stage OS's search) groups of results
+#: extension/lib/composer.js:212
+msgid "Calculator"
+msgstr "Laskin"
+
+#. headings of the composer's (Stage OS's search) groups of results
+#: extension/lib/composer.js:212
+msgid "Top hit"
+msgstr "Paras osuma"
+
+#. headings of the composer's (Stage OS's search) groups of results
+#: extension/lib/composer.js:212 extension/lib/tools.js:121 extension/lib/tools.js:122 extension/lib/tools.js:123 extension/lib/tools.js:124 extension/lib/tools.js:125 extension/lib/tools.js:126 extension/lib/tools.js:128 extension/lib/tools.js:129 extension/lib/tools.js:130 extension/lib/tools.js:131 extension/lib/tools.js:132 extension/world/world.js:666
+msgid "Windows"
+msgstr "Ikkunat"
+
+#. headings of the composer's groups of results: files, GNOME Settings, quick actions, the web, help
+#: extension/lib/composer.js:214
+msgid "Actions"
+msgstr "Toiminnot"
+
+#. headings of the composer's groups of results: files, GNOME Settings, quick actions, the web, help
+#: extension/lib/composer.js:214
+msgid "Web"
+msgstr "Verkko"
+
+#. headings of the composer's groups of results: files, GNOME Settings, quick actions, the web, help
+#: extension/lib/composer.js:214
+msgid "Help"
+msgstr "Ohje"
+
+#. under a calculator's answer in the composer; {sum} is what was typed
+#: extension/lib/composer.js:239 extension/lib/composer.js:244
+#, stage-format
+msgid "{sum} · Enter copies it"
+msgstr "{sum} · Enter kopioi"
+
+#. under an app's name in the composer's results
+#: extension/lib/composer.js:256 extension/lib/notifications.js:54 extension/now/notifications.js:186
+msgid "App"
+msgstr "Sovellus"
+
+#. under a window's title in the composer's results; {app} is the app's name
+#: extension/lib/composer.js:259
+#, stage-format
+msgid "{app} · open window"
+msgstr "{app} · avoin ikkuna"
+
+#. under a window's title in the composer's results; {app} is the app's name
+#: extension/lib/composer.js:259
+msgid "Open window"
+msgstr "Avoin ikkuna"
+
+#. under a quick action in the composer's results
+#: extension/lib/composer.js:270
+msgid "Action"
+msgstr "Toiminto"
+
+#. a composer row: keeps where every window is, under the name the user typed ({name})
+#: extension/lib/composer.js:277
+#, stage-format
+msgid "Save these windows as “{name}”"
+msgstr "Tallenna nämä ikkunat nimellä ”{name}”"
+
+#: extension/lib/composer.js:278
+msgid "Named view · replaces the one kept before"
+msgstr "Nimetty näkymä · korvaa aiemmin tallennetun"
+
+#: extension/lib/composer.js:278
+msgid "Named view · where every window is now"
+msgstr "Nimetty näkymä · ikkunoiden nykyiset paikat"
+
+#: extension/lib/composer.js:281
+#, stage-format
+msgid "Forget the view “{name}”"
+msgstr "Unohda näkymä ”{name}”"
+
+#: extension/lib/composer.js:282
+msgid "Named view · the windows stay where they are"
+msgstr "Nimetty näkymä · ikkunat pysyvät paikoillaan"
+
+#: extension/lib/composer.js:284
+#, stage-format
+msgid "Bring back “{name}”"
+msgstr "Palauta ”{name}”"
+
+#: extension/lib/composer.js:285
+#, stage-format
+msgid "Named view · {n} window"
+msgid_plural "Named view · {n} windows"
+msgstr[0] "Nimetty näkymä · {n} ikkuna"
+msgstr[1] "Nimetty näkymä · {n} ikkunaa"
+
+#: extension/lib/composer.js:289
+#, stage-format
+msgid "Search the web for “{words}”"
+msgstr "Hae verkosta: ”{words}”"
+
+#: extension/lib/composer.js:290
+msgid "Opens your browser · nothing is sent before you choose this"
+msgstr "Avaa selaimen · mitään ei lähetetä ennen kuin valitset tämän"
+
+#. the composer's row that sends the typed words ({words}) to Mantiq
+#: extension/lib/composer.js:293
+#, stage-format
+msgid "Ask Mantiq: {words}"
+msgstr "Kysy Mantiqilta: {words}"
+
+#: extension/lib/composer.js:294
+msgid "Mantiq answers here, in the world"
+msgstr "Mantiq vastaa täällä, maailmassa"
+
+#: extension/lib/decisions.js:27
+msgid "Open on the Stage"
+msgstr "Avaa Stagella"
+
+#: extension/lib/decisions.js:33 extension/lib/stagecards.js:224
+msgid "Install"
+msgstr "Asenna"
+
+#: extension/lib/decisions.js:33 extension/lib/decisions.js:45 extension/lib/stagecards.js:224
+msgid "Approve"
+msgstr "Hyväksy"
+
+#: extension/lib/decisions.js:38
+msgid "I have a question"
+msgstr "Minulla on kysymys"
+
+#. a decision's button: Mantiq explains the decision before the user decides
+#: extension/lib/decisions.js:42
+msgid "Read why"
+msgstr "Lue miksi"
+
+#. a decision's button: Mantiq explains the decision before the user decides
+#: extension/lib/decisions.js:42
+msgid "Explain"
+msgstr "Selitä"
+
+#: extension/lib/decisions.js:44
+msgid "See the plan"
+msgstr "Näytä suunnitelma"
+
+#: extension/lib/decisions.js:47
+msgid "Explain more"
+msgstr "Selitä lisää"
+
+#. the steps of a decision, in a row on its card: Explanation, Plan, Decide (step 1)
+#: extension/lib/decisions.js:50
+msgid "Mantiq is explaining"
+msgstr "Mantiq selittää"
+
+#. the steps of a decision, in a row on its card: Explanation, Plan, Decide (step 1)
+#: extension/lib/decisions.js:50
+msgid "Explanation"
+msgstr "Selitys"
+
+#. a decision's step 2, the plan (a noun)
+#: extension/lib/decisions.js:52
+msgid "Plan"
+msgstr "Suunnitelma"
+
+#. a decision's step 3, where the user decides (a verb)
+#: extension/lib/decisions.js:54
+msgid "Decide"
+msgstr "Päätä"
+
+#. a focus mode: none is on (banners show as usual)
+#: extension/lib/focus.js:17 extension/world/settings-panel.js:1217 extension/world/settings-panel.js:1290 extension/world/settings-panel.js:1355
+msgid "Off"
+msgstr "Pois"
+
+#. a focus mode: none is on (banners show as usual)
+#: extension/lib/focus.js:17
+msgid "Banners show as usual"
+msgstr "Ilmoitusbannerit näkyvät tavallisesti"
+
+#. GNOME's Do Not Disturb (its own name for it)
+#: extension/lib/focus.js:18 extension/now/notifications.js:101
+msgid "Do Not Disturb"
+msgstr "Älä häiritse"
+
+#: extension/lib/focus.js:18
+msgid "No banners; critical ones still come through"
+msgstr "Ei bannereita; kriittiset tulevat silti läpi"
+
+#. a focus mode's name: working (only the work apps' banners come through)
+#: extension/lib/focus.js:20
+msgid "Only the apps on the work list"
+msgstr "Vain työlistan sovellukset"
+
+#. a focus mode's name: in a meeting
+#: extension/lib/focus.js:22 extension/now/now.js:192
+msgid "Meeting"
+msgstr "Kokous"
+
+#. a focus mode's name: in a meeting
+#: extension/lib/focus.js:22
+msgid "No banners for an hour; microphone and sound on, sound at 50 %"
+msgstr "Ei bannereita tuntiin; mikrofoni ja ääni päällä, äänenvoimakkuus 50 %"
+
+#. a focus mode's name: showing the screen to others
+#: extension/lib/focus.js:25 extension/now/now.js:192
+msgid "Presenting"
+msgstr "Esitys"
+
+#. a focus mode's name: showing the screen to others
+#: extension/lib/focus.js:25
+msgid "Nothing pops up; the screen stays on, full bright, night light off"
+msgstr "Mitään ei ponnahda esiin; näyttö pysyy päällä täydellä kirkkaudella, yövalo pois"
+
+#. a focus mode's name: travelling (saves battery)
+#: extension/lib/focus.js:28 extension/now/now.js:193
+msgid "Travel"
+msgstr "Matka"
+
+#. a focus mode's name: travelling (saves battery)
+#: extension/lib/focus.js:28
+msgid "Saves battery: Power Saver, dimmer, Bluetooth off; banners as usual"
+msgstr "Säästää akkua: virransäästö, himmeämpi näyttö, Bluetooth pois; bannerit tavallisesti"
+
+#. a focus mode's name: sleeping (nothing comes through)
+#: extension/lib/focus.js:31 extension/now/now.js:193
+msgid "Sleep"
+msgstr "Uni"
+
+#. a focus mode's name: sleeping (nothing comes through)
+#: extension/lib/focus.js:31
+msgid "Nothing until you end it; dark, warm, quiet"
+msgstr "Ei mitään ennen kuin lopetat; tumma, lämmin, hiljainen"
+
+#. a focus mode's name: praying (20 minutes without notifications)
+#: extension/lib/focus.js:34 extension/now/now.js:193
+msgid "Prayer"
+msgstr "Rukous"
+
+#. a focus mode's name: praying (20 minutes without notifications)
+#: extension/lib/focus.js:34
+msgid "Nothing for 20 minutes, then it ends by itself"
+msgstr "Ei mitään 20 minuuttiin, sitten tila päättyy itsestään"
+
+#. who sent notifications during a focus mode: {apps} are up to three app names, {n} how many more
+#: extension/lib/focus.js:100
+#, stage-format
+msgid "{apps} and {n} more"
+msgid_plural "{apps} and {n} more"
+msgstr[0] "{apps} ja {n} muu"
+msgstr[1] "{apps} ja {n} muuta"
+
+#. a notification when a focus mode ends: {mode} is the mode's name, {n} how many notifications came
+#: extension/lib/focus.js:102
+#, stage-format
+msgid "While you were in {mode}: {n}"
+msgstr "Tilan {mode} aikana: {n}"
+
+#. a notification when a focus mode ends: {mode} is the mode's name, {n} how many notifications came
+#: extension/lib/focus.js:102 extension/lib/gestures.js:20 extension/lib/settings.js:26 extension/now/notifications.js:41 extension/now/notifications.js:44 extension/now/notifications.js:73 extension/now/notifications.js:80 extension/now/notifications.js:94
+msgid "Notifications"
+msgstr "Ilmoitukset"
+
+#. a critical notification shown as a card in Needs you: its title when it has none, and the line above it ("Critical · Battery"); {app} is who sent it, System when nobody is named
+#: extension/lib/focus.js:113
+msgid "Critical"
+msgstr "Kriittinen"
+
+#: extension/lib/focus.js:114
+#, stage-format
+msgid "Critical · {app}"
+msgstr "Kriittinen · {app}"
+
+#: extension/lib/focus.js:115
+msgid "Open the notification"
+msgstr "Avaa ilmoitus"
+
+#. a privacy light's list: the microphone, camera or location is in use, by an app not named
+#: extension/lib/focus.js:129 extension/now/inuse.js:58
+msgid "In use"
+msgstr "Käytössä"
+
+#. a privacy light's button: mute the microphone (a verb)
+#: extension/lib/focus.js:132 extension/lib/usual.js:19
+msgid "Microphone"
+msgstr "Mikrofoni"
+
+#. a privacy light's button: mute the microphone (a verb)
+#: extension/lib/focus.js:132
+msgid "Mute"
+msgstr "Mykistä"
+
+#: extension/lib/focus.js:133
+msgid "Camera"
+msgstr "Kamera"
+
+#. a privacy light's button: turn location services off
+#: extension/lib/focus.js:135
+msgid "Location"
+msgstr "Sijainti"
+
+#. a privacy light's button: turn location services off
+#: extension/lib/focus.js:135
+msgid "Turn off"
+msgstr "Poista käytöstä"
+
+#: extension/lib/focus.js:136 extension/lib/tools.js:141
+msgid "Screen recording"
+msgstr "Näytön tallennus"
+
+#: extension/lib/focus.js:136
+msgid "Screen sharing"
+msgstr "Näytön jakaminen"
+
+#: extension/lib/focus.js:137 extension/now/inuse.js:53
+msgid "Recording the screen"
+msgstr "Näyttöä tallennetaan"
+
+#: extension/lib/focus.js:137 extension/now/inuse.js:53
+msgid "Sharing the screen"
+msgstr "Näyttöä jaetaan"
+
+#. Settings: which way three fingers swipe on the touchpad
+#: extension/lib/gestures.js:11
+msgid "Left to right"
+msgstr "Vasemmalta oikealle"
+
+#: extension/lib/gestures.js:12
+msgid "Right to left"
+msgstr "Oikealta vasemmalle"
+
+#: extension/lib/gestures.js:13
+msgid "Bottom to top"
+msgstr "Alhaalta ylös"
+
+#: extension/lib/gestures.js:14
+msgid "Top to bottom"
+msgstr "Ylhäältä alas"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Previous app"
+msgstr "Edellinen sovellus"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Next app"
+msgstr "Seuraava sovellus"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Show the Stage"
+msgstr "Näytä Stage"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Back to the app"
+msgstr "Takaisin sovellukseen"
+
+#. Settings: what a three-finger swipe does: open Applications, Now (Stage OS's panel), the notifications, or nothing
+#: extension/lib/gestures.js:20 extension/lib/topbar.js:52 extension/lib/welcome.js:18 extension/now/now.js:67 extension/now/now.js:111 extension/now/now.js:116 extension/world/topbar.js:236
+msgid "Now"
+msgstr "Now"
+
+#. Settings: what a three-finger swipe does: open Applications, Now (Stage OS's panel), the notifications, or nothing
+#: extension/lib/gestures.js:20
+msgid "Nothing"
+msgstr "Ei mitään"
+
+#: extension/lib/grounds.js:10
+msgid "Stars"
+msgstr "Tähdet"
+
+#: extension/lib/grounds.js:10
+msgid "Today's ground; they drift a little with the lens."
+msgstr "Nykyinen tausta; tähdet liikkuvat hieman linssin mukana."
+
+#: extension/lib/grounds.js:11
+msgid "Plain"
+msgstr "Pelkistetty"
+
+#: extension/lib/grounds.js:11
+msgid "Nothing but the ground colour."
+msgstr "Vain taustaväri."
+
+#: extension/lib/grounds.js:12
+msgid "Dot grid"
+msgstr "Pisteruudukko"
+
+#: extension/lib/grounds.js:12
+msgid "A quiet grid, like a cutting mat."
+msgstr "Rauhallinen ruudukko, kuin leikkuualustalla."
+
+#: extension/lib/grounds.js:13
+msgid "Graph paper"
+msgstr "Millimetripaperi"
+
+#: extension/lib/grounds.js:13
+msgid "Fine lines, a stronger one every fifth."
+msgstr "Ohuita viivoja, joka viides vahvempi."
+
+#: extension/lib/grounds.js:14
+msgid "Dusk"
+msgstr "Hämärä"
+
+#: extension/lib/grounds.js:14
+msgid "A cool sky fading into the ground."
+msgstr "Viileä taivas, joka häipyy taustaan."
+
+#: extension/lib/grounds.js:15
+msgid "Contours"
+msgstr "Korkeuskäyrät"
+
+#: extension/lib/grounds.js:15
+msgid "Height lines, as on a map."
+msgstr "Korkeusviivoja kuin kartalla."
+
+#: extension/lib/grounds.js:16
+msgid "Horizon"
+msgstr "Horisontti"
+
+#: extension/lib/grounds.js:16
+msgid "A soft light under the bar."
+msgstr "Pehmeä valo palkin alla."
+
+#: extension/lib/grounds.js:17
+msgid "Your wallpaper"
+msgstr "Oma taustakuvasi"
+
+#: extension/lib/grounds.js:17
+msgid "GNOME's picture, blurred and dimmed."
+msgstr "Gnomen kuva sumennettuna ja himmennettynä."
+
+#: extension/lib/grounds.js:19
+msgid "Aurora"
+msgstr "Aurora"
+
+#: extension/lib/grounds.js:19
+msgid "Soft glows of indigo, teal and a little warmth."
+msgstr "Pehmeitä indigon, sinivihreän ja lämpimän sävyjä."
+
+#: extension/lib/grounds.js:20
+msgid "Misty ridges"
+msgstr "Usvaiset harjanteet"
+
+#: extension/lib/grounds.js:20
+msgid "Blue mountains fading into fog, a pale moon."
+msgstr "Sinisiä vuoria usvaan häipyvinä, kalpea kuu."
+
+#: extension/lib/grounds.js:21
+msgid "Northern lights"
+msgstr "Revontulet"
+
+#: extension/lib/grounds.js:21
+msgid "Bands of green and violet light over a dark ridge."
+msgstr "Vihreitä ja violetteja valonauhoja tumman harjanteen yllä."
+
+#: extension/lib/grounds.js:22
+msgid "Deep ocean"
+msgstr "Syvä meri"
+
+#: extension/lib/grounds.js:22
+msgid "Teal depth with soft rays from above."
+msgstr "Sinivihreä syvyys, pehmeitä säteitä ylhäältä."
+
+#: extension/lib/grounds.js:23
+msgid "Night forest"
+msgstr "Yömetsä"
+
+#: extension/lib/grounds.js:23
+msgid "Rows of pines, mist between them, a moon glow."
+msgstr "Mäntyrivejä, usvaa niiden välissä, kuun kajo."
+
+#: extension/lib/grounds.js:24
+msgid "Dunes"
+msgstr "Dyynit"
+
+#: extension/lib/grounds.js:24
+msgid "Sand curves in layers under the sky."
+msgstr "Hiekan kaaria kerroksina taivaan alla."
+
+#: extension/lib/grounds.js:25
+msgid "Moonlit lake"
+msgstr "Kuutamojärvi"
+
+#: extension/lib/grounds.js:25
+msgid "Still water, a low shore, the moon's line on it."
+msgstr "Tyyni vesi, matala ranta, kuunsilta pinnalla."
+
+#: extension/lib/grounds.js:26
+msgid "Morning mist"
+msgstr "Aamu-usva"
+
+#: extension/lib/grounds.js:26
+msgid "Pale ridges in fog and a low warm sun."
+msgstr "Kalpeita harjanteita usvassa ja matala, lämmin aurinko."
+
+#: extension/lib/grounds.js:27
+msgid "Sand"
+msgstr "Hiekka"
+
+#: extension/lib/grounds.js:27
+msgid "Soft dune layers in warm beige."
+msgstr "Pehmeitä dyynikerroksia lämpimässä beigessä."
+
+#: extension/lib/grounds.js:28
+msgid "Glacier"
+msgstr "Jäätikkö"
+
+#: extension/lib/grounds.js:28
+msgid "Ice blue peaks and snow."
+msgstr "Jäänsinisiä huippuja ja lunta."
+
+#. the name shown for another extension's icon when it gives no name at all
+#: extension/lib/indicators.js:17
+msgid "Extension"
+msgstr "Laajennus"
+
+#: extension/lib/lens.js:14 extension/lib/stagecards.js:139
+msgid "Untitled"
+msgstr "Nimetön"
+
+#. a group of cards in the world (Library, Found for you), by what they are
+#: extension/lib/lens.js:19 extension/lib/lens.js:19
+msgid "Documents"
+msgstr "Asiakirjat"
+
+#. a group of cards in the world (Library, Found for you), by what they are
+#: extension/lib/lens.js:19 extension/lib/lens.js:19
+msgid "Pictures"
+msgstr "Kuvat"
+
+#. a group of cards in the world (Library, Found for you), by what they are
+#: extension/lib/lens.js:19
+msgid "Videos"
+msgstr "Videot"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Notes"
+msgstr "Muistiinpanot"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Tables"
+msgstr "Taulukot"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Comparisons"
+msgstr "Vertailut"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Connections"
+msgstr "Yhteydet"
+
+#. a group of cards in the world: what fits no other group
+#: extension/lib/lens.js:23
+msgid "Reference"
+msgstr "Viiteaineisto"
+
+#. a card's earlier values, oldest first: 'History: 3 → 5 → 4'
+#: extension/lib/lens.js:34
+#, stage-format
+msgid "History: {values}"
+msgstr "Historia: {values}"
+
+#. a line between two linked cards on the Map, when the link has no name of its own
+#: extension/lib/lens.js:69
+msgid "linked"
+msgstr "linkitetty"
+
+#: extension/lib/lens.js:98
+#, stage-format
+msgid "{n} item"
+msgid_plural "{n} items"
+msgstr[0] "{n} kohde"
+msgstr[1] "{n} kohdetta"
+
+#: extension/lib/lens.js:136
+msgid "Project"
+msgstr "Projekti"
+
+#: extension/lib/lens.js:137
+#, stage-format
+msgid "{n} related card"
+msgid_plural "{n} related cards"
+msgstr[0] "{n} liittyvä kortti"
+msgstr[1] "{n} liittyvää korttia"
+
+#: extension/lib/lens.js:145
+msgid "Product"
+msgstr "Tuote"
+
+#: extension/lib/lens.js:146
+#, stage-format
+msgid "Last commit: {when}"
+msgstr "Viimeisin commit: {when}"
+
+#: extension/lib/lens.js:153
+msgid "Completed"
+msgstr "Valmistunut"
+
+#: extension/lib/lens.js:352 extension/lib/settings.js:16 extension/world/settings-panel.js:1229 extension/world/world.js:319
+msgid "Running apps"
+msgstr "Käynnissä olevat sovellukset"
+
+#. the parts of Mantiq's memory, as the Memory place shows them
+#: extension/lib/lens.js:375
+msgid "Mantiq's mind"
+msgstr "Mantiqin mieli"
+
+#. the parts of Mantiq's memory, as the Memory place shows them
+#: extension/lib/lens.js:375
+msgid "Work and projects"
+msgstr "Työ ja projektit"
+
+#. the parts of Mantiq's memory: the user's documents, the archive, conversations with Mantiq
+#: extension/lib/lens.js:377
+msgid "Your documents"
+msgstr "Asiakirjasi"
+
+#. the parts of Mantiq's memory: the user's documents, the archive, conversations with Mantiq
+#: extension/lib/lens.js:377
+msgid "Archive"
+msgstr "Arkisto"
+
+#. the parts of Mantiq's memory: the user's documents, the archive, conversations with Mantiq
+#: extension/lib/lens.js:377
+msgid "Conversations"
+msgstr "Keskustelut"
+
+#: extension/lib/licence.js:67
+msgid "Mantiq isn't set up on this computer"
+msgstr "Mantiqia ei ole otettu käyttöön tällä tietokoneella"
+
+#: extension/lib/licence.js:68
+msgid "Mantiq isn't set up on this computer."
+msgstr "Mantiqia ei ole otettu käyttöön tällä tietokoneella."
+
+#: extension/lib/licence.js:70
+msgid "Mantiq needs its licence key"
+msgstr "Mantiq tarvitsee lisenssiavaimensa"
+
+#: extension/lib/licence.js:71
+msgid "Mantiq needs its licence key: enter it in Settings › Licence."
+msgstr "Mantiq tarvitsee lisenssiavaimensa: kirjoita se kohdassa Asetukset › Lisenssi."
+
+#: extension/lib/licence.js:73
+msgid "Mantiq is newer than this Stage OS · update needed"
+msgstr "Mantiq on uudempi kuin tämä Stage OS · päivitys tarvitaan"
+
+#: extension/lib/licence.js:74
+msgid "Mantiq is newer than this Stage OS: update Stage OS to answer here."
+msgstr "Mantiq on uudempi kuin tämä Stage OS: päivitä Stage OS, jotta vastaukset näkyvät täällä."
+
+#: extension/lib/mantiq-install.js:46
+msgid "This key is not valid for Mantiq."
+msgstr "Tämä avain ei kelpaa Mantiqille."
+
+#: extension/lib/mantiq-install.js:47
+msgid "Mantiq is not ready to download yet. Try again later."
+msgstr "Mantiq ei ole vielä ladattavissa. Yritä myöhemmin uudelleen."
+
+#: extension/lib/mantiq-install.js:48
+#, stage-format
+msgid "The shop did not answer as expected (HTTP {status}). Try again later."
+msgstr "Kauppa ei vastannut odotetusti (HTTP {status}). Yritä myöhemmin uudelleen."
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113
+msgid "Low"
+msgstr "Matala"
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113 extension/world/settings-panel.js:1226
+msgid "Medium"
+msgstr "Keskitaso"
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113
+msgid "High"
+msgstr "Korkea"
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113
+msgid "Urgent"
+msgstr "Kiireellinen"
+
+#. the Notifications panel's sections
+#: extension/lib/notifications.js:14
+msgid "Needs attention"
+msgstr "Vaatii huomiota"
+
+#. the Notifications panel's sections
+#: extension/lib/notifications.js:14 extension/lib/topbar.js:85 extension/lib/topbar.js:86 extension/lib/topbar.js:87
+msgid "This week"
+msgstr "Tällä viikolla"
+
+#. the first filter in the Notifications panel: every app's notifications
+#: extension/lib/notifications.js:60
+msgid "All"
+msgstr "Kaikki"
+
+#. under a row of several notifications from one app folded into one
+#: extension/lib/notifications.js:80
+#, stage-format
+msgid "{app} · {n} more"
+msgid_plural "{app} · {n} more"
+msgstr[0] "{app} · {n} muu"
+msgstr[1] "{app} · {n} muuta"
+
+#. in Now's week, instead of a time beside an event that lasts the whole day
+#: extension/lib/now.js:114
+msgid "all day"
+msgstr "koko päivä"
+
+#. a place in the world: windows asking for the user's attention
+#: extension/lib/places.js:107 extension/lib/settings.js:9 extension/lib/stage.js:150 extension/lib/stage.js:152 extension/lib/stagecards.js:130 extension/world/world.js:719 extension/world/world.js:740
+msgid "Needs you"
+msgstr "Tarvitsee sinua"
+
+#. a place in the world: windows used in the last hour
+#: extension/lib/places.js:109 extension/lib/settings.js:11 extension/world/world.js:732
+msgid "In motion"
+msgstr "Liikkeellä"
+
+#. a place in the world: windows not used for a while
+#: extension/lib/places.js:113
+msgid "Resting"
+msgstr "Levossa"
+
+#: extension/lib/settings-schema.js:87 extension/world/settings-panel.js:809 extension/world/settings-panel.js:1514
+msgid "Save"
+msgstr "Tallenna"
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/lib/settings-schema.js:160 extension/world/settings-panel.js:1354
+msgid "Subscription"
+msgstr "Tilaus"
+
+#: extension/lib/settings-schema.js:160
+msgid "API"
+msgstr "API"
+
+#: extension/lib/settings-schema.js:160
+msgid "Custom API"
+msgstr "Mukautettu API"
+
+#: extension/lib/settings-schema.js:160
+msgid "This computer"
+msgstr "Tämä tietokone"
+
+#: extension/lib/settings.js:9
+msgid "Mantiq asks before acting: approvals and questions."
+msgstr "Mantiq kysyy ennen toimimista: hyväksynnät ja kysymykset."
+
+#: extension/lib/settings.js:10
+msgid "What is due today and what got done."
+msgstr "Mitä on tänään tehtävä ja mitä on jo tehty."
+
+#: extension/lib/settings.js:11
+msgid "What Mantiq is working on now."
+msgstr "Mitä Mantiq työstää juuri nyt."
+
+#: extension/lib/settings.js:12 extension/world/world.js:736
+msgid "Projects"
+msgstr "Projektit"
+
+#: extension/lib/settings.js:12
+msgid "One hub per project and product."
+msgstr "Yksi keskus kullekin projektille ja tuotteelle."
+
+#: extension/lib/settings.js:13 extension/world/world.js:734
+msgid "Found for you"
+msgstr "Löydetty sinulle"
+
+#: extension/lib/settings.js:13
+msgid "New things from the last day."
+msgstr "Uutta viimeisen vuorokauden ajalta."
+
+#: extension/lib/settings.js:14 extension/world/world.js:735
+msgid "Library"
+msgstr "Kirjasto"
+
+#: extension/lib/settings.js:14
+msgid "Everything kept, by topic."
+msgstr "Kaikki tallennettu aiheittain."
+
+#. a place in the world: what Mantiq remembers
+#: extension/lib/settings.js:15 extension/sysmon.js:242 extension/world/world.js:769
+msgid "Memory"
+msgstr "Muisti"
+
+#: extension/lib/settings.js:15
+msgid "The memory map and its search."
+msgstr "Muistikartta ja sen haku."
+
+#: extension/lib/settings.js:16
+msgid "Your open apps, side by side."
+msgstr "Avoimet sovelluksesi vierekkäin."
+
+#: extension/lib/settings.js:17
+msgid "Every app, pinned first."
+msgstr "Kaikki sovellukset, kiinnitetyt ensin."
+
+#: extension/lib/settings.js:25
+msgid "Media controls"
+msgstr "Mediasäätimet"
+
+#: extension/lib/settings.js:25
+msgid "Play, pause and skip in Now."
+msgstr "Toisto, tauko ja ohitus Now-paneelissa."
+
+#: extension/lib/settings.js:26
+msgid "The bell and its panel."
+msgstr "Kello ja sen paneeli."
+
+#: extension/lib/settings.js:27
+msgid "Copied things kept for Super+V."
+msgstr "Kopioidut kohteet Super+V:tä varten."
+
+#: extension/lib/settings.js:28
+msgid "Magnetic tiling"
+msgstr "Magneettinen ikkunoiden asettelu"
+
+#: extension/lib/settings.js:28
+msgid "Drop an app on another to tile them."
+msgstr "Aseta sovellukset vierekkäin pudottamalla yksi toisen päälle."
+
+#: extension/lib/settings.js:29
+msgid "Weather"
+msgstr "Sää"
+
+#: extension/lib/settings.js:29
+msgid "Today and tomorrow on Home."
+msgstr "Tämä päivä ja huominen aloitusnäkymässä."
+
+#: extension/lib/settings.js:30
+msgid "Agenda"
+msgstr "Ohjelma"
+
+#: extension/lib/settings.js:30
+msgid "Your calendar as a place."
+msgstr "Kalenterisi paikkana."
+
+#: extension/lib/settings.js:31 extension/sysmon.js:285 extension/world/settings-panel.js:1215
+msgid "System monitor"
+msgstr "Järjestelmän valvonta"
+
+#: extension/lib/settings.js:31
+msgid "CPU, memory and battery."
+msgstr "Suoritin, muisti ja akku."
+
+#: extension/lib/settings.js:32
+msgid "Watchlist"
+msgstr "Seurantalista"
+
+#: extension/lib/settings.js:32
+msgid "Prices you follow, as a place."
+msgstr "Seuraamasi hinnat paikkana."
+
+#. the Mantiq chip in the top bar while Mantiq works
+#: extension/lib/stage.js:109
+msgid "Mantiq · working"
+msgstr "Mantiq · työskentelee"
+
+#. how long ago, on a card: hours (short)
+#: extension/lib/stage.js:138
+#, stage-format
+msgid "{n} h"
+msgid_plural "{n} h"
+msgstr[0] "{n} t"
+msgstr[1] "{n} t"
+
+#. how long ago, on a card: days (short)
+#: extension/lib/stage.js:140
+#, stage-format
+msgid "{n} d"
+msgid_plural "{n} d"
+msgstr[0] "{n} pv"
+msgstr[1] "{n} pv"
+
+#: extension/lib/stage.js:152
+msgid "Needs you · important"
+msgstr "Tarvitsee sinua · tärkeä"
+
+#: extension/lib/stage.js:158 extension/lib/stagecards.js:193
+msgid "A decision"
+msgstr "Päätös"
+
+#: extension/lib/stage.js:160
+msgid "Decision"
+msgstr "Päätös"
+
+#. a card's state, in small letters on the card (Needs you, working, waiting, done, reference)
+#: extension/lib/stagecards.js:118
+msgctxt "card state"
+msgid "needs you"
+msgstr "tarvitsee sinua"
+
+#: extension/lib/stagecards.js:119
+msgctxt "card state"
+msgid "working"
+msgstr "työn alla"
+
+#: extension/lib/stagecards.js:120
+msgctxt "card state"
+msgid "waiting"
+msgstr "odottaa"
+
+#: extension/lib/stagecards.js:121
+msgctxt "card state"
+msgid "done"
+msgstr "valmis"
+
+#: extension/lib/stagecards.js:122
+msgctxt "card state"
+msgid "reference"
+msgstr "viite"
+
+#. the small line above a card's title: a reminder that has rung, or a card that needs the user
+#: extension/lib/stagecards.js:130
+msgid "Card"
+msgstr "Kortti"
+
+#. where a card comes from, on the card: the user's own files (Mantiq's memory)
+#: extension/lib/stagecards.js:137
+msgid "your files"
+msgstr "omat tiedostot"
+
+#: extension/lib/stagecards.js:195
+msgid "Decision · needs you"
+msgstr "Päätös · tarvitsee sinua"
+
+#. the system monitor: the free space on the disk; {size} is a number ("20.1"), GB gigabytes
+#: extension/lib/sysmon.js:91
+#, stage-format
+msgid "{size} GB left"
+msgstr "{size} Gt vapaana"
+
+#: extension/lib/tools.js:88
+msgctxt "keyboard label"
+msgid "Ctrl"
+msgstr "Ctrl"
+
+#: extension/lib/tools.js:88
+msgctxt "keyboard label"
+msgid "Super"
+msgstr "Super"
+
+#: extension/lib/tools.js:91
+msgctxt "keyboard label"
+msgid "Shift"
+msgstr "Vaihto"
+
+#: extension/lib/tools.js:92
+msgctxt "keyboard label"
+msgid "Alt"
+msgstr "Alt"
+
+#: extension/lib/tools.js:96
+msgctxt "keyboard label"
+msgid "Space"
+msgstr "Välilyönti"
+
+#: extension/lib/tools.js:96
+msgctxt "keyboard label"
+msgid "Enter"
+msgstr "Enter"
+
+#: extension/lib/tools.js:97
+msgctxt "keyboard label"
+msgid "Esc"
+msgstr "Esc"
+
+#: extension/lib/tools.js:97
+msgctxt "keyboard label"
+msgid "Print"
+msgstr "PrtSc"
+
+#: extension/lib/tools.js:98
+msgctxt "keyboard label"
+msgid "Page Up"
+msgstr "Page Up"
+
+#: extension/lib/tools.js:98
+msgctxt "keyboard label"
+msgid "Page Down"
+msgstr "Page Down"
+
+#: extension/lib/tools.js:99
+msgctxt "keyboard label"
+msgid "Tab"
+msgstr "Sarkain"
+
+#: extension/lib/tools.js:100
+msgctxt "keyboard label"
+msgid "Backspace"
+msgstr "Askelpalautin"
+
+#: extension/lib/tools.js:100
+msgctxt "keyboard label"
+msgid "Delete"
+msgstr "Delete"
+
+#: extension/lib/tools.js:101
+msgctxt "keyboard label"
+msgid "Home"
+msgstr "Home"
+
+#: extension/lib/tools.js:101
+msgctxt "keyboard label"
+msgid "End"
+msgstr "End"
+
+#. the keys sheet: what a key does, and the key (Super is the key with the logo on it)
+#: extension/lib/tools.js:111
+msgid "Return to Stage home"
+msgstr "Palaa Stagen aloitusnäkymään"
+
+#. the keys sheet: what a key does, and the key (Super is the key with the logo on it)
+#: extension/lib/tools.js:111
+msgid "Super"
+msgstr "Super"
+
+#. the keys sheet: press Super twice
+#: extension/lib/tools.js:113
+msgid "Super, Super"
+msgstr "Super, Super"
+
+#: extension/lib/tools.js:114
+msgid "Back from a card or place; home / whole canvas"
+msgstr "Takaisin kortista tai paikasta; aloitus / koko kangas"
+
+#: extension/lib/tools.js:115
+msgid "Now: notifications, controls, time"
+msgstr "Now: ilmoitukset, säätimet, aika"
+
+#: extension/lib/tools.js:116
+msgid "Search: type in the world, or click the bar's field"
+msgstr "Haku: kirjoita maailmassa tai napsauta palkin kenttää"
+
+#: extension/lib/tools.js:116
+msgid "type anything in the world"
+msgstr "kirjoita mitä tahansa maailmassa"
+
+#: extension/lib/tools.js:119
+msgid "This sheet"
+msgstr "Tämä luettelo"
+
+#. the keys sheet: a group of keys for the windows on the screen (not Microsoft Windows)
+#: extension/lib/tools.js:121
+msgid "Window switcher (hold Alt)"
+msgstr "Ikkunanvaihtaja (pidä Alt painettuna)"
+
+#: extension/lib/tools.js:122
+msgid "Switch apps"
+msgstr "Vaihda sovellusta"
+
+#: extension/lib/tools.js:123
+msgid "Snap layouts"
+msgstr "Kiinnitysasettelut"
+
+#: extension/lib/tools.js:124
+msgid "Maximise"
+msgstr "Suurenna"
+
+#: extension/lib/tools.js:125
+msgid "Restore"
+msgstr "Palauta"
+
+#: extension/lib/tools.js:126
+msgid "Minimise"
+msgstr "Pienennä"
+
+#. the keys sheet: close the window (a verb)
+#: extension/lib/tools.js:128 extension/now/banner.js:85 extension/world/topbar.js:131
+msgid "Close"
+msgstr "Sulje"
+
+#: extension/lib/tools.js:129
+msgid "Full screen"
+msgstr "Koko näyttö"
+
+#: extension/lib/tools.js:130
+msgid "Window menu"
+msgstr "Ikkunavalikko"
+
+#: extension/lib/tools.js:131
+msgid "Left half"
+msgstr "Vasen puolisko"
+
+#: extension/lib/tools.js:132
+msgid "Right half"
+msgstr "Oikea puolisko"
+
+#. the keys sheet: keys used in Stage OS's zoomable world (the tiles, the cards)
+#: extension/lib/tools.js:134 extension/lib/tools.js:135 extension/lib/tools.js:137
+msgid "In the world"
+msgstr "Maailmassa"
+
+#. the keys sheet: keys used in Stage OS's zoomable world (the tiles, the cards)
+#: extension/lib/tools.js:134
+msgid "Step through tiles"
+msgstr "Selaa ruutuja"
+
+#. the keys sheet: keys used in Stage OS's zoomable world (the tiles, the cards)
+#: extension/lib/tools.js:134
+msgid "Tab · Shift+Tab · F6"
+msgstr "Sarkain · Vaihto+Sarkain · F6"
+
+#: extension/lib/tools.js:135
+msgid "Move, open"
+msgstr "Siirry, avaa"
+
+#: extension/lib/tools.js:135
+msgid "Arrows · Enter"
+msgstr "Nuolinäppäimet · Enter"
+
+#. the keys sheet: + zooms in, − zooms out, 0 goes back home
+#: extension/lib/tools.js:137
+msgid "Zoom"
+msgstr "Zoomaus"
+
+#. the keys sheet: + zooms in, − zooms out, 0 goes back home
+#: extension/lib/tools.js:137
+msgid "+ · − · 0 for home"
+msgstr "+ · − · 0 aloitukseen"
+
+#: extension/lib/tools.js:140
+msgid "Screenshot"
+msgstr "Kuvakaappaus"
+
+#: extension/lib/tools.js:142
+msgid "Run a command"
+msgstr "Suorita komento"
+
+#: extension/lib/tools.js:143
+msgid "Next input source"
+msgstr "Seuraava syötelähde"
+
+#. the Stage's strip over the world: what Mantiq runs now, or what comes next
+#: extension/lib/topbar.js:52
+msgid "Next"
+msgstr "Seuraavaksi"
+
+#. on the Mantiq chip over the world: how many promises Mantiq has open
+#: extension/lib/topbar.js:60
+#, stage-format
+msgid "{n} promise"
+msgid_plural "{n} promises"
+msgstr[0] "{n} lupaus"
+msgstr[1] "{n} lupausta"
+
+#: extension/lib/topbar.js:86 extension/lib/topbar.js:97
+msgid "Yesterday"
+msgstr "Eilen"
+
+#. the History window's title: the conversations with Mantiq, day by day
+#: extension/lib/topbar.js:94 extension/world/history-panel.js:54 extension/world/history-panel.js:77 extension/world/topbar.js:75
+msgid "History"
+msgstr "Historia"
+
+#. under History's title: how many messages that day's conversation has
+#: extension/lib/topbar.js:99
+#, stage-format
+msgid "{n} message"
+msgid_plural "{n} messages"
+msgstr[0] "{n} viesti"
+msgstr[1] "{n} viestiä"
+
+#. under History's title: how many messages that day's conversation has
+#: extension/lib/topbar.js:99
+msgid "Nothing said"
+msgstr "Mitään ei sanottu"
+
+#. who said it, over a message in History (You · 12:00; Mantiq · 12:01)
+#: extension/lib/topbar.js:123
+#, stage-format
+msgid "You · {time}"
+msgstr "Sinä · {time}"
+
+#. a switch's state in Now's "Not usual" (Wi-Fi off · usually on)
+#: extension/lib/usual.js:11 extension/lib/usual.js:13
+msgctxt "switch"
+msgid "on"
+msgstr "päällä"
+
+#. a switch's state in Now's "Not usual" (Wi-Fi off · usually on)
+#: extension/lib/usual.js:11
+msgctxt "switch"
+msgid "off"
+msgstr "pois"
+
+#. the sound's or the microphone's state in Now's "Not usual" (Sound muted · usually on)
+#: extension/lib/usual.js:13
+msgctxt "switch"
+msgid "muted"
+msgstr "mykistetty"
+
+#: extension/lib/usual.js:15
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: extension/lib/usual.js:16
+msgid "Airplane mode"
+msgstr "Lentotila"
+
+#: extension/lib/usual.js:17
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+#: extension/lib/usual.js:18
+msgid "Sound"
+msgstr "Ääni"
+
+#. GNOME's power modes, as GNOME's quick settings name them
+#: extension/lib/usual.js:21
+msgid "Power mode"
+msgstr "Virrankäyttötila"
+
+#. GNOME's power modes, as GNOME's quick settings name them
+#: extension/lib/usual.js:21
+msgid "Power Saver"
+msgstr "Virransäästö"
+
+#. GNOME's power modes, as GNOME's quick settings name them
+#: extension/lib/usual.js:21
+msgid "Balanced"
+msgstr "Tasapainotettu"
+
+#: extension/lib/usual.js:22
+msgid "Performance"
+msgstr "Suorituskyky"
+
+#: extension/lib/usual.js:23
+msgid "Night Light"
+msgstr "Yövalo"
+
+#: extension/lib/usual.js:24
+msgid "Dark style"
+msgstr "Tumma tyyli"
+
+#. a row in Now's "Not usual": {setting} (Night Light) is {state} (off) though the mode on, {mode} (Sleep), has it {wanted} (on)
+#: extension/lib/usual.js:66
+#, stage-format
+msgid "{setting} {state} · {mode} has it {wanted}"
+msgstr "{setting} {state} · tilassa {mode} {wanted}"
+
+#. a row in Now's "Not usual": {setting} (Night Light) is {state} (off) though the mode on, {mode} (Sleep), has it {wanted} (on)
+#: extension/lib/usual.js:66
+msgid "the mode"
+msgstr "tila"
+
+#. a row in Now's "Not usual": {setting} (Wi-Fi) is {state} (off), and usually {wanted} (on)
+#: extension/lib/usual.js:68
+#, stage-format
+msgid "{setting} {state} · usually {wanted}"
+msgstr "{setting} {state} · yleensä {wanted}"
+
+#. Settings › About: a test build of Stage OS; {n} is its number, {date} when it was built, {commit} its git commit
+#: extension/lib/version.js:15
+#, stage-format
+msgid "Build {n} · {date} · {commit}"
+msgstr "Koontiversio {n} · {date} · {commit}"
+
+#: extension/lib/welcome.js:12 extension/takeover/welcome-card.js:44
+msgid "Welcome to Stage OS"
+msgstr "Tervetuloa Stage OS:ään"
+
+#: extension/lib/welcome.js:13
+msgid "Your whole desktop as one world: your apps, your files and what Mantiq is working on, each in its own place. Zoom out to see everything, zoom in to work."
+msgstr "Koko työpöytäsi yhtenä maailmana: sovelluksesi, tiedostosi ja se, mitä Mantiq tekee, kukin omalla paikallaan. Loitonna nähdäksesi kaiken, lähennä tehdäksesi töitä."
+
+#: extension/lib/welcome.js:14
+msgid "One bar for everything"
+msgstr "Yksi palkki kaikkeen"
+
+#: extension/lib/welcome.js:15
+msgid "Type to search apps, files and settings, or ask Mantiq. Your open apps sit beside it; right-click one to pin or close it. The time and Now are at its end."
+msgstr "Kirjoita etsiäksesi sovelluksia, tiedostoja ja asetuksia, tai kysy Mantiqilta. Avoimet sovelluksesi ovat sen vieressä; napsauta yhtä hiiren oikealla kiinnittääksesi tai sulkeaksesi sen. Kello ja Now ovat sen lopussa."
+
+#: extension/lib/welcome.js:16
+msgid "The world is home"
+msgstr "Maailma on koti"
+
+#: extension/lib/welcome.js:17
+msgid "Press Super to fly home. Running apps, Applications, Memory and Projects each have a place around it; scroll or pinch to move between them."
+msgstr "Paina Super-näppäintä lentääksesi kotiin. Käynnissä olevilla sovelluksilla, Sovelluksilla, Muistilla ja Projekteilla on kullakin paikkansa sen ympärillä; vieritä tai nipistä siirtyäksesi niiden välillä."
+
+#: extension/lib/welcome.js:19
+msgid "Wi-Fi, sound, brightness, focus modes and notifications in one panel. Choose Work or Do not disturb when you need quiet."
+msgstr "Wi-Fi, ääni, kirkkaus, keskittymistilat ja ilmoitukset yhdessä paneelissa. Valitse Työ tai Älä häiritse, kun tarvitset hiljaisuutta."
+
+#: extension/lib/welcome.js:20
+msgid "Mantiq, when you want it"
+msgstr "Mantiq, kun haluat"
+
+#: extension/lib/welcome.js:21
+msgid "Stage OS is free and works on its own. With a Mantiq key your assistant joins in: enter it in Settings › Mantiq."
+msgstr "Stage OS on ilmainen ja toimii itsenäisesti. Mantiq-avaimella avustajasi liittyy mukaan: kirjoita se kohdassa Asetukset › Mantiq."
+
+#: extension/lib/welcome.js:22
+msgid "GNOME is one switch away"
+msgstr "GNOME on yhden kytkimen päässä"
+
+#: extension/lib/welcome.js:23
+msgid "Turn Stage OS off in Extensions and GNOME comes back exactly as it was, at once. Turn it on again whenever you like."
+msgstr "Poista Stage OS käytöstä Laajennuksissa, niin GNOME palaa heti täsmälleen sellaisena kuin se oli. Ota se taas käyttöön milloin haluat."
+
+#: extension/lib/welcome.js:29
+msgid "Drives, as an icon"
+msgstr "Asemat kuvakkeena"
+
+#: extension/lib/welcome.js:30
+msgid "A drive now shows as one icon in the bar, without its long name. Click it for the Drives panel: open a drive in Files, or eject it safely."
+msgstr "Asema näkyy nyt palkissa yhtenä kuvakkeena ilman pitkää nimeään. Napsauta sitä avataksesi Asemat-paneelin: avaa asema Tiedostoissa tai poista se turvallisesti."
+
+#: extension/lib/welcome.js:31
+msgid "Stage OS speaks your language"
+msgstr "Stage OS puhuu kieltäsi"
+
+#: extension/lib/welcome.js:32
+msgid "Stage OS follows GNOME’s language: 95 languages, with dates and day names to match. Urdu, Arabic, Persian and Hebrew turn the layout right to left."
+msgstr "Stage OS seuraa GNOMEn kieltä: 95 kieltä, sopivine päivämäärineen ja viikonpäivien nimineen. Urdussa, arabiassa, persiassa ja hepreassa asettelu kääntyy oikealta vasemmalle."
+
+#: extension/lib/welcome.js:33
+msgid "Every window, at a glance"
+msgstr "Jokainen ikkuna yhdellä silmäyksellä"
+
+#: extension/lib/welcome.js:34
+msgid "Rest the pointer on an app with several windows to see them all; click the one you want. Right-click an app to pin it, unpin it or close its windows."
+msgstr "Pidä osoitinta sovelluksen päällä, jolla on useita ikkunoita, nähdäksesi ne kaikki; napsauta haluamaasi. Napsauta sovellusta hiiren oikealla kiinnittääksesi sen, irrottaaksesi sen tai sulkeaksesi sen ikkunat."
+
+#: extension/lib/welcome.js:35
+msgid "Mantiq updates, one after another"
+msgstr "Mantiq-päivitykset, yksi toisensa jälkeen"
+
+#: extension/lib/welcome.js:36
+msgid "After a Mantiq update, Settings offers the next one straight away, without logging out."
+msgstr "Mantiq-päivityksen jälkeen Asetukset tarjoaa seuraavaa heti, ilman uloskirjautumista."
+
+#: extension/lib/windows.js:24
+#, stage-format
+msgid "Snap group · {n} window"
+msgid_plural "Snap group · {n} windows"
+msgstr[0] "Kiinnitysryhmä · {n} ikkuna"
+msgstr[1] "Kiinnitysryhmä · {n} ikkunaa"
+
+#. a snap layout (Super+Z): two windows side by side
+#: extension/lib/windows.js:51
+msgid "Halves"
+msgstr "Puoliskot"
+
+#. a snap layout (Super+Z): two windows side by side
+#: extension/lib/windows.js:51 extension/lib/windows.js:60
+msgid "left half"
+msgstr "vasen puolisko"
+
+#. a snap layout (Super+Z): two windows side by side
+#: extension/lib/windows.js:51
+msgid "right half"
+msgstr "oikea puolisko"
+
+#. a snap layout (Super+Z): one window two thirds wide, another one third
+#: extension/lib/windows.js:53
+msgid "Two thirds and one third"
+msgstr "Kaksi kolmasosaa ja yksi kolmasosa"
+
+#: extension/lib/windows.js:54
+msgid "left two thirds"
+msgstr "vasemmat kaksi kolmasosaa"
+
+#: extension/lib/windows.js:54 extension/lib/windows.js:57
+msgid "right third"
+msgstr "oikea kolmannes"
+
+#. a snap layout (Super+Z): three windows side by side
+#: extension/lib/windows.js:56
+msgid "Thirds"
+msgstr "Kolmannekset"
+
+#: extension/lib/windows.js:57
+msgid "left third"
+msgstr "vasen kolmannes"
+
+#: extension/lib/windows.js:57
+msgid "middle third"
+msgstr "keskimmäinen kolmannes"
+
+#. a snap layout (Super+Z): one big window on the left, two stacked on the right
+#: extension/lib/windows.js:59
+msgid "One big, two stacked"
+msgstr "Yksi iso, kaksi päällekkäin"
+
+#: extension/lib/windows.js:60 extension/lib/windows.js:63
+msgid "top right"
+msgstr "oikea yläkulma"
+
+#: extension/lib/windows.js:60 extension/lib/windows.js:63
+msgid "bottom right"
+msgstr "oikea alakulma"
+
+#. a snap layout (Super+Z): four windows, one in each corner
+#: extension/lib/windows.js:62
+msgid "Quarters"
+msgstr "Neljännekset"
+
+#: extension/lib/windows.js:63
+msgid "top left"
+msgstr "vasen yläkulma"
+
+#: extension/lib/windows.js:63
+msgid "bottom left"
+msgstr "vasen alakulma"
+
+#. a snap zone's name: {layout} is the layout (Halves, Thirds, …), {zone} where in it (left half, top right, …)
+#: extension/lib/windows.js:86
+#, stage-format
+msgid "{layout}: {zone}"
+msgstr "{layout}: {zone}"
+
+#: extension/now/apps-volume.js:27
+msgid "APPS PLAYING SOUND"
+msgstr "ÄÄNTÄ TOISTAVAT SOVELLUKSET"
+
+#. an app's own volume slider in Now, {app} its name
+#: extension/now/apps-volume.js:106
+#, stage-format
+msgid "{app} volume"
+msgstr "Äänenvoimakkuus: {app}"
+
+#. an app's mute button in Now, {app} its name
+#: extension/now/apps-volume.js:110
+#, stage-format
+msgid "Mute {app}"
+msgstr "Mykistä {app}"
+
+#. the top line of Mantiq's amber banner when it needs the user (Mantiq is a name: keep it)
+#: extension/now/banner.js:62 extension/now/banner.js:258
+msgid "Notification"
+msgstr "Ilmoitus"
+
+#. the top line of Mantiq's amber banner when it needs the user (Mantiq is a name: keep it)
+#: extension/now/banner.js:258
+msgid "Mantiq · needs you"
+msgstr "Mantiq · tarvitsee sinua"
+
+#. on the banner: {n} more notifications from the same app are folded into it
+#: extension/now/banner.js:288 extension/now/now.js:901 extension/now/now.js:929
+#, stage-format
+msgid "+{n} more"
+msgid_plural "+{n} more"
+msgstr[0] "+{n} muu"
+msgstr[1] "+{n} muuta"
+
+#: extension/now/banner.js:290
+#, stage-format
+msgid "{n} more from {app}: open the list"
+msgid_plural "{n} more from {app}: open the list"
+msgstr[0] "{n} muu sovelluksesta {app}: avaa luettelo"
+msgstr[1] "{n} muuta sovelluksesta {app}: avaa luettelo"
+
+#: extension/now/banner.js:291
+#, stage-format
+msgid "{n} more from this app: open the list"
+msgid_plural "{n} more from this app: open the list"
+msgstr[0] "{n} muu tästä sovelluksesta: avaa luettelo"
+msgstr[1] "{n} muuta tästä sovelluksesta: avaa luettelo"
+
+#. on the banner: this is the first of {total} notifications waiting their turn
+#: extension/now/banner.js:295
+#, stage-format
+msgid "1 of {total}"
+msgstr "1/{total}"
+
+#: extension/now/calendar.js:40 extension/now/calendar.js:46 extension/now/calendar.js:58
+msgid "Calendar"
+msgstr "Kalenteri"
+
+#: extension/now/calendar.js:78
+msgid "Previous month"
+msgstr "Edellinen kuukausi"
+
+#: extension/now/calendar.js:81
+msgid "Next month"
+msgstr "Seuraava kuukausi"
+
+#. the caption over tomorrow's events in the calendar, in capitals where the language has them
+#: extension/now/calendar.js:96
+msgid "TOMORROW"
+msgstr "HUOMENNA"
+
+#: extension/now/calendar.js:102
+msgid "Add Google, Microsoft or Nextcloud in Online Accounts, and their events show here."
+msgstr "Lisää Google, Microsoft tai Nextcloud verkkotileihin, niin niiden tapahtumat näkyvät täällä."
+
+#. the button that opens GNOME Settings' Online Accounts (GNOME's own name for it)
+#: extension/now/calendar.js:113
+msgid "Online Accounts"
+msgstr "Verkkotilit"
+
+#. the month's button over the calendar (a click goes back to today); {month} is like December
+#: extension/now/calendar.js:183
+#, stage-format
+msgid "{month}: back to today"
+msgstr "{month}: takaisin tähän päivään"
+
+#. a day in the calendar's month, {day} like Tuesday 22 December
+#: extension/now/calendar.js:197
+#, stage-format
+msgid "{day}, has events"
+msgstr "{day}, sisältää tapahtumia"
+
+#: extension/now/calendar.js:217
+msgid "Nothing on the calendar"
+msgstr "Kalenterissa ei ole mitään"
+
+#. an event in the calendar's list that is happening at this moment: {time}, {event} (its title)
+#: extension/now/calendar.js:231
+#, stage-format
+msgid "{time}, {event}, now"
+msgstr "{time}, {event}, nyt"
+
+#. beside an event in the calendar that is happening at this moment
+#: extension/now/calendar.js:240
+msgctxt "event"
+msgid "now"
+msgstr "nyt"
+
+#: extension/now/devices.js:24
+msgid "Brightness unavailable: this display does not expose a brightness control"
+msgstr "Kirkkaus ei ole säädettävissä: tässä näytössä ei ole kirkkauden säädintä"
+
+#: extension/now/devices.js:29
+msgid "Brightness unavailable"
+msgstr "Kirkkaus ei ole säädettävissä"
+
+#. the back button over a quick setting's menu in Now (back to Now's Device section)
+#: extension/now/devices.js:140
+msgid "Device"
+msgstr "Laite"
+
+#: extension/now/devices.js:142
+msgid "Back to device controls"
+msgstr "Takaisin laitteen säätimiin"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Microphone in use"
+msgstr "Mikrofoni käytössä"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Camera in use"
+msgstr "Kamera käytössä"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Location in use"
+msgstr "Sijainti käytössä"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Screen"
+msgstr "Näyttö"
+
+#. a media player's buttons in Now: the previous track, play, the next track
+#: extension/now/media.js:86
+msgctxt "media"
+msgid "Previous"
+msgstr "Edellinen"
+
+#: extension/now/media.js:87 extension/now/media.js:122
+msgid "Play"
+msgstr "Toista"
+
+#: extension/now/media.js:89
+msgctxt "media"
+msgid "Next"
+msgstr "Seuraava"
+
+#. a media player's line in Now when it names no track and no app
+#: extension/now/media.js:118
+msgid "Playing"
+msgstr "Toistetaan"
+
+#: extension/now/media.js:122
+msgid "Pause"
+msgstr "Tauko"
+
+#. the bell on the bar, read out: {n} notifications not yet seen
+#: extension/now/notifications.js:73
+#, stage-format
+msgid "Notifications, {n} new"
+msgid_plural "Notifications, {n} new"
+msgstr[0] "Ilmoitukset, {n} uusi"
+msgstr[1] "Ilmoitukset, {n} uutta"
+
+#: extension/now/notifications.js:98 extension/now/notifications.js:108
+msgid "Search notifications"
+msgstr "Hae ilmoituksista"
+
+#: extension/now/notifications.js:103
+msgid "Close notifications"
+msgstr "Sulje ilmoitukset"
+
+#: extension/now/notifications.js:112
+msgid "Do Not Disturb is on · banners wait here, urgent ones still come"
+msgstr "Älä häiritse on päällä · bannerit odottavat täällä, kiireelliset tulevat silti"
+
+#: extension/now/notifications.js:131
+msgid "All caught up"
+msgstr "Kaikki luettu"
+
+#: extension/now/notifications.js:132
+msgid "New notifications will show up here."
+msgstr "Uudet ilmoitukset näkyvät täällä."
+
+#: extension/now/notifications.js:137
+msgid "Mark all as read"
+msgstr "Merkitse kaikki luetuiksi"
+
+#: extension/now/notifications.js:139
+msgid "Clear all"
+msgstr "Tyhjennä kaikki"
+
+#. beside the Notifications panel's title: {n} not yet seen
+#: extension/now/notifications.js:276
+#, stage-format
+msgid "{n} new"
+msgid_plural "{n} new"
+msgstr[0] "{n} uusi"
+msgstr[1] "{n} uutta"
+
+#. a section's heading in the Notifications panel, read out: {section} (Today), {n} notifications in it, and what a click does
+#: extension/now/notifications.js:307
+#, stage-format
+msgid "{section}, {n}, fold"
+msgstr "{section}, {n}, kutista"
+
+#. a section's heading in the Notifications panel, read out: {section} (Today), {n} notifications in it, and what a click does
+#: extension/now/notifications.js:307
+#, stage-format
+msgid "{section}, {n}, unfold"
+msgstr "{section}, {n}, laajenna"
+
+#. the close button on a row of {n} notifications from {app}, or on one ({name}: its title)
+#: extension/now/notifications.js:357
+#, stage-format
+msgid "Dismiss the {n} notification from {app}"
+msgid_plural "Dismiss the {n} notifications from {app}"
+msgstr[0] "Hylkää {n} ilmoitus sovellukselta {app}"
+msgstr[1] "Hylkää {n} ilmoitusta sovellukselta {app}"
+
+#: extension/now/notifications.js:358
+#, stage-format
+msgid "Dismiss {name}"
+msgstr "Hylkää {name}"
+
+#: extension/now/now.js:69
+msgid "Now: controls and modes"
+msgstr "Now: säätimet ja tilat"
+
+#: extension/now/now.js:118
+msgid "Close Now"
+msgstr "Sulje Now"
+
+#. section captions in Now, in capitals where the language has them
+#: extension/now/now.js:125
+msgid "HAPPENING NOW"
+msgstr "MENEILLÄÄN NYT"
+
+#. a section caption in Now (the focus mode: Normal, Do not disturb, Work, …)
+#: extension/now/now.js:140
+msgid "MODE"
+msgstr "TILA"
+
+#. a section caption in Now (sound, brightness, Wi-Fi, Bluetooth: this computer's controls)
+#: extension/now/now.js:144
+msgid "DEVICE"
+msgstr "LAITE"
+
+#. the focus modes, on chips in Now
+#: extension/now/now.js:192
+msgid "Do not disturb"
+msgstr "Älä häiritse"
+
+#. a mode's chip in Now, read out: {mode} (Work) and what it does, {description}
+#: extension/now/now.js:197
+#, stage-format
+msgid "Mode: {mode}. {description}"
+msgstr "Tila: {mode}. {description}"
+
+#. the chip after the modes in Now that shows them all (then Less folds them)
+#: extension/now/now.js:208 extension/now/now.js:234
+msgid "More"
+msgstr "Lisää"
+
+#: extension/now/now.js:209 extension/now/now.js:241
+msgid "More modes"
+msgstr "Lisää tiloja"
+
+#: extension/now/now.js:241
+msgid "Fewer modes"
+msgstr "Vähemmän tiloja"
+
+#: extension/now/now.js:318
+msgid "Stage OS Settings"
+msgstr "Stage OS:n asetukset"
+
+#. over Now's day strip: today's whole-day events, {events} their titles
+#: extension/now/now.js:871
+#, stage-format
+msgid "All day: {events}"
+msgstr "Koko päivä: {events}"
+
+#. over Now's day strip: today's whole-day events, {events} their titles
+#: extension/now/now.js:871
+msgid "Nothing on the calendar today"
+msgstr "Kalenterissa ei ole tänään mitään"
+
+#. a dot on Now's day strip: {n} notifications came in the hour {hour} (like 09)
+#: extension/now/now.js:891
+#, stage-format
+msgid "{n} notification at {hour}"
+msgid_plural "{n} notifications at {hour}"
+msgstr[0] "{n} ilmoitus klo {hour}"
+msgstr[1] "{n} ilmoitusta klo {hour}"
+
+#. a download's size in megabytes, e.g. "12.5 MB"
+#: extension/now/update-bar.js:28
+#, stage-format
+msgid "{size} MB"
+msgstr "{size} Mt"
+
+#: extension/now/update-bar.js:40
+msgid "Stage OS update"
+msgstr "Stage OS:n päivitys"
+
+#. a button on the update bar; it lists what is new in the newer Stage OS
+#: extension/now/update-bar.js:69
+msgid "What's new"
+msgstr "Uutta"
+
+#. a button on the update bar; it lists what is new in the newer Stage OS
+#: extension/now/update-bar.js:69
+msgid "What's new in this Stage OS"
+msgstr "Mitä uutta tässä Stage OS -versiossa"
+
+#. a button on the update bar; it downloads the newer Stage OS
+#: extension/now/update-bar.js:71 extension/world/settings-panel.js:1617 extension/world/settings-panel.js:1649 extension/world/settings-panel.js:1671 extension/world/world.js:1192
+msgid "Download"
+msgstr "Lataa"
+
+#. a button on the update bar; it downloads the newer Stage OS
+#: extension/now/update-bar.js:71
+msgid "Download the new Stage OS"
+msgstr "Lataa uusi Stage OS"
+
+#. a button on the update bar; it stops the download
+#: extension/now/update-bar.js:73 extension/world/settings-panel.js:840 extension/world/settings-panel.js:840 extension/world/settings-panel.js:1393
+msgid "Cancel"
+msgstr "Peruuta"
+
+#. a button on the update bar; it stops the download
+#: extension/now/update-bar.js:73
+msgid "Cancel the download"
+msgstr "Peruuta lataus"
+
+#. a button on the update bar; it opens the downloaded file to install it
+#: extension/now/update-bar.js:75
+msgid "Open the downloaded Stage OS to install it"
+msgstr "Asenna avaamalla ladattu Stage OS"
+
+#: extension/now/update-bar.js:79 extension/world/settings-panel.js:480 extension/world/settings-panel.js:1583
+msgid "Try again"
+msgstr "Yritä uudelleen"
+
+#: extension/now/update-bar.js:79
+msgid "Download the new Stage OS again"
+msgstr "Lataa uusi Stage OS uudelleen"
+
+#: extension/now/update-bar.js:80
+msgid "Fold the update bar"
+msgstr "Kutista päivityspalkki"
+
+#: extension/now/update-bar.js:89
+msgid "A new Stage OS is ready: open the update bar"
+msgstr "Uusi Stage OS on valmis: avaa päivityspalkki"
+
+#: extension/now/update-bar.js:140
+#, stage-format
+msgid "What's new in Stage OS {version}"
+msgstr "Mitä uutta Stage OS {version} -versiossa"
+
+#: extension/now/update-bar.js:173
+#, stage-format
+msgid "Stage OS {version} is ready"
+msgstr "Stage OS {version} on valmis"
+
+#: extension/now/update-bar.js:190
+#, stage-format
+msgid "Downloading… {got} of {total}"
+msgstr "Ladataan… {got} / {total}"
+
+#: extension/now/update-bar.js:191
+#, stage-format
+msgid "Downloading… {got}"
+msgstr "Ladataan… {got}"
+
+#: extension/now/update-bar.js:195
+msgid "Downloaded. Open it to install, then log out and back in."
+msgstr "Ladattu. Asenna avaamalla se, kirjaudu sitten ulos ja takaisin sisään."
+
+#: extension/now/update-bar.js:197
+msgid "The download did not finish. Try again."
+msgstr "Lataus jäi kesken. Yritä uudelleen."
+
+#: extension/now/update-bar.js:200
+msgid "A newer Stage OS is ready to download."
+msgstr "Uudempi Stage OS on ladattavissa."
+
+#. a section caption in Now: the switches that are not as the user usually has them
+#: extension/now/usual.js:86
+msgid "NOT USUAL"
+msgstr "POIKKEAA TAVALLISESTA"
+
+#: extension/now/usual.js:88
+msgid "Everything as usual."
+msgstr "Kaikki kuten yleensä."
+
+#. a button in Now's "Not usual": puts the switch back as usual
+#: extension/now/usual.js:131
+msgid "Set back"
+msgstr "Palauta"
+
+#. {setting} like Wi-Fi, {state} like on
+#: extension/now/usual.js:133
+#, stage-format
+msgid "Set {setting} back to {state}"
+msgstr "Palauta: {setting} {state}"
+
+#. a button in Now's "Not usual": what the switch is now becomes the usual
+#: extension/now/usual.js:139
+msgid "Keep as usual"
+msgstr "Pidä tavallisena"
+
+#. {setting} like Wi-Fi, {state} like off
+#: extension/now/usual.js:141
+#, stage-format
+msgid "Keep {setting} {state} as usual"
+msgstr "Pidä tavallisena: {setting} {state}"
+
+#. the title of the file chooser that picks a file to send to Mantiq
+#: extension/stage/attach.js:93
+msgid "Attach for Mantiq"
+msgstr "Liitä Mantiqille"
+
+#. Mantiq's install was stopped by the user
+#: extension/stage/installer.js:55 extension/stage/installer.js:285
+msgid "Stopped."
+msgstr "Pysäytetty."
+
+#. Mantiq's install was stopped by the user
+#: extension/stage/installer.js:55
+msgid "The shop is not reached. Check the internet connection and try again."
+msgstr "Kauppaan ei saada yhteyttä. Tarkista internetyhteys ja yritä uudelleen."
+
+#: extension/stage/installer.js:62
+msgid "The shop's answer could not be used (no signature, or not as expected). Nothing was installed."
+msgstr "Kaupan vastausta ei voitu käyttää (ei allekirjoitusta tai odottamaton sisältö). Mitään ei asennettu."
+
+#: extension/stage/installer.js:68
+msgid "The shop address in Stage OS's settings is not allowed."
+msgstr "Stage OS:n asetuksissa oleva kaupan osoite ei ole sallittu."
+
+#: extension/stage/installer.js:80
+msgid "Checking the key…"
+msgstr "Tarkistetaan avainta…"
+
+#: extension/stage/installer.js:85
+#, stage-format
+msgid "Mantiq {version} is ready to install ({mb} MB)."
+msgstr "Mantiq {version} on valmis asennettavaksi ({mb} Mt)."
+
+#: extension/stage/installer.js:86
+#, stage-format
+msgid "Mantiq is ready to install ({mb} MB)."
+msgstr "Mantiq on valmis asennettavaksi ({mb} Mt)."
+
+#: extension/stage/installer.js:90
+msgid "The key could not be checked. Try again."
+msgstr "Avainta ei voitu tarkistaa. Yritä uudelleen."
+
+#: extension/stage/installer.js:120
+msgid "Asking the shop for Mantiq…"
+msgstr "Haetaan Mantiqia kaupasta…"
+
+#: extension/stage/installer.js:123
+msgid "Mantiq is on."
+msgstr "Mantiq on päällä."
+
+#: extension/stage/installer.js:123
+msgid "Mantiq is installed but has not answered yet. It may need a moment, or a log out and in."
+msgstr "Mantiq on asennettu, mutta ei ole vielä vastannut. Se voi vaatia hetken tai uloskirjautumisen ja sisäänkirjautumisen."
+
+#: extension/stage/installer.js:132
+msgid "Asking Mantiq for the update…"
+msgstr "Pyydetään päivitystä Mantiqilta…"
+
+#: extension/stage/installer.js:137
+msgid "Mantiq could not get the update from the shop. Try again later."
+msgstr "Mantiq ei saanut päivitystä kaupasta. Yritä myöhemmin uudelleen."
+
+#: extension/stage/installer.js:140
+msgid "The update could not be used (no signature, or not as expected). Nothing was changed."
+msgstr "Päivitystä ei voitu käyttää (ei allekirjoitusta tai odottamaton sisältö). Mitään ei muutettu."
+
+#: extension/stage/installer.js:143
+msgid "Mantiq is updated."
+msgstr "Mantiq on päivitetty."
+
+#: extension/stage/installer.js:143
+msgid "Mantiq is updated but has not answered yet. It may need a moment."
+msgstr "Mantiq on päivitetty, mutta ei ole vielä vastannut. Se voi vaatia hetken."
+
+#: extension/stage/installer.js:163
+msgid "Unpacking…"
+msgstr "Puretaan…"
+
+#: extension/stage/installer.js:165
+msgid "The package is not as expected: nothing was installed."
+msgstr "Paketti ei ole odotetunlainen: mitään ei asennettu."
+
+#: extension/stage/installer.js:173
+msgid "Mantiq is updated. Starting it…"
+msgstr "Mantiq on päivitetty. Käynnistetään…"
+
+#: extension/stage/installer.js:173
+msgid "Mantiq is installed. Starting it…"
+msgstr "Mantiq on asennettu. Käynnistetään…"
+
+#: extension/stage/installer.js:175
+#, stage-format
+msgid "Mantiq is updated to {version}."
+msgstr "Mantiq on päivitetty versioon {version}."
+
+#: extension/stage/installer.js:181
+msgid "The update stopped. Try again."
+msgstr "Päivitys pysähtyi. Yritä uudelleen."
+
+#: extension/stage/installer.js:181
+msgid "The install stopped. Nothing more was changed. Try again."
+msgstr "Asennus pysähtyi. Muuta ei muutettu. Yritä uudelleen."
+
+#: extension/stage/installer.js:193
+#, stage-format
+msgid "Downloading Mantiq {version}…"
+msgstr "Ladataan Mantiq {version}…"
+
+#: extension/stage/installer.js:193
+msgid "Downloading Mantiq…"
+msgstr "Ladataan Mantiqia…"
+
+#: extension/stage/installer.js:199
+msgid "The download did not start. Try again."
+msgstr "Lataus ei alkanut. Yritä uudelleen."
+
+#: extension/stage/installer.js:202
+msgid "The download link ran out. Try again."
+msgstr "Latauslinkki vanheni. Yritä uudelleen."
+
+#: extension/stage/installer.js:202
+#, stage-format
+msgid "The download did not start (HTTP {status}). Try again."
+msgstr "Lataus ei alkanut (HTTP {status}). Yritä uudelleen."
+
+#: extension/stage/installer.js:212
+msgid "The download is bigger than the shop said: nothing was installed."
+msgstr "Lataus on suurempi kuin kauppa ilmoitti: mitään ei asennettu."
+
+#: extension/stage/installer.js:218
+#, stage-format
+msgid "Downloading Mantiq… {pct}%"
+msgstr "Ladataan Mantiqia… {pct} %"
+
+#: extension/stage/installer.js:225
+msgid "Checking the download…"
+msgstr "Tarkistetaan latausta…"
+
+#: extension/stage/installer.js:227
+msgid "The download did not match its checksum: nothing was installed. Try again."
+msgstr "Lataus ei vastannut tarkistussummaa: mitään ei asennettu. Yritä uudelleen."
+
+#: extension/stage/installer.js:233
+msgid "Checking Mantiq's signature…"
+msgstr "Tarkistetaan Mantiqin allekirjoitusta…"
+
+#: extension/stage/installer.js:237
+msgid "Stage OS has no key to check Mantiq's signature: nothing was installed."
+msgstr "Stage OS:llä ei ole avainta Mantiqin allekirjoituksen tarkistamiseen: mitään ei asennettu."
+
+#: extension/stage/installer.js:247
+msgid "Mantiq's signature did not check out: nothing was installed."
+msgstr "Mantiqin allekirjoitus ei täsmännyt: mitään ei asennettu."
+
+#: extension/stage/installer.js:252
+msgid "The package has no installer: nothing was installed."
+msgstr "Paketissa ei ole asennusohjelmaa: mitään ei asennettu."
+
+#: extension/stage/installer.js:253 extension/stage/installer.js:276
+msgid "Installing Mantiq…"
+msgstr "Asennetaan Mantiqia…"
+
+#: extension/stage/installer.js:274
+msgid "Mantiq's installer stopped."
+msgstr "Mantiqin asennusohjelma pysähtyi."
+
+#: extension/stage/installer.js:285
+msgid "Mantiq's installer stopped before the end. Try again."
+msgstr "Mantiqin asennusohjelma pysähtyi kesken. Yritä uudelleen."
+
+#: extension/stage/stage-update.js:80
+msgid "The shop did not answer. Try again later."
+msgstr "Kauppa ei vastannut. Yritä myöhemmin uudelleen."
+
+#: extension/stage/stage-update.js:84
+msgid "The shop's answer could not be read. Try again later."
+msgstr "Kaupan vastausta ei voitu lukea. Yritä myöhemmin uudelleen."
+
+#: extension/stage/stage-update.js:87
+#, stage-format
+msgid "Stage OS {version} is the newest."
+msgstr "Stage OS {version} on uusin."
+
+#: extension/stage/stage-update.js:91 extension/stage/stage-update.js:166
+msgid "The shop is not reached. Check the internet connection."
+msgstr "Kauppaan ei saada yhteyttä. Tarkista internetyhteys."
+
+#: extension/stage/stage-update.js:141
+msgid "The shop did not give the file. Try again later."
+msgstr "Kauppa ei antanut tiedostoa. Yritä myöhemmin uudelleen."
+
+#: extension/stage/stage-update.js:158
+msgid "The download was damaged. Try again."
+msgstr "Lataus oli vioittunut. Yritä uudelleen."
+
+#. the system monitor's rows: the processor (CPU), the memory, the disk and the network
+#: extension/sysmon.js:240 extension/sysmon.js:290
+msgid "CPU"
+msgstr "Suoritin"
+
+#: extension/sysmon.js:244
+msgid "Disk"
+msgstr "Levy"
+
+#. the system monitor's network row; Net is its short form on a small card
+#: extension/sysmon.js:248
+msgid "Net"
+msgstr "Verkko"
+
+#. the system monitor's network row; Net is its short form on a small card
+#: extension/sysmon.js:248
+msgid "Network"
+msgstr "Verkko"
+
+#. the system monitor's ring on the bar: the memory in use (RAM)
+#: extension/sysmon.js:292
+msgid "RAM"
+msgstr "RAM"
+
+#. the system monitor on the bar, for screen readers; {cpu} and {memory} are percentages
+#: extension/sysmon.js:314
+#, stage-format
+msgid "System: CPU {cpu}%, memory {memory}%. Open for details"
+msgstr "Järjestelmä: suoritin {cpu} %, muisti {memory} %. Avaa nähdäksesi tiedot"
+
+#: extension/takeover/displays.js:43
+msgid "Open apps on this display, or Applications"
+msgstr "Tämän näytön avoimet sovellukset tai Sovellukset"
+
+#: extension/takeover/items.js:62
+msgid "Stage: Applications"
+msgstr "Stage: Sovellukset"
+
+#. on an app's menu in the bar: closes all its {n} windows here (one window says "Close window")
+#: extension/takeover/items.js:236 extension/takeover/previews.js:155 extension/world/tile.js:59
+msgid "Close window"
+msgstr "Sulje ikkuna"
+
+#. on an app's menu in the bar: closes all its {n} windows here (one window says "Close window")
+#: extension/takeover/items.js:236
+#, stage-format
+msgid "Close {n} window"
+msgid_plural "Close {n} windows"
+msgstr[0] "Sulje {n} ikkuna"
+msgstr[1] "Sulje {n} ikkunaa"
+
+#: extension/takeover/items.js:301
+msgid "Search apps, files, settings, or ask Mantiq"
+msgstr "Hae sovelluksia, tiedostoja, asetuksia tai kysy Mantiqilta"
+
+#: extension/takeover/items.js:304
+msgid "Search apps, files, settings"
+msgstr "Hae sovelluksia, tiedostoja, asetuksia"
+
+#: extension/takeover/items.js:331 extension/takeover/items.js:344
+msgid "Ask Mantiq, or search apps, files and settings; or just start typing"
+msgstr "Kysy Mantiqilta tai hae sovelluksia, tiedostoja ja asetuksia; tai ala vain kirjoittaa"
+
+#: extension/takeover/items.js:344
+msgid "Search apps, files and settings"
+msgstr "Hae sovelluksia, tiedostoja ja asetuksia"
+
+#: extension/takeover/previews.js:105
+#, stage-format
+msgid "Windows of {app}"
+msgstr "Ikkunat: {app}"
+
+#: extension/takeover/split-bar.js:128
+msgid "Super: Stage home; double click for Applications"
+msgstr "Super: Stagen aloitusnäkymä; kaksoisnapsautus avaa Sovellukset"
+
+#: extension/takeover/split-bar.js:230 extension/takeover/split-bar.js:259
+msgid "Other extensions"
+msgstr "Muut laajennukset"
+
+#: extension/takeover/split-bar.js:255
+#, stage-format
+msgid "Other extensions: {n}"
+msgstr "Muut laajennukset: {n}"
+
+#: extension/takeover/split-bar.js:292
+#, stage-format
+msgid "Unpin {name} from the bar"
+msgstr "Irrota {name} palkista"
+
+#: extension/takeover/split-bar.js:292
+#, stage-format
+msgid "Pin {name} to the bar"
+msgstr "Kiinnitä {name} palkkiin"
+
+#: extension/takeover/split-bar.js:339
+#, stage-format
+msgid "{n} pinned to the bar: unpin one to pin another"
+msgid_plural "{n} pinned to the bar: unpin one to pin another"
+msgstr[0] "{n} kiinnitetty palkkiin: irrota yksi kiinnittääksesi toisen"
+msgstr[1] "{n} kiinnitettyä palkissa: irrota yksi kiinnittääksesi toisen"
+
+#: extension/takeover/split-bar.js:340
+#, stage-format
+msgid "Pin up to {n} to sit in the bar"
+msgid_plural "Pin up to {n} to sit in the bar"
+msgstr[0] "Kiinnitä palkkiin enintään {n}"
+msgstr[1] "Kiinnitä palkkiin enintään {n}"
+
+#: extension/takeover/welcome-card.js:44
+#, stage-format
+msgid "What’s new in Stage OS {version}"
+msgstr "Uutta Stage OS:n versiossa {version}"
+
+#. the welcome or what's-new card: the previous slide
+#: extension/takeover/welcome-card.js:68
+msgid "Back"
+msgstr "Takaisin"
+
+#. over the welcome card's picture: which slide this is ("Welcome · 2 of 6"), in capitals as shown
+#: extension/takeover/welcome-card.js:112
+#, stage-format
+msgid "Welcome · {n} of {total}"
+msgstr "Tervetuloa · {n}/{total}"
+
+#. over the what's-new card's picture ("What's new in 1.2.30 · 2 of 4"), in capitals as shown
+#: extension/takeover/welcome-card.js:114
+#, stage-format
+msgid "What’s new in {version} · {n} of {total}"
+msgstr "Uutta versiossa {version} · {n}/{total}"
+
+#. the welcome card's last button (after the first install, after an update): it closes the card for good
+#: extension/takeover/welcome-card.js:121
+msgid "Start using Stage OS"
+msgstr "Aloita Stage OS:n käyttö"
+
+#. the welcome card's last button (after the first install, after an update): it closes the card for good
+#: extension/takeover/welcome-card.js:121
+msgid "Finish"
+msgstr "Valmis"
+
+#. the welcome card's button to the next slide
+#: extension/takeover/welcome-card.js:123
+msgctxt "button"
+msgid "Next"
+msgstr "Seuraava"
+
+#. clipboard-history is the setting's name: keep it as it is
+#: extension/tools/tools.js:118
+msgid "Clipboard history is off (the setting clipboard-history)"
+msgstr "Leikepöydän historia on pois päältä (asetus clipboard-history)"
+
+#: extension/tools/tools.js:121
+msgid "Nothing copied has those words"
+msgstr "Mikään kopioitu ei sisällä noita sanoja"
+
+#: extension/tools/tools.js:121
+msgid "Nothing copied yet. Copy something and it shows here"
+msgstr "Mitään ei ole vielä kopioitu. Kopioi jotain, niin se näkyy täällä"
+
+#: extension/tools/tools.js:175
+msgid "No emoji by that name"
+msgstr "Sen nimistä emojia ei ole"
+
+#: extension/tools/tools.js:175
+#, stage-format
+msgid "No emoji list on this computer ({file})"
+msgstr "Tällä tietokoneella ei ole emojiluetteloa ({file})"
+
+#: extension/tools/tools.js:189
+msgid "Smileys and people"
+msgstr "Hymiöt ja ihmiset"
+
+#: extension/tools/tools.js:230
+msgid "No keys with those words"
+msgstr "Mikään näppäin ei vastaa noita sanoja"
+
+#: extension/tools/tools.js:256
+msgid "Clipboard"
+msgstr "Leikepöytä"
+
+#: extension/tools/tools.js:256
+msgid "Search what you copied"
+msgstr "Hae kopioiduista"
+
+#. the clipboard history's hint: the keys and what they do (Ctrl+P pins the chosen copy)
+#: extension/tools/tools.js:258
+msgid "Enter pastes · Ctrl+P pins · Delete forgets · Esc closes"
+msgstr "Enter liittää · Ctrl+P kiinnittää · Delete unohtaa · Esc sulkee"
+
+#. the emoji picker's search field; emoji are found by their English names (Unicode's)
+#: extension/tools/tools.js:262
+msgid "Search emoji: heart, thumbs up, moon"
+msgstr "Hae emojia: heart, thumbs up, moon"
+
+#. the keys sheet: a list of the keyboard shortcuts
+#: extension/tools/tools.js:265
+msgid "Keys"
+msgstr "Näppäimet"
+
+#. the keys sheet: a list of the keyboard shortcuts
+#: extension/tools/tools.js:265
+msgid "Search the keys"
+msgstr "Hae näppäimistä"
+
+#. Settings → Keyboard is GNOME Settings' Keyboard page: use GNOME's own words for it
+#: extension/tools/tools.js:267
+msgid "The keys as they are set now; change GNOME's in Settings → Keyboard"
+msgstr "Näppäimet nykyisillä asetuksilla; muuta Gnomen näppäimiä kohdassa Asetukset → Näppäimistö"
+
+#. the names of Stage OS's player window (a video) and of its viewer window (documents, pictures)
+#: extension/viewer/app.js:51 extension/viewer/app.js:54 extension/viewer/app.js:129 extension/windows/application-places.js:32
+msgid "Now playing"
+msgstr "Nyt toistetaan"
+
+#. the names of Stage OS's player window (a video) and of its viewer window (documents, pictures)
+#: extension/viewer/app.js:51 extension/viewer/app.js:54
+msgid "Stage viewer"
+msgstr "Stage-katselin"
+
+#. the player window's title; {title} is the video's title
+#: extension/viewer/app.js:129
+#, stage-format
+msgid "Now playing · {title}"
+msgstr "Nyt toistetaan · {title}"
+
+#: extension/windows/magnetic.js:234
+msgid "The tiles are still arranging."
+msgstr "Ruudut ovat vielä järjestymässä."
+
+#: extension/windows/magnetic.js:236
+msgid "No room for more tiles."
+msgstr "Useammalle ruudulle ei ole tilaa."
+
+#: extension/windows/magnetic.js:237
+msgid "One of those windows is no longer available."
+msgstr "Yksi näistä ikkunoista ei ole enää käytettävissä."
+
+#: extension/windows/magnetic.js:238
+msgid "Separate this window before attaching it elsewhere."
+msgstr "Irrota tämä ikkuna ennen kuin liität sen muualle."
+
+#: extension/windows/magnetic.js:261
+msgid "The drag was canceled."
+msgstr "Veto peruutettiin."
+
+#: extension/windows/magnetic.js:265
+msgid "These apps need more room to tile together."
+msgstr "Nämä sovellukset tarvitsevat lisää tilaa mahtuakseen vierekkäin."
+
+#: extension/windows/magnetic.js:451
+#, stage-format
+msgid "{name} needs more room; its windows were restored"
+msgstr "{name} tarvitsee lisää tilaa; sen ikkunat palautettiin"
+
+#: extension/windows/magnetic.js:488
+msgid "Drag tiled apps to another display"
+msgstr "Vedä vierekkäiset sovellukset toiseen näyttöön"
+
+#: extension/windows/magnetic.js:511
+msgid "Resize columns between tiled apps; use arrow keys"
+msgstr "Muuta vierekkäisten sovellusten sarakeleveyksiä; käytä nuolinäppäimiä"
+
+#: extension/windows/magnetic.js:511
+msgid "Resize rows between tiled apps; use arrow keys"
+msgstr "Muuta vierekkäisten sovellusten rivikorkeuksia; käytä nuolinäppäimiä"
+
+#: extension/windows/magnetic.js:548
+msgid "These apps need more room"
+msgstr "Nämä sovellukset tarvitsevat lisää tilaa"
+
+#. stands for a window with no name, in "Snap “this window”"
+#: extension/windows/snap.js:113
+msgid "this window"
+msgstr "tämä ikkuna"
+
+#: extension/windows/snap.js:149
+msgid "Focus a window first, then snap it"
+msgstr "Valitse ensin ikkuna ja kiinnitä se sitten"
+
+#: extension/windows/snap.js:152
+#, stage-format
+msgid "Snap “{name}”"
+msgstr "Kiinnitä ”{name}”"
+
+#: extension/windows/snap.js:153
+msgid "Pick where it goes. The other places are filled next."
+msgstr "Valitse sille paikka. Muut paikat täytetään seuraavaksi."
+
+#. snap assist's question; {zone} is where the window goes (left half, top right, …)
+#: extension/windows/snap.js:193
+#, stage-format
+msgid "Choose a window for the {zone}"
+msgstr "Valitse ikkuna kohtaan: {zone}"
+
+#. snap assist's question; {zone} is where the window goes (left half, top right, …)
+#: extension/windows/snap.js:193
+msgid "Esc leaves it empty"
+msgstr "Esc jättää tyhjäksi"
+
+#: extension/windows/views.js:83
+#, stage-format
+msgid "Saved “{name}” · {n} window"
+msgid_plural "Saved “{name}” · {n} windows"
+msgstr[0] "Tallennettu ”{name}” · {n} ikkuna"
+msgstr[1] "Tallennettu ”{name}” · {n} ikkunaa"
+
+#: extension/windows/views.js:89
+#, stage-format
+msgid "Forgot “{name}”"
+msgstr "Unohdettu ”{name}”"
+
+#. a saved window view being brought back: its name in quotation marks (use your language's own)
+#: extension/windows/views.js:122
+#, stage-format
+msgid "“{name}”"
+msgstr "”{name}”"
+
+#. a card's footer: how long it has waited for the user; {time} is a short time ("2 h")
+#: extension/world/card.js:142
+#, stage-format
+msgid "waiting {time}"
+msgstr "odottanut {time}"
+
+#. a card's state, small at its top right: it waits for the user ("needs you") or is only there to read ("reference")
+#: extension/world/card.js:146 extension/world/topbar.js:57
+msgid "needs you"
+msgstr "tarvitsee sinua"
+
+#. a card's state, small at its top right: it waits for the user ("needs you") or is only there to read ("reference")
+#: extension/world/card.js:146
+msgid "reference"
+msgstr "viite"
+
+#. a screen reader's name for an item a summary card lists; {item} is its words
+#: extension/world/card.js:190
+#, stage-format
+msgid "Open: {item}"
+msgstr "Avaa: {item}"
+
+#. a card's progress: {done} of its {n} steps are done ("6 / 8 steps")
+#: extension/world/card.js:231
+#, stage-format
+msgid "{done} / {n} steps"
+msgid_plural "{done} / {n} steps"
+msgstr[0] "{done} / {n} vaihe"
+msgstr[1] "{done} / {n} vaihetta"
+
+#. a card's current step, under its progress; {step} is the step's words (from Mantiq)
+#: extension/world/card.js:236
+#, stage-format
+msgid "blocked: {step}"
+msgstr "jumissa: {step}"
+
+#. a card's current step, under its progress; {step} is the step's words (from Mantiq)
+#: extension/world/card.js:236
+#, stage-format
+msgid "now: {step}"
+msgstr "nyt: {step}"
+
+#. a card's button back to the summary card it was opened from; keep the ‹ arrow
+#: extension/world/card.js:264
+msgid "‹  Back"
+msgstr "‹  Takaisin"
+
+#. a card's button once its tap has gone to Mantiq; keep the ✓ at the start
+#: extension/world/card.js:385
+msgid "✓ Sent"
+msgstr "✓ Lähetetty"
+
+#. a screen reader's name for an old card shown as a dot; {title} is the card's title, {age} how old it is; a click grows the dot back into its card
+#: extension/world/card.js:468
+#, stage-format
+msgid "{title}, {age}. Grow it back"
+msgstr "{title}, {age}. Palauta kortiksi"
+
+#. a chip at the screen's edge that flies the view to a place; {place} is its name
+#: extension/world/compass.js:38
+#, stage-format
+msgid "Fly to {place}, {n} items"
+msgid_plural "Fly to {place}, {n} items"
+msgstr[0] "Lennä kohteeseen {place}, {n} kohde"
+msgstr[1] "Lennä kohteeseen {place}, {n} kohdetta"
+
+#: extension/world/compass.js:39
+#, stage-format
+msgid "Fly to {place}"
+msgstr "Lennä kohteeseen {place}"
+
+#: extension/world/displays.js:192
+msgid "Move to this display"
+msgstr "Siirrä tähän näyttöön"
+
+#: extension/world/displays.js:192
+#, stage-format
+msgid "Move to display {n}"
+msgstr "Siirrä näyttöön {n}"
+
+#: extension/world/history-panel.js:55 extension/world/history-panel.js:56
+msgid "Search every day"
+msgstr "Hae kaikista päivistä"
+
+#: extension/world/history-panel.js:64
+msgid "More days above"
+msgstr "Lisää päiviä ylhäällä"
+
+#: extension/world/history-panel.js:65
+msgid "More days below"
+msgstr "Lisää päiviä alhaalla"
+
+#. two lines under History's list of days
+#: extension/world/history-panel.js:68
+msgid ""
+"Kept by Mantiq on this computer\n"
+"Last 14 days"
+msgstr ""
+"Mantiq säilyttää tällä tietokoneella\n"
+"Viimeiset 14 päivää"
+
+#: extension/world/history-panel.js:82 extension/world/history-panel.js:83
+msgid "Find in this day"
+msgstr "Etsi tästä päivästä"
+
+#: extension/world/history-panel.js:93
+msgid "Close History"
+msgstr "Sulje historia"
+
+#: extension/world/history-panel.js:104
+msgid "Carry on where you left off:"
+msgstr "Jatka siitä, mihin jäit:"
+
+#: extension/world/history-panel.js:105 extension/world/history-panel.js:105
+msgid "Continue in the Ask bar"
+msgstr "Jatka kysymyskentässä"
+
+#. History's keys: the arrow keys change the day, Ctrl F finds, Esc closes; keep the key names
+#: extension/world/history-panel.js:108
+msgid "↑ ↓ days · Ctrl F find · Esc close"
+msgstr "↑ ↓ päivät · Ctrl F etsi · Esc sulje"
+
+#. Search every day found nothing; {words} is what the user typed
+#: extension/world/history-panel.js:170
+msgid "Looking…"
+msgstr "Etsitään…"
+
+#. Search every day found nothing; {words} is what the user typed
+#: extension/world/history-panel.js:170
+#, stage-format
+msgid "No day has “{words}”."
+msgstr "Yhdessäkään päivässä ei ole ”{words}”."
+
+#. beside a day in History's list while searching every day: how many times the words are in it
+#: extension/world/history-panel.js:181
+#, stage-format
+msgid "{n} found"
+msgid_plural "{n} found"
+msgstr[0] "{n} osuma"
+msgstr[1] "{n} osumaa"
+
+#: extension/world/history-panel.js:205
+msgid "Nothing said on this day."
+msgstr "Tänä päivänä ei sanottu mitään."
+
+#: extension/world/history-panel.js:205
+msgid "Mantiq's Stage is not reached."
+msgstr "Mantiqin Stageen ei saada yhteyttä."
+
+#: extension/world/history-panel.js:208 extension/world/history-panel.js:208
+msgid "Go to Today"
+msgstr "Siirry tähän päivään"
+
+#: extension/world/history-panel.js:237
+#, stage-format
+msgid "Go to the card {title}"
+msgstr "Siirry korttiin {title}"
+
+#. a button on a message in History: copy its words
+#: extension/world/history-panel.js:256 extension/world/history-panel.js:263 extension/world/settings-panel.js:864
+msgid "Copy"
+msgstr "Kopioi"
+
+#. the Copy button once the code is on the clipboard
+#: extension/world/history-panel.js:258 extension/world/settings-panel.js:867
+msgid "Copied"
+msgstr "Kopioitu"
+
+#: extension/world/history-panel.js:259
+msgid "Copy this message"
+msgstr "Kopioi tämä viesti"
+
+#: extension/world/history-panel.js:261
+msgid "Ask again"
+msgstr "Kysy uudelleen"
+
+#: extension/world/history-panel.js:261
+msgid "Ask this again"
+msgstr "Kysy tätä uudelleen"
+
+#. the Memory place's heading, in capitals (what Mantiq remembers)
+#: extension/world/memory.js:35
+msgid "MEMORY"
+msgstr "MUISTI"
+
+#: extension/world/memory.js:37 extension/world/memory.js:37
+msgid "Search what I remember"
+msgstr "Hae muistamistani"
+
+#. a button: search Mantiq's memory for the words typed
+#: extension/world/memory.js:47 extension/world/settings-panel.js:1600
+msgid "Search"
+msgstr "Hae"
+
+#: extension/world/memory.js:55
+msgid "Loading memory…"
+msgstr "Ladataan muistia…"
+
+#: extension/world/memory.js:70
+#, stage-format
+msgid "{n} things remembered"
+msgid_plural "{n} things remembered"
+msgstr[0] "{n} asia muistissa"
+msgstr[1] "{n} asiaa muistissa"
+
+#: extension/world/memory.js:70
+msgid "Nothing remembered yet"
+msgstr "Muistissa ei ole vielä mitään"
+
+#: extension/world/memory.js:75
+msgid "Memory is not reachable. Reopen this place to try again."
+msgstr "Muistiin ei saada yhteyttä. Yritä uudelleen avaamalla tämä paikka uudestaan."
+
+#. a heading in the Memory place, in capitals: a small map of what Mantiq remembers
+#: extension/world/memory.js:84
+msgid "THE MAP"
+msgstr "KARTTA"
+
+#. a screen reader's name for an area of the memory map; {zone} is its name
+#: extension/world/memory.js:111
+#, stage-format
+msgid "{zone}: {n} things. Open the map"
+msgid_plural "{zone}: {n} things. Open the map"
+msgstr[0] "{zone}: {n} asia. Avaa kartta"
+msgstr[1] "{zone}: {n} asiaa. Avaa kartta"
+
+#. headings in the Memory place, in capitals: what Mantiq learned lately, and the people it knows
+#: extension/world/memory.js:116
+msgid "LEARNED LATELY"
+msgstr "ÄSKETTÄIN OPITTUA"
+
+#. headings in the Memory place, in capitals: what Mantiq learned lately, and the people it knows
+#: extension/world/memory.js:116
+msgid "Nothing dated yet"
+msgstr "Ei vielä mitään päivättyä"
+
+#: extension/world/memory.js:117
+msgid "PEOPLE"
+msgstr "IHMISET"
+
+#: extension/world/memory.js:117
+msgid "No people yet"
+msgstr "Ei vielä ihmisiä"
+
+#: extension/world/memory.js:131
+msgid "Searching…"
+msgstr "Haetaan…"
+
+#. a heading in capitals over what a memory search found; {words} is what the user typed
+#: extension/world/memory.js:141
+#, stage-format
+msgid "RESULTS · {words}"
+msgstr "TULOKSET · {words}"
+
+#: extension/world/memory.js:143
+msgid "Memory search is not reachable"
+msgstr "Muistihakuun ei saada yhteyttä"
+
+#: extension/world/memory.js:143
+msgid "No matching memories"
+msgstr "Ei vastaavia muistoja"
+
+#. a small arrow over a list that scrolls (its name for screen readers): more rows above
+#: extension/world/scroll-arrows.js:39
+msgid "More above"
+msgstr "Lisää ylhäällä"
+
+#. a small arrow over a list that scrolls (its name for screen readers): more rows below
+#: extension/world/scroll-arrows.js:41
+msgid "More below"
+msgstr "Lisää alhaalla"
+
+#. words Settings' search finds the Places section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:76
+msgid "needs you today in motion projects found library memory running apps applications world"
+msgstr "tarvitsee sinua tänään liikkeellä projektit löydetty kirjasto muisti käynnissä sovellukset maailma"
+
+#. words Settings' search finds the Look section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:78
+msgid "theme dark light panels transparent solid accent colour color background wallpaper stars drift motion animation app switch fly slide"
+msgstr "teema tumma vaalea paneelit läpinäkyvä kiinteä korostus väri tausta taustakuva tähdet ajelehtiminen liike animaatio sovellus vaihto lento liuku"
+
+#. words Settings' search finds the Bar and apps section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:80
+msgid "bar layout centred edge system monitor cpu memory app strip dock pinned running side icon size super key home"
+msgstr "palkki asettelu keskitetty reuna järjestelmän valvonta suoritin muisti sovellusrivi telakka kiinnitetty käynnissä sivu kuvake koko super näppäin aloitus"
+
+#. words Settings' search finds the Touchpad section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:82
+msgid "swipe three fingers gestures"
+msgstr "pyyhkäisy kolme sormea eleet"
+
+#. words Settings' search finds the Displays section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:84
+msgid "monitor screen main second other"
+msgstr "näyttö pää toinen muu"
+
+#. words Settings' search finds the Add-ons section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:86
+msgid "add-ons media notifications bell clipboard magnetic tiling weather agenda watchlist"
+msgstr "lisäosat media ilmoitukset kello leikepöytä magneettinen asettelu sää ohjelma seurantalista"
+
+#. words Settings' search finds the Privacy section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:88
+msgid "updates check download version error reports"
+msgstr "päivitykset tarkista lataus versio virhe raportit"
+
+#. words Settings' search finds Mantiq's AI engines section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:90
+msgid "ai engines provider model key second engine claude chatgpt ollama"
+msgstr "tekoäly moottorit palveluntarjoaja malli avain toinen moottori claude chatgpt ollama"
+
+#. words Settings' search finds the Get Mantiq section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:92
+msgid "mantiq key install licence get"
+msgstr "mantiq avain asenna lisenssi hanki"
+
+#: extension/world/settings-panel.js:97 extension/world/settings-panel.js:98
+msgid "AI engines"
+msgstr "Tekoälymoottorit"
+
+#: extension/world/settings-panel.js:97 extension/world/settings-panel.js:99
+msgid "Voice"
+msgstr "Ääni"
+
+#: extension/world/settings-panel.js:97
+msgid "Mail and calendar"
+msgstr "Sähköposti ja kalenteri"
+
+#: extension/world/settings-panel.js:97
+msgid "My day"
+msgstr "Päiväni"
+
+#: extension/world/settings-panel.js:98
+msgid "Claude, ChatGPT, an API key or a model on this computer."
+msgstr "Claude, ChatGPT, API-avain tai tällä tietokoneella toimiva malli."
+
+#: extension/world/settings-panel.js:99
+msgid "Talk to it; it can speak up when something moves."
+msgstr "Puhu sille; se voi ilmoittaa ääneen, kun jotain tapahtuu."
+
+#: extension/world/settings-panel.js:100
+msgid "Mail and accounts"
+msgstr "Sähköposti ja tilit"
+
+#: extension/world/settings-panel.js:100
+msgid "It watches your mailboxes and tells you what matters."
+msgstr "Se seuraa postilaatikoitasi ja kertoo, millä on väliä."
+
+#: extension/world/settings-panel.js:101
+msgid "Routines"
+msgstr "Rutiinit"
+
+#: extension/world/settings-panel.js:101
+msgid "A morning brief and a weekly review."
+msgstr "Aamukatsaus ja viikkokatsaus."
+
+#: extension/world/settings-panel.js:102
+msgid "Places in the world"
+msgstr "Maailman paikat"
+
+#: extension/world/settings-panel.js:102
+msgid "Needs you, Today, In motion, Projects, Found, Library, Memory."
+msgstr "Tarvitsee sinua, Tänään, Liikkeellä, Projektit, Löydetty, Kirjasto, Muisti."
+
+#: extension/world/settings-panel.js:103
+msgid "Asks before acting"
+msgstr "Kysyy ennen toimimista"
+
+#: extension/world/settings-panel.js:103
+msgid "Nothing happens without your Approve."
+msgstr "Mitään ei tapahdu ilman hyväksyntääsi."
+
+#. a tag on an add-on in Settings: it shows in Now (the quick panel); keep it short
+#: extension/world/settings-panel.js:107
+msgid "NOW"
+msgstr "NOW"
+
+#. a tag on an add-on in Settings: it shows on the bar; keep it short
+#: extension/world/settings-panel.js:109
+msgid "BAR"
+msgstr "PALKKI"
+
+#. a tag on an add-on in Settings: it works with a keyboard shortcut; keep it short
+#: extension/world/settings-panel.js:111
+msgid "KEYS"
+msgstr "NÄPPÄIMET"
+
+#. a tag on an add-on in Settings: it works in the zoomable world; keep it short
+#: extension/world/settings-panel.js:113
+msgid "WORLD"
+msgstr "MAAILMA"
+
+#. a tag on an add-on in Settings: it is a widget on Home; keep it short
+#: extension/world/settings-panel.js:115
+msgid "WIDGET"
+msgstr "WIDGET"
+
+#. a tag on an add-on in Settings: it is a place in the world; keep it short
+#: extension/world/settings-panel.js:117
+msgid "PLACE"
+msgstr "PAIKKA"
+
+#: extension/world/settings-panel.js:136 extension/world/settings-panel.js:137
+msgid "Search settings"
+msgstr "Hae asetuksista"
+
+#: extension/world/settings-panel.js:150
+msgid "More settings above"
+msgstr "Lisää asetuksia ylhäällä"
+
+#: extension/world/settings-panel.js:151
+msgid "More settings below"
+msgstr "Lisää asetuksia alhaalla"
+
+#. a heading in Settings' side list, in capitals: Stage OS's own sections (Stage OS is a name)
+#: extension/world/settings-panel.js:159
+msgid "STAGE OS · THE DESKTOP"
+msgstr "STAGE OS · TYÖPÖYTÄ"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1117
+msgid "Places"
+msgstr "Paikat"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1138
+msgid "Look"
+msgstr "Ulkoasu"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1211
+msgid "Bar and apps"
+msgstr "Palkki ja sovellukset"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1689
+msgid "Touchpad"
+msgstr "Kosketuslevy"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1713
+msgid "Displays"
+msgstr "Näytöt"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1751
+msgid "Add-ons"
+msgstr "Lisäosat"
+
+#: extension/world/settings-panel.js:177
+msgid "Made by Invoxity Inc."
+msgstr "Tekijä Invoxity Inc."
+
+#: extension/world/settings-panel.js:181
+msgid "Stage OS · development copy"
+msgstr "Stage OS · kehitysversio"
+
+#: extension/world/settings-panel.js:192
+#, stage-format
+msgid "Write to support: {email}"
+msgstr "Kirjoita tukeen: {email}"
+
+#: extension/world/settings-panel.js:193
+msgid "The Invoxity website, opens a page"
+msgstr "Invoxityn verkkosivusto, avaa sivun"
+
+#: extension/world/settings-panel.js:221
+msgid "Close Settings"
+msgstr "Sulje asetukset"
+
+#. a heading in Settings' side list, in capitals: Mantiq's sections (Mantiq is a name)
+#: extension/world/settings-panel.js:297
+msgid "MANTIQ · THE ASSISTANT"
+msgstr "MANTIQ · AVUSTAJA"
+
+#: extension/world/settings-panel.js:309 extension/world/settings-panel.js:1277
+msgid "Mantiq and AI"
+msgstr "Mantiq ja tekoäly"
+
+#: extension/world/settings-panel.js:313 extension/world/settings-panel.js:488 extension/world/world.js:136 extension/world/world.js:140 extension/world/world.js:1035
+msgid "Get Mantiq"
+msgstr "Hanki Mantiq"
+
+#: extension/world/settings-panel.js:454
+#, stage-format
+msgid "Mantiq {version} is ready"
+msgstr "Mantiq {version} on valmis"
+
+#: extension/world/settings-panel.js:455
+#, stage-format
+msgid "You have {version}. Your memory, settings and licence stay."
+msgstr "Sinulla on {version}. Muisti, asetukset ja lisenssi säilyvät."
+
+#: extension/world/settings-panel.js:456
+msgid "Your memory, settings and licence stay."
+msgstr "Muisti, asetukset ja lisenssi säilyvät."
+
+#: extension/world/settings-panel.js:457 extension/world/settings-panel.js:457 extension/world/settings-panel.js:481 extension/world/settings-panel.js:481
+#, stage-format
+msgid "Update Mantiq to {version}"
+msgstr "Päivitä Mantiq versioon {version}"
+
+#: extension/world/settings-panel.js:467
+#, stage-format
+msgid "Updating Mantiq: {pct}%"
+msgstr "Päivitetään Mantiqia: {pct} %"
+
+#. Mantiq's update is running (a row in Settings)
+#: extension/world/settings-panel.js:477
+msgid "Updating"
+msgstr "Päivitetään"
+
+#. Mantiq's update is running (a row in Settings)
+#: extension/world/settings-panel.js:477
+msgid "You can close Settings: it goes on."
+msgstr "Voit sulkea asetukset: päivitys jatkuu."
+
+#. a button: it stops the update or install
+#: extension/world/settings-panel.js:479
+msgid "Stop updating Mantiq"
+msgstr "Keskeytä Mantiqin päivitys"
+
+#: extension/world/settings-panel.js:489
+msgid "Mantiq isn't answering on this computer. Enter your Mantiq key to reinstall it: your memory, settings and licence stay."
+msgstr "Mantiq ei vastaa tällä tietokoneella. Asenna se uudelleen antamalla Mantiq-avaimesi: muisti, asetukset ja lisenssi säilyvät."
+
+#: extension/world/settings-panel.js:490
+msgid "Your assistant, on this computer. Stage OS is free and works without it."
+msgstr "Avustajasi tällä tietokoneella. Stage OS on ilmainen ja toimii ilman sitä."
+
+#: extension/world/settings-panel.js:502 extension/world/settings-panel.js:511 extension/world/settings-panel.js:511
+msgid "Reinstall Mantiq"
+msgstr "Asenna Mantiq uudelleen"
+
+#: extension/world/settings-panel.js:502
+msgid "Have a Mantiq key?"
+msgstr "Onko sinulla Mantiq-avain?"
+
+#: extension/world/settings-panel.js:503
+msgid "Enter it and Mantiq installs here: downloaded from account.invoxity.com, checked, and installed for you alone, without an admin password."
+msgstr "Anna se, niin Mantiq asennetaan tänne: se ladataan osoitteesta account.invoxity.com, tarkistetaan ja asennetaan vain sinulle ilman pääkäyttäjän salasanaa."
+
+#: extension/world/settings-panel.js:510
+msgid "Downloaded from account.invoxity.com, checked, and installed for you alone, without an admin password."
+msgstr "Ladataan osoitteesta account.invoxity.com, tarkistetaan ja asennetaan vain sinulle ilman pääkäyttäjän salasanaa."
+
+#: extension/world/settings-panel.js:511 extension/world/settings-panel.js:511
+msgid "Install Mantiq"
+msgstr "Asenna Mantiq"
+
+#: extension/world/settings-panel.js:512
+msgid "Another key"
+msgstr "Toinen avain"
+
+#: extension/world/settings-panel.js:512 extension/world/settings-panel.js:512
+msgid "Use another key"
+msgstr "Käytä toista avainta"
+
+#: extension/world/settings-panel.js:517
+msgid "Paste your Mantiq key"
+msgstr "Liitä Mantiq-avaimesi"
+
+#: extension/world/settings-panel.js:517
+msgid "Mantiq key"
+msgstr "Mantiq-avain"
+
+#. a button beside the Mantiq key: it checks the key with the shop
+#: extension/world/settings-panel.js:525
+msgid "Check"
+msgstr "Tarkista"
+
+#. a button beside the Mantiq key: it checks the key with the shop
+#: extension/world/settings-panel.js:525
+msgid "Check this Mantiq key"
+msgstr "Tarkista tämä Mantiq-avain"
+
+#: extension/world/settings-panel.js:526
+msgid "The key is checked with account.invoxity.com. It is not kept or shown here."
+msgstr "Avain tarkistetaan osoitteessa account.invoxity.com. Sitä ei säilytetä eikä näytetä täällä."
+
+#: extension/world/settings-panel.js:538
+#, stage-format
+msgid "Installing Mantiq: {pct}%"
+msgstr "Asennetaan Mantiqia: {pct} %"
+
+#. Mantiq's install is running (a row in Settings)
+#: extension/world/settings-panel.js:549
+msgid "Installing"
+msgstr "Asennetaan"
+
+#. Mantiq's install is running (a row in Settings)
+#: extension/world/settings-panel.js:549
+msgid "You can close Settings: it goes on, and the world shows how far it is."
+msgstr "Voit sulkea asetukset: asennus jatkuu, ja maailma näyttää, missä vaiheessa se on."
+
+#: extension/world/settings-panel.js:550
+msgid "Stop installing Mantiq"
+msgstr "Keskeytä Mantiqin asennus"
+
+#: extension/world/settings-panel.js:551
+msgid "No key yet?"
+msgstr "Eikö sinulla ole vielä avainta?"
+
+#: extension/world/settings-panel.js:551
+msgid "Mantiq keys come from account.invoxity.com."
+msgstr "Mantiq-avaimet saa osoitteesta account.invoxity.com."
+
+#: extension/world/settings-panel.js:552
+msgid "Get Mantiq ↗"
+msgstr "Hanki Mantiq ↗"
+
+#: extension/world/settings-panel.js:552
+msgid "Get Mantiq, opens a page"
+msgstr "Hanki Mantiq, avaa sivun"
+
+#: extension/world/settings-panel.js:554
+msgid "What Mantiq adds"
+msgstr "Mitä Mantiq tuo lisää"
+
+#: extension/world/settings-panel.js:670 extension/world/settings-panel.js:1281
+msgid "Reading the Stage…"
+msgstr "Luetaan Stagea…"
+
+#: extension/world/settings-panel.js:683 extension/world/settings-panel.js:1290
+msgid "Main engine"
+msgstr "Päämoottori"
+
+#: extension/world/settings-panel.js:683
+msgid "Show the main engine"
+msgstr "Näytä päämoottori"
+
+#: extension/world/settings-panel.js:683
+msgid "Second engine · on"
+msgstr "Varamoottori · päällä"
+
+#: extension/world/settings-panel.js:683
+msgid "Second engine · off"
+msgstr "Varamoottori · pois"
+
+#: extension/world/settings-panel.js:683
+msgid "Show the second engine"
+msgstr "Näytä varamoottori"
+
+#: extension/world/settings-panel.js:751
+msgid "Not saved: a number, please."
+msgstr "Ei tallennettu: anna luku."
+
+#. the name of the − button beside a number in Settings; {setting} is the setting's name
+#: extension/world/settings-panel.js:758
+#, stage-format
+msgid "{setting}: less"
+msgstr "{setting}: vähemmän"
+
+#. the name of the + button beside a number in Settings; {setting} is the setting's name
+#: extension/world/settings-panel.js:762
+#, stage-format
+msgid "{setting}: more"
+msgstr "{setting}: enemmän"
+
+#: extension/world/settings-panel.js:773 extension/world/settings-panel.js:967 extension/world/settings-panel.js:989 extension/world/settings-panel.js:1004
+#, stage-format
+msgid "Not saved: {reason}"
+msgstr "Ei tallennettu: {reason}"
+
+#: extension/world/settings-panel.js:773
+msgid "Not saved: not in the right form."
+msgstr "Ei tallennettu: väärä muoto."
+
+#. the hint in a time field: hours and minutes, typed as digits like 07:30
+#: extension/world/settings-panel.js:788
+msgid "HH:MM"
+msgstr "TT:MM"
+
+#: extension/world/settings-panel.js:793
+msgid "Not saved: a time as HH:MM, like 07:30."
+msgstr "Ei tallennettu: anna aika muodossa TT:MM, esimerkiksi 07:30."
+
+#: extension/world/settings-panel.js:806
+msgid "Saved. Paste a new one to replace it"
+msgstr "Tallennettu. Korvaa liittämällä uusi"
+
+#: extension/world/settings-panel.js:806
+msgid "Paste it here"
+msgstr "Liitä se tähän"
+
+#: extension/world/settings-panel.js:809 extension/world/settings-panel.js:1514
+#, stage-format
+msgid "Save the {name}"
+msgstr "Tallenna {name}"
+
+#: extension/world/settings-panel.js:815
+#, stage-format
+msgid "{name}, opens a page"
+msgstr "{name}, avaa sivun"
+
+#. the name of the button that confirms an action in Settings; {action} is the action's name (Remove, Pause…)
+#: extension/world/settings-panel.js:839
+#, stage-format
+msgid "{action}: yes"
+msgstr "{action}: kyllä"
+
+#: extension/world/settings-panel.js:868
+#, stage-format
+msgid "Copy {code}"
+msgstr "Kopioi {code}"
+
+#: extension/world/settings-panel.js:879 extension/world/settings-panel.js:1020
+msgid "Working…"
+msgstr "Käsitellään…"
+
+#: extension/world/settings-panel.js:882 extension/world/settings-panel.js:1025
+msgid "Did not work."
+msgstr "Ei onnistunut."
+
+#: extension/world/settings-panel.js:882 extension/world/settings-panel.js:1025
+msgid "Done."
+msgstr "Valmis."
+
+#: extension/world/settings-panel.js:884 extension/world/settings-panel.js:1032 extension/world/settings-panel.js:1437
+#, stage-format
+msgid "Did not work: {reason}"
+msgstr "Ei onnistunut: {reason}"
+
+#: extension/world/settings-panel.js:951
+#, stage-format
+msgid "{field}: a time as HH:MM, like 07:30."
+msgstr "{field}: anna aika muodossa TT:MM, esimerkiksi 07:30."
+
+#: extension/world/settings-panel.js:952
+#, stage-format
+msgid "{field}: not in the right form."
+msgstr "{field}: väärä muoto."
+
+#: extension/world/settings-panel.js:952
+#, stage-format
+msgid "{field}: please fill it in."
+msgstr "{field}: täytä tämä kenttä."
+
+#: extension/world/settings-panel.js:960 extension/world/settings-panel.js:997
+msgid "Checking…"
+msgstr "Tarkistetaan…"
+
+#: extension/world/settings-panel.js:965 extension/world/settings-panel.js:1001
+msgid "Saved."
+msgstr "Tallennettu."
+
+#: extension/world/settings-panel.js:1117
+msgid "What the world shows. Switch off what you don't use; nothing is deleted."
+msgstr "Mitä maailma näyttää. Poista käytöstä se, mitä et käytä; mitään ei poisteta."
+
+#. tags on a place in Settings, in capitals: it needs Mantiq / it cannot be switched off
+#: extension/world/settings-panel.js:1125
+msgid "WITH MANTIQ"
+msgstr "VAATII MANTIQIN"
+
+#. tags on a place in Settings, in capitals: it needs Mantiq / it cannot be switched off
+#: extension/world/settings-panel.js:1125
+msgid "ALWAYS ON"
+msgstr "AINA PÄÄLLÄ"
+
+#: extension/world/settings-panel.js:1126
+#, stage-format
+msgid "Show {place}"
+msgstr "Näytä {place}"
+
+#: extension/world/settings-panel.js:1131
+msgid "Always there"
+msgstr "Aina mukana"
+
+#: extension/world/settings-panel.js:1133
+msgid "From Mantiq"
+msgstr "Mantiqilta"
+
+#: extension/world/settings-panel.js:1138
+msgid "How Stage OS looks. Dark Style in Now switches it too."
+msgstr "Miltä Stage OS näyttää. Myös Now-paneelin Tumma tyyli vaihtaa sen."
+
+#: extension/world/settings-panel.js:1140
+msgid "Theme"
+msgstr "Teema"
+
+#. the theme's choices; Dark Style is GNOME's own switch of that name
+#: extension/world/settings-panel.js:1144
+msgid "Follow Dark Style"
+msgstr "Seuraa tummaa tyyliä"
+
+#. the theme's choices; Dark Style is GNOME's own switch of that name
+#: extension/world/settings-panel.js:1144
+msgid "Light"
+msgstr "Vaalea"
+
+#. the theme's choices; Dark Style is GNOME's own switch of that name
+#: extension/world/settings-panel.js:1144
+msgid "Dark"
+msgstr "Tumma"
+
+#: extension/world/settings-panel.js:1145
+#, stage-format
+msgid "Theme: {name}"
+msgstr "Teema: {name}"
+
+#. a card in Settings › Look: the panels' surfaces (solid or transparent)
+#: extension/world/settings-panel.js:1164
+msgid "Surfaces"
+msgstr "Pinnat"
+
+#: extension/world/settings-panel.js:1165
+msgid "Panels"
+msgstr "Paneelit"
+
+#: extension/world/settings-panel.js:1165
+msgid "Transparent: the bar, cards, Now and menus let the background show through."
+msgstr "Läpinäkyvä: palkin, korttien, Now-paneelin ja valikoiden läpi näkyy tausta."
+
+#: extension/world/settings-panel.js:1166
+msgid "Solid"
+msgstr "Kiinteä"
+
+#: extension/world/settings-panel.js:1166
+msgid "Transparent"
+msgstr "Läpinäkyvä"
+
+#. a card in Settings › Look: the accent colour
+#: extension/world/settings-panel.js:1169
+msgid "Accent"
+msgstr "Korostusväri"
+
+#: extension/world/settings-panel.js:1172
+#, stage-format
+msgid "Accent: {name}"
+msgstr "Korostusväri: {name}"
+
+#: extension/world/settings-panel.js:1182
+msgid "What the accent colours"
+msgstr "Mitä korostusväri värittää"
+
+#: extension/world/settings-panel.js:1182
+msgid "What needs you, Approve and the counts. Everything else stays grey."
+msgstr "Sinua tarvitsevat asiat, Hyväksy-painikkeet ja lukumäärät. Kaikki muu pysyy harmaana."
+
+#: extension/world/settings-panel.js:1183
+msgid "Background"
+msgstr "Tausta"
+
+#: extension/world/settings-panel.js:1187
+#, stage-format
+msgid "Background: {name}"
+msgstr "Tausta: {name}"
+
+#: extension/world/settings-panel.js:1199
+msgid "Drifts with the world"
+msgstr "Liikkuu maailman mukana"
+
+#: extension/world/settings-panel.js:1199
+msgid "It moves a little as you pan and zoom."
+msgstr "Se liikkuu hieman, kun vierität ja zoomaat."
+
+#: extension/world/settings-panel.js:1200
+msgid "Background drifts"
+msgstr "Tausta liikkuu"
+
+#. a card in Settings › Look: animations
+#: extension/world/settings-panel.js:1202
+msgid "Motion"
+msgstr "Liike"
+
+#: extension/world/settings-panel.js:1203 extension/world/settings-panel.js:1204
+msgid "Smooth motion"
+msgstr "Sulava liike"
+
+#: extension/world/settings-panel.js:1203
+msgid "Off: the world jumps instead of flying."
+msgstr "Pois: maailma hyppää lentämisen sijaan."
+
+#: extension/world/settings-panel.js:1205
+msgid "App switch"
+msgstr "Sovelluksen vaihto"
+
+#: extension/world/settings-panel.js:1205
+msgid "How the camera goes from one app to the next: flies, glides sideways, or the app comes at once."
+msgstr "Miten kamera siirtyy sovelluksesta toiseen: lentää, liukuu sivulle tai sovellus tulee heti näkyviin."
+
+#. how the camera moves to the next app: it flies, it slides sideways, or it is there at once
+#: extension/world/settings-panel.js:1207
+msgid "Fly"
+msgstr "Lento"
+
+#. how the camera moves to the next app: it flies, it slides sideways, or it is there at once
+#: extension/world/settings-panel.js:1207
+msgid "Slide"
+msgstr "Liuku"
+
+#. how the camera moves to the next app: it flies, it slides sideways, or it is there at once
+#: extension/world/settings-panel.js:1207
+msgid "Instant"
+msgstr "Heti"
+
+#: extension/world/settings-panel.js:1211
+msgid "The bar at the bottom and the app strip."
+msgstr "Alareunan palkki ja sovellusrivi."
+
+#: extension/world/settings-panel.js:1212
+msgid "The bar"
+msgstr "Palkki"
+
+#: extension/world/settings-panel.js:1213
+msgid "Layout"
+msgstr "Asettelu"
+
+#: extension/world/settings-panel.js:1213
+msgid "Centred floats in the middle; edge to edge runs along the whole bottom, the ask field in its middle."
+msgstr "Keskitetty kelluu keskellä; reunasta reunaan ulottuu koko alareunaan, ja kysymyskenttä on keskellä."
+
+#: extension/world/settings-panel.js:1214
+msgid "Centred"
+msgstr "Keskitetty"
+
+#: extension/world/settings-panel.js:1214
+msgid "Edge to edge"
+msgstr "Reunasta reunaan"
+
+#: extension/world/settings-panel.js:1215
+msgid "CPU, memory, disk and network: on the bar beside the battery (a click shows the rest), or as a live card in This laptop."
+msgstr "Suoritin, muisti, levy ja verkko: palkissa akun vieressä (napsautus näyttää loput) tai reaaliaikaisena korttina paikassa Tämä kannettava."
+
+#. where the system monitor shows: nowhere, on the bar, or as a card
+#: extension/world/settings-panel.js:1217
+msgid "On the bar"
+msgstr "Palkissa"
+
+#. where the system monitor shows: nowhere, on the bar, or as a card
+#: extension/world/settings-panel.js:1217
+msgid "A card"
+msgstr "Kortti"
+
+#. a row in Settings › Bar and apps: which apps the app strip shows
+#: extension/world/settings-panel.js:1220
+msgid "Shows"
+msgstr "Näyttää"
+
+#. a row in Settings › Bar and apps: which apps the app strip shows
+#: extension/world/settings-panel.js:1220
+msgid "Pinned apps stay even when closed; a mark shows which are open."
+msgstr "Kiinnitetyt sovellukset pysyvät myös suljettuina; merkki näyttää, mitkä ovat auki."
+
+#: extension/world/settings-panel.js:1221
+msgid "Pinned and running"
+msgstr "Kiinnitetyt ja käynnissä olevat"
+
+#: extension/world/settings-panel.js:1221
+msgid "Running only"
+msgstr "Vain käynnissä olevat"
+
+#. a row in Settings › Bar and apps: where the app strip is
+#: extension/world/settings-panel.js:1223
+msgid "Where"
+msgstr "Sijainti"
+
+#. a row in Settings › Bar and apps: where the app strip is
+#: extension/world/settings-panel.js:1223
+msgid "A strip at the left or right edge of the screen, or in the bar after the mark, with Ask in its middle."
+msgstr "Rivi näytön vasemmassa tai oikeassa reunassa tai palkissa merkin jälkeen, Kysy keskellä."
+
+#: extension/world/settings-panel.js:1224
+msgid "Left edge"
+msgstr "Vasen reuna"
+
+#: extension/world/settings-panel.js:1224
+msgid "Right edge"
+msgstr "Oikea reuna"
+
+#: extension/world/settings-panel.js:1224
+msgid "In the bar"
+msgstr "Palkissa"
+
+#: extension/world/settings-panel.js:1225
+msgid "Icon size"
+msgstr "Kuvakkeiden koko"
+
+#: extension/world/settings-panel.js:1225
+msgid "In the strip and in Applications (in the bar, at most medium)."
+msgstr "Rivissä ja Sovellukset-näkymässä (palkissa enintään keskikokoinen)."
+
+#: extension/world/settings-panel.js:1226
+msgid "Small"
+msgstr "Pieni"
+
+#: extension/world/settings-panel.js:1226
+msgid "Large"
+msgstr "Suuri"
+
+#: extension/world/settings-panel.js:1227
+msgid "Super key"
+msgstr "Super-näppäin"
+
+#: extension/world/settings-panel.js:1228
+msgid "Home while apps are open"
+msgstr "Aloitusnäkymä, kun sovelluksia on auki"
+
+#: extension/world/settings-panel.js:1228
+msgid "Where Super goes, and where the world comes back after anything closes. A second Super goes to the other."
+msgstr "Minne Super vie ja mihin maailma palaa, kun jokin suljetaan. Toinen Super-painallus vie toiseen."
+
+#: extension/world/settings-panel.js:1229
+msgid "Stage home"
+msgstr "Stagen aloitusnäkymä"
+
+#: extension/world/settings-panel.js:1277
+msgid "Which engine answers you, and the one that answers when it can't."
+msgstr "Mikä moottori vastaa sinulle ja mikä vastaa, kun se ei voi."
+
+#: extension/world/settings-panel.js:1282
+msgid "Mantiq's Stage has not loaded its engines yet: it shows them after its next restart."
+msgstr "Mantiqin Stage ei ole vielä ladannut moottoreitaan: se näyttää ne seuraavan uudelleenkäynnistyksen jälkeen."
+
+#: extension/world/settings-panel.js:1283
+#, stage-format
+msgid "The Stage is not reached: {reason}"
+msgstr "Stageen ei saada yhteyttä: {reason}"
+
+#: extension/world/settings-panel.js:1290
+msgid "Second engine"
+msgstr "Varamoottori"
+
+#: extension/world/settings-panel.js:1309
+msgid "Answers at once when the main engine can't: its usage limit, a sign-in that ran out, or the local model not running. It answers without tools, mail or files, and says so."
+msgstr "Vastaa heti, kun päämoottori ei voi: käyttöraja on täynnä, kirjautuminen on vanhentunut tai paikallinen malli ei ole käynnissä. Se vastaa ilman työkaluja, sähköpostia tai tiedostoja ja kertoo siitä."
+
+#: extension/world/settings-panel.js:1319
+#, stage-format
+msgid "→ Using {engine} ({model}), falling back to {second}."
+msgstr "→ Käytössä {engine} ({model}), varalla {second}."
+
+#: extension/world/settings-panel.js:1319
+#, stage-format
+msgid "→ Using {engine} ({model}), with no fallback (the second engine is off)."
+msgstr "→ Käytössä {engine} ({model}), ei varamoottoria (varamoottori on pois päältä)."
+
+#: extension/world/settings-panel.js:1320
+#, stage-format
+msgid "→ Using {engine}, falling back to {second}."
+msgstr "→ Käytössä {engine}, varalla {second}."
+
+#: extension/world/settings-panel.js:1320
+#, stage-format
+msgid "→ Using {engine}, with no fallback (the second engine is off)."
+msgstr "→ Käytössä {engine}, ei varamoottoria (varamoottori on pois päältä)."
+
+#: extension/world/settings-panel.js:1327
+#, stage-format
+msgid "Mantiq is restarting to switch to {engine}…"
+msgstr "Mantiq käynnistyy uudelleen vaihtaakseen moottoriin {engine}…"
+
+#: extension/world/settings-panel.js:1329
+#, stage-format
+msgid "Not switched yet: {reason}."
+msgstr "Ei vielä vaihdettu: {reason}."
+
+#: extension/world/settings-panel.js:1331
+#, stage-format
+msgid "{engine} is at its usage limit until {until}. The second engine is answering for now."
+msgstr "{engine}: käyttöraja täynnä, kunnes {until}. Varamoottori vastaa toistaiseksi."
+
+#: extension/world/settings-panel.js:1332
+#, stage-format
+msgid "{engine} is at its usage limit until {until}. Messages wait until then."
+msgstr "{engine}: käyttöraja täynnä, kunnes {until}. Viestit odottavat siihen asti."
+
+#: extension/world/settings-panel.js:1335
+#, stage-format
+msgid "{engine}: its sign-in ran out. The second engine is answering for now."
+msgstr "{engine}: kirjautuminen on vanhentunut. Varamoottori vastaa toistaiseksi."
+
+#: extension/world/settings-panel.js:1336
+#, stage-format
+msgid "{engine}: its sign-in ran out. Messages wait for a sign-in."
+msgstr "{engine}: kirjautuminen on vanhentunut. Viestit odottavat kirjautumista."
+
+#: extension/world/settings-panel.js:1338
+#, stage-format
+msgid "{engine} is answering."
+msgstr "{engine} vastaa."
+
+#: extension/world/settings-panel.js:1346
+msgid "This Stage can't switch its main engine yet: it can after its next restart."
+msgstr "Tämä Stage ei voi vielä vaihtaa päämoottoria: se onnistuu seuraavan uudelleenkäynnistyksen jälkeen."
+
+#: extension/world/settings-panel.js:1347
+msgid "This Stage can't choose the second engine this way yet: it can after its next restart."
+msgstr "Tämä Stage ei voi vielä valita varamoottoria tällä tavalla: se onnistuu seuraavan uudelleenkäynnistyksen jälkeen."
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/world/settings-panel.js:1354
+msgid "API key"
+msgstr "API-avain"
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/world/settings-panel.js:1354
+msgid "Custom endpoint"
+msgstr "Mukautettu päätepiste"
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/world/settings-panel.js:1354
+msgid "Local model"
+msgstr "Paikallinen malli"
+
+#: extension/world/settings-panel.js:1363
+msgid "The second engine is off"
+msgstr "Varamoottori on pois päältä"
+
+#: extension/world/settings-panel.js:1363
+msgid "A message waits for the main engine when it can't answer."
+msgstr "Viesti odottaa päämoottoria, kun se ei voi vastata."
+
+#: extension/world/settings-panel.js:1369
+msgid "This is the main engine too: it can't stand in for itself. Choose another one."
+msgstr "Tämä on myös päämoottori: se ei voi olla itsensä varalla. Valitse toinen."
+
+#: extension/world/settings-panel.js:1375
+msgid "Signed in with your plan"
+msgstr "Kirjautunut tilauksellasi"
+
+#: extension/world/settings-panel.js:1375
+#, stage-format
+msgid "Signed in with {method}"
+msgstr "Kirjautumistapa: {method}"
+
+#: extension/world/settings-panel.js:1376
+msgid "Not signed in"
+msgstr "Ei kirjautunut"
+
+#: extension/world/settings-panel.js:1376
+msgid "Sign-in not known"
+msgstr "Kirjautumistila ei tiedossa"
+
+#. a tag, in capitals: this engine or model is the one in use
+#: extension/world/settings-panel.js:1379 extension/world/settings-panel.js:1419 extension/world/settings-panel.js:1435 extension/world/settings-panel.js:1569
+msgid "IN USE"
+msgstr "KÄYTÖSSÄ"
+
+#. a button: use this engine or model
+#: extension/world/settings-panel.js:1381 extension/world/settings-panel.js:1419 extension/world/settings-panel.js:1435 extension/world/settings-panel.js:1571
+msgid "Use"
+msgstr "Käytä"
+
+#. a button: use this engine or model
+#: extension/world/settings-panel.js:1381 extension/world/settings-panel.js:1417 extension/world/settings-panel.js:1419 extension/world/settings-panel.js:1571
+#, stage-format
+msgid "Use {name}"
+msgstr "Käytä: {name}"
+
+#: extension/world/settings-panel.js:1383
+msgid "Sign in"
+msgstr "Kirjaudu sisään"
+
+#: extension/world/settings-panel.js:1384
+#, stage-format
+msgid "Sign in to {name}"
+msgstr "Kirjaudu palveluun {name}"
+
+#. a button: it opens the Codex sign-in page
+#: extension/world/settings-panel.js:1392
+msgid "Open the Codex sign-in page"
+msgstr "Avaa Codexin kirjautumissivu"
+
+#. {code} is a code to type on the sign-in page at {url}
+#: extension/world/settings-panel.js:1395
+#, stage-format
+msgid "Codex sign-in: enter {code}"
+msgstr "Codex-kirjautuminen: anna {code}"
+
+#. {code} is a code to type on the sign-in page at {url}
+#: extension/world/settings-panel.js:1395
+#, stage-format
+msgid "at {url}"
+msgstr "osoitteessa {url}"
+
+#: extension/world/settings-panel.js:1397
+#, stage-format
+msgid "Codex sign-in did not work: {reason}"
+msgstr "Codex-kirjautuminen ei onnistunut: {reason}"
+
+#. a heading, in capitals: the AI model to use
+#: extension/world/settings-panel.js:1401 extension/world/settings-panel.js:1412
+msgid "MODEL"
+msgstr "MALLI"
+
+#. a heading, in capitals: the API providers to choose from and how many there are
+#: extension/world/settings-panel.js:1407
+#, stage-format
+msgid "PROVIDER · {n} AVAILABLE"
+msgid_plural "PROVIDER · {n} AVAILABLE"
+msgstr[0] "PALVELUNTARJOAJA · {n} SAATAVILLA"
+msgstr[1] "PALVELUNTARJOAJA · {n} SAATAVILLA"
+
+#. a note beside an API provider: its API key is saved on this computer
+#: extension/world/settings-panel.js:1409
+msgid "key saved"
+msgstr "avain tallennettu"
+
+#. a note beside an API provider: its API key is saved on this computer
+#: extension/world/settings-panel.js:1409
+msgid "Provider"
+msgstr "Palveluntarjoaja"
+
+#: extension/world/settings-panel.js:1411
+#, stage-format
+msgid "{provider} API key"
+msgstr "{provider}-API-avain"
+
+#: extension/world/settings-panel.js:1416
+#, stage-format
+msgid "Mantiq answers through {provider}"
+msgstr "Mantiq vastaa palvelun {provider} kautta"
+
+#: extension/world/settings-panel.js:1417
+#, stage-format
+msgid "Use {name} · {model}"
+msgstr "Käytä: {name} · {model}"
+
+#: extension/world/settings-panel.js:1418
+msgid "Save the key first."
+msgstr "Tallenna avain ensin."
+
+#: extension/world/settings-panel.js:1418
+msgid "Choose a model first."
+msgstr "Valitse ensin malli."
+
+#: extension/world/settings-panel.js:1418 extension/world/settings-panel.js:1434
+msgid "Mantiq switches now; the conversation starts fresh."
+msgstr "Mantiq vaihtaa nyt; keskustelu alkaa alusta."
+
+#. a heading, in capitals: a custom AI endpoint's address
+#: extension/world/settings-panel.js:1425
+msgid "ENDPOINT"
+msgstr "PÄÄTEPISTE"
+
+#. the hint in the endpoint address field; keep the two addresses as they are
+#: extension/world/settings-panel.js:1427
+msgid "https://…/v1  (or http://127.0.0.1:… on this laptop)"
+msgstr "https://…/v1  (tai http://127.0.0.1:… tällä kannettavalla)"
+
+#. the hint in the endpoint address field; keep the two addresses as they are
+#: extension/world/settings-panel.js:1427
+msgid "Endpoint address"
+msgstr "Päätepisteen osoite"
+
+#. a row: which API the custom endpoint speaks (Anthropic's or OpenAI Responses)
+#: extension/world/settings-panel.js:1429
+msgid "It speaks"
+msgstr "Sen rajapinta"
+
+#. a row: which API the custom endpoint speaks (Anthropic's or OpenAI Responses)
+#: extension/world/settings-panel.js:1429
+msgid "Claude Code runs an Anthropic-style endpoint; Codex runs an OpenAI Responses one."
+msgstr "Claude Code käyttää Anthropic-tyylistä päätepistettä; Codex käyttää OpenAI Responses -päätepistettä."
+
+#: extension/world/settings-panel.js:1431
+msgid "Model name, e.g. qwen3-coder"
+msgstr "Mallin nimi, esim. qwen3-coder"
+
+#: extension/world/settings-panel.js:1431 extension/world/settings-panel.js:1522 extension/world/settings-panel.js:1522
+msgid "Model name"
+msgstr "Mallin nimi"
+
+#: extension/world/settings-panel.js:1432
+msgid "Endpoint key (if it needs one)"
+msgstr "Päätepisteen avain (jos tarvitaan)"
+
+#: extension/world/settings-panel.js:1434
+msgid "Mantiq answers through this endpoint"
+msgstr "Mantiq vastaa tämän päätepisteen kautta"
+
+#: extension/world/settings-panel.js:1434 extension/world/settings-panel.js:1435
+msgid "Use this endpoint"
+msgstr "Käytä tätä päätepistettä"
+
+#: extension/world/settings-panel.js:1508
+msgid "Saved. Paste a new key to replace it"
+msgstr "Tallennettu. Korvaa liittämällä uusi avain"
+
+#: extension/world/settings-panel.js:1508
+msgid "Paste the key"
+msgstr "Liitä avain"
+
+#: extension/world/settings-panel.js:1515
+#, stage-format
+msgid "Remove the {name}"
+msgstr "Poista {name}"
+
+#: extension/world/settings-panel.js:1516
+msgid "Stored on this laptop only. Billed per token by the provider."
+msgstr "Tallennettu vain tälle kannettavalle. Palveluntarjoaja laskuttaa tokenien mukaan."
+
+#: extension/world/settings-panel.js:1532
+#, stage-format
+msgid "Asking {provider} for its models…"
+msgstr "Haetaan malleja palvelusta {provider}…"
+
+#. a model's size in gigabytes, e.g. "4.7 GB"
+#: extension/world/settings-panel.js:1552
+#, stage-format
+msgid "{size} GB"
+msgstr "{size} Gt"
+
+#: extension/world/settings-panel.js:1553
+msgid "Runs on this laptop through Ollama: nothing leaves it. A small model is slower and less sure than a plan or a provider."
+msgstr "Toimii tällä kannettavalla Ollaman kautta: mitään ei lähde siltä. Pieni malli on hitaampi ja epävarmempi kuin tilaus tai palveluntarjoaja."
+
+#: extension/world/settings-panel.js:1561
+msgid "MODELS ON THIS LAPTOP"
+msgstr "MALLIT TÄLLÄ KANNETTAVALLA"
+
+#. keep the command (systemctl --user start ollama) as it is
+#: extension/world/settings-panel.js:1564
+msgid "Ollama is not running"
+msgstr "Ollama ei ole käynnissä"
+
+#. keep the command (systemctl --user start ollama) as it is
+#: extension/world/settings-panel.js:1564
+msgid "It runs as your user: systemctl --user start ollama"
+msgstr "Se toimii omalla käyttäjälläsi: systemctl --user start ollama"
+
+#: extension/world/settings-panel.js:1566
+msgid "No model yet"
+msgstr "Ei vielä mallia"
+
+#: extension/world/settings-panel.js:1566
+msgid "Find one below and download it."
+msgstr "Etsi malli alta ja lataa se."
+
+#: extension/world/settings-panel.js:1580
+#, stage-format
+msgid "Downloading {name}"
+msgstr "Ladataan {name}"
+
+#: extension/world/settings-panel.js:1580
+#, stage-format
+msgid "Failed: {reason}"
+msgstr "Epäonnistui: {reason}"
+
+#. a model's download; {status} is Ollama's own word for the step
+#: extension/world/settings-panel.js:1582
+#, stage-format
+msgid "{status} · {pct}% of {size}"
+msgstr "{status} · {pct} % / {size}"
+
+#: extension/world/settings-panel.js:1593
+msgid "FIND A MODEL"
+msgstr "ETSI MALLI"
+
+#: extension/world/settings-panel.js:1595
+msgid "Search models, e.g. qwen, llama, gemma"
+msgstr "Hae malleja, esim. qwen, llama, gemma"
+
+#: extension/world/settings-panel.js:1603
+msgid "Searching ollama.com…"
+msgstr "Haetaan osoitteesta ollama.com…"
+
+#: extension/world/settings-panel.js:1604
+#, stage-format
+msgid "Search did not work: {reason}"
+msgstr "Haku ei onnistunut: {reason}"
+
+#: extension/world/settings-panel.js:1605
+msgid "Nothing found."
+msgstr "Mitään ei löytynyt."
+
+#. tags on a model found on ollama.com: no size of it fits this laptop / it comes in one size only
+#: extension/world/settings-panel.js:1610
+msgid "too big for this laptop"
+msgstr "liian suuri tälle kannettavalle"
+
+#. tags on a model found on ollama.com: no size of it fits this laptop / it comes in one size only
+#: extension/world/settings-panel.js:1610
+msgid "one size"
+msgstr "yksi koko"
+
+#: extension/world/settings-panel.js:1613 extension/world/settings-panel.js:1617
+#, stage-format
+msgid "Download {name}"
+msgstr "Lataa {name}"
+
+#: extension/world/settings-panel.js:1642
+msgid "Up to date."
+msgstr "Ajan tasalla."
+
+#. a card for a newer Stage OS; {version} is its number ("1.2.31")
+#: extension/world/settings-panel.js:1646 extension/world/settings-panel.js:1668 extension/world/world.js:1188
+#, stage-format
+msgid "Stage OS {version} is available"
+msgstr "Stage OS {version} on saatavilla"
+
+#: extension/world/settings-panel.js:1649 extension/world/settings-panel.js:1671
+#, stage-format
+msgid "Download Stage OS {version}"
+msgstr "Lataa Stage OS {version}"
+
+#: extension/world/settings-panel.js:1652
+msgid "Open the downloaded file to install it, then log out and back in."
+msgstr "Asenna avaamalla ladattu tiedosto, kirjaudu sitten ulos ja takaisin sisään."
+
+#: extension/world/settings-panel.js:1660
+msgid "What Stage OS sends from this computer. Nothing, unless you turn it on here."
+msgstr "Mitä Stage OS lähettää tältä tietokoneelta. Ei mitään, ellet ota sitä käyttöön täällä."
+
+#: extension/world/settings-panel.js:1662
+msgid "Updates"
+msgstr "Päivitykset"
+
+#: extension/world/settings-panel.js:1663 extension/world/settings-panel.js:1665
+msgid "Check for Stage OS updates"
+msgstr "Tarkista Stage OS:n päivitykset"
+
+#: extension/world/settings-panel.js:1664
+msgid "Once a day, ask account.invoxity.com for the newest Stage OS version number. Nothing about you is sent. Stage OS never installs anything by itself."
+msgstr "Kysyy kerran päivässä osoitteesta account.invoxity.com uusimman Stage OS -version numeron. Sinusta ei lähetetä mitään. Stage OS ei koskaan asenna mitään itse."
+
+#: extension/world/settings-panel.js:1668
+msgid "Stage OS updates"
+msgstr "Stage OS:n päivitykset"
+
+#: extension/world/settings-panel.js:1669
+msgid "Download it, open the downloaded file to install it, then log out and back in."
+msgstr "Lataa se, asenna avaamalla ladattu tiedosto ja kirjaudu sitten ulos ja takaisin sisään."
+
+#: extension/world/settings-panel.js:1670
+#, stage-format
+msgid "This is Stage OS {version}."
+msgstr "Tämä on Stage OS {version}."
+
+#: extension/world/settings-panel.js:1670
+msgid "This is Stage OS."
+msgstr "Tämä on Stage OS."
+
+#. a button in Settings › Privacy: ask now whether a newer Stage OS is out
+#: extension/world/settings-panel.js:1674
+msgid "Check now"
+msgstr "Tarkista nyt"
+
+#. a button in Settings › Privacy: ask now whether a newer Stage OS is out
+#: extension/world/settings-panel.js:1674
+msgid "Check for a newer Stage OS now"
+msgstr "Tarkista nyt, onko uudempaa Stage OS:ää"
+
+#: extension/world/settings-panel.js:1679 extension/world/settings-panel.js:1681
+msgid "Beta testing"
+msgstr "Betatestaus"
+
+#: extension/world/settings-panel.js:1680
+msgid "Get new Stage OS versions before everyone else. They may have bugs. Turn it off to go back to the releases with the next update."
+msgstr "Saat uudet Stage OS -versiot ennen muita. Niissä voi olla virheitä. Poista käytöstä, niin palaat seuraavassa päivityksessä tavallisiin julkaisuihin."
+
+#: extension/world/settings-panel.js:1682
+msgid "Errors"
+msgstr "Virheet"
+
+#: extension/world/settings-panel.js:1683 extension/world/settings-panel.js:1685
+msgid "Send error reports"
+msgstr "Lähetä virheraportit"
+
+#: extension/world/settings-panel.js:1684
+msgid "When Stage OS fails, send the kind of error and where in Stage OS's own code it happened, and once per version which version runs here. No files, messages or names."
+msgstr "Kun Stage OS:ssä tapahtuu virhe, lähetetään virheen tyyppi ja kohta Stage OS:n omassa koodissa sekä kerran versiota kohti tieto täällä käytössä olevasta versiosta. Ei tiedostoja, viestejä eikä nimiä."
+
+#: extension/world/settings-panel.js:1689
+msgid "Three fingers. Off, GNOME's own swipes come back."
+msgstr "Kolme sormea. Pois päältä: Gnomen omat pyyhkäisyt palaavat."
+
+#: extension/world/settings-panel.js:1692 extension/world/settings-panel.js:1693
+msgid "Three-finger swipes"
+msgstr "Kolmen sormen pyyhkäisyt"
+
+#: extension/world/settings-panel.js:1692
+msgid "Stage OS reads them, on the desktop and in the world."
+msgstr "Stage OS lukee ne työpöydällä ja maailmassa."
+
+#: extension/world/settings-panel.js:1695
+msgid "Each swipe"
+msgstr "Jokainen pyyhkäisy"
+
+#: extension/world/settings-panel.js:1713
+msgid "The Stage lives on the main display. Others hold their own apps."
+msgstr "Stage on päänäytöllä. Muilla näytöillä on omat sovelluksensa."
+
+#: extension/world/settings-panel.js:1716
+msgid "Your displays"
+msgstr "Näyttösi"
+
+#. a display's number on the drawing of the displays; main: the main display
+#: extension/world/settings-panel.js:1727
+#, stage-format
+msgid "{n} · main"
+msgstr "{n} · pää"
+
+#. tags under a display, in capitals: it holds the Stage and apps / only apps
+#: extension/world/settings-panel.js:1732 extension/world/settings-panel.js:1740
+msgid "STAGE + APPS"
+msgstr "STAGE + SOVELLUKSET"
+
+#. tags under a display, in capitals: it holds the Stage and apps / only apps
+#: extension/world/settings-panel.js:1732 extension/world/settings-panel.js:1740
+msgid "APPS"
+msgstr "SOVELLUKSET"
+
+#: extension/world/settings-panel.js:1740
+#, stage-format
+msgid "Display {n} · main"
+msgstr "Näyttö {n} · pää"
+
+#. a tag on a window shown from another screen; {n} is the screen's number
+#: extension/world/settings-panel.js:1740 extension/world/world.js:850
+#, stage-format
+msgid "Display {n}"
+msgstr "Näyttö {n}"
+
+#: extension/world/settings-panel.js:1742
+msgid "Main display"
+msgstr "Päänäyttö"
+
+#: extension/world/settings-panel.js:1742
+msgid "Choose it in GNOME Settings › Displays."
+msgstr "Valitse se Gnomen asetuksissa kohdassa Näytöt."
+
+#: extension/world/settings-panel.js:1744
+msgid "Other displays"
+msgstr "Muut näytöt"
+
+#. ALWAYS is a tag, in capitals: the other displays always have this bar
+#: extension/world/settings-panel.js:1746
+msgid "Their bar"
+msgstr "Niiden palkki"
+
+#. ALWAYS is a tag, in capitals: the other displays always have this bar
+#: extension/world/settings-panel.js:1746
+msgid "One bar at the bottom centre: Applications, then the apps open there."
+msgstr "Yksi palkki alhaalla keskellä: Sovellukset ja sitten siellä avoinna olevat sovellukset."
+
+#. ALWAYS is a tag, in capitals: the other displays always have this bar
+#: extension/world/settings-panel.js:1746
+msgid "ALWAYS"
+msgstr "AINA"
+
+#: extension/world/settings-panel.js:1751
+msgid "An add-on brings a place to the world, a widget on Home, or a row in Now."
+msgstr "Lisäosa tuo paikan maailmaan, widgetin aloitusnäkymään tai rivin Now-paneeliin."
+
+#. a card in Settings › Add-ons: the add-ons that work now
+#: extension/world/settings-panel.js:1754
+msgid "Ready"
+msgstr "Valmiit"
+
+#: extension/world/settings-panel.js:1760
+msgid "Coming later"
+msgstr "Tulossa myöhemmin"
+
+#. a tag, in capitals: this add-on comes in a later version
+#: extension/world/settings-panel.js:1763
+msgid "LATER"
+msgstr "MYÖHEMMIN"
+
+#. beside the Stage's three numbers over the world (3 needs you · 2 in motion · 5 done today)
+#: extension/world/topbar.js:57
+msgid "in motion"
+msgstr "liikkeellä"
+
+#. beside the Stage's three numbers over the world (3 needs you · 2 in motion · 5 done today)
+#: extension/world/topbar.js:57
+msgid "done today"
+msgstr "valmista tänään"
+
+#. starts a new conversation with Mantiq (the cards stay)
+#: extension/world/topbar.js:74 extension/world/topbar.js:283 extension/world/topbar.js:289
+msgid "New conversation"
+msgstr "Uusi keskustelu"
+
+#. one of the Stage's three numbers over the world, read out; a click flies there
+#: extension/world/topbar.js:226
+#, stage-format
+msgid "{n} need you. Go there"
+msgid_plural "{n} need you. Go there"
+msgstr[0] "{n} tarvitsee sinua. Siirry sinne"
+msgstr[1] "{n} tarvitsee sinua. Siirry sinne"
+
+#: extension/world/topbar.js:227
+#, stage-format
+msgid "{n} in motion. Go there"
+msgid_plural "{n} in motion. Go there"
+msgstr[0] "{n} liikkeellä. Siirry sinne"
+msgstr[1] "{n} liikkeellä. Siirry sinne"
+
+#: extension/world/topbar.js:228
+#, stage-format
+msgid "{n} done today. Go there"
+msgid_plural "{n} done today. Go there"
+msgstr[0] "{n} valmis tänään. Siirry sinne"
+msgstr[1] "{n} valmista tänään. Siirry sinne"
+
+#: extension/world/topbar.js:279
+msgid "Click again to start fresh"
+msgstr "Aloita alusta napsauttamalla uudelleen"
+
+#. sections of Mantiq's panel (Mantiq is a name: keep it)
+#: extension/world/topbar.js:336
+msgid "Promises"
+msgstr "Lupaukset"
+
+#: extension/world/topbar.js:337
+msgid "Nothing promised right now."
+msgstr "Juuri nyt ei ole mitään luvattuna."
+
+#. under a promise in Mantiq's panel that waits on the user, not on Mantiq
+#: extension/world/topbar.js:346
+msgid "waits on you"
+msgstr "odottaa sinua"
+
+#: extension/world/topbar.js:350
+msgid "How Mantiq is doing · measured"
+msgstr "Miten Mantiq suoriutuu · mitattu"
+
+#: extension/world/topbar.js:351
+msgid "Not measured yet."
+msgstr "Ei vielä mitattu."
+
+#: extension/world/topbar.js:367
+msgid "Learned about you"
+msgstr "Opittua sinusta"
+
+#: extension/world/topbar.js:368
+msgid "Not enough yet."
+msgstr "Ei vielä tarpeeksi."
+
+#. buttons under what Mantiq learned about the user: it is right, or correct it
+#: extension/world/topbar.js:375
+msgid "That's right"
+msgstr "Pitää paikkansa"
+
+#: extension/world/topbar.js:380
+msgid "Correct it"
+msgstr "Korjaa"
+
+#: extension/world/world.js:96
+msgid "Say or type anything."
+msgstr "Sano tai kirjoita mitä tahansa."
+
+#: extension/world/world.js:103
+msgid "Stage: return Home"
+msgstr "Stage: palaa aloitukseen"
+
+#. where the view is, after "Stage ›" at the top left: Stage's home view
+#: extension/world/world.js:109 extension/world/world.js:318
+msgid "Home"
+msgstr "Aloitus"
+
+#. a chip at the top: the whole world (every place) at once
+#: extension/world/world.js:112 extension/world/world.js:251 extension/world/world.js:318
+msgid "World"
+msgstr "Maailma"
+
+#. a card in Needs you: an app's window asks for attention; {app} is the app's name
+#: extension/world/world.js:715
+#, stage-format
+msgid "{app} needs you"
+msgstr "{app} tarvitsee sinua"
+
+#: extension/world/world.js:716
+msgid "Open its place to see the window asking for you."
+msgstr "Avaa sen paikka nähdäksesi ikkunan, joka kaipaa sinua."
+
+#. a place in the world for this computer (its system monitor card); the card's title
+#: extension/world/world.js:749 extension/world/world.js:756
+msgid "This laptop"
+msgstr "Tämä kannettava"
+
+#. the system monitor card's state, small at its top right: its numbers are live
+#: extension/world/world.js:751
+msgid "live"
+msgstr "reaaliaikainen"
+
+#: extension/world/world.js:1034
+msgid "Enter licence key"
+msgstr "Anna lisenssiavain"
+
+#: extension/world/world.js:1035
+msgid "Enter Mantiq key"
+msgstr "Anna Mantiq-avain"
+
+#. a line at the top of the screen; {reason} says why (from the system); Stage OS tries again by itself
+#: extension/world/world.js:1056
+#, stage-format
+msgid "Mantiq's Stage is not reached: {reason} · tried again by itself"
+msgstr "Mantiqin Stageen ei saada yhteyttä: {reason} · yritetään automaattisesti uudelleen"
+
+#: extension/world/world.js:1057
+msgid "Mantiq's Stage is not reached · tried again by itself"
+msgstr "Mantiqin Stageen ei saada yhteyttä · yritetään automaattisesti uudelleen"
+
+#. the user's question over Mantiq's answer, in quotation marks; use the language's own marks
+#: extension/world/world.js:1086
+#, stage-format
+msgid "“{words}”"
+msgstr "”{words}”"
+
+#: extension/world/world.js:1088
+msgid "Mantiq is thinking…"
+msgstr "Mantiq miettii…"
+
+#. under Mantiq's answer: what it checked for it ({what}: a list), and the time ({time}) it answered
+#: extension/world/world.js:1107
+#, stage-format
+msgid "Checked: {what} · {time}"
+msgstr "Tarkistettu: {what} · {time}"
+
+#. under Mantiq's answer: the time ({time}) it answered
+#: extension/world/world.js:1109
+#, stage-format
+msgid "Said {time}"
+msgstr "Sanottu {time}"
+
+#. buttons under Mantiq's answer: keep it as a card in the world; show more or less of it
+#: extension/world/world.js:1122
+msgid "Keep on stage"
+msgstr "Pidä Stagella"
+
+#: extension/world/world.js:1126
+msgid "Read all"
+msgstr "Lue kaikki"
+
+#. the state of the card for a newer Stage OS, small at its top right
+#: extension/world/world.js:1190
+msgid "update"
+msgstr "päivitys"
+
+#: extension/world/world.js:1191
+msgid "Open the downloaded file to install it."
+msgstr "Asenna avaamalla ladattu tiedosto."
+
+#: extension/world/world.js:1191
+msgid "Then log out and back in."
+msgstr "Kirjaudu sitten ulos ja takaisin sisään."
+
+#: extension/world/world.js:1477
+msgid "Loading project…"
+msgstr "Ladataan projektia…"
+
+#. lines in a project's card: an email ({subject}), a card ({title}) and a promise ({words}) of it
+#: extension/world/world.js:1483
+#, stage-format
+msgid "Mail: {subject}"
+msgstr "Sähköposti: {subject}"
+
+#: extension/world/world.js:1484
+#, stage-format
+msgid "Card: {title}"
+msgstr "Kortti: {title}"
+
+#: extension/world/world.js:1484
+#, stage-format
+msgid "Promise: {words}"
+msgstr "Lupaus: {words}"
+
+#: extension/world/world.js:1490
+msgid "Project details are not reachable right now."
+msgstr "Projektin tiedot eivät ole juuri nyt saatavilla."

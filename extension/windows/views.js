@@ -13,6 +13,7 @@ import * as Main from 'resource:///org/gnome/shell/ui/main.js';
 
 import {dropView, findView, matchView, parseViews, putView} from '../lib/windows.js';
 import {guard} from '../lib/guard.js';
+import {_, ngettext, fmt} from '../lib/i18n.js';
 
 const WAIT_NEW_MS = 15000;   // how long a started app's window is waited for
 
@@ -79,13 +80,13 @@ export class Views {
         const view = {name, at: Date.now(), windows};
         this._store(putView(this.all, view));
         showOsd(Gio.ThemedIcon.new('view-grid-symbolic'),
-            `Saved “${name}” · ${windows.length} window${windows.length === 1 ? '' : 's'}`, null, null);
+            fmt(ngettext('Saved “{name}” · {n} window', 'Saved “{name}” · {n} windows', windows.length), {name, n: windows.length}), null, null);
         return view;
     }
 
     forget(name) {
         this._store(dropView(this.all, name));
-        showOsd(Gio.ThemedIcon.new('edit-delete-symbolic'), `Forgot “${name}”`, null, null);
+        showOsd(Gio.ThemedIcon.new('edit-delete-symbolic'), fmt(_('Forgot “{name}”'), {name}), null, null);
     }
 
     // Brings a view back. Returns {placed, started}.
@@ -117,7 +118,8 @@ export class Views {
         raise.forEach(w => w.raise());
         const top = raise.at(-1);
         if (top) Main.activateWindow(top);
-        showOsd(Gio.ThemedIcon.new('view-grid-symbolic'), `“${v.name}”`, null, null);
+        // Translators: a saved window view being brought back: its name in quotation marks (use your language's own)
+        showOsd(Gio.ThemedIcon.new('view-grid-symbolic'), fmt(_('“{name}”'), {name: v.name}), null, null);
         return {placed, started};
     }
 

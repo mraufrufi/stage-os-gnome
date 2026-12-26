@@ -10,6 +10,7 @@ import {iconSizes, stripInset} from '../lib/bar.js';
 import {BarApps} from './items.js';
 import {displayUiRatio} from '../display-ui.js';
 import {guard} from '../lib/guard.js';
+import {_} from '../lib/i18n.js';
 
 // the Invoxity mark, Applications on a secondary display
 const INVOXITY=Gio.File.new_for_uri(import.meta.url).get_parent().get_parent().get_child('icons/invoxity.svg');
@@ -39,7 +40,7 @@ export class DisplayChrome {
             // one bar at the bottom centre (17 Dec): the Invoxity mark (its open apps, else Applications) first, then this display's open apps
             const dock=new St.BoxLayout({name:'panel',style_class:'stage-bar stage-e stage-split stage-app-strip stage-display-dock',reactive:true});
             dock.stageOwnInput=true;Main.layoutManager.addChrome(dock,{affectsStruts:false,trackFullscreen:true});
-            const launch=new St.Button({style_class:'stage-bar-app stage-display-launch',reactive:true,can_focus:true,accessible_name:'Open apps on this display, or Applications',
+            const launch=new St.Button({style_class:'stage-bar-app stage-display-launch',reactive:true,can_focus:true,accessible_name:_('Open apps on this display, or Applications'),
                 y_align:Clutter.ActorAlign.CENTER});
             launch.set_child(new St.Icon({gicon:new Gio.FileIcon({file:INVOXITY}),style_class:'stage-display-launch-icon'}));
             // its open apps first (the user, 19 Dec: "it goes to running apps; if no running app, then to apps"); pressed again

@@ -3,6 +3,8 @@
 // The bar's plain logic (no GNOME imports, so the unit tests can run it): where the bar goes, the clock text, and
 // which apps the bar shows.
 
+import {_, dateText, fmt, monthName, weekdayName} from './i18n.js';
+
 // Where the bar sits on a monitor: along the bottom (as in the Stage OS template) or the top.
 export function barRect(monitor, height, position = 'bottom') {
     const y = position === 'top' ? monitor.y : monitor.y + monitor.height - height;
@@ -17,8 +19,20 @@ export function barInsets(monitor, bar) {
     return {top: atTop ? bar.h : 0, bottom: !atTop && atBottom ? bar.h : 0};
 }
 
-const DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
-const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+// t's day as a Date, for the day and month names: t.year when given, else a year in which that day falls on t's
+// weekday (the names, the order and the grammar are all a language needs)
+function dateOf(t) {
+    if (Number.isFinite(t.year)) return new Date(t.year, t.month - 1, t.day);
+    for (let y = 2024; y < 2052; y++) {
+        const d = new Date(y, t.month - 1, t.day);
+        if (d.getDate() === t.day && d.getDay() === t.weekday) return d;
+    }
+    return new Date(2026, t.month - 1, t.day);
+}
+
+// "Mon 30 Nov" in English; Mo., 30. Nov. in German; 11月30日(月) in Japanese
+const shortDate = t => dateText(dateOf(t), {weekday: 'short', day: 'numeric', month: 'short'},
+    d => `${weekdayName(d, 'short')} ${d.getDate()} ${monthName(d, 'short')}`);
 
 // "Mon 30 Nov 10:43" (or "Mon 30 Nov 10:43 AM" when GNOME's clock is set to 12 hours); short: "10:43" only
 // (Mantiq's ask bar).
@@ -28,11 +42,12 @@ export function clockText(t, format = '24h', short = false) {
     let time;
     if (format === '12h') {
         const h = t.hour % 12 || 12;
-        time = `${h}:${mm} ${t.hour < 12 ? 'AM' : 'PM'}`;
+        // Translators: a time on the 12-hour clock (GNOME's clock set to AM/PM), {time} is like 9:30
+        time = t.hour < 12 ? fmt(_('{time} AM'), {time: `${h}:${mm}`}) : fmt(_('{time} PM'), {time: `${h}:${mm}`});
     } else {
         time = `${String(t.hour).padStart(2, '0')}:${mm}`;
     }
-    return short ? time : `${DAYS[t.weekday]} ${t.day} ${MONTHS[t.month - 1]} ${time}`;
+    return short ? time : `${shortDate(t)} ${time}`;
 }
 
 // One button per app: the user's pinned favourites first, in his order (GNOME's favorite-apps, as the dock showed
@@ -108,7 +123,7 @@ export function splitBarRects(monitor, {superWidth = 104, statusWidth = 240, app
 
 // The time and the date on two lines, for the one bar's right end: {time: "09:41", date: "Sat 12 Dec"}.
 export function clockLines(t, format = '24h') {
-    return {time: clockText(t, format, true), date: `${DAYS[t.weekday]} ${t.day} ${MONTHS[t.month - 1]}`};
+    return {time: clockText(t, format, true), date: shortDate(t)};
 }
 
 // One bar: Mantiq's mark (Super) at the left, the ask field in the middle,

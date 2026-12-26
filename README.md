@@ -7,14 +7,15 @@ once.
 
 ![A notification comes up out of the bell, above the bar](docs/shots/banner.png)
 
-Made by [Invoxity Inc.](https://invoxity.com) · open source under GPL-3.0-or-later · current release **1.2.29**
+Made by [Invoxity Inc.](https://invoxity.com) · open source under GPL-3.0-or-later · current release **1.2.30**
 
 ## What it does
 
 - **One world.** Every running app has its own place on a zoomable canvas; Super shows them all, a click flies to one.
   Windows tile magnetically when you drag them together.
 - **One bar.** Search apps, files and settings (with a calculator), your pinned and running apps, CPU and RAM, privacy
-  lights, the bell and the clock.
+  lights, the bell and the clock. Right-click an app to pin, unpin or close it; point at one with several windows to
+  see them all and pick one. A removable drive shows as one icon, with a panel to open or eject it.
 - **Now.** Wi-Fi, Bluetooth, sound and brightness, modes (Work, Meeting, Focus, Presenting, Travel, Night) and a Day,
   Week and Month calendar, in one panel.
 - **Notifications.** A list of their own from the bell, grouped by app. A new one comes up out of the bell just above
@@ -23,6 +24,8 @@ Made by [Invoxity Inc.](https://invoxity.com) · open source under GPL-3.0-or-la
   backgrounds), the bar and apps, touchpad swipes, displays, add-ons and privacy.
 - **Tools.** Clipboard history, an emoji picker, a keyboard shortcuts sheet, snap layouts and named views.
 - **Several displays.** The primary display has the whole Stage; the others show their own running apps.
+- **Your language.** 95 languages, following GNOME's language setting; right-to-left languages turn the layout
+  around ([docs/languages.md](docs/languages.md)). A short welcome on the first run, and what's new after each update.
 - **Mantiq, if you have it.** Stage OS can show [Mantiq](https://account.invoxity.com/app/mantiq), Invoxity's
   assistant, in the world: what needs you, what is in motion, an ask bar and its settings. Without Mantiq every Mantiq
   part stays hidden and the rest works on its own ([docs/without-mantiq.md](docs/without-mantiq.md)).

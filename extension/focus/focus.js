@@ -18,6 +18,7 @@ import * as Volume from 'resource:///org/gnome/shell/ui/status/volume.js';
 
 import {MODES, chipText, criticalCard, current, endsAt, lets, parseBefore, quiet, summary, switchesOf} from '../lib/focus.js';
 import {guard} from '../lib/guard.js';
+import {_, ngettext, fmt} from '../lib/i18n.js';
 
 const NOTIF = 'org.gnome.desktop.notifications';
 export const FOCUS_ICON = 'weather-clear-night-symbolic';
@@ -39,7 +40,10 @@ class StageFocusChip extends St.Button {
     setText(text, held) {
         this.visible = !!text;
         this.text.text = text;
-        this.accessible_name = text ? `${text.split(' · ')[0]}${held ? `: ${held} held back` : ''}. Click to end` : '';
+        const mode = text.split(' · ')[0];
+        // Translators: the focus chip's name for screen readers: {mode} is the mode, {n} the notifications held back
+        this.accessible_name = !text ? '' : held ? fmt(ngettext('{mode}: {n} held back. Click to end',
+            '{mode}: {n} held back. Click to end', held), {mode, n: held}) : fmt(_('{mode}. Click to end'), {mode});
     }
 });
 
@@ -281,13 +285,14 @@ export class Focus {
         if (mode === 'off' || n.urgency === MessageTray.Urgency.LOW || n.acknowledged) return;
         const critical = n.urgency === MessageTray.Urgency.CRITICAL;
         if (lets(mode, source.policy?.id ?? '', {critical, work: this.work})) return;
-        this.held.push({app: source.title || 'An app', title: n.title ?? ''});
+        this.held.push({app: source.title || _('An app'), title: n.title ?? ''});
         this._changed();
     }
 
     _notify({title, body}) {
         if (!this._source) {
-            this._source = new MessageTray.Source({title: 'Focus', iconName: FOCUS_ICON});
+            // Translators: the name focus modes' notifications come from
+            this._source = new MessageTray.Source({title: _('Focus'), iconName: FOCUS_ICON});
             this._source.connect('destroy', guard('focus/focus', () => {
                 this._source = null;
             }));
@@ -331,7 +336,7 @@ export class Focus {
     }
 
     get label() {
-        return MODES[this.mode].label;
+        return _(MODES[this.mode].label);
     }
 
     get chip() {

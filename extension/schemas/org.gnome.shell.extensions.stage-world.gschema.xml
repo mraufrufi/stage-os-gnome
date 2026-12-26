@@ -352,6 +352,10 @@
       <default>true</default>
       <summary>Three-finger swipes do Stage OS's actions (off: GNOME's own workspace and overview swipes)</summary>
     </key>
+    <key name="seen-version" type="s">
+      <default>''</default>
+      <summary>The Stage OS version whose welcome or what's-new card was last finished (lib/welcome.js): the card shows once per version</summary>
+    </key>
     <key name="check-stage-updates" type="b">
       <default>true</default>
       <summary>Once a day, ask the shop (mantiq-shop-url) for the newest Stage OS version number, to say when a newer one is out. Nothing about the user is sent</summary>

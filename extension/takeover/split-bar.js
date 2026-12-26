@@ -10,6 +10,7 @@ import * as Main from 'resource:///org/gnome/shell/ui/main.js';
 import {VERTICAL} from '../compat.js';
 import {ONE_BAR, appsBarRects, iconSizes, oneBarRects} from '../lib/bar.js';
 import {guard} from '../lib/guard.js';
+import {_, ngettext, fmt} from '../lib/i18n.js';
 import {otherIndicators} from './others.js';
 import {PIN_MAX, pinKey, togglePin} from '../lib/indicators.js';
 import Gio from 'gi://Gio';
@@ -124,7 +125,7 @@ export function splitBar({bar, panel, undo: u, settings, now}) {
     const superContents = new St.BoxLayout({style_class:'stage-super-content',y_align:Clutter.ActorAlign.CENTER,x_align:Clutter.ActorAlign.CENTER,x_expand:true});
     // the mark alone; its name stays for screen readers
     superContents.add_child(markArt);
-    bar.mark.set_child(superContents);bar.mark.accessible_name = 'Super: Stage home; double click for Applications';
+    bar.mark.set_child(superContents);bar.mark.accessible_name = _('Super: Stage home; double click for Applications');
 
     // Now and the bell's panel open above the status, their right edges on the bar's right end (12 Dec: with the bar
     // centred, a panel centred on the status stood out past the bar)
@@ -226,7 +227,7 @@ export function splitBar({bar, panel, undo: u, settings, now}) {
     extBox.add_child(new St.Icon({gicon: new Gio.FileIcon({file: EXT_ICON}), style_class: 'system-status-icon stage-ext-icon'}));
     extBox.add_child(extCount);
     const extBtn = bar.extensions = new St.Button({style_class: 'panel-button stage-ext-button', can_focus: true, reactive: true,
-        track_hover: true, visible: false, accessible_name: 'Other extensions', y_expand: true, y_align: Clutter.ActorAlign.FILL, child: extBox});
+        track_hover: true, visible: false, accessible_name: _('Other extensions'), y_expand: true, y_align: Clutter.ActorAlign.FILL, child: extBox});
     // the Shell quitting destroys it without disable: nothing updates it after that
     extBtn.connect('destroy', () => {extGone = true;});
     {
@@ -251,11 +252,11 @@ export function splitBar({bar, panel, undo: u, settings, now}) {
         extCount.visible = false;
         // with every one pinned it stays, without a count: the way to unpin them
         extBtn.visible = popOpen || n > 0 || anyPinned;
-        extBtn.accessible_name = `Other extensions: ${n}`;
+        extBtn.accessible_name = fmt(_('Other extensions: {n}'), {n});
     };
     // the panel above the bar: their own icons (each opens its own menu) with their names; on screen only while open
     const pop = bar.extensionsPanel = new St.BoxLayout({style_class: 'stage-ext-pop', ...VERTICAL, reactive: true, can_focus: true});
-    pop.add_child(new St.Label({text: 'Other extensions', style_class: 'stage-ext-head'}));
+    pop.add_child(new St.Label({text: _('Other extensions'), style_class: 'stage-ext-head'}));
     // one row each (19 Dec, the user: "show extensions properly"; pinning is done here, not in Settings): its own icon,
     // its whole name, and a pin that puts it in the bar
     const popRow = new St.BoxLayout({style_class: 'stage-ext-list', ...VERTICAL});
@@ -288,7 +289,7 @@ export function splitBar({bar, panel, undo: u, settings, now}) {
     };
     const pinButton = (o, on, full) => {
         const b = new St.Button({style_class: 'stage-ext-pin', can_focus: !full, reactive: !full, toggle_mode: false,
-            accessible_name: `${on ? 'Unpin' : 'Pin'} ${o.name}${on ? ' from' : ' to'} the bar`, y_align: Clutter.ActorAlign.CENTER,
+            accessible_name: on ? fmt(_('Unpin {name} from the bar'), {name: o.name}) : fmt(_('Pin {name} to the bar'), {name: o.name}), y_align: Clutter.ActorAlign.CENTER,
             child: new St.Icon({gicon: new Gio.FileIcon({file: PIN_ICON}), style_class: 'stage-ext-pin-icon'})});
         if (on) b.add_style_pseudo_class('checked');
         if (full) b.add_style_pseudo_class('insensitive');
@@ -335,7 +336,8 @@ export function splitBar({bar, panel, undo: u, settings, now}) {
             popRow.add_child(cell);
             extras.push(cell);
         }
-        popFoot.text = full ? `${PIN_MAX} pinned to the bar: unpin one to pin another` : `Pin up to ${PIN_MAX} to sit in the bar`;
+        popFoot.text = full ? fmt(ngettext('{n} pinned to the bar: unpin one to pin another', '{n} pinned to the bar: unpin one to pin another', PIN_MAX), {n: PIN_MAX})
+            : fmt(ngettext('Pin up to {n} to sit in the bar', 'Pin up to {n} to sit in the bar', PIN_MAX), {n: PIN_MAX});
         lm.addTopChrome(pop);
         extBtn.add_style_pseudo_class('checked');
         syncExt();

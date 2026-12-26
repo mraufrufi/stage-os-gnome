@@ -15,6 +15,7 @@ import {placeWindow} from './views.js';
 import {MOTION,move} from '../motion.js';
 import {moveFrame} from '../lib/displays.js';
 import {guard} from '../lib/guard.js';
+import {_, ngettext, fmt} from '../lib/i18n.js';
 
 const frame = w => {const r=w.get_frame_rect();return {x:r.x,y:r.y,w:r.width,h:r.height};};
 const snapshot = w => ({app:applicationOf(w).id,title:w.get_title()??'',rect:frame(w),
@@ -230,11 +231,11 @@ export class MagneticTiling {
         }
     }
     async configure(windows,existing=null,{axis=existing?.axis??'horizontal',anchor=existing?.anchor,monitor=existing?this.monitorFor(existing):windows[0]?.get_monitor()}={}) {
-        if(this.busy||this._gone) throw new Error('The tiles are still arranging.');
+        if(this.busy||this._gone) throw new Error(_('The tiles are still arranging.'));
         windows=[...new Set(windows)];
-        if(windows.length<2||windows.length>32)throw new Error('No room for more tiles.');
-        if(windows.some(w=>!this.windows().includes(w))) throw new Error('One of those windows is no longer available.');
-        if(windows.some(w=>this.forWindow(w)&&this.forWindow(w)!==existing)) throw new Error('Separate this window before attaching it elsewhere.');
+        if(windows.length<2||windows.length>32)throw new Error(_('No room for more tiles.'));
+        if(windows.some(w=>!this.windows().includes(w))) throw new Error(_('One of those windows is no longer available.'));
+        if(windows.some(w=>this.forWindow(w)&&this.forWindow(w)!==existing)) throw new Error(_('Separate this window before attaching it elsewhere.'));
         // Wayland applies frame changes asynchronously. Re-grouping just after Ungroup must
         // retain the requested original frame, rather than snapshotting a stale tiled frame.
         const original=w=>{
@@ -244,7 +245,7 @@ export class MagneticTiling {
                 monitorBox:{...Main.layoutManager.monitors[w.get_monitor()]}};
         };
         const before=new Map(windows.map(w=>[w,original(w)]));
-        const g={id:existing?.id??GLib.uuid_string_random(),name:`${windows.length} apps`,axis,anchor:anchor??applicationOf(windows[0]).id,windows,layout:tileLayout(windows.length,axis),
+        const g={id:existing?.id??GLib.uuid_string_random(),name:fmt(ngettext('{n} app','{n} apps',windows.length),{n:windows.length}),axis,anchor:anchor??applicationOf(windows[0]).id,windows,layout:tileLayout(windows.length,axis),
             monitorKey:this.world.keyForMonitor(monitor),
             split:existing?.split??.5,stack:existing?.stack??.5,area:this._area(monitor),
             originals:new Map(windows.map(w=>[w,existing?.originals.get(w)??original(w)]))};
@@ -257,11 +258,11 @@ export class MagneticTiling {
                     const r=frame(w);return ['x','y','w','h'].some(k=>Math.abs(r[k]-recent.entry.rect[k])>3);
                 });
                 if(!pending)break;
-                if(!await this._sleep(100)||this._gone)throw new Error('The drag was canceled.');
+                if(!await this._sleep(100)||this._gone)throw new Error(_('The drag was canceled.'));
             }
             if(!await this._fit(g)||Main.sessionMode.isLocked) {
                 if(!this._gone) for(const [w,e] of before) if(this.windows().includes(w)) placeWindow(w,e);
-                throw new Error('These apps need more room to tile together.');
+                throw new Error(_('These apps need more room to tile together.'));
             }
             if(existing) {
                 for(const w of existing.windows) if(!windows.includes(w)) this._restoreWindow(w,existing.originals.get(w));
@@ -335,7 +336,7 @@ export class MagneticTiling {
             this._stored=this._stored.filter(x=>x.id!==g.id);
             if(this.active===g) this.active=null;
         } else {
-            g.layout=tileLayout(g.windows.length,g.axis);g.name=`${g.windows.length} apps`;this._apply(g);
+            g.layout=tileLayout(g.windows.length,g.axis);g.name=fmt(ngettext('{n} app','{n} apps',g.windows.length),{n:g.windows.length});this._apply(g);
         }
         this._save();this._changed();this.presenter._queue();return true;
     }
@@ -420,7 +421,7 @@ export class MagneticTiling {
             const indices=matchView(saved.members,open);
             if(indices.some(i=>i===null)) continue;
             const windows=indices.map(i=>available[i]);
-            const g={id:saved.id,name:`${saved.members.length} apps`,axis:saved.axis,anchor:saved.anchor,layout:saved.layout,split:saved.split,stack:saved.stack,
+            const g={id:saved.id,name:fmt(ngettext('{n} app','{n} apps',saved.members.length),{n:saved.members.length}),axis:saved.axis,anchor:saved.anchor,layout:saved.layout,split:saved.split,stack:saved.stack,
                 monitorKey:saved.monitorKey??this.world.keyForMonitor(windows[0].get_monitor()),
                 area:this._area(this.world.indexForKey(saved.monitorKey)??windows[0].get_monitor()),windows,originals:new Map(windows.map((w,i)=>[w,
                     validOriginal(saved.members[i].original)?saved.members[i].original:snapshot(w)]))};
@@ -447,7 +448,7 @@ export class MagneticTiling {
             for(const g of groups) {
                 g.area=this._area(this.monitorFor(g));
                 if(!await this._fit(g)&&!this._gone) {
-                    this.dissolve(g);showOsd(null,`${g.name} needs more room; its windows were restored`,null,null);
+                    this.dissolve(g);showOsd(null,fmt(_('{name} needs more room; its windows were restored'),{name:g.name}),null,null);
                 }
             }
         } finally {
@@ -484,13 +485,13 @@ export class MagneticTiling {
     }
     _moveGrip(g) {
         const b=this._groupGrip=new St.Button({style_class:'stage-tile-move-grip',reactive:true,can_focus:true,
-            accessible_name:'Drag tiled apps to another display',x:g.area.x+g.area.w/2-22,y:g.area.y-24,width:44,height:20,
+            accessible_name:_('Drag tiled apps to another display'),x:g.area.x+g.area.w/2-22,y:g.area.y-24,width:44,height:20,
             child:new St.Icon({icon_name:'view-grid-symbolic',icon_size:14})});
-        b.connect('button-press-event',guard('windows/magnetic', (_,e)=>{
+        b.connect('button-press-event',guard('windows/magnetic', (_a,e)=>{
             if(e.get_button()!==1)return Clutter.EVENT_PROPAGATE;
             this._groupDrag=g;this._dragGrab=global.stage.grab(b);return Clutter.EVENT_STOP;
         }));
-        b.connect('motion-event',guard('windows/magnetic', (_,e)=>{
+        b.connect('motion-event',guard('windows/magnetic', (_a,e)=>{
             if(!this._groupDrag)return Clutter.EVENT_PROPAGATE;
             const [x,y]=e.get_coords(),m=Main.layoutManager.monitors.find(m=>x>=m.x&&y>=m.y&&x<m.x+m.width&&y<m.y+m.height);
             if(m&&m.index!==this.monitorFor(g)) {
@@ -498,7 +499,7 @@ export class MagneticTiling {
                 const r=this._area(m.index);this._nativePreview.set({x:r.x,y:r.y,width:r.w,height:r.h});this._nativePreview.show();
             }else this._nativePreview?.hide();return Clutter.EVENT_STOP;
         }));
-        b.connect('button-release-event',guard('windows/magnetic', (_,e)=>{
+        b.connect('button-release-event',guard('windows/magnetic', (_a,e)=>{
             const [x,y]=e.get_coords(),m=Main.layoutManager.monitors.find(m=>x>=m.x&&y>=m.y&&x<m.x+m.width&&y<m.y+m.height);
             this._dragGrab?.dismiss();this._dragGrab=null;this._groupDrag=null;this._nativePreview?.destroy();this._nativePreview=null;
             if(m)this.moveGroup(g,m.index);return Clutter.EVENT_STOP;
@@ -507,7 +508,7 @@ export class MagneticTiling {
     }
     _divider(g,axis,r) {
         const b=new St.Button({style_class:`stage-magnetic-divider ${axis}`,reactive:true,can_focus:true,track_hover:true,
-            accessible_name:`Resize ${axis==='split'?'columns':'rows'} between tiled apps; use arrow keys`,
+            accessible_name:axis==='split'?_('Resize columns between tiled apps; use arrow keys'):_('Resize rows between tiled apps; use arrow keys'),
             x:r.x,y:r.y,width:r.w,height:r.h});
         b.set_child(new St.Widget({style_class:`stage-magnetic-handle ${axis}`,
             x_align:Clutter.ActorAlign.CENTER,y_align:Clutter.ActorAlign.CENTER}));
@@ -516,19 +517,19 @@ export class MagneticTiling {
                 axis==='split'?ratio:g.split,axis==='stack'?ratio:g.stack);
             if(ratios) {Object.assign(g,ratios);this._apply(g);}
         };
-        b.connect('button-press-event',guard('windows/magnetic', (_,e)=>{
+        b.connect('button-press-event',guard('windows/magnetic', (_a,e)=>{
             if(e.get_button()!==1) return Clutter.EVENT_PROPAGATE;
             b.grab_key_focus();
             this._drag={g,axis,split:g.split,stack:g.stack};this._dragGrab=global.stage.grab(b);
             return Clutter.EVENT_STOP;
         }));
-        b.connect('motion-event',guard('windows/magnetic', (_,e)=>{
+        b.connect('motion-event',guard('windows/magnetic', (_a,e)=>{
             if(!this._drag) return Clutter.EVENT_PROPAGATE;
             const [x,y]=e.get_coords();move(axis==='split'?(x-g.area.x)/g.area.w:(y-g.area.y)/g.area.h);
             return Clutter.EVENT_STOP;
         }));
         b.connect('button-release-event',guard('windows/magnetic', ()=>{this._finishResize(g);return Clutter.EVENT_STOP;}));
-        b.connect('key-press-event',guard('windows/magnetic', (_,e)=>{
+        b.connect('key-press-event',guard('windows/magnetic', (_a,e)=>{
             const sym=e.get_key_symbol();
             const step=[Clutter.KEY_Left,Clutter.KEY_Up].includes(sym)?-.02:
                 [Clutter.KEY_Right,Clutter.KEY_Down].includes(sym)?.02:0;
@@ -544,7 +545,7 @@ export class MagneticTiling {
         try {
             if(!await this._fit(g)&&previous&&!this._gone) {
                 g.split=previous.split;g.stack=previous.stack;this._apply(g);
-                showOsd(null,'These apps need more room',null,null);
+                showOsd(null,_('These apps need more room'),null,null);
             }
             if(!this._gone) this._save();
         } finally {

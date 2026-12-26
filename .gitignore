@@ -8,3 +8,5 @@ stage-ui/test-results/
 stage-compositor/target/
 stage-sys/target/
 output/
+extension/locale/
+__pycache__/

@@ -37,6 +37,7 @@ import {Banner} from './banner.js';
 import {addonOn} from '../lib/settings.js';
 import {MODES, MODE_IDS} from '../lib/focus.js';
 import {guard} from '../lib/guard.js';
+import {_, fmt, ngettext} from '../lib/i18n.js';
 
 // GNOME's status icons that show what is usual (always there, or there most of the day). They stay out of the
 // pill: Now shows only what is not usual (Stage OS design, "battery only when low"). Everything else GNOME or
@@ -62,9 +63,10 @@ const toDate = dt => new Date(dt.to_unix() * 1000);
 export const NowButton = GObject.registerClass(
 class StageNowButton extends PanelMenu.Button {
     _init() {
-        super._init(0.5, 'Now', false);
+        // Translators: the name of Stage OS's panel of controls, modes and time (GNOME's quick settings and more)
+        super._init(0.5, _('Now'), false);
         this.add_style_class_name('stage-now-button');
-        this.accessible_name = 'Now: controls and modes';
+        this.accessible_name = _('Now: controls and modes');
 
         this.pill = new St.BoxLayout({style_class: 'stage-pill', y_align: Clutter.ActorAlign.CENTER});
         this.add_child(this.pill);
@@ -106,20 +108,21 @@ const NowPanel = GObject.registerClass(
 class StageNowPanel extends St.BoxLayout {
     _init(button) {
         super._init({style_class: 'stage-now-panel', ...VERTICAL,
-            accessible_name: 'Now'});
+            accessible_name: _('Now')});
         this._button = button;
 
         const head = new St.BoxLayout({style_class:'stage-now-head'});
         const heading = new St.BoxLayout({...VERTICAL,x_expand:true,style_class:'stage-now-heading'});
-        heading.add_child(new St.Label({text:'Now',style_class:'stage-now-title'}));
+        heading.add_child(new St.Label({text:_('Now'),style_class:'stage-now-title'}));
         this.date = new St.Label({style_class:'stage-now-date'});heading.add_child(this.date);head.add_child(heading);
-        const close = new St.Button({style_class:'stage-now-close',accessible_name:'Close Now',can_focus:true,
+        const close = new St.Button({style_class:'stage-now-close',accessible_name:_('Close Now'),can_focus:true,
             y_align:Clutter.ActorAlign.CENTER,child:new St.Icon({icon_name:'window-close-symbolic',icon_size:16})});
         close.connect('clicked',guard('now/now', ()=>button.menu.close()));head.add_child(close);this.add_child(head);
 
         // ---- design C: happening now first, then the mode, then the device; no calendar ----
         const col = this.col = new St.BoxLayout({style_class: 'stage-now-col', ...VERTICAL, x_expand: true});
-        this.happeningTitle = new St.Label({text: 'HAPPENING NOW', style_class: 'stage-now-section'});
+        // Translators: section captions in Now, in capitals where the language has them
+        this.happeningTitle = new St.Label({text: _('HAPPENING NOW'), style_class: 'stage-now-section'});
         col.add_child(this.happeningTitle);
         // what apps are using right now: screen recording or sharing, microphone, camera, location (Stop)
         this.inUse = new InUse();
@@ -133,10 +136,12 @@ class StageNowPanel extends St.BoxLayout {
         // every app playing sound, with its own slider and mute
         this.appVolumes = new AppVolumes();
         col.add_child(this.appVolumes);
-        col.add_child(new St.Label({text: 'MODE', style_class: 'stage-now-section'}));
+        // Translators: a section caption in Now (the focus mode: Normal, Do not disturb, Work, …)
+        col.add_child(new St.Label({text: _('MODE'), style_class: 'stage-now-section'}));
         this.modesSlot = new St.BoxLayout({style_class: 'stage-now-modes', ...VERTICAL, x_expand: true});
         col.add_child(this.modesSlot);
-        col.add_child(new St.Label({text: 'DEVICE', style_class: 'stage-now-section'}));
+        // Translators: a section caption in Now (sound, brightness, Wi-Fi, Bluetooth: this computer's controls)
+        col.add_child(new St.Label({text: _('DEVICE'), style_class: 'stage-now-section'}));
         // GNOME's quick settings grid and the layer its menus open in (sliders, buttons, the system row last)
         this.controls = new St.Widget({style_class: 'quick-settings stage-now-qs', layout_manager: new Clutter.BinLayout(),
             x_expand: true});
@@ -183,22 +188,25 @@ class StageNowPanel extends St.BoxLayout {
         let chipsGone = false, open = false, lineGone = false;
         line.connect('destroy', guard('now/now', () => {lineGone = true;}));
         chips.connect('destroy', guard('now/now', () => {chipsGone = true;}));
-        const NAMES = {off: 'Normal', dnd: 'Do not disturb', work: 'Work', meeting: 'Meeting', presenting: 'Presenting',
-            travel: 'Travel', sleep: 'Sleep', prayer: 'Prayer'};
+        // Translators: the focus modes, on chips in Now
+        const NAMES = {off: _('Normal'), dnd: _('Do not disturb'), work: _('Work'), meeting: _('Meeting'), presenting: _('Presenting'),
+            travel: _('Travel'), sleep: _('Sleep'), prayer: _('Prayer')};
         const chip = (text, id) => {
             const b = new St.Button({label: text, style_class: 'stage-mode-chip', can_focus: true,
-                accessible_name: id ? `Mode: ${MODES[id]?.label ?? text}. ${MODES[id]?.sub ?? ''}` : text});
+                // Translators: a mode's chip in Now, read out: {mode} (Work) and what it does, {description}
+                accessible_name: id ? fmt(_('Mode: {mode}. {description}'), {mode: _(MODES[id]?.label) ?? text, description: _(MODES[id]?.sub ?? '')}) : text});
             b.focusMode = id;
             // a choice folds the list back: the chosen mode shows as its chip
             b.connect('clicked', guard('now/now', () => {row._focus?.()?.set(b.focusMode); if (open) {open = false; sync();}}));
             rows[0].add_child(b);
             return b;
         };
-        const quick = [chip('Normal', 'off'), chip('Do not disturb', 'dnd'), chip('Work', 'work')];
+        const quick = [chip(NAMES.off, 'off'), chip(NAMES.dnd, 'dnd'), chip(NAMES.work, 'work')];
         const other = chip('', null);
         const rest = MODE_IDS.filter(id => !['off', 'dnd', 'work'].includes(id)).map(id => chip(NAMES[id] ?? id, id));
-        const more = new St.Button({label: 'More', style_class: 'stage-mode-chip more', can_focus: true,
-            accessible_name: 'More modes'});
+        // Translators: the chip after the modes in Now that shows them all (then Less folds them)
+        const more = new St.Button({label: _('More'), style_class: 'stage-mode-chip more', can_focus: true,
+            accessible_name: _('More modes')});
         more.connect('clicked', guard('now/now', () => {open = !open; sync();}));
         rows[0].add_child(more);
         this.modeMore = more;
@@ -223,15 +231,15 @@ class StageNowPanel extends St.BoxLayout {
             other.focusMode = mode;
             other.label = NAMES[mode] ?? row.label.text;
             other.add_style_pseudo_class('checked');
-            more.label = open ? 'Less' : 'More';
+            more.label = open ? _('Less') : _('More');
             // Now grows to hold the open modes (and shrinks back): Device moves down, nothing overlaps
             if (!this._fitId) this._fitId = GLib.idle_add(GLib.PRIORITY_DEFAULT, guard('now/now', () => {
                 this._fitId = 0;
                 if (!chipsGone && this._button.menu.isOpen) this.fit();
                 return GLib.SOURCE_REMOVE;
             }));
-            more.accessible_name = open ? 'Fewer modes' : 'More modes';
-            if (!lineGone) line.text = MODES[mode]?.sub ?? '';
+            more.accessible_name = open ? _('Fewer modes') : _('More modes');
+            if (!lineGone) line.text = _(MODES[mode]?.sub ?? '');
         };
         this.modesOpen = () => open;
         // one chip per mode, in the modes' order (the tests and keyboard reach them here)
@@ -307,7 +315,7 @@ export class Now {
         // Stage OS's own Settings, beside GNOME's (19 Dec, the user: "add that setting here so the user can open the
         // Stage OS settings window from here"): the Invoxity mark, so the two gears are not mistaken for each other
         const stage = this.stageSettingsButton = new St.Button({style_class: 'icon-button stage-now-stage-settings', can_focus: true,
-            reactive: true, track_hover: true, accessible_name: 'Stage OS Settings',
+            reactive: true, track_hover: true, accessible_name: _('Stage OS Settings'),
             child: new St.Icon({gicon: new Gio.FileIcon({file: INVOXITY_MARK}), icon_size: 16})});
         stage.connect('clicked', guard('now/now', () => {
             this.button?.menu?.close();
@@ -859,7 +867,8 @@ export class Now {
         const lanes = s.chips.reduce((n, c) => Math.max(n, c.lane + 1), 0) + (s.more ? 1 : 0);
         const empty = !s.chips.length && !s.dots.length && !s.more;
         area.visible = p.view === 'day' && !empty;
-        p.allDay.text = s.allDay.length ? `All day: ${s.allDay.join(' · ')}` : empty ? 'Nothing on the calendar today' : '';
+        // Translators: over Now's day strip: today's whole-day events, {events} their titles
+        p.allDay.text = s.allDay.length ? fmt(_('All day: {events}'), {events: s.allDay.join(' · ')}) : empty ? _('Nothing on the calendar today') : '';
         if (s.allDay.length || !empty) p.allDay.remove_style_class_name('quiet');
         else p.allDay.add_style_class_name('quiet');
         if (empty) return;
@@ -878,7 +887,8 @@ export class Now {
             const r = Math.min(7, 3 + d.n);
             area.add_child(new St.Widget({style_class: 'stage-strip-dot', x: X(d.x) - r, y: lineY - r + 1,
                 width: 2 * r, height: 2 * r, style: `border-radius: ${r}px;`,
-                accessible_name: `${d.n} notification${d.n > 1 ? 's' : ''} at ${String(d.h).padStart(2, '0')}`}));
+                // Translators: a dot on Now's day strip: {n} notifications came in the hour {hour} (like 09)
+                accessible_name: fmt(ngettext('{n} notification at {hour}', '{n} notifications at {hour}', d.n), {n: d.n, hour: String(d.h).padStart(2, '0')})}));
         }
         for (const c of s.chips) {
             const chip = new St.Label({text: c.label, style_class: `stage-strip-chip${c.past ? ' past' : ''}`,
@@ -887,7 +897,8 @@ export class Now {
             area.add_child(chip);
         }
         if (s.more) {
-            area.add_child(new St.Label({text: `+${s.more} more`, style_class: 'stage-strip-more',
+            // Translators: {n} more events than the day strip has room for
+            area.add_child(new St.Label({text: fmt(ngettext('+{n} more', '+{n} more', s.more), {n: s.more}), style_class: 'stage-strip-more',
                 x: STRIP_W - 80, y: 44 + (lanes - 1) * 28}));
         }
         area.add_child(new St.Widget({style_class: 'stage-strip-now', x: X(s.nowX), y: lineY - 12, width: 2,
@@ -915,7 +926,7 @@ export class Now {
             for (const ev of d.events.slice(0, 3))
                 box.add_child(new St.Label({text: `${ev.time} ${ev.summary}`, style_class: 'stage-week-event'}));
             if (d.events.length > 3)
-                box.add_child(new St.Label({text: `+${d.events.length - 3} more`, style_class: 'stage-week-more'}));
+                box.add_child(new St.Label({text: fmt(ngettext('+{n} more', '+{n} more', d.events.length - 3), {n: d.events.length - 3}), style_class: 'stage-week-more'}));
             if (!d.events.length) box.add_child(new St.Label({text: ' ', style_class: 'stage-week-event'}));
             col.set_child(box);
             // a day opens it: the month calendar on that day, with its events

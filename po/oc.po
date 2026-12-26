@@ -1,0 +1,5169 @@
+# Stage OS in oc.
+# Copyright (C) 2026 Invoxity Inc.
+# This file is distributed under the same licence as Stage OS (GPL-3.0-or-later).
+msgid ""
+msgstr ""
+"Project-Id-Version: stage-world\n"
+"Language: oc\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: extension/apps/corner.js:40
+msgid "Stage: the world"
+msgstr "Stage: lo mond"
+
+#: extension/apps/devices.js:52
+#, stage-format
+msgid "Eject {name} safely"
+msgstr "Ejectar {name} en seguretat"
+
+#: extension/apps/devices.js:67
+#, stage-format
+msgid "Open {name} in Files"
+msgstr "Dobrir {name} dins Fichièrs"
+
+#: extension/apps/devices.js:74 extension/apps/devices.js:79
+msgid "Drives"
+msgstr "Lectors"
+
+#: extension/apps/devices.js:83
+msgid "Click a drive to open it in Files"
+msgstr "Clicatz sus un lector per lo dobrir dins Fichièrs"
+
+#: extension/apps/devices.js:158
+#, stage-format
+msgid "Drives: {names}"
+msgstr "Lectors : {names}"
+
+#: extension/apps/devices.js:179
+#, stage-format
+msgid "{size} free"
+msgstr "{size} liures"
+
+#: extension/apps/devices.js:196
+#, stage-format
+msgid "{name} can be unplugged"
+msgstr "{name} pòt èsser desbrancat"
+
+#: extension/apps/devices.js:200
+#, stage-format
+msgid "{name} is still in use: {reason}"
+msgstr "{name} es totjorn utilizat : {reason}"
+
+#: extension/apps/devices.js:201
+#, stage-format
+msgid "{name} was not ejected"
+msgstr "{name} es pas estat ejectat"
+
+#. Settings: what a three-finger swipe does: open Applications, Now (Stage OS's panel), the notifications, or nothing
+#: extension/apps/library.js:31 extension/lib/gestures.js:20 extension/lib/settings.js:17 extension/lib/tools.js:113 extension/world/world.js:319 extension/world/world.js:778
+msgid "Applications"
+msgstr "Aplicacions"
+
+#: extension/apps/library.js:33
+msgid "Find an app, a file or a setting"
+msgstr "Trobar una aplicacion, un fichièr o un paramètre"
+
+#. the hint at the foot of Applications; Enter is the key on the keyboard
+#: extension/apps/library.js:51
+msgid "Type to search · Enter to open"
+msgstr "Picatz per cercar · Entrada per dobrir"
+
+#: extension/apps/library.js:106
+#, stage-format
+msgid "{n} application"
+msgid_plural "{n} applications"
+msgstr[0] "{n} aplicacion"
+msgstr[1] "{n} aplicacions"
+
+#: extension/apps/library.js:149
+#, stage-format
+msgid "Category: {name}"
+msgstr "Categoria : {name}"
+
+#: extension/apps/library.js:181
+#, stage-format
+msgid "Options for {app}"
+msgstr "Opcions per {app}"
+
+#: extension/apps/library.js:203
+msgid "Grid view"
+msgstr "Vista en grasilha"
+
+#: extension/apps/library.js:203
+msgid "List view"
+msgstr "Vista en lista"
+
+#: extension/apps/library.js:209
+msgid "No apps here yet."
+msgstr "Cap d’aplicacion aicí pel moment."
+
+#. a heading in Applications: the apps that have windows open now
+#: extension/apps/library.js:231 extension/lib/app-library.js:20
+msgid "Running"
+msgstr "En cors"
+
+#. under Running in Applications: "3 apps · 5 windows"; {apps} and {windows} are the two counts
+#: extension/apps/library.js:234
+#, stage-format
+msgid "{apps} · {windows}"
+msgstr "{apps} · {windows}"
+
+#. under Running in Applications: "3 apps · 5 windows"; {apps} and {windows} are the two counts
+#: extension/apps/library.js:234 extension/windows/magnetic.js:248 extension/windows/magnetic.js:339 extension/windows/magnetic.js:424
+#, stage-format
+msgid "{n} app"
+msgid_plural "{n} apps"
+msgstr[0] "{n} aplicacion"
+msgstr[1] "{n} aplicacions"
+
+#: extension/apps/library.js:235
+#, stage-format
+msgid "{n} window"
+msgid_plural "{n} windows"
+msgstr[0] "{n} fenèstra"
+msgstr[1] "{n} fenèstras"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18 extension/lib/composer.js:212 extension/world/settings-panel.js:1218
+msgid "Apps"
+msgstr "Aplicacions"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18 extension/lib/composer.js:214
+msgid "Files"
+msgstr "Fichièrs"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18 extension/lib/apps.js:23 extension/lib/composer.js:214 extension/now/notifications.js:142 extension/world/settings-panel.js:134 extension/world/topbar.js:77
+msgid "Settings"
+msgstr "Paramètres"
+
+#. the headings of the search results in Applications
+#: extension/apps/search.js:18
+msgid "Ask Mantiq"
+msgstr "Demandar a Mantiq"
+
+#. under an app found in Applications; {when} is "today 14:05", "Monday 14:05", "5 Nov"
+#: extension/apps/search.js:115
+#, stage-format
+msgid "last opened {when}"
+msgstr "dobèrta lo darrièr còp {when}"
+
+#: extension/apps/search.js:122
+msgid "opens GNOME Settings at that page"
+msgstr "dobrís los Paramètres de GNOME a aquela pagina"
+
+#. the last search result in Applications: {words} are the words typed, sent to Mantiq
+#: extension/apps/search.js:127
+#, stage-format
+msgid "“{words}” → ask Mantiq"
+msgstr "« {words} » → demandar a Mantiq"
+
+#: extension/apps/search.js:128
+msgid "for anything that is not an app, a file or a setting"
+msgstr "per tot çò qu’es pas una aplicacion, un fichièr o un paramètre"
+
+#: extension/apps/widgets.js:118
+#, stage-format
+msgid "{group}: {name}"
+msgstr "{group} : {name}"
+
+#. keys on the keyboard, shown on the chosen search result (Tab asks Mantiq, Enter opens)
+#: extension/apps/widgets.js:140
+msgid "Tab"
+msgstr "Tab"
+
+#. keys on the keyboard, shown on the chosen search result (Tab asks Mantiq, Enter opens)
+#: extension/apps/widgets.js:140 extension/composer/composer.js:40 extension/composer/composer.js:40 extension/composer/composer.js:915
+msgid "Enter"
+msgstr "Entrada"
+
+#. a menu item on an app: open it (a verb)
+#: extension/apps/widgets.js:205 extension/lib/cardtools.js:74 extension/now/update-bar.js:75 extension/world/card.js:281 extension/world/settings-panel.js:1392
+msgid "Open"
+msgstr "Dobrir"
+
+#: extension/apps/widgets.js:206
+msgid "Open a new window"
+msgstr "Dobrir una fenèstra novèla"
+
+#. menu items on an app: take it off the bar, put it on the bar (verbs)
+#: extension/apps/widgets.js:208 extension/takeover/items.js:230
+msgid "Unpin"
+msgstr "Despenjar"
+
+#. menu items on an app: take it off the bar, put it on the bar (verbs)
+#: extension/apps/widgets.js:208 extension/takeover/items.js:230
+msgid "Pin"
+msgstr "Penjar"
+
+#: extension/apps/widgets.js:209
+msgid "Move to another group"
+msgstr "Desplaçar cap a un autre grop"
+
+#: extension/apps/widgets.js:216
+msgid "Remove…"
+msgstr "Suprimir…"
+
+#: extension/apps/widgets.js:230
+msgid "Stage OS never removes software itself. App Center opens on its page, where Ubuntu asks for your password."
+msgstr "Stage OS suprimís pas jamai los logicials el meteis. App Center se dobrís sus sa pagina, ont Ubuntu demanda vòstre senhal."
+
+#: extension/apps/widgets.js:231
+msgid "Stage OS never removes software itself. Its own uninstaller opens."
+msgstr "Stage OS suprimís pas jamai los logicials el meteis. Son desinstallador se dobrís."
+
+#: extension/apps/widgets.js:232
+msgid "Stage OS never removes software itself. It is your own entry: Files opens its folder, so you can remove it there."
+msgstr "Stage OS suprimís pas jamai los logicials el meteis. Es vòstra pròpria entrada : Fichièrs dobrís son dorsièr, per que la poscatz suprimir aquí."
+
+#: extension/apps/widgets.js:233
+#, stage-format
+msgid "Remove {app}?"
+msgstr "Suprimir {app} ?"
+
+#. a decision's button: not yet (the decision waits)
+#: extension/apps/widgets.js:236 extension/lib/decisions.js:25 extension/lib/stagecards.js:225 extension/world/world.js:1192
+msgid "Not now"
+msgstr "Pas ara"
+
+#: extension/apps/widgets.js:237
+msgid "Open App Center"
+msgstr "Dobrir App Center"
+
+#: extension/apps/widgets.js:237
+msgid "Open its uninstaller"
+msgstr "Dobrir son desinstallador"
+
+#: extension/apps/widgets.js:238
+msgid "Show in Files"
+msgstr "Mostrar dins Fichièrs"
+
+#. shown on hover over the hand in the top bar: how many things wait for the user
+#: extension/chip.js:138
+#, stage-format
+msgid "{n} needs you"
+msgid_plural "{n} need you"
+msgstr[0] "{n} vos espèra"
+msgstr[1] "{n} vos espèran"
+
+#. the Mantiq chip for screen readers; {name} is "Mantiq" or what Mantiq is doing, {n} how many things wait for the user (English says "need you" for one too)
+#: extension/chip.js:143
+#, stage-format
+msgid "{name}, {n} need you. Open the Stage"
+msgid_plural "{name}, {n} need you. Open the Stage"
+msgstr[0] "{name}, {n} vos espèra. Dobrir lo Stage"
+msgstr[1] "{name}, {n} vos espèran. Dobrir lo Stage"
+
+#: extension/chip.js:144
+#, stage-format
+msgid "{name}. Open the Stage"
+msgstr "{name}. Dobrir lo Stage"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "send"
+msgstr "mandar"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "Shift"
+msgstr "Maj"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "new line"
+msgstr "linha novèla"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40 extension/lib/tools.js:114
+msgid "Esc"
+msgstr "Escap"
+
+#. the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+#: extension/composer/composer.js:40
+msgid "back out"
+msgstr "tornar en arrièr"
+
+#. the key hints under Mantiq's panel: drag or scroll (with the mouse) moves the panel's words
+#: extension/composer/composer.js:42
+msgid "drag"
+msgstr "lisar"
+
+#. the key hints under Mantiq's panel: drag or scroll (with the mouse) moves the panel's words
+#: extension/composer/composer.js:42
+msgid "scroll"
+msgstr "desfilar"
+
+#. the key hints under Mantiq's panel: drag or scroll (with the mouse) moves the panel's words
+#: extension/composer/composer.js:42
+msgid "move"
+msgstr "desplaçar"
+
+#: extension/composer/composer.js:189 extension/composer/composer.js:369 extension/takeover/items.js:333
+msgid "Attach a picture or file for Mantiq"
+msgstr "Jónher un imatge o un fichièr per Mantiq"
+
+#: extension/composer/composer.js:190 extension/composer/composer.js:371 extension/takeover/items.js:334
+msgid "Talk to Mantiq"
+msgstr "Parlar a Mantiq"
+
+#: extension/composer/composer.js:220
+msgid "Cancel: nothing is sent"
+msgstr "Anullar : res es pas mandat"
+
+#. the button that ends the recording and sends what was heard to Mantiq
+#: extension/composer/composer.js:226
+msgid "Done"
+msgstr "Acabat"
+
+#: extension/composer/composer.js:228
+msgid "Done: send what was heard to Mantiq"
+msgstr "Acabat : mandar a Mantiq çò entendut"
+
+#: extension/composer/composer.js:239
+msgid "Listening…"
+msgstr "Escota…"
+
+#. the button that stops the microphone
+#: extension/composer/composer.js:353 extension/lib/focus.js:139 extension/world/settings-panel.js:479 extension/world/settings-panel.js:550
+msgid "Stop"
+msgstr "Arrestar"
+
+#: extension/composer/composer.js:354
+msgid "Stop listening"
+msgstr "Arrestar d’escotar"
+
+#. the button that sends the words to Mantiq
+#: extension/composer/composer.js:389
+msgid "Send"
+msgstr "Mandar"
+
+#: extension/composer/composer.js:443
+msgid "I did not hear anything. Tap the mic and try again."
+msgstr "Ai pas res entendut. Tocatz lo micro e tornatz ensajar."
+
+#. Mantiq's panel while the microphone is on
+#: extension/composer/composer.js:479
+msgid "Listening"
+msgstr "Escota"
+
+#: extension/composer/composer.js:480
+msgid "Mantiq is writing down what you say"
+msgstr "Mantiq escriu çò que disètz"
+
+#: extension/composer/composer.js:481
+msgid "The Stage is not reached: your words wait here"
+msgstr "Lo Stage es pas jonhable : vòstres mots esperan aicí"
+
+#: extension/composer/composer.js:482
+msgid "Enter sends it to Mantiq"
+msgstr "Entrada o manda a Mantiq"
+
+#: extension/composer/composer.js:482
+msgid "ready · type, or tap the mic"
+msgstr "prèst · picatz, o tocatz lo micro"
+
+#. a heading over the questions asked before (shown in capitals)
+#: extension/composer/composer.js:502 extension/lib/notifications.js:14 extension/lib/topbar.js:89
+msgid "Earlier"
+msgstr "Abans"
+
+#: extension/composer/composer.js:508
+#, stage-format
+msgid "Earlier: {question}"
+msgstr "Abans : {question}"
+
+#: extension/composer/composer.js:686
+msgid "Type anywhere, or tap the mic"
+msgstr "Picatz ont que siá, o tocatz lo micro"
+
+#. a result's name for screen readers: its group (Apps, Files, …) and its words
+#: extension/composer/composer.js:901
+#, stage-format
+msgid "{group}: {label}"
+msgstr "{group} : {label}"
+
+#: extension/composer/composer.js:989 extension/world/settings-panel.js:1572
+#, stage-format
+msgid "Remove {name}"
+msgstr "Suprimir {name}"
+
+#: extension/composer/composer.js:996
+msgid "Say something about it, or press Enter to send"
+msgstr "Disètz-ne quicòm, o quichatz Entrada per mandar"
+
+#. a message on screen: {value} (a calculator's answer) is on the clipboard
+#: extension/composer/composer.js:1096
+#, stage-format
+msgid "Copied {value}"
+msgstr "{value} copiat"
+
+#: extension/composer/composer.js:1103
+msgid "Your question is copied: paste it in the Stage"
+msgstr "Vòstra question es copiada : pegatz-la dins lo Stage"
+
+#: extension/composer/composer.js:1173 extension/takeover/items.js:326 extension/takeover/items.js:343
+msgid "Ask Mantiq, or search apps and files"
+msgstr "Demandar a Mantiq, o cercar aplicacions e fichièrs"
+
+#: extension/composer/composer.js:1173 extension/takeover/items.js:343
+msgid "Search apps and files"
+msgstr "Cercar aplicacions e fichièrs"
+
+#. the hint in the search field; typing ? shows the help
+#: extension/composer/composer.js:1178
+msgid "Search apps, files, settings, or ask Mantiq  ( ? for help )"
+msgstr "Cercar aplicacions, fichièrs, paramètres, o demandar a Mantiq  ( ? per d’ajuda )"
+
+#. the hint in the search field; typing ? shows the help
+#: extension/composer/composer.js:1178
+msgid "Search apps, files and settings  ( ? for help )"
+msgstr "Cercar aplicacions, fichièrs e paramètres  ( ? per d’ajuda )"
+
+#. the title of a reminder's notification when the reminder has none of its own
+#: extension/extension.js:110 extension/extension.js:688 extension/lib/stagecards.js:130
+msgid "Reminder"
+msgstr "Rapèl"
+
+#: extension/extension.js:210
+#, stage-format
+msgid "Updating Mantiq · {progress}%"
+msgstr "Mesa a jorn de Mantiq · {progress}%"
+
+#: extension/extension.js:210
+#, stage-format
+msgid "Installing Mantiq · {progress}%"
+msgstr "Installacion de Mantiq · {progress}%"
+
+#: extension/extension.js:584
+msgid "Mantiq did not take that answer. Try again on its page."
+msgstr "Mantiq a pas acceptat aquela responsa. Tornatz ensajar sus sa pagina."
+
+#: extension/extension.js:584 extension/extension.js:593
+msgid "Mantiq's Stage is not reached. Try again in a moment."
+msgstr "Lo Stage de Mantiq es pas jonhable. Tornatz ensajar dins un moment."
+
+#: extension/extension.js:593
+msgid "Mantiq did not take that. Try again on its page."
+msgstr "Mantiq a pas acceptat aquò. Tornatz ensajar sus sa pagina."
+
+#: extension/extension.js:661
+#, stage-format
+msgid "Could not open: {reason}"
+msgstr "Impossible de dobrir : {reason}"
+
+#. stands for a card with no title, in "Removed “the card”"
+#: extension/extension.js:669
+msgid "the card"
+msgstr "la carta"
+
+#: extension/extension.js:672
+#, stage-format
+msgid "Removed “{title}”"
+msgstr "« {title} » suprimida"
+
+#: extension/extension.js:672
+msgid "Undo"
+msgstr "Anullar"
+
+#: extension/extension.js:676 extension/extension.js:843
+msgid "The Stage did not take it. Try again in a moment."
+msgstr "Lo Stage l’a pas acceptat. Tornatz ensajar dins un moment."
+
+#: extension/extension.js:829
+#, stage-format
+msgid "Not sent: Mantiq's Stage is not reached ({reason}). It is tried again by itself."
+msgstr "Pas mandat : lo Stage de Mantiq es pas jonhable ({reason}). Se torna ensajar automaticament."
+
+#: extension/extension.js:829
+msgid "no answer"
+msgstr "cap de responsa"
+
+#: extension/extension.js:884
+msgid "Mantiq answered"
+msgstr "Mantiq a respondut"
+
+#: extension/extension.js:898
+msgid "Listening… press the mic again to send"
+msgstr "Escota… quichatz tornamai lo micro per mandar"
+
+#: extension/extension.js:913
+msgid "I did not hear anything."
+msgstr "Ai pas res entendut."
+
+#. the focus chip's name for screen readers: {mode} is the mode, {n} the notifications held back
+#: extension/focus/focus.js:45
+#, stage-format
+msgid "{mode}: {n} held back. Click to end"
+msgid_plural "{mode}: {n} held back. Click to end"
+msgstr[0] "{mode} : {n} retenguda. Clicatz per acabar"
+msgstr[1] "{mode} : {n} retengudas. Clicatz per acabar"
+
+#: extension/focus/focus.js:46
+#, stage-format
+msgid "{mode}. Click to end"
+msgstr "{mode}. Clicatz per acabar"
+
+#: extension/focus/focus.js:288 extension/focus/privacy.js:31 extension/lib/sound.js:19
+msgid "An app"
+msgstr "Una aplicacion"
+
+#. the name focus modes' notifications come from
+#: extension/focus/focus.js:295
+msgid "Focus"
+msgstr "Concentracion"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/focus/privacy.js:76 extension/world/settings-panel.js:162 extension/world/settings-panel.js:1660
+msgid "Privacy"
+msgstr "Confidencialitat"
+
+#. the privacy lights' name for screen readers: {uses} is "Microphone, Firefox; Camera, In use"
+#: extension/focus/privacy.js:96
+#, stage-format
+msgid "In use: {uses}"
+msgstr "En utilizacion : {uses}"
+
+#: extension/focus/privacy.js:119
+msgid "In use now"
+msgstr "En utilizacion ara"
+
+#. a Stop button in Now's Happening now, read out: {action} (Stop) and {what} (Camera in use)
+#: extension/focus/privacy.js:133 extension/now/inuse.js:64
+#, stage-format
+msgid "{action}: {what}"
+msgstr "{action} : {what}"
+
+#: extension/focus/privacy.js:141
+msgid "Close the app to stop"
+msgstr "Tampatz l’aplicacion per arrestar"
+
+#. the mode selector's name for no focus mode (banners as usual)
+#: extension/focus/row.js:16 extension/focus/row.js:29 extension/now/now.js:192
+msgid "Normal"
+msgstr "Normal"
+
+#: extension/focus/row.js:40
+msgid "Choose a mode"
+msgstr "Causir un mòde"
+
+#: extension/focus/row.js:52
+#, stage-format
+msgid "Mode: {mode}. {detail}"
+msgstr "Mòde : {mode}. {detail}"
+
+#: extension/focus/row.js:68
+#, stage-format
+msgid "Current mode: {mode}. Choose a mode"
+msgstr "Mòde actual : {mode}. Causir un mòde"
+
+#: extension/lib/accent.js:11
+msgid "Amber"
+msgstr "Ambre"
+
+#: extension/lib/accent.js:12
+msgid "Blue"
+msgstr "Blau"
+
+#: extension/lib/accent.js:13
+msgid "Green"
+msgstr "Verd"
+
+#: extension/lib/accent.js:14
+msgid "Violet"
+msgstr "Violet"
+
+#: extension/lib/accent.js:15
+msgid "Pink"
+msgstr "Ròse"
+
+#: extension/lib/accent.js:16
+msgid "Teal"
+msgstr "Turquesa"
+
+#. groups of apps in Applications: apps for work (office, development), and pictures, sound and video
+#: extension/lib/app-library.js:8 extension/lib/focus.js:20 extension/now/now.js:192
+msgid "Work"
+msgstr "Trabalh"
+
+#. groups of apps in Applications: apps for work (office, development), and pictures, sound and video
+#: extension/lib/app-library.js:8
+msgid "Media"
+msgstr "Mèdias"
+
+#: extension/lib/app-library.js:16 extension/lib/tools.js:138
+msgid "All apps"
+msgstr "Totas las aplicacions"
+
+#. a group in Applications: the apps pinned to the bar
+#: extension/lib/app-library.js:18 extension/lib/app-library.js:41
+msgid "Pinned"
+msgstr "Penjadas"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "For now"
+msgstr "Per ara"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "Most used this week"
+msgstr "Mai utilizadas aquesta setmana"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "New today"
+msgstr "Novèlas uèi"
+
+#. groups in Applications: apps usually opened at this hour, the most opened this week, apps installed today, apps not opened for 60 days
+#: extension/lib/app-library.js:30
+msgid "Quiet"
+msgstr "Calmas"
+
+#. in Applications, the heading over the apps that are not pinned
+#: extension/lib/app-library.js:44
+msgid "More apps"
+msgstr "Mai d’aplicacions"
+
+#. the name of an app's place in the world when neither the app nor its window has a name
+#: extension/lib/appplaces.js:14 extension/windows/application-places.js:35 extension/world/world.js:715
+msgid "Application"
+msgstr "Aplicacion"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Development"
+msgstr "Desvolopament"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Internet"
+msgstr "Internet"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Trading"
+msgstr "Borsa"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Office"
+msgstr "Burèu"
+
+#. the groups apps are sorted into in Applications (their categories)
+#: extension/lib/apps.js:22
+msgid "Graphics"
+msgstr "Grafisme"
+
+#: extension/lib/apps.js:23
+msgid "Sound & Video"
+msgstr "Son e vidèo"
+
+#: extension/lib/apps.js:23
+msgid "Games"
+msgstr "Jòcs"
+
+#: extension/lib/apps.js:23
+msgid "Education"
+msgstr "Educacion"
+
+#: extension/lib/apps.js:23
+msgid "Utilities"
+msgstr "Utilitaris"
+
+#. a place in the world for this computer (its system monitor card); the card's title
+#: extension/lib/apps.js:23 extension/lib/focus.js:114 extension/lib/tools.js:138 extension/lib/tools.js:139 extension/lib/tools.js:140 extension/lib/tools.js:141 extension/lib/tools.js:142 extension/lib/tools.js:143 extension/world/world.js:749
+msgid "System"
+msgstr "Sistèma"
+
+#: extension/lib/apps.js:23
+msgid "Other"
+msgstr "Autres"
+
+#: extension/lib/apps.js:202
+msgid "Opened lately"
+msgstr "Dobèrtas fa pauc"
+
+#: extension/lib/apps.js:203
+msgid "Not opened yet"
+msgstr "Pas encara dobèrtas"
+
+#. how the apps in Applications are sorted: by name (A to Z), by kind, by when they were last opened
+#: extension/lib/apps.js:208
+msgid "A–Z"
+msgstr "A–Z"
+
+#. how the apps in Applications are sorted: by name (A to Z), by kind, by when they were last opened
+#: extension/lib/apps.js:208
+msgid "By kind"
+msgstr "Per tipe"
+
+#. how the apps in Applications are sorted: by name (A to Z), by kind, by when they were last opened
+#: extension/lib/apps.js:208 extension/tools/tools.js:187
+msgid "Recent"
+msgstr "Recentas"
+
+#. when an app was last opened ("last opened today 14:05"); {time} is the time of day
+#: extension/lib/apps.js:235
+#, stage-format
+msgid "today {time}"
+msgstr "uèi {time}"
+
+#. when an app was last opened ("last opened yesterday 14:05"); {time} is the time of day
+#: extension/lib/apps.js:237
+#, stage-format
+msgid "yesterday {time}"
+msgstr "ièr {time}"
+
+#. when an app was last opened ("last opened Monday 14:05"); {weekday} is a day's name
+#: extension/lib/apps.js:239
+#, stage-format
+msgid "{weekday} {time}"
+msgstr "{weekday} {time}"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat night")
+#: extension/lib/apps.js:249
+#, stage-format
+msgid "{day} night"
+msgstr "{day} nuèch"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat morning")
+#: extension/lib/apps.js:251
+#, stage-format
+msgid "{day} morning"
+msgstr "{day} matin"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat afternoon")
+#: extension/lib/apps.js:253
+#, stage-format
+msgid "{day} afternoon"
+msgstr "{day} tantòst"
+
+#. For now's caption in Applications: a short day name and a part of the day ("Sat evening")
+#: extension/lib/apps.js:255
+#, stage-format
+msgid "{day} evening"
+msgstr "{day} ser"
+
+#. the card on Home with what happened while the user was away (the items come from Mantiq)
+#: extension/lib/away.js:30
+msgid "While you were away"
+msgstr "Pendent vòstra abséncia"
+
+#: extension/lib/away.js:31
+#, stage-format
+msgid "{n} thing happened"
+msgid_plural "{n} things happened"
+msgstr[0] "{n} causa s’es passada"
+msgstr[1] "{n} causas se son passadas"
+
+#. the button on the "While you were away" card: the user has seen it
+#: extension/lib/away.js:35
+msgid "Got it"
+msgstr "Comprés"
+
+#. on a notification banner's top line: it came just now
+#: extension/lib/banner.js:58 extension/lib/stage.js:133
+msgid "now"
+msgstr "ara"
+
+#. on a notification banner's top line: it came {n} minutes ago (short)
+#: extension/lib/banner.js:60 extension/lib/focus.js:86 extension/lib/stage.js:135
+#, stage-format
+msgid "{n} min"
+msgid_plural "{n} min"
+msgstr[0] "{n} min"
+msgstr[1] "{n} min"
+
+#. a time on the 12-hour clock (GNOME's clock set to AM/PM), {time} is like 9:30
+#: extension/lib/bar.js:46 extension/lib/now.js:15
+#, stage-format
+msgid "{time} AM"
+msgstr "{time} AM"
+
+#. a time on the 12-hour clock (GNOME's clock set to AM/PM), {time} is like 9:30
+#: extension/lib/bar.js:46 extension/lib/now.js:15
+#, stage-format
+msgid "{time} PM"
+msgstr "{time} PM"
+
+#. the Notifications panel's sections
+#: extension/lib/calendar.js:58 extension/lib/notifications.js:14 extension/lib/settings.js:10 extension/lib/topbar.js:85 extension/lib/topbar.js:97 extension/world/world.js:733
+msgid "Today"
+msgstr "Uèi"
+
+#: extension/lib/calendar.js:59
+msgid "Tomorrow"
+msgstr "Deman"
+
+#. in the calendar's list of a day's events, instead of a time
+#: extension/lib/calendar.js:76
+msgid "All day"
+msgstr "Tota la jornada"
+
+#. an event that began on an earlier day and ends at {time} (a time like 10:00)
+#: extension/lib/calendar.js:78
+#, stage-format
+msgid "until {time}"
+msgstr "fins a {time}"
+
+#. an event that begins at {time} (a time like 22:00) and ends on a later day
+#: extension/lib/calendar.js:80
+#, stage-format
+msgid "from {time}"
+msgstr "a partir de {time}"
+
+#. an event's start and end times, like 09:30 – 10:00
+#: extension/lib/calendar.js:83
+#, stage-format
+msgid "{start} – {end}"
+msgstr "{start} – {end}"
+
+#: extension/lib/calendar.js:84
+msgid "Untitled event"
+msgstr "Eveniment sens títol"
+
+#: extension/lib/cardtools.js:18 extension/lib/cardtools.js:59
+msgid "Open Gmail"
+msgstr "Dobrir Gmail"
+
+#: extension/lib/cardtools.js:19
+msgid "Open GitHub"
+msgstr "Dobrir GitHub"
+
+#: extension/lib/cardtools.js:20
+msgid "Open YouTube"
+msgstr "Dobrir YouTube"
+
+#: extension/lib/cardtools.js:21 extension/now/calendar.js:109
+msgid "Open Calendar"
+msgstr "Dobrir Calendièr"
+
+#. a card's button that opens a web site; {site} is its address, e.g. bbc.co.uk
+#: extension/lib/cardtools.js:25
+#, stage-format
+msgid "Open {site}"
+msgstr "Dobrir {site}"
+
+#: extension/lib/cardtools.js:52
+msgid "Open link"
+msgstr "Dobrir lo ligam"
+
+#. a card's button that opens the mail app
+#: extension/lib/cardtools.js:62
+msgid "Open mail"
+msgstr "Dobrir lo corrièl"
+
+#. a notification card's buttons: open it, or let it go
+#: extension/lib/cardtools.js:74 extension/world/world.js:1128
+msgid "Dismiss"
+msgstr "Ignorar"
+
+#. a card's buttons: Less folds its details back; Ask asks Mantiq about the card
+#: extension/lib/cardtools.js:76 extension/lib/cardtools.js:78 extension/now/now.js:234 extension/world/world.js:1126
+msgid "Less"
+msgstr "Mens"
+
+#. a card's buttons: Less folds its details back; Ask asks Mantiq about the card
+#: extension/lib/cardtools.js:76 extension/lib/cardtools.js:78
+msgid "Ask"
+msgstr "Demandar"
+
+#. a card's buttons: Details opens its full content, Less folds it back; Ask asks Mantiq about it
+#: extension/lib/cardtools.js:78
+msgid "Details"
+msgstr "Detalhs"
+
+#. a card's button: the card leaves the Stage (Undo brings it back)
+#: extension/lib/cardtools.js:82 extension/world/settings-panel.js:1515
+msgid "Remove"
+msgstr "Suprimir"
+
+#. quick actions in the composer (Stage OS's search); short, as a menu item
+#: extension/lib/composer.js:139 extension/lib/tools.js:139
+msgid "Lock the screen"
+msgstr "Verrolhar l’ecran"
+
+#: extension/lib/composer.js:140
+msgid "Suspend"
+msgstr "Metre en velha"
+
+#: extension/lib/composer.js:141
+msgid "Restart…"
+msgstr "Reaviar…"
+
+#: extension/lib/composer.js:142
+msgid "Power off…"
+msgstr "Atudar…"
+
+#: extension/lib/composer.js:143
+msgid "Log out…"
+msgstr "Se desconnectar…"
+
+#: extension/lib/composer.js:144
+msgid "Turn off dark style"
+msgstr "Desactivar l’estil escur"
+
+#: extension/lib/composer.js:144
+msgid "Turn on dark style"
+msgstr "Activar l’estil escur"
+
+#: extension/lib/composer.js:145
+msgid "Turn off Wi-Fi"
+msgstr "Desactivar lo Wi-Fi"
+
+#: extension/lib/composer.js:145
+msgid "Turn on Wi-Fi"
+msgstr "Activar lo Wi-Fi"
+
+#: extension/lib/composer.js:146
+msgid "Turn off Do Not Disturb"
+msgstr "Desactivar Non destorbar"
+
+#: extension/lib/composer.js:146
+msgid "Turn on Do Not Disturb"
+msgstr "Activar Non destorbar"
+
+#: extension/lib/composer.js:148
+msgid "Turn off night light"
+msgstr "Desactivar l’esclairatge nocturn"
+
+#: extension/lib/composer.js:148
+msgid "Turn on night light"
+msgstr "Activar l’esclairatge nocturn"
+
+#: extension/lib/composer.js:149 extension/lib/composer.js:196
+msgid "Take a screenshot"
+msgstr "Prendre una captura d’ecran"
+
+#. a quick action: opens Now (Stage OS's panel of notifications, calendar and controls)
+#: extension/lib/composer.js:151
+msgid "Open Now"
+msgstr "Dobrir Ara"
+
+#. a quick action: shows the world (Stage OS's zoomable view of everything)
+#: extension/lib/composer.js:153
+msgid "Show the world"
+msgstr "Mostrar lo mond"
+
+#: extension/lib/composer.js:154
+msgid "Show all apps"
+msgstr "Mostrar totas las aplicacions"
+
+#. quick actions that turn on a focus mode
+#: extension/lib/composer.js:157
+msgid "Focus: Work"
+msgstr "Concentracion : Trabalh"
+
+#: extension/lib/composer.js:158
+msgid "Focus: Sleep"
+msgstr "Concentracion : Sòm"
+
+#: extension/lib/composer.js:159
+msgid "Focus: Meeting (1 hour)"
+msgstr "Concentracion : Reünion (1 ora)"
+
+#: extension/lib/composer.js:160
+msgid "Focus: Presenting"
+msgstr "Concentracion : Presentacion"
+
+#: extension/lib/composer.js:161
+msgid "Mode: Travel (power saver)"
+msgstr "Mòde : Viatge (estalvi d’energia)"
+
+#: extension/lib/composer.js:162
+msgid "Focus: Prayer (20 min)"
+msgstr "Concentracion : Pregària (20 min)"
+
+#. a quick action that ends the focus mode; {focus} is its name (Work, Sleep, …) or the word "focus"
+#: extension/lib/composer.js:164
+#, stage-format
+msgid "End {focus}"
+msgstr "Acabar {focus}"
+
+#. a quick action that ends the focus mode; {focus} is its name (Work, Sleep, …) or the word "focus"
+#: extension/lib/composer.js:164
+msgid "focus"
+msgstr "la concentracion"
+
+#: extension/lib/composer.js:166 extension/lib/settings.js:27 extension/lib/tools.js:117
+msgid "Clipboard history"
+msgstr "Istoric del quichapapièrs"
+
+#: extension/lib/composer.js:167 extension/lib/tools.js:118 extension/tools/tools.js:260
+msgid "Emoji"
+msgstr "Emoji"
+
+#: extension/lib/composer.js:168
+msgid "Keys: every shortcut"
+msgstr "Tòcas : totes los acorchis"
+
+#: extension/lib/composer.js:170
+msgid "Attach the last screenshot (for Mantiq)"
+msgstr "Jónher la darrièra captura d’ecran (per Mantiq)"
+
+#. the composer's help (typing ? shows it): what each example does
+#: extension/lib/composer.js:189
+msgid "Open an app by a few of its letters"
+msgstr "Dobrir una aplicacion amb qualques letras de son nom"
+
+#: extension/lib/composer.js:190
+msgid "Files, settings and open windows by name"
+msgstr "Fichièrs, paramètres e fenèstras dobèrtas per nom"
+
+#: extension/lib/composer.js:191
+msgid "Light or dark style"
+msgstr "Estil clar o escur"
+
+#: extension/lib/composer.js:192
+msgid "Wi-Fi, night light, Do Not Disturb"
+msgstr "Wi-Fi, esclairatge nocturn, Non destorbar"
+
+#: extension/lib/composer.js:193
+msgid "A calculator (Enter copies the answer)"
+msgstr "Una calculatritz (Entrada còpia la responsa)"
+
+#: extension/lib/composer.js:194
+msgid "Unit conversion"
+msgstr "Conversion d’unitats"
+
+#: extension/lib/composer.js:195
+msgid "Lock, suspend, restart, power off (restart and power off ask first)"
+msgstr "Verrolhar, metre en velha, reaviar, atudar (reaviar e atudar demandan d’en primièr)"
+
+#: extension/lib/composer.js:197
+msgid "Keep where every window is, by name; type the name to bring it back"
+msgstr "Gardar la plaça de cada fenèstra jos un nom ; picatz lo nom per la restablir"
+
+#. headings of the composer's (Stage OS's search) groups of results
+#: extension/lib/composer.js:212
+msgid "Calculator"
+msgstr "Calculatritz"
+
+#. headings of the composer's (Stage OS's search) groups of results
+#: extension/lib/composer.js:212
+msgid "Top hit"
+msgstr "Melhor resultat"
+
+#. headings of the composer's (Stage OS's search) groups of results
+#: extension/lib/composer.js:212 extension/lib/tools.js:121 extension/lib/tools.js:122 extension/lib/tools.js:123 extension/lib/tools.js:124 extension/lib/tools.js:125 extension/lib/tools.js:126 extension/lib/tools.js:128 extension/lib/tools.js:129 extension/lib/tools.js:130 extension/lib/tools.js:131 extension/lib/tools.js:132 extension/world/world.js:666
+msgid "Windows"
+msgstr "Fenèstras"
+
+#. headings of the composer's groups of results: files, GNOME Settings, quick actions, the web, help
+#: extension/lib/composer.js:214
+msgid "Actions"
+msgstr "Accions"
+
+#. headings of the composer's groups of results: files, GNOME Settings, quick actions, the web, help
+#: extension/lib/composer.js:214
+msgid "Web"
+msgstr "Web"
+
+#. headings of the composer's groups of results: files, GNOME Settings, quick actions, the web, help
+#: extension/lib/composer.js:214
+msgid "Help"
+msgstr "Ajuda"
+
+#. under a calculator's answer in the composer; {sum} is what was typed
+#: extension/lib/composer.js:239 extension/lib/composer.js:244
+#, stage-format
+msgid "{sum} · Enter copies it"
+msgstr "{sum} · Entrada o còpia"
+
+#. under an app's name in the composer's results
+#: extension/lib/composer.js:256 extension/lib/notifications.js:54 extension/now/notifications.js:186
+msgid "App"
+msgstr "Aplicacion"
+
+#. under a window's title in the composer's results; {app} is the app's name
+#: extension/lib/composer.js:259
+#, stage-format
+msgid "{app} · open window"
+msgstr "{app} · fenèstra dobèrta"
+
+#. under a window's title in the composer's results; {app} is the app's name
+#: extension/lib/composer.js:259
+msgid "Open window"
+msgstr "Fenèstra dobèrta"
+
+#. under a quick action in the composer's results
+#: extension/lib/composer.js:270
+msgid "Action"
+msgstr "Accion"
+
+#. a composer row: keeps where every window is, under the name the user typed ({name})
+#: extension/lib/composer.js:277
+#, stage-format
+msgid "Save these windows as “{name}”"
+msgstr "Enregistrar aquestas fenèstras jol nom « {name} »"
+
+#: extension/lib/composer.js:278
+msgid "Named view · replaces the one kept before"
+msgstr "Vista nomenada · remplaça la gardada abans"
+
+#: extension/lib/composer.js:278
+msgid "Named view · where every window is now"
+msgstr "Vista nomenada · ont es cada fenèstra ara"
+
+#: extension/lib/composer.js:281
+#, stage-format
+msgid "Forget the view “{name}”"
+msgstr "Oblidar la vista « {name} »"
+
+#: extension/lib/composer.js:282
+msgid "Named view · the windows stay where they are"
+msgstr "Vista nomenada · las fenèstras demòran ont son"
+
+#: extension/lib/composer.js:284
+#, stage-format
+msgid "Bring back “{name}”"
+msgstr "Restablir « {name} »"
+
+#: extension/lib/composer.js:285
+#, stage-format
+msgid "Named view · {n} window"
+msgid_plural "Named view · {n} windows"
+msgstr[0] "Vista nomenada · {n} fenèstra"
+msgstr[1] "Vista nomenada · {n} fenèstras"
+
+#: extension/lib/composer.js:289
+#, stage-format
+msgid "Search the web for “{words}”"
+msgstr "Cercar « {words} » sul web"
+
+#: extension/lib/composer.js:290
+msgid "Opens your browser · nothing is sent before you choose this"
+msgstr "Dobrís vòstre navegador · res es pas mandat abans que causigatz aquò"
+
+#. the composer's row that sends the typed words ({words}) to Mantiq
+#: extension/lib/composer.js:293
+#, stage-format
+msgid "Ask Mantiq: {words}"
+msgstr "Demandar a Mantiq : {words}"
+
+#: extension/lib/composer.js:294
+msgid "Mantiq answers here, in the world"
+msgstr "Mantiq respond aicí, dins lo mond"
+
+#: extension/lib/decisions.js:27
+msgid "Open on the Stage"
+msgstr "Dobrir sul Stage"
+
+#: extension/lib/decisions.js:33 extension/lib/stagecards.js:224
+msgid "Install"
+msgstr "Installar"
+
+#: extension/lib/decisions.js:33 extension/lib/decisions.js:45 extension/lib/stagecards.js:224
+msgid "Approve"
+msgstr "Aprovar"
+
+#: extension/lib/decisions.js:38
+msgid "I have a question"
+msgstr "Ai una question"
+
+#. a decision's button: Mantiq explains the decision before the user decides
+#: extension/lib/decisions.js:42
+msgid "Read why"
+msgstr "Legir perqué"
+
+#. a decision's button: Mantiq explains the decision before the user decides
+#: extension/lib/decisions.js:42
+msgid "Explain"
+msgstr "Explicar"
+
+#: extension/lib/decisions.js:44
+msgid "See the plan"
+msgstr "Veire lo plan"
+
+#: extension/lib/decisions.js:47
+msgid "Explain more"
+msgstr "Explicar mai"
+
+#. the steps of a decision, in a row on its card: Explanation, Plan, Decide (step 1)
+#: extension/lib/decisions.js:50
+msgid "Mantiq is explaining"
+msgstr "Mantiq explica"
+
+#. the steps of a decision, in a row on its card: Explanation, Plan, Decide (step 1)
+#: extension/lib/decisions.js:50
+msgid "Explanation"
+msgstr "Explicacion"
+
+#. a decision's step 2, the plan (a noun)
+#: extension/lib/decisions.js:52
+msgid "Plan"
+msgstr "Plan"
+
+#. a decision's step 3, where the user decides (a verb)
+#: extension/lib/decisions.js:54
+msgid "Decide"
+msgstr "Decidir"
+
+#. a focus mode: none is on (banners show as usual)
+#: extension/lib/focus.js:17 extension/world/settings-panel.js:1217 extension/world/settings-panel.js:1290 extension/world/settings-panel.js:1355
+msgid "Off"
+msgstr "Desactivat"
+
+#. a focus mode: none is on (banners show as usual)
+#: extension/lib/focus.js:17
+msgid "Banners show as usual"
+msgstr "Las bandièras s’afichan coma de costuma"
+
+#. GNOME's Do Not Disturb (its own name for it)
+#: extension/lib/focus.js:18 extension/now/notifications.js:101
+msgid "Do Not Disturb"
+msgstr "Non destorbar"
+
+#: extension/lib/focus.js:18
+msgid "No banners; critical ones still come through"
+msgstr "Cap de bandièra ; las criticas passan totjorn"
+
+#. a focus mode's name: working (only the work apps' banners come through)
+#: extension/lib/focus.js:20
+msgid "Only the apps on the work list"
+msgstr "Sonque las aplicacions de la lista de trabalh"
+
+#. a focus mode's name: in a meeting
+#: extension/lib/focus.js:22 extension/now/now.js:192
+msgid "Meeting"
+msgstr "Reünion"
+
+#. a focus mode's name: in a meeting
+#: extension/lib/focus.js:22
+msgid "No banners for an hour; microphone and sound on, sound at 50 %"
+msgstr "Cap de bandièra pendent una ora ; micro e son activats, son a 50 %"
+
+#. a focus mode's name: showing the screen to others
+#: extension/lib/focus.js:25 extension/now/now.js:192
+msgid "Presenting"
+msgstr "Presentacion"
+
+#. a focus mode's name: showing the screen to others
+#: extension/lib/focus.js:25
+msgid "Nothing pops up; the screen stays on, full bright, night light off"
+msgstr "Res s’aficha pas ; l’ecran demòra alucat, a plena luminositat, esclairatge nocturn atudat"
+
+#. a focus mode's name: travelling (saves battery)
+#: extension/lib/focus.js:28 extension/now/now.js:193
+msgid "Travel"
+msgstr "Viatge"
+
+#. a focus mode's name: travelling (saves battery)
+#: extension/lib/focus.js:28
+msgid "Saves battery: Power Saver, dimmer, Bluetooth off; banners as usual"
+msgstr "Estalvia la batariá : estalvi d’energia, ecran mai escur, Bluetooth atudat ; bandièras coma de costuma"
+
+#. a focus mode's name: sleeping (nothing comes through)
+#: extension/lib/focus.js:31 extension/now/now.js:193
+msgid "Sleep"
+msgstr "Sòm"
+
+#. a focus mode's name: sleeping (nothing comes through)
+#: extension/lib/focus.js:31
+msgid "Nothing until you end it; dark, warm, quiet"
+msgstr "Res fins que l’acabetz ; escur, caud, calme"
+
+#. a focus mode's name: praying (20 minutes without notifications)
+#: extension/lib/focus.js:34 extension/now/now.js:193
+msgid "Prayer"
+msgstr "Pregària"
+
+#. a focus mode's name: praying (20 minutes without notifications)
+#: extension/lib/focus.js:34
+msgid "Nothing for 20 minutes, then it ends by itself"
+msgstr "Res pendent 20 minutas, puèi s’acaba tot sol"
+
+#. who sent notifications during a focus mode: {apps} are up to three app names, {n} how many more
+#: extension/lib/focus.js:100
+#, stage-format
+msgid "{apps} and {n} more"
+msgid_plural "{apps} and {n} more"
+msgstr[0] "{apps} e {n} de mai"
+msgstr[1] "{apps} e {n} de mai"
+
+#. a notification when a focus mode ends: {mode} is the mode's name, {n} how many notifications came
+#: extension/lib/focus.js:102
+#, stage-format
+msgid "While you were in {mode}: {n}"
+msgstr "Pendent que èretz en mòde {mode} : {n}"
+
+#. a notification when a focus mode ends: {mode} is the mode's name, {n} how many notifications came
+#: extension/lib/focus.js:102 extension/lib/gestures.js:20 extension/lib/settings.js:26 extension/now/notifications.js:41 extension/now/notifications.js:44 extension/now/notifications.js:73 extension/now/notifications.js:80 extension/now/notifications.js:94
+msgid "Notifications"
+msgstr "Notificacions"
+
+#. a critical notification shown as a card in Needs you: its title when it has none, and the line above it ("Critical · Battery"); {app} is who sent it, System when nobody is named
+#: extension/lib/focus.js:113
+msgid "Critical"
+msgstr "Critic"
+
+#: extension/lib/focus.js:114
+#, stage-format
+msgid "Critical · {app}"
+msgstr "Critic · {app}"
+
+#: extension/lib/focus.js:115
+msgid "Open the notification"
+msgstr "Dobrir la notificacion"
+
+#. a privacy light's list: the microphone, camera or location is in use, by an app not named
+#: extension/lib/focus.js:129 extension/now/inuse.js:58
+msgid "In use"
+msgstr "En utilizacion"
+
+#. a privacy light's button: mute the microphone (a verb)
+#: extension/lib/focus.js:132 extension/lib/usual.js:19
+msgid "Microphone"
+msgstr "Microfòn"
+
+#. a privacy light's button: mute the microphone (a verb)
+#: extension/lib/focus.js:132
+msgid "Mute"
+msgstr "Copar lo son"
+
+#: extension/lib/focus.js:133
+msgid "Camera"
+msgstr "Camèra"
+
+#. a privacy light's button: turn location services off
+#: extension/lib/focus.js:135
+msgid "Location"
+msgstr "Localizacion"
+
+#. a privacy light's button: turn location services off
+#: extension/lib/focus.js:135
+msgid "Turn off"
+msgstr "Desactivar"
+
+#: extension/lib/focus.js:136 extension/lib/tools.js:141
+msgid "Screen recording"
+msgstr "Enregistrament d’ecran"
+
+#: extension/lib/focus.js:136
+msgid "Screen sharing"
+msgstr "Partiment d’ecran"
+
+#: extension/lib/focus.js:137 extension/now/inuse.js:53
+msgid "Recording the screen"
+msgstr "Enregistrament de l’ecran en cors"
+
+#: extension/lib/focus.js:137 extension/now/inuse.js:53
+msgid "Sharing the screen"
+msgstr "Partiment de l’ecran en cors"
+
+#. Settings: which way three fingers swipe on the touchpad
+#: extension/lib/gestures.js:11
+msgid "Left to right"
+msgstr "D’esquèrra a drecha"
+
+#: extension/lib/gestures.js:12
+msgid "Right to left"
+msgstr "De drecha a esquèrra"
+
+#: extension/lib/gestures.js:13
+msgid "Bottom to top"
+msgstr "De bas en naut"
+
+#: extension/lib/gestures.js:14
+msgid "Top to bottom"
+msgstr "De naut en bas"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Previous app"
+msgstr "Aplicacion precedenta"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Next app"
+msgstr "Aplicacion seguenta"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Show the Stage"
+msgstr "Mostrar lo Stage"
+
+#. Settings: what a three-finger swipe does
+#: extension/lib/gestures.js:18
+msgid "Back to the app"
+msgstr "Tornar a l’aplicacion"
+
+#. Settings: what a three-finger swipe does: open Applications, Now (Stage OS's panel), the notifications, or nothing
+#: extension/lib/gestures.js:20 extension/lib/topbar.js:52 extension/lib/welcome.js:18 extension/now/now.js:67 extension/now/now.js:111 extension/now/now.js:116 extension/world/topbar.js:236
+msgid "Now"
+msgstr "Ara"
+
+#. Settings: what a three-finger swipe does: open Applications, Now (Stage OS's panel), the notifications, or nothing
+#: extension/lib/gestures.js:20
+msgid "Nothing"
+msgstr "Res"
+
+#: extension/lib/grounds.js:10
+msgid "Stars"
+msgstr "Estelas"
+
+#: extension/lib/grounds.js:10
+msgid "Today's ground; they drift a little with the lens."
+msgstr "Lo fons de uèi ; derivan un pauc amb la lentilha."
+
+#: extension/lib/grounds.js:11
+msgid "Plain"
+msgstr "Unit"
+
+#: extension/lib/grounds.js:11
+msgid "Nothing but the ground colour."
+msgstr "Pas res que la color del fons."
+
+#: extension/lib/grounds.js:12
+msgid "Dot grid"
+msgstr "Grasilha de punts"
+
+#: extension/lib/grounds.js:12
+msgid "A quiet grid, like a cutting mat."
+msgstr "Una grasilha calma, coma un tapís de talh."
+
+#: extension/lib/grounds.js:13
+msgid "Graph paper"
+msgstr "Papièr milimetrat"
+
+#: extension/lib/grounds.js:13
+msgid "Fine lines, a stronger one every fifth."
+msgstr "De linhas finas, una mai fòrta cada cinc."
+
+#: extension/lib/grounds.js:14
+msgid "Dusk"
+msgstr "Entrelutz"
+
+#: extension/lib/grounds.js:14
+msgid "A cool sky fading into the ground."
+msgstr "Un cèl freg que s’esfaça dins lo fons."
+
+#: extension/lib/grounds.js:15
+msgid "Contours"
+msgstr "Corbas de nivèl"
+
+#: extension/lib/grounds.js:15
+msgid "Height lines, as on a map."
+msgstr "De linhas d’altitud, coma sus una mapa."
+
+#: extension/lib/grounds.js:16
+msgid "Horizon"
+msgstr "Orizont"
+
+#: extension/lib/grounds.js:16
+msgid "A soft light under the bar."
+msgstr "Una lutz doça jos la barra."
+
+#: extension/lib/grounds.js:17
+msgid "Your wallpaper"
+msgstr "Vòstre fons d’ecran"
+
+#: extension/lib/grounds.js:17
+msgid "GNOME's picture, blurred and dimmed."
+msgstr "L’imatge de GNOME, flotat e escurzit."
+
+#: extension/lib/grounds.js:19
+msgid "Aurora"
+msgstr "Aurora"
+
+#: extension/lib/grounds.js:19
+msgid "Soft glows of indigo, teal and a little warmth."
+msgstr "De lusors doças d’indi, de turquesa e un pauc de calor."
+
+#: extension/lib/grounds.js:20
+msgid "Misty ridges"
+msgstr "Crestas brumosas"
+
+#: extension/lib/grounds.js:20
+msgid "Blue mountains fading into fog, a pale moon."
+msgstr "De montanhas blavas perdudas dins la nèbla, una luna palla."
+
+#: extension/lib/grounds.js:21
+msgid "Northern lights"
+msgstr "Aurora boreala"
+
+#: extension/lib/grounds.js:21
+msgid "Bands of green and violet light over a dark ridge."
+msgstr "De bendas de lutz verda e violeta sus una cresta escura."
+
+#: extension/lib/grounds.js:22
+msgid "Deep ocean"
+msgstr "Ocean prigond"
+
+#: extension/lib/grounds.js:22
+msgid "Teal depth with soft rays from above."
+msgstr "Prigondor turquesa amb de rais doces venent d’en naut."
+
+#: extension/lib/grounds.js:23
+msgid "Night forest"
+msgstr "Bòsc de nuèch"
+
+#: extension/lib/grounds.js:23
+msgid "Rows of pines, mist between them, a moon glow."
+msgstr "De rengadas de pins, de bruma entre elas, una lusor de luna."
+
+#: extension/lib/grounds.js:24
+msgid "Dunes"
+msgstr "Dunas"
+
+#: extension/lib/grounds.js:24
+msgid "Sand curves in layers under the sky."
+msgstr "De corbas de sabla en jaces jos lo cèl."
+
+#: extension/lib/grounds.js:25
+msgid "Moonlit lake"
+msgstr "Lac al clar de luna"
+
+#: extension/lib/grounds.js:25
+msgid "Still water, a low shore, the moon's line on it."
+msgstr "Aiga calma, una riba bassa, la linha de la luna dessús."
+
+#: extension/lib/grounds.js:26
+msgid "Morning mist"
+msgstr "Bruma del matin"
+
+#: extension/lib/grounds.js:26
+msgid "Pale ridges in fog and a low warm sun."
+msgstr "De crestas pallas dins la nèbla e un solelh bas e caud."
+
+#: extension/lib/grounds.js:27
+msgid "Sand"
+msgstr "Sabla"
+
+#: extension/lib/grounds.js:27
+msgid "Soft dune layers in warm beige."
+msgstr "De jaces doces de dunas en beige caud."
+
+#: extension/lib/grounds.js:28
+msgid "Glacier"
+msgstr "Glacièr"
+
+#: extension/lib/grounds.js:28
+msgid "Ice blue peaks and snow."
+msgstr "De cimas blavas de glaç e de nèu."
+
+#. the name shown for another extension's icon when it gives no name at all
+#: extension/lib/indicators.js:17
+msgid "Extension"
+msgstr "Extension"
+
+#: extension/lib/lens.js:14 extension/lib/stagecards.js:139
+msgid "Untitled"
+msgstr "Sens títol"
+
+#. a group of cards in the world (Library, Found for you), by what they are
+#: extension/lib/lens.js:19 extension/lib/lens.js:19
+msgid "Documents"
+msgstr "Documents"
+
+#. a group of cards in the world (Library, Found for you), by what they are
+#: extension/lib/lens.js:19 extension/lib/lens.js:19
+msgid "Pictures"
+msgstr "Imatges"
+
+#. a group of cards in the world (Library, Found for you), by what they are
+#: extension/lib/lens.js:19
+msgid "Videos"
+msgstr "Vidèos"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Notes"
+msgstr "Nòtas"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Tables"
+msgstr "Tablèus"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Comparisons"
+msgstr "Comparasons"
+
+#. groups of cards in the world: notes, tables, comparisons, links between cards
+#: extension/lib/lens.js:21
+msgid "Connections"
+msgstr "Ligams"
+
+#. a group of cards in the world: what fits no other group
+#: extension/lib/lens.js:23
+msgid "Reference"
+msgstr "Referéncia"
+
+#. a card's earlier values, oldest first: 'History: 3 → 5 → 4'
+#: extension/lib/lens.js:34
+#, stage-format
+msgid "History: {values}"
+msgstr "Istoric : {values}"
+
+#. a line between two linked cards on the Map, when the link has no name of its own
+#: extension/lib/lens.js:69
+msgid "linked"
+msgstr "ligadas"
+
+#: extension/lib/lens.js:98
+#, stage-format
+msgid "{n} item"
+msgid_plural "{n} items"
+msgstr[0] "{n} element"
+msgstr[1] "{n} elements"
+
+#: extension/lib/lens.js:136
+msgid "Project"
+msgstr "Projècte"
+
+#: extension/lib/lens.js:137
+#, stage-format
+msgid "{n} related card"
+msgid_plural "{n} related cards"
+msgstr[0] "{n} carta ligada"
+msgstr[1] "{n} cartas ligadas"
+
+#: extension/lib/lens.js:145
+msgid "Product"
+msgstr "Produch"
+
+#: extension/lib/lens.js:146
+#, stage-format
+msgid "Last commit: {when}"
+msgstr "Darrièr commit : {when}"
+
+#: extension/lib/lens.js:153
+msgid "Completed"
+msgstr "Acabat"
+
+#: extension/lib/lens.js:352 extension/lib/settings.js:16 extension/world/settings-panel.js:1229 extension/world/world.js:319
+msgid "Running apps"
+msgstr "Aplicacions en cors"
+
+#. the parts of Mantiq's memory, as the Memory place shows them
+#: extension/lib/lens.js:375
+msgid "Mantiq's mind"
+msgstr "L’esperit de Mantiq"
+
+#. the parts of Mantiq's memory, as the Memory place shows them
+#: extension/lib/lens.js:375
+msgid "Work and projects"
+msgstr "Trabalh e projèctes"
+
+#. the parts of Mantiq's memory: the user's documents, the archive, conversations with Mantiq
+#: extension/lib/lens.js:377
+msgid "Your documents"
+msgstr "Vòstres documents"
+
+#. the parts of Mantiq's memory: the user's documents, the archive, conversations with Mantiq
+#: extension/lib/lens.js:377
+msgid "Archive"
+msgstr "Archius"
+
+#. the parts of Mantiq's memory: the user's documents, the archive, conversations with Mantiq
+#: extension/lib/lens.js:377
+msgid "Conversations"
+msgstr "Conversacions"
+
+#: extension/lib/licence.js:67
+msgid "Mantiq isn't set up on this computer"
+msgstr "Mantiq es pas configurat sus aqueste ordinator"
+
+#: extension/lib/licence.js:68
+msgid "Mantiq isn't set up on this computer."
+msgstr "Mantiq es pas configurat sus aqueste ordinator."
+
+#: extension/lib/licence.js:70
+msgid "Mantiq needs its licence key"
+msgstr "Mantiq a besonh de sa clau de licéncia"
+
+#: extension/lib/licence.js:71
+msgid "Mantiq needs its licence key: enter it in Settings › Licence."
+msgstr "Mantiq a besonh de sa clau de licéncia : sasissètz-la dins Paramètres › Licéncia."
+
+#: extension/lib/licence.js:73
+msgid "Mantiq is newer than this Stage OS · update needed"
+msgstr "Mantiq es mai recent qu’aqueste Stage OS · mesa a jorn necessària"
+
+#: extension/lib/licence.js:74
+msgid "Mantiq is newer than this Stage OS: update Stage OS to answer here."
+msgstr "Mantiq es mai recent qu’aqueste Stage OS : metètz a jorn Stage OS per respondre aicí."
+
+#: extension/lib/mantiq-install.js:46
+msgid "This key is not valid for Mantiq."
+msgstr "Aquesta clau es pas valida per Mantiq."
+
+#: extension/lib/mantiq-install.js:47
+msgid "Mantiq is not ready to download yet. Try again later."
+msgstr "Mantiq es pas encara prèst a telecargar. Tornatz ensajar mai tard."
+
+#: extension/lib/mantiq-install.js:48
+#, stage-format
+msgid "The shop did not answer as expected (HTTP {status}). Try again later."
+msgstr "La botiga a pas respondut coma esperat (HTTP {status}). Tornatz ensajar mai tard."
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113
+msgid "Low"
+msgstr "Bassa"
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113 extension/world/settings-panel.js:1226
+msgid "Medium"
+msgstr "Mejana"
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113
+msgid "High"
+msgstr "Nauta"
+
+#. a notification's importance, on a small badge in the Notifications panel
+#: extension/lib/notifications.js:12 extension/lib/stagecards.js:113
+msgid "Urgent"
+msgstr "Urgent"
+
+#. the Notifications panel's sections
+#: extension/lib/notifications.js:14
+msgid "Needs attention"
+msgstr "Demanda atencion"
+
+#. the Notifications panel's sections
+#: extension/lib/notifications.js:14 extension/lib/topbar.js:85 extension/lib/topbar.js:86 extension/lib/topbar.js:87
+msgid "This week"
+msgstr "Aquesta setmana"
+
+#. the first filter in the Notifications panel: every app's notifications
+#: extension/lib/notifications.js:60
+msgid "All"
+msgstr "Totas"
+
+#. under a row of several notifications from one app folded into one
+#: extension/lib/notifications.js:80
+#, stage-format
+msgid "{app} · {n} more"
+msgid_plural "{app} · {n} more"
+msgstr[0] "{app} · {n} de mai"
+msgstr[1] "{app} · {n} de mai"
+
+#. in Now's week, instead of a time beside an event that lasts the whole day
+#: extension/lib/now.js:114
+msgid "all day"
+msgstr "tota la jornada"
+
+#. a place in the world: windows asking for the user's attention
+#: extension/lib/places.js:107 extension/lib/settings.js:9 extension/lib/stage.js:150 extension/lib/stage.js:152 extension/lib/stagecards.js:130 extension/world/world.js:719 extension/world/world.js:740
+msgid "Needs you"
+msgstr "Vos espèran"
+
+#. a place in the world: windows used in the last hour
+#: extension/lib/places.js:109 extension/lib/settings.js:11 extension/world/world.js:732
+msgid "In motion"
+msgstr "En movement"
+
+#. a place in the world: windows not used for a while
+#: extension/lib/places.js:113
+msgid "Resting"
+msgstr "En repaus"
+
+#: extension/lib/settings-schema.js:87 extension/world/settings-panel.js:809 extension/world/settings-panel.js:1514
+msgid "Save"
+msgstr "Enregistrar"
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/lib/settings-schema.js:160 extension/world/settings-panel.js:1354
+msgid "Subscription"
+msgstr "Abonament"
+
+#: extension/lib/settings-schema.js:160
+msgid "API"
+msgstr "API"
+
+#: extension/lib/settings-schema.js:160
+msgid "Custom API"
+msgstr "API personalizada"
+
+#: extension/lib/settings-schema.js:160
+msgid "This computer"
+msgstr "Aqueste ordinator"
+
+#: extension/lib/settings.js:9
+msgid "Mantiq asks before acting: approvals and questions."
+msgstr "Mantiq demanda abans d’agir : aprovacions e questions."
+
+#: extension/lib/settings.js:10
+msgid "What is due today and what got done."
+msgstr "Çò a far uèi e çò qu’es estat fach."
+
+#: extension/lib/settings.js:11
+msgid "What Mantiq is working on now."
+msgstr "Çò que Mantiq fa ara."
+
+#: extension/lib/settings.js:12 extension/world/world.js:736
+msgid "Projects"
+msgstr "Projèctes"
+
+#: extension/lib/settings.js:12
+msgid "One hub per project and product."
+msgstr "Un centre per cada projècte e produch."
+
+#: extension/lib/settings.js:13 extension/world/world.js:734
+msgid "Found for you"
+msgstr "Trobat per vos"
+
+#: extension/lib/settings.js:13
+msgid "New things from the last day."
+msgstr "Novetats del darrièr jorn."
+
+#: extension/lib/settings.js:14 extension/world/world.js:735
+msgid "Library"
+msgstr "Bibliotèca"
+
+#: extension/lib/settings.js:14
+msgid "Everything kept, by topic."
+msgstr "Tot çò gardat, per subjècte."
+
+#. a place in the world: what Mantiq remembers
+#: extension/lib/settings.js:15 extension/sysmon.js:242 extension/world/world.js:769
+msgid "Memory"
+msgstr "Memòria"
+
+#: extension/lib/settings.js:15
+msgid "The memory map and its search."
+msgstr "La mapa de la memòria e sa recèrca."
+
+#: extension/lib/settings.js:16
+msgid "Your open apps, side by side."
+msgstr "Vòstras aplicacions dobèrtas, costat a costat."
+
+#: extension/lib/settings.js:17
+msgid "Every app, pinned first."
+msgstr "Totas las aplicacions, las penjadas d’en primièr."
+
+#: extension/lib/settings.js:25
+msgid "Media controls"
+msgstr "Contraròtles mèdia"
+
+#: extension/lib/settings.js:25
+msgid "Play, pause and skip in Now."
+msgstr "Lectura, pausa e saut dins Ara."
+
+#: extension/lib/settings.js:26
+msgid "The bell and its panel."
+msgstr "La campana e son panèl."
+
+#: extension/lib/settings.js:27
+msgid "Copied things kept for Super+V."
+msgstr "Las causas copiadas gardadas per Super+V."
+
+#: extension/lib/settings.js:28
+msgid "Magnetic tiling"
+msgstr "Mosaïca magnetica"
+
+#: extension/lib/settings.js:28
+msgid "Drop an app on another to tile them."
+msgstr "Depausatz una aplicacion sus una autra per las metre en mosaïca."
+
+#: extension/lib/settings.js:29
+msgid "Weather"
+msgstr "Meteo"
+
+#: extension/lib/settings.js:29
+msgid "Today and tomorrow on Home."
+msgstr "Uèi e deman sus l’acuèlh."
+
+#: extension/lib/settings.js:30
+msgid "Agenda"
+msgstr "Agenda"
+
+#: extension/lib/settings.js:30
+msgid "Your calendar as a place."
+msgstr "Vòstre calendièr coma un luòc."
+
+#: extension/lib/settings.js:31 extension/sysmon.js:285 extension/world/settings-panel.js:1215
+msgid "System monitor"
+msgstr "Monitor sistèma"
+
+#: extension/lib/settings.js:31
+msgid "CPU, memory and battery."
+msgstr "CPU, memòria e batariá."
+
+#: extension/lib/settings.js:32
+msgid "Watchlist"
+msgstr "Lista de seguiment"
+
+#: extension/lib/settings.js:32
+msgid "Prices you follow, as a place."
+msgstr "Los prèses que seguissètz, coma un luòc."
+
+#. the Mantiq chip in the top bar while Mantiq works
+#: extension/lib/stage.js:109
+msgid "Mantiq · working"
+msgstr "Mantiq · al trabalh"
+
+#. how long ago, on a card: hours (short)
+#: extension/lib/stage.js:138
+#, stage-format
+msgid "{n} h"
+msgid_plural "{n} h"
+msgstr[0] "{n} h"
+msgstr[1] "{n} h"
+
+#. how long ago, on a card: days (short)
+#: extension/lib/stage.js:140
+#, stage-format
+msgid "{n} d"
+msgid_plural "{n} d"
+msgstr[0] "{n} j"
+msgstr[1] "{n} j"
+
+#: extension/lib/stage.js:152
+msgid "Needs you · important"
+msgstr "Vos espèra · important"
+
+#: extension/lib/stage.js:158 extension/lib/stagecards.js:193
+msgid "A decision"
+msgstr "Una decision"
+
+#: extension/lib/stage.js:160
+msgid "Decision"
+msgstr "Decision"
+
+#. a card's state, in small letters on the card (Needs you, working, waiting, done, reference)
+#: extension/lib/stagecards.js:118
+msgctxt "card state"
+msgid "needs you"
+msgstr "vos espèra"
+
+#: extension/lib/stagecards.js:119
+msgctxt "card state"
+msgid "working"
+msgstr "al trabalh"
+
+#: extension/lib/stagecards.js:120
+msgctxt "card state"
+msgid "waiting"
+msgstr "en espèra"
+
+#: extension/lib/stagecards.js:121
+msgctxt "card state"
+msgid "done"
+msgstr "acabat"
+
+#: extension/lib/stagecards.js:122
+msgctxt "card state"
+msgid "reference"
+msgstr "referéncia"
+
+#. the small line above a card's title: a reminder that has rung, or a card that needs the user
+#: extension/lib/stagecards.js:130
+msgid "Card"
+msgstr "Carta"
+
+#. where a card comes from, on the card: the user's own files (Mantiq's memory)
+#: extension/lib/stagecards.js:137
+msgid "your files"
+msgstr "vòstres fichièrs"
+
+#: extension/lib/stagecards.js:195
+msgid "Decision · needs you"
+msgstr "Decision · vos espèra"
+
+#. the system monitor: the free space on the disk; {size} is a number ("20.1"), GB gigabytes
+#: extension/lib/sysmon.js:91
+#, stage-format
+msgid "{size} GB left"
+msgstr "{size} Go liures"
+
+#: extension/lib/tools.js:88
+msgctxt "keyboard label"
+msgid "Ctrl"
+msgstr "Ctrl"
+
+#: extension/lib/tools.js:88
+msgctxt "keyboard label"
+msgid "Super"
+msgstr "Super"
+
+#: extension/lib/tools.js:91
+msgctxt "keyboard label"
+msgid "Shift"
+msgstr "Maj"
+
+#: extension/lib/tools.js:92
+msgctxt "keyboard label"
+msgid "Alt"
+msgstr "Alt"
+
+#: extension/lib/tools.js:96
+msgctxt "keyboard label"
+msgid "Space"
+msgstr "Espaci"
+
+#: extension/lib/tools.js:96
+msgctxt "keyboard label"
+msgid "Enter"
+msgstr "Entrada"
+
+#: extension/lib/tools.js:97
+msgctxt "keyboard label"
+msgid "Esc"
+msgstr "Escap"
+
+#: extension/lib/tools.js:97
+msgctxt "keyboard label"
+msgid "Print"
+msgstr "Imprimir"
+
+#: extension/lib/tools.js:98
+msgctxt "keyboard label"
+msgid "Page Up"
+msgstr "Pagina amont"
+
+#: extension/lib/tools.js:98
+msgctxt "keyboard label"
+msgid "Page Down"
+msgstr "Pagina aval"
+
+#: extension/lib/tools.js:99
+msgctxt "keyboard label"
+msgid "Tab"
+msgstr "Tab"
+
+#: extension/lib/tools.js:100
+msgctxt "keyboard label"
+msgid "Backspace"
+msgstr "Retorn arrièr"
+
+#: extension/lib/tools.js:100
+msgctxt "keyboard label"
+msgid "Delete"
+msgstr "Suprimir"
+
+#: extension/lib/tools.js:101
+msgctxt "keyboard label"
+msgid "Home"
+msgstr "Inici"
+
+#: extension/lib/tools.js:101
+msgctxt "keyboard label"
+msgid "End"
+msgstr "Fin"
+
+#. the keys sheet: what a key does, and the key (Super is the key with the logo on it)
+#: extension/lib/tools.js:111
+msgid "Return to Stage home"
+msgstr "Tornar a l’acuèlh de Stage"
+
+#. the keys sheet: what a key does, and the key (Super is the key with the logo on it)
+#: extension/lib/tools.js:111
+msgid "Super"
+msgstr "Super"
+
+#. the keys sheet: press Super twice
+#: extension/lib/tools.js:113
+msgid "Super, Super"
+msgstr "Super, Super"
+
+#: extension/lib/tools.js:114
+msgid "Back from a card or place; home / whole canvas"
+msgstr "Tornar d’una carta o d’un luòc ; acuèlh / tota la tela"
+
+#: extension/lib/tools.js:115
+msgid "Now: notifications, controls, time"
+msgstr "Ara : notificacions, contraròtles, ora"
+
+#: extension/lib/tools.js:116
+msgid "Search: type in the world, or click the bar's field"
+msgstr "Recèrca : picatz dins lo mond, o clicatz sul camp de la barra"
+
+#: extension/lib/tools.js:116
+msgid "type anything in the world"
+msgstr "picatz çò que volètz dins lo mond"
+
+#: extension/lib/tools.js:119
+msgid "This sheet"
+msgstr "Aquesta fuèlha"
+
+#. the keys sheet: a group of keys for the windows on the screen (not Microsoft Windows)
+#: extension/lib/tools.js:121
+msgid "Window switcher (hold Alt)"
+msgstr "Selector de fenèstras (mantenètz Alt)"
+
+#: extension/lib/tools.js:122
+msgid "Switch apps"
+msgstr "Cambiar d’aplicacion"
+
+#: extension/lib/tools.js:123
+msgid "Snap layouts"
+msgstr "Disposicions"
+
+#: extension/lib/tools.js:124
+msgid "Maximise"
+msgstr "Maximizar"
+
+#: extension/lib/tools.js:125
+msgid "Restore"
+msgstr "Restaurar"
+
+#: extension/lib/tools.js:126
+msgid "Minimise"
+msgstr "Minimizar"
+
+#. the keys sheet: close the window (a verb)
+#: extension/lib/tools.js:128 extension/now/banner.js:85 extension/world/topbar.js:131
+msgid "Close"
+msgstr "Tampar"
+
+#: extension/lib/tools.js:129
+msgid "Full screen"
+msgstr "Ecran complèt"
+
+#: extension/lib/tools.js:130
+msgid "Window menu"
+msgstr "Menú de fenèstra"
+
+#: extension/lib/tools.js:131
+msgid "Left half"
+msgstr "Mitat esquèrra"
+
+#: extension/lib/tools.js:132
+msgid "Right half"
+msgstr "Mitat drecha"
+
+#. the keys sheet: keys used in Stage OS's zoomable world (the tiles, the cards)
+#: extension/lib/tools.js:134 extension/lib/tools.js:135 extension/lib/tools.js:137
+msgid "In the world"
+msgstr "Dins lo mond"
+
+#. the keys sheet: keys used in Stage OS's zoomable world (the tiles, the cards)
+#: extension/lib/tools.js:134
+msgid "Step through tiles"
+msgstr "Percórrer las tegulas"
+
+#. the keys sheet: keys used in Stage OS's zoomable world (the tiles, the cards)
+#: extension/lib/tools.js:134
+msgid "Tab · Shift+Tab · F6"
+msgstr "Tab · Maj+Tab · F6"
+
+#: extension/lib/tools.js:135
+msgid "Move, open"
+msgstr "Desplaçar, dobrir"
+
+#: extension/lib/tools.js:135
+msgid "Arrows · Enter"
+msgstr "Sagetas · Entrada"
+
+#. the keys sheet: + zooms in, − zooms out, 0 goes back home
+#: extension/lib/tools.js:137
+msgid "Zoom"
+msgstr "Zoom"
+
+#. the keys sheet: + zooms in, − zooms out, 0 goes back home
+#: extension/lib/tools.js:137
+msgid "+ · − · 0 for home"
+msgstr "+ · − · 0 per l’acuèlh"
+
+#: extension/lib/tools.js:140
+msgid "Screenshot"
+msgstr "Captura d’ecran"
+
+#: extension/lib/tools.js:142
+msgid "Run a command"
+msgstr "Executar una comanda"
+
+#: extension/lib/tools.js:143
+msgid "Next input source"
+msgstr "Font d’entrada seguenta"
+
+#. the Stage's strip over the world: what Mantiq runs now, or what comes next
+#: extension/lib/topbar.js:52
+msgid "Next"
+msgstr "Seguent"
+
+#. on the Mantiq chip over the world: how many promises Mantiq has open
+#: extension/lib/topbar.js:60
+#, stage-format
+msgid "{n} promise"
+msgid_plural "{n} promises"
+msgstr[0] "{n} promessa"
+msgstr[1] "{n} promessas"
+
+#: extension/lib/topbar.js:86 extension/lib/topbar.js:97
+msgid "Yesterday"
+msgstr "Ièr"
+
+#. the History window's title: the conversations with Mantiq, day by day
+#: extension/lib/topbar.js:94 extension/world/history-panel.js:54 extension/world/history-panel.js:77 extension/world/topbar.js:75
+msgid "History"
+msgstr "Istoric"
+
+#. under History's title: how many messages that day's conversation has
+#: extension/lib/topbar.js:99
+#, stage-format
+msgid "{n} message"
+msgid_plural "{n} messages"
+msgstr[0] "{n} messatge"
+msgstr[1] "{n} messatges"
+
+#. under History's title: how many messages that day's conversation has
+#: extension/lib/topbar.js:99
+msgid "Nothing said"
+msgstr "Res de dich"
+
+#. who said it, over a message in History (You · 12:00; Mantiq · 12:01)
+#: extension/lib/topbar.js:123
+#, stage-format
+msgid "You · {time}"
+msgstr "Vos · {time}"
+
+#. a switch's state in Now's "Not usual" (Wi-Fi off · usually on)
+#: extension/lib/usual.js:11 extension/lib/usual.js:13
+msgctxt "switch"
+msgid "on"
+msgstr "activat"
+
+#. a switch's state in Now's "Not usual" (Wi-Fi off · usually on)
+#: extension/lib/usual.js:11
+msgctxt "switch"
+msgid "off"
+msgstr "desactivat"
+
+#. the sound's or the microphone's state in Now's "Not usual" (Sound muted · usually on)
+#: extension/lib/usual.js:13
+msgctxt "switch"
+msgid "muted"
+msgstr "mut"
+
+#: extension/lib/usual.js:15
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: extension/lib/usual.js:16
+msgid "Airplane mode"
+msgstr "Mòde avion"
+
+#: extension/lib/usual.js:17
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+#: extension/lib/usual.js:18
+msgid "Sound"
+msgstr "Son"
+
+#. GNOME's power modes, as GNOME's quick settings name them
+#: extension/lib/usual.js:21
+msgid "Power mode"
+msgstr "Mòde d’energia"
+
+#. GNOME's power modes, as GNOME's quick settings name them
+#: extension/lib/usual.js:21
+msgid "Power Saver"
+msgstr "Estalvi d’energia"
+
+#. GNOME's power modes, as GNOME's quick settings name them
+#: extension/lib/usual.js:21
+msgid "Balanced"
+msgstr "Equilibrat"
+
+#: extension/lib/usual.js:22
+msgid "Performance"
+msgstr "Performància"
+
+#: extension/lib/usual.js:23
+msgid "Night Light"
+msgstr "Esclairatge nocturn"
+
+#: extension/lib/usual.js:24
+msgid "Dark style"
+msgstr "Estil escur"
+
+#. a row in Now's "Not usual": {setting} (Night Light) is {state} (off) though the mode on, {mode} (Sleep), has it {wanted} (on)
+#: extension/lib/usual.js:66
+#, stage-format
+msgid "{setting} {state} · {mode} has it {wanted}"
+msgstr "{setting} {state} · {mode} lo vòl {wanted}"
+
+#. a row in Now's "Not usual": {setting} (Night Light) is {state} (off) though the mode on, {mode} (Sleep), has it {wanted} (on)
+#: extension/lib/usual.js:66
+msgid "the mode"
+msgstr "lo mòde"
+
+#. a row in Now's "Not usual": {setting} (Wi-Fi) is {state} (off), and usually {wanted} (on)
+#: extension/lib/usual.js:68
+#, stage-format
+msgid "{setting} {state} · usually {wanted}"
+msgstr "{setting} {state} · de costuma {wanted}"
+
+#. Settings › About: a test build of Stage OS; {n} is its number, {date} when it was built, {commit} its git commit
+#: extension/lib/version.js:15
+#, stage-format
+msgid "Build {n} · {date} · {commit}"
+msgstr "Version {n} · {date} · {commit}"
+
+#: extension/lib/welcome.js:12 extension/takeover/welcome-card.js:44
+msgid "Welcome to Stage OS"
+msgstr "La benvenguda dins Stage OS"
+
+#: extension/lib/welcome.js:13
+msgid "Your whole desktop as one world: your apps, your files and what Mantiq is working on, each in its own place. Zoom out to see everything, zoom in to work."
+msgstr "Tot vòstre burèu coma un sol mond : vòstras aplicacions, vòstres fichièrs e çò sus que trabalha Mantiq, cadun a sa plaça. Reduisètz lo zoom per tot veire, agrandissètz per trabalhar."
+
+#: extension/lib/welcome.js:14
+msgid "One bar for everything"
+msgstr "Una barra per tot"
+
+#: extension/lib/welcome.js:15
+msgid "Type to search apps, files and settings, or ask Mantiq. Your open apps sit beside it; right-click one to pin or close it. The time and Now are at its end."
+msgstr "Picatz per cercar d’aplicacions, de fichièrs e de paramètres, o demandatz a Mantiq. Vòstras aplicacions dobèrtas son al costat ; fasètz un clic drech sus una per la penjar o la tampar. L’ora e Ara son a la fin."
+
+#: extension/lib/welcome.js:16
+msgid "The world is home"
+msgstr "Lo mond es l’ostal"
+
+#: extension/lib/welcome.js:17
+msgid "Press Super to fly home. Running apps, Applications, Memory and Projects each have a place around it; scroll or pinch to move between them."
+msgstr "Quichatz Super per volar a l’ostal. Aplicacions en cors, Aplicacions, Memòria e Projèctes an cadun sa plaça a l’entorn ; fasètz desfilar o pinçatz per passar d’un a l’autre."
+
+#: extension/lib/welcome.js:19
+msgid "Wi-Fi, sound, brightness, focus modes and notifications in one panel. Choose Work or Do not disturb when you need quiet."
+msgstr "Wi-Fi, son, luminositat, mòdes de concentracion e notificacions dins un sol panèl. Causissètz Trabalh o Non destorbar quand avètz besonh de calme."
+
+#: extension/lib/welcome.js:20
+msgid "Mantiq, when you want it"
+msgstr "Mantiq, quand lo volètz"
+
+#: extension/lib/welcome.js:21
+msgid "Stage OS is free and works on its own. With a Mantiq key your assistant joins in: enter it in Settings › Mantiq."
+msgstr "Stage OS es gratuit e fonciona sol. Amb una clau Mantiq, vòstre assistent vos ajunta : sasissètz-la dins Paramètres › Mantiq."
+
+#: extension/lib/welcome.js:22
+msgid "GNOME is one switch away"
+msgstr "GNOME es a un interruptor"
+
+#: extension/lib/welcome.js:23
+msgid "Turn Stage OS off in Extensions and GNOME comes back exactly as it was, at once. Turn it on again whenever you like."
+msgstr "Desactivatz Stage OS dins Extensions e GNOME torna tanlèu exactament coma èra. Reactivatz-lo quand volètz."
+
+#: extension/lib/welcome.js:29
+msgid "Drives, as an icon"
+msgstr "Los lectors, en icòna"
+
+#: extension/lib/welcome.js:30
+msgid "A drive now shows as one icon in the bar, without its long name. Click it for the Drives panel: open a drive in Files, or eject it safely."
+msgstr "Un lector s’aficha ara en una sola icòna dins la barra, sens son nom long. Clicatz dessús per dobrir lo panèl Lectors : dobrissètz un lector dins Fichièrs o ejectatz-lo en seguretat."
+
+#: extension/lib/welcome.js:31
+msgid "Stage OS speaks your language"
+msgstr "Stage OS parla vòstra lenga"
+
+#: extension/lib/welcome.js:32
+msgid "Stage OS follows GNOME’s language: 95 languages, with dates and day names to match. Urdu, Arabic, Persian and Hebrew turn the layout right to left."
+msgstr "Stage OS seguís la lenga de GNOME : 95 lengas, amb las datas e los noms dels jorns assortits. L’ordó, l’arab, lo persan e l’ebrieu menan la disposicion de drecha a esquèrra."
+
+#: extension/lib/welcome.js:33
+msgid "Every window, at a glance"
+msgstr "Cada fenèstra, d’un còp d’uèlh"
+
+#: extension/lib/welcome.js:34
+msgid "Rest the pointer on an app with several windows to see them all; click the one you want. Right-click an app to pin it, unpin it or close its windows."
+msgstr "Daissatz lo puntador sus una aplicacion qu’a mantuna fenèstra per las veire totas ; clicatz sus la que volètz. Fasètz un clic drech sus una aplicacion per la penjar, la despenjar o tampar sas fenèstras."
+
+#: extension/lib/welcome.js:35
+msgid "Mantiq updates, one after another"
+msgstr "Las mesas a jorn de Mantiq, l’una aprèp l’autra"
+
+#: extension/lib/welcome.js:36
+msgid "After a Mantiq update, Settings offers the next one straight away, without logging out."
+msgstr "Aprèp una mesa a jorn de Mantiq, los Paramètres prepausan tanlèu la seguenta, sens tampar la session."
+
+#: extension/lib/windows.js:24
+#, stage-format
+msgid "Snap group · {n} window"
+msgid_plural "Snap group · {n} windows"
+msgstr[0] "Grop de disposicion · {n} fenèstra"
+msgstr[1] "Grop de disposicion · {n} fenèstras"
+
+#. a snap layout (Super+Z): two windows side by side
+#: extension/lib/windows.js:51
+msgid "Halves"
+msgstr "Mitats"
+
+#. a snap layout (Super+Z): two windows side by side
+#: extension/lib/windows.js:51 extension/lib/windows.js:60
+msgid "left half"
+msgstr "mitat esquèrra"
+
+#. a snap layout (Super+Z): two windows side by side
+#: extension/lib/windows.js:51
+msgid "right half"
+msgstr "mitat drecha"
+
+#. a snap layout (Super+Z): one window two thirds wide, another one third
+#: extension/lib/windows.js:53
+msgid "Two thirds and one third"
+msgstr "Dos tèrces e un tèrç"
+
+#: extension/lib/windows.js:54
+msgid "left two thirds"
+msgstr "dos tèrces d’esquèrra"
+
+#: extension/lib/windows.js:54 extension/lib/windows.js:57
+msgid "right third"
+msgstr "tèrç drech"
+
+#. a snap layout (Super+Z): three windows side by side
+#: extension/lib/windows.js:56
+msgid "Thirds"
+msgstr "Tèrces"
+
+#: extension/lib/windows.js:57
+msgid "left third"
+msgstr "tèrç esquèrre"
+
+#: extension/lib/windows.js:57
+msgid "middle third"
+msgstr "tèrç del mitan"
+
+#. a snap layout (Super+Z): one big window on the left, two stacked on the right
+#: extension/lib/windows.js:59
+msgid "One big, two stacked"
+msgstr "Una granda, doas empiladas"
+
+#: extension/lib/windows.js:60 extension/lib/windows.js:63
+msgid "top right"
+msgstr "naut a drecha"
+
+#: extension/lib/windows.js:60 extension/lib/windows.js:63
+msgid "bottom right"
+msgstr "bas a drecha"
+
+#. a snap layout (Super+Z): four windows, one in each corner
+#: extension/lib/windows.js:62
+msgid "Quarters"
+msgstr "Quarts"
+
+#: extension/lib/windows.js:63
+msgid "top left"
+msgstr "naut a esquèrra"
+
+#: extension/lib/windows.js:63
+msgid "bottom left"
+msgstr "bas a esquèrra"
+
+#. a snap zone's name: {layout} is the layout (Halves, Thirds, …), {zone} where in it (left half, top right, …)
+#: extension/lib/windows.js:86
+#, stage-format
+msgid "{layout}: {zone}"
+msgstr "{layout} : {zone}"
+
+#: extension/now/apps-volume.js:27
+msgid "APPS PLAYING SOUND"
+msgstr "APLICACIONS QUE JÒGAN DE SON"
+
+#. an app's own volume slider in Now, {app} its name
+#: extension/now/apps-volume.js:106
+#, stage-format
+msgid "{app} volume"
+msgstr "Volum de {app}"
+
+#. an app's mute button in Now, {app} its name
+#: extension/now/apps-volume.js:110
+#, stage-format
+msgid "Mute {app}"
+msgstr "Copar lo son de {app}"
+
+#. the top line of Mantiq's amber banner when it needs the user (Mantiq is a name: keep it)
+#: extension/now/banner.js:62 extension/now/banner.js:258
+msgid "Notification"
+msgstr "Notificacion"
+
+#. the top line of Mantiq's amber banner when it needs the user (Mantiq is a name: keep it)
+#: extension/now/banner.js:258
+msgid "Mantiq · needs you"
+msgstr "Mantiq · vos espèra"
+
+#. on the banner: {n} more notifications from the same app are folded into it
+#: extension/now/banner.js:288 extension/now/now.js:901 extension/now/now.js:929
+#, stage-format
+msgid "+{n} more"
+msgid_plural "+{n} more"
+msgstr[0] "+{n} de mai"
+msgstr[1] "+{n} de mai"
+
+#: extension/now/banner.js:290
+#, stage-format
+msgid "{n} more from {app}: open the list"
+msgid_plural "{n} more from {app}: open the list"
+msgstr[0] "{n} de mai de {app} : dobrir la lista"
+msgstr[1] "{n} de mai de {app} : dobrir la lista"
+
+#: extension/now/banner.js:291
+#, stage-format
+msgid "{n} more from this app: open the list"
+msgid_plural "{n} more from this app: open the list"
+msgstr[0] "{n} de mai d’aquesta aplicacion : dobrir la lista"
+msgstr[1] "{n} de mai d’aquesta aplicacion : dobrir la lista"
+
+#. on the banner: this is the first of {total} notifications waiting their turn
+#: extension/now/banner.js:295
+#, stage-format
+msgid "1 of {total}"
+msgstr "1 sus {total}"
+
+#: extension/now/calendar.js:40 extension/now/calendar.js:46 extension/now/calendar.js:58
+msgid "Calendar"
+msgstr "Calendièr"
+
+#: extension/now/calendar.js:78
+msgid "Previous month"
+msgstr "Mes precedent"
+
+#: extension/now/calendar.js:81
+msgid "Next month"
+msgstr "Mes seguent"
+
+#. the caption over tomorrow's events in the calendar, in capitals where the language has them
+#: extension/now/calendar.js:96
+msgid "TOMORROW"
+msgstr "DEMAN"
+
+#: extension/now/calendar.js:102
+msgid "Add Google, Microsoft or Nextcloud in Online Accounts, and their events show here."
+msgstr "Apondètz Google, Microsoft o Nextcloud dins Comptes en linha, e lors eveniments s’afichan aicí."
+
+#. the button that opens GNOME Settings' Online Accounts (GNOME's own name for it)
+#: extension/now/calendar.js:113
+msgid "Online Accounts"
+msgstr "Comptes en linha"
+
+#. the month's button over the calendar (a click goes back to today); {month} is like December
+#: extension/now/calendar.js:183
+#, stage-format
+msgid "{month}: back to today"
+msgstr "{month} : tornar a uèi"
+
+#. a day in the calendar's month, {day} like Tuesday 22 December
+#: extension/now/calendar.js:197
+#, stage-format
+msgid "{day}, has events"
+msgstr "{day}, a d’eveniments"
+
+#: extension/now/calendar.js:217
+msgid "Nothing on the calendar"
+msgstr "Res al calendièr"
+
+#. an event in the calendar's list that is happening at this moment: {time}, {event} (its title)
+#: extension/now/calendar.js:231
+#, stage-format
+msgid "{time}, {event}, now"
+msgstr "{time}, {event}, ara"
+
+#. beside an event in the calendar that is happening at this moment
+#: extension/now/calendar.js:240
+msgctxt "event"
+msgid "now"
+msgstr "ara"
+
+#: extension/now/devices.js:24
+msgid "Brightness unavailable: this display does not expose a brightness control"
+msgstr "Luminositat indisponibla : aqueste ecran expausa pas cap de reglatge de luminositat"
+
+#: extension/now/devices.js:29
+msgid "Brightness unavailable"
+msgstr "Luminositat indisponibla"
+
+#. the back button over a quick setting's menu in Now (back to Now's Device section)
+#: extension/now/devices.js:140
+msgid "Device"
+msgstr "Periferic"
+
+#: extension/now/devices.js:142
+msgid "Back to device controls"
+msgstr "Tornar als contraròtles del periferic"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Microphone in use"
+msgstr "Microfòn en utilizacion"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Camera in use"
+msgstr "Camèra en utilizacion"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Location in use"
+msgstr "Localizacion en utilizacion"
+
+#. in Now's Happening now: what an app is using at this moment
+#: extension/now/inuse.js:20
+msgid "Screen"
+msgstr "Ecran"
+
+#. a media player's buttons in Now: the previous track, play, the next track
+#: extension/now/media.js:86
+msgctxt "media"
+msgid "Previous"
+msgstr "Precedent"
+
+#: extension/now/media.js:87 extension/now/media.js:122
+msgid "Play"
+msgstr "Legir"
+
+#: extension/now/media.js:89
+msgctxt "media"
+msgid "Next"
+msgstr "Seguent"
+
+#. a media player's line in Now when it names no track and no app
+#: extension/now/media.js:118
+msgid "Playing"
+msgstr "Lectura en cors"
+
+#: extension/now/media.js:122
+msgid "Pause"
+msgstr "Pausa"
+
+#. the bell on the bar, read out: {n} notifications not yet seen
+#: extension/now/notifications.js:73
+#, stage-format
+msgid "Notifications, {n} new"
+msgid_plural "Notifications, {n} new"
+msgstr[0] "Notificacions, {n} novèla"
+msgstr[1] "Notificacions, {n} novèlas"
+
+#: extension/now/notifications.js:98 extension/now/notifications.js:108
+msgid "Search notifications"
+msgstr "Cercar dins las notificacions"
+
+#: extension/now/notifications.js:103
+msgid "Close notifications"
+msgstr "Tampar las notificacions"
+
+#: extension/now/notifications.js:112
+msgid "Do Not Disturb is on · banners wait here, urgent ones still come"
+msgstr "Non destorbar es activat · las bandièras esperan aicí, las urgentas arriban totjorn"
+
+#: extension/now/notifications.js:131
+msgid "All caught up"
+msgstr "Sètz a jorn"
+
+#: extension/now/notifications.js:132
+msgid "New notifications will show up here."
+msgstr "Las notificacions novèlas s’aficharàn aicí."
+
+#: extension/now/notifications.js:137
+msgid "Mark all as read"
+msgstr "Tot marcar coma legit"
+
+#: extension/now/notifications.js:139
+msgid "Clear all"
+msgstr "Tot escafar"
+
+#. beside the Notifications panel's title: {n} not yet seen
+#: extension/now/notifications.js:276
+#, stage-format
+msgid "{n} new"
+msgid_plural "{n} new"
+msgstr[0] "{n} novèla"
+msgstr[1] "{n} novèlas"
+
+#. a section's heading in the Notifications panel, read out: {section} (Today), {n} notifications in it, and what a click does
+#: extension/now/notifications.js:307
+#, stage-format
+msgid "{section}, {n}, fold"
+msgstr "{section}, {n}, plegar"
+
+#. a section's heading in the Notifications panel, read out: {section} (Today), {n} notifications in it, and what a click does
+#: extension/now/notifications.js:307
+#, stage-format
+msgid "{section}, {n}, unfold"
+msgstr "{section}, {n}, desplegar"
+
+#. the close button on a row of {n} notifications from {app}, or on one ({name}: its title)
+#: extension/now/notifications.js:357
+#, stage-format
+msgid "Dismiss the {n} notification from {app}"
+msgid_plural "Dismiss the {n} notifications from {app}"
+msgstr[0] "Ignorar la {n} notificacion de {app}"
+msgstr[1] "Ignorar las {n} notificacions de {app}"
+
+#: extension/now/notifications.js:358
+#, stage-format
+msgid "Dismiss {name}"
+msgstr "Ignorar {name}"
+
+#: extension/now/now.js:69
+msgid "Now: controls and modes"
+msgstr "Ara : contraròtles e mòdes"
+
+#: extension/now/now.js:118
+msgid "Close Now"
+msgstr "Tampar Ara"
+
+#. section captions in Now, in capitals where the language has them
+#: extension/now/now.js:125
+msgid "HAPPENING NOW"
+msgstr "EN CORS"
+
+#. a section caption in Now (the focus mode: Normal, Do not disturb, Work, …)
+#: extension/now/now.js:140
+msgid "MODE"
+msgstr "MÒDE"
+
+#. a section caption in Now (sound, brightness, Wi-Fi, Bluetooth: this computer's controls)
+#: extension/now/now.js:144
+msgid "DEVICE"
+msgstr "PERIFERIC"
+
+#. the focus modes, on chips in Now
+#: extension/now/now.js:192
+msgid "Do not disturb"
+msgstr "Non destorbar"
+
+#. a mode's chip in Now, read out: {mode} (Work) and what it does, {description}
+#: extension/now/now.js:197
+#, stage-format
+msgid "Mode: {mode}. {description}"
+msgstr "Mòde : {mode}. {description}"
+
+#. the chip after the modes in Now that shows them all (then Less folds them)
+#: extension/now/now.js:208 extension/now/now.js:234
+msgid "More"
+msgstr "Mai"
+
+#: extension/now/now.js:209 extension/now/now.js:241
+msgid "More modes"
+msgstr "Mai de mòdes"
+
+#: extension/now/now.js:241
+msgid "Fewer modes"
+msgstr "Mens de mòdes"
+
+#: extension/now/now.js:318
+msgid "Stage OS Settings"
+msgstr "Paramètres de Stage OS"
+
+#. over Now's day strip: today's whole-day events, {events} their titles
+#: extension/now/now.js:871
+#, stage-format
+msgid "All day: {events}"
+msgstr "Tota la jornada : {events}"
+
+#. over Now's day strip: today's whole-day events, {events} their titles
+#: extension/now/now.js:871
+msgid "Nothing on the calendar today"
+msgstr "Res al calendièr uèi"
+
+#. a dot on Now's day strip: {n} notifications came in the hour {hour} (like 09)
+#: extension/now/now.js:891
+#, stage-format
+msgid "{n} notification at {hour}"
+msgid_plural "{n} notifications at {hour}"
+msgstr[0] "{n} notificacion a {hour}"
+msgstr[1] "{n} notificacions a {hour}"
+
+#. a download's size in megabytes, e.g. "12.5 MB"
+#: extension/now/update-bar.js:28
+#, stage-format
+msgid "{size} MB"
+msgstr "{size} Mo"
+
+#: extension/now/update-bar.js:40
+msgid "Stage OS update"
+msgstr "Mesa a jorn de Stage OS"
+
+#. a button on the update bar; it lists what is new in the newer Stage OS
+#: extension/now/update-bar.js:69
+msgid "What's new"
+msgstr "Novetats"
+
+#. a button on the update bar; it lists what is new in the newer Stage OS
+#: extension/now/update-bar.js:69
+msgid "What's new in this Stage OS"
+msgstr "Novetats d’aqueste Stage OS"
+
+#. a button on the update bar; it downloads the newer Stage OS
+#: extension/now/update-bar.js:71 extension/world/settings-panel.js:1617 extension/world/settings-panel.js:1649 extension/world/settings-panel.js:1671 extension/world/world.js:1192
+msgid "Download"
+msgstr "Telecargar"
+
+#. a button on the update bar; it downloads the newer Stage OS
+#: extension/now/update-bar.js:71
+msgid "Download the new Stage OS"
+msgstr "Telecargar lo Stage OS novèl"
+
+#. a button on the update bar; it stops the download
+#: extension/now/update-bar.js:73 extension/world/settings-panel.js:840 extension/world/settings-panel.js:840 extension/world/settings-panel.js:1393
+msgid "Cancel"
+msgstr "Anullar"
+
+#. a button on the update bar; it stops the download
+#: extension/now/update-bar.js:73
+msgid "Cancel the download"
+msgstr "Anullar lo telecargament"
+
+#. a button on the update bar; it opens the downloaded file to install it
+#: extension/now/update-bar.js:75
+msgid "Open the downloaded Stage OS to install it"
+msgstr "Dobrir lo Stage OS telecargat per l’installar"
+
+#: extension/now/update-bar.js:79 extension/world/settings-panel.js:480 extension/world/settings-panel.js:1583
+msgid "Try again"
+msgstr "Tornar ensajar"
+
+#: extension/now/update-bar.js:79
+msgid "Download the new Stage OS again"
+msgstr "Tornar telecargar lo Stage OS novèl"
+
+#: extension/now/update-bar.js:80
+msgid "Fold the update bar"
+msgstr "Plegar la barra de mesa a jorn"
+
+#: extension/now/update-bar.js:89
+msgid "A new Stage OS is ready: open the update bar"
+msgstr "Un Stage OS novèl es prèst : dobrissètz la barra de mesa a jorn"
+
+#: extension/now/update-bar.js:140
+#, stage-format
+msgid "What's new in Stage OS {version}"
+msgstr "Novetats de Stage OS {version}"
+
+#: extension/now/update-bar.js:173
+#, stage-format
+msgid "Stage OS {version} is ready"
+msgstr "Stage OS {version} es prèst"
+
+#: extension/now/update-bar.js:190
+#, stage-format
+msgid "Downloading… {got} of {total}"
+msgstr "Telecargament… {got} sus {total}"
+
+#: extension/now/update-bar.js:191
+#, stage-format
+msgid "Downloading… {got}"
+msgstr "Telecargament… {got}"
+
+#: extension/now/update-bar.js:195
+msgid "Downloaded. Open it to install, then log out and back in."
+msgstr "Telecargat. Dobrissètz-lo per installar, puèi desconnectatz-vos e tornatz-vos connectar."
+
+#: extension/now/update-bar.js:197
+msgid "The download did not finish. Try again."
+msgstr "Lo telecargament s’es pas acabat. Tornatz ensajar."
+
+#: extension/now/update-bar.js:200
+msgid "A newer Stage OS is ready to download."
+msgstr "Un Stage OS mai recent es prèst a telecargar."
+
+#. a section caption in Now: the switches that are not as the user usually has them
+#: extension/now/usual.js:86
+msgid "NOT USUAL"
+msgstr "PAS COMA DE COSTUMA"
+
+#: extension/now/usual.js:88
+msgid "Everything as usual."
+msgstr "Tot coma de costuma."
+
+#. a button in Now's "Not usual": puts the switch back as usual
+#: extension/now/usual.js:131
+msgid "Set back"
+msgstr "Restablir"
+
+#. {setting} like Wi-Fi, {state} like on
+#: extension/now/usual.js:133
+#, stage-format
+msgid "Set {setting} back to {state}"
+msgstr "Tornar metre {setting} a {state}"
+
+#. a button in Now's "Not usual": what the switch is now becomes the usual
+#: extension/now/usual.js:139
+msgid "Keep as usual"
+msgstr "Gardar coma costuma"
+
+#. {setting} like Wi-Fi, {state} like off
+#: extension/now/usual.js:141
+#, stage-format
+msgid "Keep {setting} {state} as usual"
+msgstr "Gardar {setting} {state} coma costuma"
+
+#. the title of the file chooser that picks a file to send to Mantiq
+#: extension/stage/attach.js:93
+msgid "Attach for Mantiq"
+msgstr "Jónher per Mantiq"
+
+#. Mantiq's install was stopped by the user
+#: extension/stage/installer.js:55 extension/stage/installer.js:285
+msgid "Stopped."
+msgstr "Arrestat."
+
+#. Mantiq's install was stopped by the user
+#: extension/stage/installer.js:55
+msgid "The shop is not reached. Check the internet connection and try again."
+msgstr "La botiga es pas jonhabla. Verificatz la connexion internet e tornatz ensajar."
+
+#: extension/stage/installer.js:62
+msgid "The shop's answer could not be used (no signature, or not as expected). Nothing was installed."
+msgstr "La responsa de la botiga a pas pogut èsser utilizada (cap de signatura, o pas coma esperat). Res es pas estat installat."
+
+#: extension/stage/installer.js:68
+msgid "The shop address in Stage OS's settings is not allowed."
+msgstr "L’adreça de la botiga dins los paramètres de Stage OS es pas autorizada."
+
+#: extension/stage/installer.js:80
+msgid "Checking the key…"
+msgstr "Verificacion de la clau…"
+
+#: extension/stage/installer.js:85
+#, stage-format
+msgid "Mantiq {version} is ready to install ({mb} MB)."
+msgstr "Mantiq {version} es prèst a installar ({mb} Mo)."
+
+#: extension/stage/installer.js:86
+#, stage-format
+msgid "Mantiq is ready to install ({mb} MB)."
+msgstr "Mantiq es prèst a installar ({mb} Mo)."
+
+#: extension/stage/installer.js:90
+msgid "The key could not be checked. Try again."
+msgstr "La clau a pas pogut èsser verificada. Tornatz ensajar."
+
+#: extension/stage/installer.js:120
+msgid "Asking the shop for Mantiq…"
+msgstr "Demanda de Mantiq a la botiga…"
+
+#: extension/stage/installer.js:123
+msgid "Mantiq is on."
+msgstr "Mantiq es actiu."
+
+#: extension/stage/installer.js:123
+msgid "Mantiq is installed but has not answered yet. It may need a moment, or a log out and in."
+msgstr "Mantiq es installat mas a pas encara respondut. Li cal benlèu un moment, o vos desconnectar e tornar connectar."
+
+#: extension/stage/installer.js:132
+msgid "Asking Mantiq for the update…"
+msgstr "Demanda de la mesa a jorn a Mantiq…"
+
+#: extension/stage/installer.js:137
+msgid "Mantiq could not get the update from the shop. Try again later."
+msgstr "Mantiq a pas pogut obténer la mesa a jorn de la botiga. Tornatz ensajar mai tard."
+
+#: extension/stage/installer.js:140
+msgid "The update could not be used (no signature, or not as expected). Nothing was changed."
+msgstr "La mesa a jorn a pas pogut èsser utilizada (cap de signatura, o pas coma esperat). Res es pas estat cambiat."
+
+#: extension/stage/installer.js:143
+msgid "Mantiq is updated."
+msgstr "Mantiq es a jorn."
+
+#: extension/stage/installer.js:143
+msgid "Mantiq is updated but has not answered yet. It may need a moment."
+msgstr "Mantiq es a jorn mas a pas encara respondut. Li cal benlèu un moment."
+
+#: extension/stage/installer.js:163
+msgid "Unpacking…"
+msgstr "Descompaquetatge…"
+
+#: extension/stage/installer.js:165
+msgid "The package is not as expected: nothing was installed."
+msgstr "Lo paquet es pas coma esperat : res es pas estat installat."
+
+#: extension/stage/installer.js:173
+msgid "Mantiq is updated. Starting it…"
+msgstr "Mantiq es a jorn. Aviada…"
+
+#: extension/stage/installer.js:173
+msgid "Mantiq is installed. Starting it…"
+msgstr "Mantiq es installat. Aviada…"
+
+#: extension/stage/installer.js:175
+#, stage-format
+msgid "Mantiq is updated to {version}."
+msgstr "Mantiq es a jorn en version {version}."
+
+#: extension/stage/installer.js:181
+msgid "The update stopped. Try again."
+msgstr "La mesa a jorn s’es arrestada. Tornatz ensajar."
+
+#: extension/stage/installer.js:181
+msgid "The install stopped. Nothing more was changed. Try again."
+msgstr "L’installacion s’es arrestada. Res de mai es pas estat cambiat. Tornatz ensajar."
+
+#: extension/stage/installer.js:193
+#, stage-format
+msgid "Downloading Mantiq {version}…"
+msgstr "Telecargament de Mantiq {version}…"
+
+#: extension/stage/installer.js:193
+msgid "Downloading Mantiq…"
+msgstr "Telecargament de Mantiq…"
+
+#: extension/stage/installer.js:199
+msgid "The download did not start. Try again."
+msgstr "Lo telecargament a pas començat. Tornatz ensajar."
+
+#: extension/stage/installer.js:202
+msgid "The download link ran out. Try again."
+msgstr "Lo ligam de telecargament a expirat. Tornatz ensajar."
+
+#: extension/stage/installer.js:202
+#, stage-format
+msgid "The download did not start (HTTP {status}). Try again."
+msgstr "Lo telecargament a pas començat (HTTP {status}). Tornatz ensajar."
+
+#: extension/stage/installer.js:212
+msgid "The download is bigger than the shop said: nothing was installed."
+msgstr "Lo telecargament es mai gròs que çò que la botiga a dich : res es pas estat installat."
+
+#: extension/stage/installer.js:218
+#, stage-format
+msgid "Downloading Mantiq… {pct}%"
+msgstr "Telecargament de Mantiq… {pct}%"
+
+#: extension/stage/installer.js:225
+msgid "Checking the download…"
+msgstr "Verificacion del telecargament…"
+
+#: extension/stage/installer.js:227
+msgid "The download did not match its checksum: nothing was installed. Try again."
+msgstr "Lo telecargament correspond pas a sa soma de contraròtle : res es pas estat installat. Tornatz ensajar."
+
+#: extension/stage/installer.js:233
+msgid "Checking Mantiq's signature…"
+msgstr "Verificacion de la signatura de Mantiq…"
+
+#: extension/stage/installer.js:237
+msgid "Stage OS has no key to check Mantiq's signature: nothing was installed."
+msgstr "Stage OS a pas de clau per verificar la signatura de Mantiq : res es pas estat installat."
+
+#: extension/stage/installer.js:247
+msgid "Mantiq's signature did not check out: nothing was installed."
+msgstr "La signatura de Mantiq es pas valida : res es pas estat installat."
+
+#: extension/stage/installer.js:252
+msgid "The package has no installer: nothing was installed."
+msgstr "Lo paquet a pas d’installador : res es pas estat installat."
+
+#: extension/stage/installer.js:253 extension/stage/installer.js:276
+msgid "Installing Mantiq…"
+msgstr "Installacion de Mantiq…"
+
+#: extension/stage/installer.js:274
+msgid "Mantiq's installer stopped."
+msgstr "L’installador de Mantiq s’es arrestat."
+
+#: extension/stage/installer.js:285
+msgid "Mantiq's installer stopped before the end. Try again."
+msgstr "L’installador de Mantiq s’es arrestat abans la fin. Tornatz ensajar."
+
+#: extension/stage/stage-update.js:80
+msgid "The shop did not answer. Try again later."
+msgstr "La botiga a pas respondut. Tornatz ensajar mai tard."
+
+#: extension/stage/stage-update.js:84
+msgid "The shop's answer could not be read. Try again later."
+msgstr "La responsa de la botiga a pas pogut èsser legida. Tornatz ensajar mai tard."
+
+#: extension/stage/stage-update.js:87
+#, stage-format
+msgid "Stage OS {version} is the newest."
+msgstr "Stage OS {version} es la mai recenta."
+
+#: extension/stage/stage-update.js:91 extension/stage/stage-update.js:166
+msgid "The shop is not reached. Check the internet connection."
+msgstr "La botiga es pas jonhabla. Verificatz la connexion internet."
+
+#: extension/stage/stage-update.js:141
+msgid "The shop did not give the file. Try again later."
+msgstr "La botiga a pas donat lo fichièr. Tornatz ensajar mai tard."
+
+#: extension/stage/stage-update.js:158
+msgid "The download was damaged. Try again."
+msgstr "Lo telecargament èra damatjat. Tornatz ensajar."
+
+#. the system monitor's rows: the processor (CPU), the memory, the disk and the network
+#: extension/sysmon.js:240 extension/sysmon.js:290
+msgid "CPU"
+msgstr "CPU"
+
+#: extension/sysmon.js:244
+msgid "Disk"
+msgstr "Disc"
+
+#. the system monitor's network row; Net is its short form on a small card
+#: extension/sysmon.js:248
+msgid "Net"
+msgstr "Ret"
+
+#. the system monitor's network row; Net is its short form on a small card
+#: extension/sysmon.js:248
+msgid "Network"
+msgstr "Ret"
+
+#. the system monitor's ring on the bar: the memory in use (RAM)
+#: extension/sysmon.js:292
+msgid "RAM"
+msgstr "RAM"
+
+#. the system monitor on the bar, for screen readers; {cpu} and {memory} are percentages
+#: extension/sysmon.js:314
+#, stage-format
+msgid "System: CPU {cpu}%, memory {memory}%. Open for details"
+msgstr "Sistèma : CPU {cpu}%, memòria {memory}%. Dobrir per los detalhs"
+
+#: extension/takeover/displays.js:43
+msgid "Open apps on this display, or Applications"
+msgstr "Aplicacions dobèrtas sus aqueste ecran, o Aplicacions"
+
+#: extension/takeover/items.js:62
+msgid "Stage: Applications"
+msgstr "Stage : Aplicacions"
+
+#. on an app's menu in the bar: closes all its {n} windows here (one window says "Close window")
+#: extension/takeover/items.js:236 extension/takeover/previews.js:155 extension/world/tile.js:59
+msgid "Close window"
+msgstr "Tampar la fenèstra"
+
+#. on an app's menu in the bar: closes all its {n} windows here (one window says "Close window")
+#: extension/takeover/items.js:236
+#, stage-format
+msgid "Close {n} window"
+msgid_plural "Close {n} windows"
+msgstr[0] "Tampar {n} fenèstra"
+msgstr[1] "Tampar {n} fenèstras"
+
+#: extension/takeover/items.js:301
+msgid "Search apps, files, settings, or ask Mantiq"
+msgstr "Cercar aplicacions, fichièrs, paramètres, o demandar a Mantiq"
+
+#: extension/takeover/items.js:304
+msgid "Search apps, files, settings"
+msgstr "Cercar aplicacions, fichièrs, paramètres"
+
+#: extension/takeover/items.js:331 extension/takeover/items.js:344
+msgid "Ask Mantiq, or search apps, files and settings; or just start typing"
+msgstr "Demandar a Mantiq, o cercar aplicacions, fichièrs e paramètres ; o començatz de picar"
+
+#: extension/takeover/items.js:344
+msgid "Search apps, files and settings"
+msgstr "Cercar aplicacions, fichièrs e paramètres"
+
+#: extension/takeover/previews.js:105
+#, stage-format
+msgid "Windows of {app}"
+msgstr "Fenèstras de {app}"
+
+#: extension/takeover/split-bar.js:128
+msgid "Super: Stage home; double click for Applications"
+msgstr "Super : acuèlh de Stage ; doble clic per las Aplicacions"
+
+#: extension/takeover/split-bar.js:230 extension/takeover/split-bar.js:259
+msgid "Other extensions"
+msgstr "Autras extensions"
+
+#: extension/takeover/split-bar.js:255
+#, stage-format
+msgid "Other extensions: {n}"
+msgstr "Autras extensions : {n}"
+
+#: extension/takeover/split-bar.js:292
+#, stage-format
+msgid "Unpin {name} from the bar"
+msgstr "Despenjar {name} de la barra"
+
+#: extension/takeover/split-bar.js:292
+#, stage-format
+msgid "Pin {name} to the bar"
+msgstr "Penjar {name} a la barra"
+
+#: extension/takeover/split-bar.js:339
+#, stage-format
+msgid "{n} pinned to the bar: unpin one to pin another"
+msgid_plural "{n} pinned to the bar: unpin one to pin another"
+msgstr[0] "{n} penjada a la barra : despenjatz-ne una per ne penjar una autra"
+msgstr[1] "{n} penjadas a la barra : despenjatz-ne una per ne penjar una autra"
+
+#: extension/takeover/split-bar.js:340
+#, stage-format
+msgid "Pin up to {n} to sit in the bar"
+msgid_plural "Pin up to {n} to sit in the bar"
+msgstr[0] "Penjatz fins a {n} aplicacion dins la barra"
+msgstr[1] "Penjatz fins a {n} aplicacions dins la barra"
+
+#: extension/takeover/welcome-card.js:44
+#, stage-format
+msgid "What’s new in Stage OS {version}"
+msgstr "Novetats de Stage OS {version}"
+
+#. the welcome or what's-new card: the previous slide
+#: extension/takeover/welcome-card.js:68
+msgid "Back"
+msgstr "Retorn"
+
+#. over the welcome card's picture: which slide this is ("Welcome · 2 of 6"), in capitals as shown
+#: extension/takeover/welcome-card.js:112
+#, stage-format
+msgid "Welcome · {n} of {total}"
+msgstr "Benvenguda · {n} sus {total}"
+
+#. over the what's-new card's picture ("What's new in 1.2.30 · 2 of 4"), in capitals as shown
+#: extension/takeover/welcome-card.js:114
+#, stage-format
+msgid "What’s new in {version} · {n} of {total}"
+msgstr "Novetats de la {version} · {n} sus {total}"
+
+#. the welcome card's last button (after the first install, after an update): it closes the card for good
+#: extension/takeover/welcome-card.js:121
+msgid "Start using Stage OS"
+msgstr "Començar d’utilizar Stage OS"
+
+#. the welcome card's last button (after the first install, after an update): it closes the card for good
+#: extension/takeover/welcome-card.js:121
+msgid "Finish"
+msgstr "Acabar"
+
+#. the welcome card's button to the next slide
+#: extension/takeover/welcome-card.js:123
+msgctxt "button"
+msgid "Next"
+msgstr "Seguent"
+
+#. clipboard-history is the setting's name: keep it as it is
+#: extension/tools/tools.js:118
+msgid "Clipboard history is off (the setting clipboard-history)"
+msgstr "L’istoric del quichapapièrs es desactivat (lo paramètre clipboard-history)"
+
+#: extension/tools/tools.js:121
+msgid "Nothing copied has those words"
+msgstr "Res de copiat conten pas aqueles mots"
+
+#: extension/tools/tools.js:121
+msgid "Nothing copied yet. Copy something and it shows here"
+msgstr "Encara res de copiat. Copiatz quicòm e s’aficharà aicí"
+
+#: extension/tools/tools.js:175
+msgid "No emoji by that name"
+msgstr "Cap d’emoji amb aquel nom"
+
+#: extension/tools/tools.js:175
+#, stage-format
+msgid "No emoji list on this computer ({file})"
+msgstr "Cap de lista d’emojis sus aqueste ordinator ({file})"
+
+#: extension/tools/tools.js:189
+msgid "Smileys and people"
+msgstr "Emoticònas e personas"
+
+#: extension/tools/tools.js:230
+msgid "No keys with those words"
+msgstr "Cap de tòca amb aqueles mots"
+
+#: extension/tools/tools.js:256
+msgid "Clipboard"
+msgstr "Quichapapièrs"
+
+#: extension/tools/tools.js:256
+msgid "Search what you copied"
+msgstr "Cercar dins çò copiat"
+
+#. the clipboard history's hint: the keys and what they do (Ctrl+P pins the chosen copy)
+#: extension/tools/tools.js:258
+msgid "Enter pastes · Ctrl+P pins · Delete forgets · Esc closes"
+msgstr "Entrada pega · Ctrl+P penja · Suprimir oblida · Escap tampa"
+
+#. the emoji picker's search field; emoji are found by their English names (Unicode's)
+#: extension/tools/tools.js:262
+msgid "Search emoji: heart, thumbs up, moon"
+msgstr "Cercar un emoji : heart, thumbs up, moon"
+
+#. the keys sheet: a list of the keyboard shortcuts
+#: extension/tools/tools.js:265
+msgid "Keys"
+msgstr "Tòcas"
+
+#. the keys sheet: a list of the keyboard shortcuts
+#: extension/tools/tools.js:265
+msgid "Search the keys"
+msgstr "Cercar dins las tòcas"
+
+#. Settings → Keyboard is GNOME Settings' Keyboard page: use GNOME's own words for it
+#: extension/tools/tools.js:267
+msgid "The keys as they are set now; change GNOME's in Settings → Keyboard"
+msgstr "Las tòcas coma son reglada ara ; cambiatz las de GNOME dins Paramètres → Clavièr"
+
+#. the names of Stage OS's player window (a video) and of its viewer window (documents, pictures)
+#: extension/viewer/app.js:51 extension/viewer/app.js:54 extension/viewer/app.js:129 extension/windows/application-places.js:32
+msgid "Now playing"
+msgstr "Lectura en cors"
+
+#. the names of Stage OS's player window (a video) and of its viewer window (documents, pictures)
+#: extension/viewer/app.js:51 extension/viewer/app.js:54
+msgid "Stage viewer"
+msgstr "Visionadoira Stage"
+
+#. the player window's title; {title} is the video's title
+#: extension/viewer/app.js:129
+#, stage-format
+msgid "Now playing · {title}"
+msgstr "Lectura en cors · {title}"
+
+#: extension/windows/magnetic.js:234
+msgid "The tiles are still arranging."
+msgstr "Las tegulas s’arrengan encara."
+
+#: extension/windows/magnetic.js:236
+msgid "No room for more tiles."
+msgstr "Pas mai de plaça per de tegulas."
+
+#: extension/windows/magnetic.js:237
+msgid "One of those windows is no longer available."
+msgstr "Una d’aquelas fenèstras es pas mai disponibla."
+
+#: extension/windows/magnetic.js:238
+msgid "Separate this window before attaching it elsewhere."
+msgstr "Separatz aquesta fenèstra abans de l’estacar endacòm mai."
+
+#: extension/windows/magnetic.js:261
+msgid "The drag was canceled."
+msgstr "Lo lisament es estat anullat."
+
+#: extension/windows/magnetic.js:265
+msgid "These apps need more room to tile together."
+msgstr "A aquestas aplicacions lor cal mai de plaça per se metre en mosaïca."
+
+#: extension/windows/magnetic.js:451
+#, stage-format
+msgid "{name} needs more room; its windows were restored"
+msgstr "A {name} li cal mai de plaça ; sas fenèstras son estadas restablidas"
+
+#: extension/windows/magnetic.js:488
+msgid "Drag tiled apps to another display"
+msgstr "Lisar las aplicacions en mosaïca cap a un autre ecran"
+
+#: extension/windows/magnetic.js:511
+msgid "Resize columns between tiled apps; use arrow keys"
+msgstr "Redimensionar las colomnas entre las aplicacions en mosaïca ; utilizatz las sagetas"
+
+#: extension/windows/magnetic.js:511
+msgid "Resize rows between tiled apps; use arrow keys"
+msgstr "Redimensionar las linhas entre las aplicacions en mosaïca ; utilizatz las sagetas"
+
+#: extension/windows/magnetic.js:548
+msgid "These apps need more room"
+msgstr "A aquestas aplicacions lor cal mai de plaça"
+
+#. stands for a window with no name, in "Snap “this window”"
+#: extension/windows/snap.js:113
+msgid "this window"
+msgstr "aquesta fenèstra"
+
+#: extension/windows/snap.js:149
+msgid "Focus a window first, then snap it"
+msgstr "Seleccionatz d’en primièr una fenèstra, puèi placatz-la"
+
+#: extension/windows/snap.js:152
+#, stage-format
+msgid "Snap “{name}”"
+msgstr "Placar « {name} »"
+
+#: extension/windows/snap.js:153
+msgid "Pick where it goes. The other places are filled next."
+msgstr "Causissètz ont va. Las autras plaças se completaràn aprèp."
+
+#. snap assist's question; {zone} is where the window goes (left half, top right, …)
+#: extension/windows/snap.js:193
+#, stage-format
+msgid "Choose a window for the {zone}"
+msgstr "Causissètz una fenèstra per la zòna {zone}"
+
+#. snap assist's question; {zone} is where the window goes (left half, top right, …)
+#: extension/windows/snap.js:193
+msgid "Esc leaves it empty"
+msgstr "Escap la daissa voida"
+
+#: extension/windows/views.js:83
+#, stage-format
+msgid "Saved “{name}” · {n} window"
+msgid_plural "Saved “{name}” · {n} windows"
+msgstr[0] "« {name} » enregistrat · {n} fenèstra"
+msgstr[1] "« {name} » enregistrat · {n} fenèstras"
+
+#: extension/windows/views.js:89
+#, stage-format
+msgid "Forgot “{name}”"
+msgstr "« {name} » oblidat"
+
+#. a saved window view being brought back: its name in quotation marks (use your language's own)
+#: extension/windows/views.js:122
+#, stage-format
+msgid "“{name}”"
+msgstr "« {name} »"
+
+#. a card's footer: how long it has waited for the user; {time} is a short time ("2 h")
+#: extension/world/card.js:142
+#, stage-format
+msgid "waiting {time}"
+msgstr "espèra dempuèi {time}"
+
+#. a card's state, small at its top right: it waits for the user ("needs you") or is only there to read ("reference")
+#: extension/world/card.js:146 extension/world/topbar.js:57
+msgid "needs you"
+msgstr "vos espèra"
+
+#. a card's state, small at its top right: it waits for the user ("needs you") or is only there to read ("reference")
+#: extension/world/card.js:146
+msgid "reference"
+msgstr "referéncia"
+
+#. a screen reader's name for an item a summary card lists; {item} is its words
+#: extension/world/card.js:190
+#, stage-format
+msgid "Open: {item}"
+msgstr "Dobrir : {item}"
+
+#. a card's progress: {done} of its {n} steps are done ("6 / 8 steps")
+#: extension/world/card.js:231
+#, stage-format
+msgid "{done} / {n} steps"
+msgid_plural "{done} / {n} steps"
+msgstr[0] "{done} / {n} etapa"
+msgstr[1] "{done} / {n} etapas"
+
+#. a card's current step, under its progress; {step} is the step's words (from Mantiq)
+#: extension/world/card.js:236
+#, stage-format
+msgid "blocked: {step}"
+msgstr "blocat : {step}"
+
+#. a card's current step, under its progress; {step} is the step's words (from Mantiq)
+#: extension/world/card.js:236
+#, stage-format
+msgid "now: {step}"
+msgstr "ara : {step}"
+
+#. a card's button back to the summary card it was opened from; keep the ‹ arrow
+#: extension/world/card.js:264
+msgid "‹  Back"
+msgstr "‹  Tornar"
+
+#. a card's button once its tap has gone to Mantiq; keep the ✓ at the start
+#: extension/world/card.js:385
+msgid "✓ Sent"
+msgstr "✓ Mandat"
+
+#. a screen reader's name for an old card shown as a dot; {title} is the card's title, {age} how old it is; a click grows the dot back into its card
+#: extension/world/card.js:468
+#, stage-format
+msgid "{title}, {age}. Grow it back"
+msgstr "{title}, {age}. La tornar agrandir"
+
+#. a chip at the screen's edge that flies the view to a place; {place} is its name
+#: extension/world/compass.js:38
+#, stage-format
+msgid "Fly to {place}, {n} items"
+msgid_plural "Fly to {place}, {n} items"
+msgstr[0] "Volar cap a {place}, {n} element"
+msgstr[1] "Volar cap a {place}, {n} elements"
+
+#: extension/world/compass.js:39
+#, stage-format
+msgid "Fly to {place}"
+msgstr "Volar cap a {place}"
+
+#: extension/world/displays.js:192
+msgid "Move to this display"
+msgstr "Desplaçar sus aqueste ecran"
+
+#: extension/world/displays.js:192
+#, stage-format
+msgid "Move to display {n}"
+msgstr "Desplaçar sus l’ecran {n}"
+
+#: extension/world/history-panel.js:55 extension/world/history-panel.js:56
+msgid "Search every day"
+msgstr "Cercar dins totes los jorns"
+
+#: extension/world/history-panel.js:64
+msgid "More days above"
+msgstr "Mai de jorns al dessús"
+
+#: extension/world/history-panel.js:65
+msgid "More days below"
+msgstr "Mai de jorns al dejós"
+
+#. two lines under History's list of days
+#: extension/world/history-panel.js:68
+msgid ""
+"Kept by Mantiq on this computer\n"
+"Last 14 days"
+msgstr ""
+"Gardat per Mantiq sus aqueste ordinator\n"
+"14 darrièrs jorns"
+
+#: extension/world/history-panel.js:82 extension/world/history-panel.js:83
+msgid "Find in this day"
+msgstr "Trobar dins aqueste jorn"
+
+#: extension/world/history-panel.js:93
+msgid "Close History"
+msgstr "Tampar l’istoric"
+
+#: extension/world/history-panel.js:104
+msgid "Carry on where you left off:"
+msgstr "Contunhar ont vos èretz arrestat :"
+
+#: extension/world/history-panel.js:105 extension/world/history-panel.js:105
+msgid "Continue in the Ask bar"
+msgstr "Contunhar dins la barra de demanda"
+
+#. History's keys: the arrow keys change the day, Ctrl F finds, Esc closes; keep the key names
+#: extension/world/history-panel.js:108
+msgid "↑ ↓ days · Ctrl F find · Esc close"
+msgstr "↑ ↓ jorns · Ctrl F trobar · Escap tampar"
+
+#. Search every day found nothing; {words} is what the user typed
+#: extension/world/history-panel.js:170
+msgid "Looking…"
+msgstr "Recèrca…"
+
+#. Search every day found nothing; {words} is what the user typed
+#: extension/world/history-panel.js:170
+#, stage-format
+msgid "No day has “{words}”."
+msgstr "Cap de jorn conten pas « {words} »."
+
+#. beside a day in History's list while searching every day: how many times the words are in it
+#: extension/world/history-panel.js:181
+#, stage-format
+msgid "{n} found"
+msgid_plural "{n} found"
+msgstr[0] "{n} trobat"
+msgstr[1] "{n} trobats"
+
+#: extension/world/history-panel.js:205
+msgid "Nothing said on this day."
+msgstr "Res de dich aquel jorn."
+
+#: extension/world/history-panel.js:205
+msgid "Mantiq's Stage is not reached."
+msgstr "Lo Stage de Mantiq es pas jonhable."
+
+#: extension/world/history-panel.js:208 extension/world/history-panel.js:208
+msgid "Go to Today"
+msgstr "Anar a Uèi"
+
+#: extension/world/history-panel.js:237
+#, stage-format
+msgid "Go to the card {title}"
+msgstr "Anar a la carta {title}"
+
+#. a button on a message in History: copy its words
+#: extension/world/history-panel.js:256 extension/world/history-panel.js:263 extension/world/settings-panel.js:864
+msgid "Copy"
+msgstr "Copiar"
+
+#. the Copy button once the code is on the clipboard
+#: extension/world/history-panel.js:258 extension/world/settings-panel.js:867
+msgid "Copied"
+msgstr "Copiat"
+
+#: extension/world/history-panel.js:259
+msgid "Copy this message"
+msgstr "Copiar aqueste messatge"
+
+#: extension/world/history-panel.js:261
+msgid "Ask again"
+msgstr "Tornar demandar"
+
+#: extension/world/history-panel.js:261
+msgid "Ask this again"
+msgstr "Tornar demandar aquò"
+
+#. the Memory place's heading, in capitals (what Mantiq remembers)
+#: extension/world/memory.js:35
+msgid "MEMORY"
+msgstr "MEMÒRIA"
+
+#: extension/world/memory.js:37 extension/world/memory.js:37
+msgid "Search what I remember"
+msgstr "Cercar dins mos sovenirs"
+
+#. a button: search Mantiq's memory for the words typed
+#: extension/world/memory.js:47 extension/world/settings-panel.js:1600
+msgid "Search"
+msgstr "Cercar"
+
+#: extension/world/memory.js:55
+msgid "Loading memory…"
+msgstr "Cargament de la memòria…"
+
+#: extension/world/memory.js:70
+#, stage-format
+msgid "{n} things remembered"
+msgid_plural "{n} things remembered"
+msgstr[0] "{n} causa memorizada"
+msgstr[1] "{n} causas memorizadas"
+
+#: extension/world/memory.js:70
+msgid "Nothing remembered yet"
+msgstr "Res pas encara memorizat"
+
+#: extension/world/memory.js:75
+msgid "Memory is not reachable. Reopen this place to try again."
+msgstr "La memòria es pas accessibla. Tornatz dobrir aqueste luòc per ensajar tornamai."
+
+#. a heading in the Memory place, in capitals: a small map of what Mantiq remembers
+#: extension/world/memory.js:84
+msgid "THE MAP"
+msgstr "LA MAPA"
+
+#. a screen reader's name for an area of the memory map; {zone} is its name
+#: extension/world/memory.js:111
+#, stage-format
+msgid "{zone}: {n} things. Open the map"
+msgid_plural "{zone}: {n} things. Open the map"
+msgstr[0] "{zone} : {n} causa. Dobrir la mapa"
+msgstr[1] "{zone} : {n} causas. Dobrir la mapa"
+
+#. headings in the Memory place, in capitals: what Mantiq learned lately, and the people it knows
+#: extension/world/memory.js:116
+msgid "LEARNED LATELY"
+msgstr "APRES FA PAUC"
+
+#. headings in the Memory place, in capitals: what Mantiq learned lately, and the people it knows
+#: extension/world/memory.js:116
+msgid "Nothing dated yet"
+msgstr "Res de datat pel moment"
+
+#: extension/world/memory.js:117
+msgid "PEOPLE"
+msgstr "PERSONAS"
+
+#: extension/world/memory.js:117
+msgid "No people yet"
+msgstr "Cap de persona pel moment"
+
+#: extension/world/memory.js:131
+msgid "Searching…"
+msgstr "Recèrca…"
+
+#. a heading in capitals over what a memory search found; {words} is what the user typed
+#: extension/world/memory.js:141
+#, stage-format
+msgid "RESULTS · {words}"
+msgstr "RESULTATS · {words}"
+
+#: extension/world/memory.js:143
+msgid "Memory search is not reachable"
+msgstr "La recèrca dins la memòria es pas accessibla"
+
+#: extension/world/memory.js:143
+msgid "No matching memories"
+msgstr "Cap de sovenir correspondent"
+
+#. a small arrow over a list that scrolls (its name for screen readers): more rows above
+#: extension/world/scroll-arrows.js:39
+msgid "More above"
+msgstr "Mai al dessús"
+
+#. a small arrow over a list that scrolls (its name for screen readers): more rows below
+#: extension/world/scroll-arrows.js:41
+msgid "More below"
+msgstr "Mai al dejós"
+
+#. words Settings' search finds the Places section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:76
+msgid "needs you today in motion projects found library memory running apps applications world"
+msgstr "vos espèran uèi movement projèctes trobat bibliotèca memòria cors aplicacions mond"
+
+#. words Settings' search finds the Look section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:78
+msgid "theme dark light panels transparent solid accent colour color background wallpaper stars drift motion animation app switch fly slide"
+msgstr "tèma escur clar panèls transparent opac accent color colors fons fonsdecran estelas movement animacion aplicacion cambiar volar lisar"
+
+#. words Settings' search finds the Bar and apps section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:80
+msgid "bar layout centred edge system monitor cpu memory app strip dock pinned running side icon size super key home"
+msgstr "barra disposicion centrat bòrd sistèma monitor cpu memòria aplicacion benda dock penjat cors costat icòna talha super tòca acuèlh"
+
+#. words Settings' search finds the Touchpad section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:82
+msgid "swipe three fingers gestures"
+msgstr "lisament tres dets gestes"
+
+#. words Settings' search finds the Displays section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:84
+msgid "monitor screen main second other"
+msgstr "monitor ecran principal segond autre"
+
+#. words Settings' search finds the Add-ons section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:86
+msgid "add-ons media notifications bell clipboard magnetic tiling weather agenda watchlist"
+msgstr "extensions mèdia notificacions campana quichapapièrs magnetic mosaïca meteo agenda seguiment"
+
+#. words Settings' search finds the Privacy section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:88
+msgid "updates check download version error reports"
+msgstr "mesas a jorn verificar telecargar version error rapòrts"
+
+#. words Settings' search finds Mantiq's AI engines section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:90
+msgid "ai engines provider model key second engine claude chatgpt ollama"
+msgstr "ia motors provesidor modèl clau segond motor claude chatgpt ollama"
+
+#. words Settings' search finds the Get Mantiq section by: translate each word, separated by spaces
+#: extension/world/settings-panel.js:92
+msgid "mantiq key install licence get"
+msgstr "mantiq clau installar licéncia obténer"
+
+#: extension/world/settings-panel.js:97 extension/world/settings-panel.js:98
+msgid "AI engines"
+msgstr "Motors d’IA"
+
+#: extension/world/settings-panel.js:97 extension/world/settings-panel.js:99
+msgid "Voice"
+msgstr "Votz"
+
+#: extension/world/settings-panel.js:97
+msgid "Mail and calendar"
+msgstr "Corrièl e calendièr"
+
+#: extension/world/settings-panel.js:97
+msgid "My day"
+msgstr "Ma jornada"
+
+#: extension/world/settings-panel.js:98
+msgid "Claude, ChatGPT, an API key or a model on this computer."
+msgstr "Claude, ChatGPT, una clau d’API o un modèl sus aqueste ordinator."
+
+#: extension/world/settings-panel.js:99
+msgid "Talk to it; it can speak up when something moves."
+msgstr "Parlatz-li ; pòt prendre la paraula quand quicòm bolega."
+
+#: extension/world/settings-panel.js:100
+msgid "Mail and accounts"
+msgstr "Corrièl e comptes"
+
+#: extension/world/settings-panel.js:100
+msgid "It watches your mailboxes and tells you what matters."
+msgstr "Susvelha vòstras bóstias e vos ditz çò qu’importa."
+
+#: extension/world/settings-panel.js:101
+msgid "Routines"
+msgstr "Rotinas"
+
+#: extension/world/settings-panel.js:101
+msgid "A morning brief and a weekly review."
+msgstr "Un resumit del matin e un bilanç setmanièr."
+
+#: extension/world/settings-panel.js:102
+msgid "Places in the world"
+msgstr "Luòcs dins lo mond"
+
+#: extension/world/settings-panel.js:102
+msgid "Needs you, Today, In motion, Projects, Found, Library, Memory."
+msgstr "Vos espèran, Uèi, En movement, Projèctes, Trobat, Bibliotèca, Memòria."
+
+#: extension/world/settings-panel.js:103
+msgid "Asks before acting"
+msgstr "Demanda abans d’agir"
+
+#: extension/world/settings-panel.js:103
+msgid "Nothing happens without your Approve."
+msgstr "Res se passa pas sens vòstra aprovacion."
+
+#. a tag on an add-on in Settings: it shows in Now (the quick panel); keep it short
+#: extension/world/settings-panel.js:107
+msgid "NOW"
+msgstr "ARA"
+
+#. a tag on an add-on in Settings: it shows on the bar; keep it short
+#: extension/world/settings-panel.js:109
+msgid "BAR"
+msgstr "BARRA"
+
+#. a tag on an add-on in Settings: it works with a keyboard shortcut; keep it short
+#: extension/world/settings-panel.js:111
+msgid "KEYS"
+msgstr "TÒCAS"
+
+#. a tag on an add-on in Settings: it works in the zoomable world; keep it short
+#: extension/world/settings-panel.js:113
+msgid "WORLD"
+msgstr "MOND"
+
+#. a tag on an add-on in Settings: it is a widget on Home; keep it short
+#: extension/world/settings-panel.js:115
+msgid "WIDGET"
+msgstr "WIDGET"
+
+#. a tag on an add-on in Settings: it is a place in the world; keep it short
+#: extension/world/settings-panel.js:117
+msgid "PLACE"
+msgstr "LUÒC"
+
+#: extension/world/settings-panel.js:136 extension/world/settings-panel.js:137
+msgid "Search settings"
+msgstr "Cercar dins los paramètres"
+
+#: extension/world/settings-panel.js:150
+msgid "More settings above"
+msgstr "Mai de paramètres al dessús"
+
+#: extension/world/settings-panel.js:151
+msgid "More settings below"
+msgstr "Mai de paramètres al dejós"
+
+#. a heading in Settings' side list, in capitals: Stage OS's own sections (Stage OS is a name)
+#: extension/world/settings-panel.js:159
+msgid "STAGE OS · THE DESKTOP"
+msgstr "STAGE OS · LO BURÈU"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1117
+msgid "Places"
+msgstr "Luòcs"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1138
+msgid "Look"
+msgstr "Aparéncia"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1211
+msgid "Bar and apps"
+msgstr "Barra e aplicacions"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1689
+msgid "Touchpad"
+msgstr "Pavat tactil"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1713
+msgid "Displays"
+msgstr "Ecrans"
+
+#. Settings sections; Look is how Stage OS looks (theme, accent, background)
+#: extension/world/settings-panel.js:162 extension/world/settings-panel.js:1751
+msgid "Add-ons"
+msgstr "Extensions"
+
+#: extension/world/settings-panel.js:177
+msgid "Made by Invoxity Inc."
+msgstr "Fach per Invoxity Inc."
+
+#: extension/world/settings-panel.js:181
+msgid "Stage OS · development copy"
+msgstr "Stage OS · còpia de desvolopament"
+
+#: extension/world/settings-panel.js:192
+#, stage-format
+msgid "Write to support: {email}"
+msgstr "Escriure a l’assisténcia : {email}"
+
+#: extension/world/settings-panel.js:193
+msgid "The Invoxity website, opens a page"
+msgstr "Lo site d’Invoxity, dobrís una pagina"
+
+#: extension/world/settings-panel.js:221
+msgid "Close Settings"
+msgstr "Tampar los Paramètres"
+
+#. a heading in Settings' side list, in capitals: Mantiq's sections (Mantiq is a name)
+#: extension/world/settings-panel.js:297
+msgid "MANTIQ · THE ASSISTANT"
+msgstr "MANTIQ · L’ASSISTENT"
+
+#: extension/world/settings-panel.js:309 extension/world/settings-panel.js:1277
+msgid "Mantiq and AI"
+msgstr "Mantiq e IA"
+
+#: extension/world/settings-panel.js:313 extension/world/settings-panel.js:488 extension/world/world.js:136 extension/world/world.js:140 extension/world/world.js:1035
+msgid "Get Mantiq"
+msgstr "Obténer Mantiq"
+
+#: extension/world/settings-panel.js:454
+#, stage-format
+msgid "Mantiq {version} is ready"
+msgstr "Mantiq {version} es prèst"
+
+#: extension/world/settings-panel.js:455
+#, stage-format
+msgid "You have {version}. Your memory, settings and licence stay."
+msgstr "Avètz la {version}. Vòstra memòria, vòstres paramètres e vòstra licéncia demòran."
+
+#: extension/world/settings-panel.js:456
+msgid "Your memory, settings and licence stay."
+msgstr "Vòstra memòria, vòstres paramètres e vòstra licéncia demòran."
+
+#: extension/world/settings-panel.js:457 extension/world/settings-panel.js:457 extension/world/settings-panel.js:481 extension/world/settings-panel.js:481
+#, stage-format
+msgid "Update Mantiq to {version}"
+msgstr "Metre a jorn Mantiq en {version}"
+
+#: extension/world/settings-panel.js:467
+#, stage-format
+msgid "Updating Mantiq: {pct}%"
+msgstr "Mesa a jorn de Mantiq : {pct}%"
+
+#. Mantiq's update is running (a row in Settings)
+#: extension/world/settings-panel.js:477
+msgid "Updating"
+msgstr "Mesa a jorn"
+
+#. Mantiq's update is running (a row in Settings)
+#: extension/world/settings-panel.js:477
+msgid "You can close Settings: it goes on."
+msgstr "Podètz tampar los Paramètres : contunha."
+
+#. a button: it stops the update or install
+#: extension/world/settings-panel.js:479
+msgid "Stop updating Mantiq"
+msgstr "Arrestar la mesa a jorn de Mantiq"
+
+#: extension/world/settings-panel.js:489
+msgid "Mantiq isn't answering on this computer. Enter your Mantiq key to reinstall it: your memory, settings and licence stay."
+msgstr "Mantiq respond pas sus aqueste ordinator. Sasissètz vòstra clau Mantiq per lo tornar installar : vòstra memòria, vòstres paramètres e vòstra licéncia demòran."
+
+#: extension/world/settings-panel.js:490
+msgid "Your assistant, on this computer. Stage OS is free and works without it."
+msgstr "Vòstre assistent, sus aqueste ordinator. Stage OS es gratuit e fonciona sens el."
+
+#: extension/world/settings-panel.js:502 extension/world/settings-panel.js:511 extension/world/settings-panel.js:511
+msgid "Reinstall Mantiq"
+msgstr "Tornar installar Mantiq"
+
+#: extension/world/settings-panel.js:502
+msgid "Have a Mantiq key?"
+msgstr "Avètz una clau Mantiq ?"
+
+#: extension/world/settings-panel.js:503
+msgid "Enter it and Mantiq installs here: downloaded from account.invoxity.com, checked, and installed for you alone, without an admin password."
+msgstr "Sasissètz-la e Mantiq s’installa aicí : telecargat d’account.invoxity.com, verificat, e installat sonque per vos, sens senhal d’administrator."
+
+#: extension/world/settings-panel.js:510
+msgid "Downloaded from account.invoxity.com, checked, and installed for you alone, without an admin password."
+msgstr "Telecargat d’account.invoxity.com, verificat, e installat sonque per vos, sens senhal d’administrator."
+
+#: extension/world/settings-panel.js:511 extension/world/settings-panel.js:511
+msgid "Install Mantiq"
+msgstr "Installar Mantiq"
+
+#: extension/world/settings-panel.js:512
+msgid "Another key"
+msgstr "Una autra clau"
+
+#: extension/world/settings-panel.js:512 extension/world/settings-panel.js:512
+msgid "Use another key"
+msgstr "Utilizar una autra clau"
+
+#: extension/world/settings-panel.js:517
+msgid "Paste your Mantiq key"
+msgstr "Pegatz vòstra clau Mantiq"
+
+#: extension/world/settings-panel.js:517
+msgid "Mantiq key"
+msgstr "Clau Mantiq"
+
+#. a button beside the Mantiq key: it checks the key with the shop
+#: extension/world/settings-panel.js:525
+msgid "Check"
+msgstr "Verificar"
+
+#. a button beside the Mantiq key: it checks the key with the shop
+#: extension/world/settings-panel.js:525
+msgid "Check this Mantiq key"
+msgstr "Verificar aquesta clau Mantiq"
+
+#: extension/world/settings-panel.js:526
+msgid "The key is checked with account.invoxity.com. It is not kept or shown here."
+msgstr "La clau es verificada amb account.invoxity.com. Es pas gardada ni mostrada aicí."
+
+#: extension/world/settings-panel.js:538
+#, stage-format
+msgid "Installing Mantiq: {pct}%"
+msgstr "Installacion de Mantiq : {pct}%"
+
+#. Mantiq's install is running (a row in Settings)
+#: extension/world/settings-panel.js:549
+msgid "Installing"
+msgstr "Installacion"
+
+#. Mantiq's install is running (a row in Settings)
+#: extension/world/settings-panel.js:549
+msgid "You can close Settings: it goes on, and the world shows how far it is."
+msgstr "Podètz tampar los Paramètres : contunha, e lo mond mòstra ont n’es."
+
+#: extension/world/settings-panel.js:550
+msgid "Stop installing Mantiq"
+msgstr "Arrestar l’installacion de Mantiq"
+
+#: extension/world/settings-panel.js:551
+msgid "No key yet?"
+msgstr "Pas encara de clau ?"
+
+#: extension/world/settings-panel.js:551
+msgid "Mantiq keys come from account.invoxity.com."
+msgstr "Las claus Mantiq venon d’account.invoxity.com."
+
+#: extension/world/settings-panel.js:552
+msgid "Get Mantiq ↗"
+msgstr "Obténer Mantiq ↗"
+
+#: extension/world/settings-panel.js:552
+msgid "Get Mantiq, opens a page"
+msgstr "Obténer Mantiq, dobrís una pagina"
+
+#: extension/world/settings-panel.js:554
+msgid "What Mantiq adds"
+msgstr "Çò que Mantiq apond"
+
+#: extension/world/settings-panel.js:670 extension/world/settings-panel.js:1281
+msgid "Reading the Stage…"
+msgstr "Lectura del Stage…"
+
+#: extension/world/settings-panel.js:683 extension/world/settings-panel.js:1290
+msgid "Main engine"
+msgstr "Motor principal"
+
+#: extension/world/settings-panel.js:683
+msgid "Show the main engine"
+msgstr "Mostrar lo motor principal"
+
+#: extension/world/settings-panel.js:683
+msgid "Second engine · on"
+msgstr "Segond motor · activat"
+
+#: extension/world/settings-panel.js:683
+msgid "Second engine · off"
+msgstr "Segond motor · desactivat"
+
+#: extension/world/settings-panel.js:683
+msgid "Show the second engine"
+msgstr "Mostrar lo segond motor"
+
+#: extension/world/settings-panel.js:751
+msgid "Not saved: a number, please."
+msgstr "Pas enregistrat : un nombre, se vos plai."
+
+#. the name of the − button beside a number in Settings; {setting} is the setting's name
+#: extension/world/settings-panel.js:758
+#, stage-format
+msgid "{setting}: less"
+msgstr "{setting} : mens"
+
+#. the name of the + button beside a number in Settings; {setting} is the setting's name
+#: extension/world/settings-panel.js:762
+#, stage-format
+msgid "{setting}: more"
+msgstr "{setting} : mai"
+
+#: extension/world/settings-panel.js:773 extension/world/settings-panel.js:967 extension/world/settings-panel.js:989 extension/world/settings-panel.js:1004
+#, stage-format
+msgid "Not saved: {reason}"
+msgstr "Pas enregistrat : {reason}"
+
+#: extension/world/settings-panel.js:773
+msgid "Not saved: not in the right form."
+msgstr "Pas enregistrat : format incorrècte."
+
+#. the hint in a time field: hours and minutes, typed as digits like 07:30
+#: extension/world/settings-panel.js:788
+msgid "HH:MM"
+msgstr "HH:MM"
+
+#: extension/world/settings-panel.js:793
+msgid "Not saved: a time as HH:MM, like 07:30."
+msgstr "Pas enregistrat : una ora al format HH:MM, coma 07:30."
+
+#: extension/world/settings-panel.js:806
+msgid "Saved. Paste a new one to replace it"
+msgstr "Enregistrat. Pegatz-ne una novèla per la remplaçar"
+
+#: extension/world/settings-panel.js:806
+msgid "Paste it here"
+msgstr "Pegatz-la aicí"
+
+#: extension/world/settings-panel.js:809 extension/world/settings-panel.js:1514
+#, stage-format
+msgid "Save the {name}"
+msgstr "Enregistrar lo {name}"
+
+#: extension/world/settings-panel.js:815
+#, stage-format
+msgid "{name}, opens a page"
+msgstr "{name}, dobrís una pagina"
+
+#. the name of the button that confirms an action in Settings; {action} is the action's name (Remove, Pause…)
+#: extension/world/settings-panel.js:839
+#, stage-format
+msgid "{action}: yes"
+msgstr "{action} : òc"
+
+#: extension/world/settings-panel.js:868
+#, stage-format
+msgid "Copy {code}"
+msgstr "Copiar {code}"
+
+#: extension/world/settings-panel.js:879 extension/world/settings-panel.js:1020
+msgid "Working…"
+msgstr "Al trabalh…"
+
+#: extension/world/settings-panel.js:882 extension/world/settings-panel.js:1025
+msgid "Did not work."
+msgstr "A pas foncionat."
+
+#: extension/world/settings-panel.js:882 extension/world/settings-panel.js:1025
+msgid "Done."
+msgstr "Acabat."
+
+#: extension/world/settings-panel.js:884 extension/world/settings-panel.js:1032 extension/world/settings-panel.js:1437
+#, stage-format
+msgid "Did not work: {reason}"
+msgstr "A pas foncionat : {reason}"
+
+#: extension/world/settings-panel.js:951
+#, stage-format
+msgid "{field}: a time as HH:MM, like 07:30."
+msgstr "{field} : una ora al format HH:MM, coma 07:30."
+
+#: extension/world/settings-panel.js:952
+#, stage-format
+msgid "{field}: not in the right form."
+msgstr "{field} : format incorrècte."
+
+#: extension/world/settings-panel.js:952
+#, stage-format
+msgid "{field}: please fill it in."
+msgstr "{field} : emplenatz-lo, se vos plai."
+
+#: extension/world/settings-panel.js:960 extension/world/settings-panel.js:997
+msgid "Checking…"
+msgstr "Verificacion…"
+
+#: extension/world/settings-panel.js:965 extension/world/settings-panel.js:1001
+msgid "Saved."
+msgstr "Enregistrat."
+
+#: extension/world/settings-panel.js:1117
+msgid "What the world shows. Switch off what you don't use; nothing is deleted."
+msgstr "Çò que lo mond mòstra. Desactivatz çò qu’utilizatz pas ; res es pas suprimit."
+
+#. tags on a place in Settings, in capitals: it needs Mantiq / it cannot be switched off
+#: extension/world/settings-panel.js:1125
+msgid "WITH MANTIQ"
+msgstr "AMB MANTIQ"
+
+#. tags on a place in Settings, in capitals: it needs Mantiq / it cannot be switched off
+#: extension/world/settings-panel.js:1125
+msgid "ALWAYS ON"
+msgstr "TOTJORN ACTIU"
+
+#: extension/world/settings-panel.js:1126
+#, stage-format
+msgid "Show {place}"
+msgstr "Mostrar {place}"
+
+#: extension/world/settings-panel.js:1131
+msgid "Always there"
+msgstr "Totjorn aquí"
+
+#: extension/world/settings-panel.js:1133
+msgid "From Mantiq"
+msgstr "De Mantiq"
+
+#: extension/world/settings-panel.js:1138
+msgid "How Stage OS looks. Dark Style in Now switches it too."
+msgstr "L’aparéncia de Stage OS. L’estil escur dins Ara la cambia tanben."
+
+#: extension/world/settings-panel.js:1140
+msgid "Theme"
+msgstr "Tèma"
+
+#. the theme's choices; Dark Style is GNOME's own switch of that name
+#: extension/world/settings-panel.js:1144
+msgid "Follow Dark Style"
+msgstr "Seguir l’estil escur"
+
+#. the theme's choices; Dark Style is GNOME's own switch of that name
+#: extension/world/settings-panel.js:1144
+msgid "Light"
+msgstr "Clar"
+
+#. the theme's choices; Dark Style is GNOME's own switch of that name
+#: extension/world/settings-panel.js:1144
+msgid "Dark"
+msgstr "Escur"
+
+#: extension/world/settings-panel.js:1145
+#, stage-format
+msgid "Theme: {name}"
+msgstr "Tèma : {name}"
+
+#. a card in Settings › Look: the panels' surfaces (solid or transparent)
+#: extension/world/settings-panel.js:1164
+msgid "Surfaces"
+msgstr "Surfàcias"
+
+#: extension/world/settings-panel.js:1165
+msgid "Panels"
+msgstr "Panèls"
+
+#: extension/world/settings-panel.js:1165
+msgid "Transparent: the bar, cards, Now and menus let the background show through."
+msgstr "Transparent : la barra, las cartas, Ara e los menús daissan veire lo fons."
+
+#: extension/world/settings-panel.js:1166
+msgid "Solid"
+msgstr "Opac"
+
+#: extension/world/settings-panel.js:1166
+msgid "Transparent"
+msgstr "Transparent"
+
+#. a card in Settings › Look: the accent colour
+#: extension/world/settings-panel.js:1169
+msgid "Accent"
+msgstr "Accent"
+
+#: extension/world/settings-panel.js:1172
+#, stage-format
+msgid "Accent: {name}"
+msgstr "Accent : {name}"
+
+#: extension/world/settings-panel.js:1182
+msgid "What the accent colours"
+msgstr "Çò que l’accent colora"
+
+#: extension/world/settings-panel.js:1182
+msgid "What needs you, Approve and the counts. Everything else stays grey."
+msgstr "Çò que vos espèra, Aprovar e los comptadors. Tot lo demai demòra gris."
+
+#: extension/world/settings-panel.js:1183
+msgid "Background"
+msgstr "Fons"
+
+#: extension/world/settings-panel.js:1187
+#, stage-format
+msgid "Background: {name}"
+msgstr "Fons : {name}"
+
+#: extension/world/settings-panel.js:1199
+msgid "Drifts with the world"
+msgstr "Deriva amb lo mond"
+
+#: extension/world/settings-panel.js:1199
+msgid "It moves a little as you pan and zoom."
+msgstr "Bolega un pauc quand vos desplaçatz e zoomatz."
+
+#: extension/world/settings-panel.js:1200
+msgid "Background drifts"
+msgstr "Lo fons deriva"
+
+#. a card in Settings › Look: animations
+#: extension/world/settings-panel.js:1202
+msgid "Motion"
+msgstr "Movement"
+
+#: extension/world/settings-panel.js:1203 extension/world/settings-panel.js:1204
+msgid "Smooth motion"
+msgstr "Movement fluid"
+
+#: extension/world/settings-panel.js:1203
+msgid "Off: the world jumps instead of flying."
+msgstr "Desactivat : lo mond sauta al luòc de volar."
+
+#: extension/world/settings-panel.js:1205
+msgid "App switch"
+msgstr "Cambiament d’aplicacion"
+
+#: extension/world/settings-panel.js:1205
+msgid "How the camera goes from one app to the next: flies, glides sideways, or the app comes at once."
+msgstr "Cossí la camèra passa d’una aplicacion a la seguenta : vòla, lisa sul costat, o l’aplicacion arriba sul pic."
+
+#. how the camera moves to the next app: it flies, it slides sideways, or it is there at once
+#: extension/world/settings-panel.js:1207
+msgid "Fly"
+msgstr "Volar"
+
+#. how the camera moves to the next app: it flies, it slides sideways, or it is there at once
+#: extension/world/settings-panel.js:1207
+msgid "Slide"
+msgstr "Lisar"
+
+#. how the camera moves to the next app: it flies, it slides sideways, or it is there at once
+#: extension/world/settings-panel.js:1207
+msgid "Instant"
+msgstr "Immediat"
+
+#: extension/world/settings-panel.js:1211
+msgid "The bar at the bottom and the app strip."
+msgstr "La barra en bas e la benda d’aplicacions."
+
+#: extension/world/settings-panel.js:1212
+msgid "The bar"
+msgstr "La barra"
+
+#: extension/world/settings-panel.js:1213
+msgid "Layout"
+msgstr "Disposicion"
+
+#: extension/world/settings-panel.js:1213
+msgid "Centred floats in the middle; edge to edge runs along the whole bottom, the ask field in its middle."
+msgstr "Centrada flòta al mitan ; d’un bòrd a l’autre corrís sus tot lo bas, lo camp de demanda al mitan."
+
+#: extension/world/settings-panel.js:1214
+msgid "Centred"
+msgstr "Centrada"
+
+#: extension/world/settings-panel.js:1214
+msgid "Edge to edge"
+msgstr "D’un bòrd a l’autre"
+
+#: extension/world/settings-panel.js:1215
+msgid "CPU, memory, disk and network: on the bar beside the battery (a click shows the rest), or as a live card in This laptop."
+msgstr "CPU, memòria, disc e ret : sus la barra a costat de la batariá (un clic mòstra la rèsta), o coma carta en dirècte dins Aqueste portable."
+
+#. where the system monitor shows: nowhere, on the bar, or as a card
+#: extension/world/settings-panel.js:1217
+msgid "On the bar"
+msgstr "Sus la barra"
+
+#. where the system monitor shows: nowhere, on the bar, or as a card
+#: extension/world/settings-panel.js:1217
+msgid "A card"
+msgstr "Una carta"
+
+#. a row in Settings › Bar and apps: which apps the app strip shows
+#: extension/world/settings-panel.js:1220
+msgid "Shows"
+msgstr "Mòstra"
+
+#. a row in Settings › Bar and apps: which apps the app strip shows
+#: extension/world/settings-panel.js:1220
+msgid "Pinned apps stay even when closed; a mark shows which are open."
+msgstr "Las aplicacions penjadas demòran quitament tampadas ; una marca mòstra las dobèrtas."
+
+#: extension/world/settings-panel.js:1221
+msgid "Pinned and running"
+msgstr "Penjadas e en cors"
+
+#: extension/world/settings-panel.js:1221
+msgid "Running only"
+msgstr "Sonque en cors"
+
+#. a row in Settings › Bar and apps: where the app strip is
+#: extension/world/settings-panel.js:1223
+msgid "Where"
+msgstr "Ont"
+
+#. a row in Settings › Bar and apps: where the app strip is
+#: extension/world/settings-panel.js:1223
+msgid "A strip at the left or right edge of the screen, or in the bar after the mark, with Ask in its middle."
+msgstr "Una benda sul bòrd esquèrre o drech de l’ecran, o dins la barra aprèp la marca, amb Demandar al mitan."
+
+#: extension/world/settings-panel.js:1224
+msgid "Left edge"
+msgstr "Bòrd esquèrre"
+
+#: extension/world/settings-panel.js:1224
+msgid "Right edge"
+msgstr "Bòrd drech"
+
+#: extension/world/settings-panel.js:1224
+msgid "In the bar"
+msgstr "Dins la barra"
+
+#: extension/world/settings-panel.js:1225
+msgid "Icon size"
+msgstr "Talha de las icònas"
+
+#: extension/world/settings-panel.js:1225
+msgid "In the strip and in Applications (in the bar, at most medium)."
+msgstr "Dins la benda e dins las Aplicacions (dins la barra, mejana al maximum)."
+
+#: extension/world/settings-panel.js:1226
+msgid "Small"
+msgstr "Pichona"
+
+#: extension/world/settings-panel.js:1226
+msgid "Large"
+msgstr "Granda"
+
+#: extension/world/settings-panel.js:1227
+msgid "Super key"
+msgstr "Tòca Super"
+
+#: extension/world/settings-panel.js:1228
+msgid "Home while apps are open"
+msgstr "Acuèlh quand d’aplicacions son dobèrtas"
+
+#: extension/world/settings-panel.js:1228
+msgid "Where Super goes, and where the world comes back after anything closes. A second Super goes to the other."
+msgstr "Ont va Super, e ont lo mond torna aprèp que quicòm se tampa. Un segond Super va a l’autre."
+
+#: extension/world/settings-panel.js:1229
+msgid "Stage home"
+msgstr "Acuèlh de Stage"
+
+#: extension/world/settings-panel.js:1277
+msgid "Which engine answers you, and the one that answers when it can't."
+msgstr "Qual motor vos respond, e lo que respond quand pòt pas."
+
+#: extension/world/settings-panel.js:1282
+msgid "Mantiq's Stage has not loaded its engines yet: it shows them after its next restart."
+msgstr "Lo Stage de Mantiq a pas encara cargat sos motors : los mostrarà aprèp lo reaviament que ven."
+
+#: extension/world/settings-panel.js:1283
+#, stage-format
+msgid "The Stage is not reached: {reason}"
+msgstr "Lo Stage es pas jonhable : {reason}"
+
+#: extension/world/settings-panel.js:1290
+msgid "Second engine"
+msgstr "Segond motor"
+
+#: extension/world/settings-panel.js:1309
+msgid "Answers at once when the main engine can't: its usage limit, a sign-in that ran out, or the local model not running. It answers without tools, mail or files, and says so."
+msgstr "Respond sul pic quand lo motor principal pòt pas : limit d’utilizacion, connexion expirada o modèl local arrestat. Respond sens espleches, corrièl ni fichièrs, e o ditz."
+
+#: extension/world/settings-panel.js:1319
+#, stage-format
+msgid "→ Using {engine} ({model}), falling back to {second}."
+msgstr "→ Utilizacion de {engine} ({model}), amb {second} en secors."
+
+#: extension/world/settings-panel.js:1319
+#, stage-format
+msgid "→ Using {engine} ({model}), with no fallback (the second engine is off)."
+msgstr "→ Utilizacion de {engine} ({model}), sens secors (lo segond motor es desactivat)."
+
+#: extension/world/settings-panel.js:1320
+#, stage-format
+msgid "→ Using {engine}, falling back to {second}."
+msgstr "→ Utilizacion de {engine}, amb {second} en secors."
+
+#: extension/world/settings-panel.js:1320
+#, stage-format
+msgid "→ Using {engine}, with no fallback (the second engine is off)."
+msgstr "→ Utilizacion de {engine}, sens secors (lo segond motor es desactivat)."
+
+#: extension/world/settings-panel.js:1327
+#, stage-format
+msgid "Mantiq is restarting to switch to {engine}…"
+msgstr "Mantiq reavia per passar a {engine}…"
+
+#: extension/world/settings-panel.js:1329
+#, stage-format
+msgid "Not switched yet: {reason}."
+msgstr "Pas encara cambiat : {reason}."
+
+#: extension/world/settings-panel.js:1331
+#, stage-format
+msgid "{engine} is at its usage limit until {until}. The second engine is answering for now."
+msgstr "{engine} a atent son limit d’utilizacion fins a {until}. Lo segond motor respond pel moment."
+
+#: extension/world/settings-panel.js:1332
+#, stage-format
+msgid "{engine} is at its usage limit until {until}. Messages wait until then."
+msgstr "{engine} a atent son limit d’utilizacion fins a {until}. Los messatges esperan d’aquí là."
+
+#: extension/world/settings-panel.js:1335
+#, stage-format
+msgid "{engine}: its sign-in ran out. The second engine is answering for now."
+msgstr "{engine} : sa connexion a expirat. Lo segond motor respond pel moment."
+
+#: extension/world/settings-panel.js:1336
+#, stage-format
+msgid "{engine}: its sign-in ran out. Messages wait for a sign-in."
+msgstr "{engine} : sa connexion a expirat. Los messatges esperan una connexion."
+
+#: extension/world/settings-panel.js:1338
+#, stage-format
+msgid "{engine} is answering."
+msgstr "{engine} respond."
+
+#: extension/world/settings-panel.js:1346
+msgid "This Stage can't switch its main engine yet: it can after its next restart."
+msgstr "Aqueste Stage pòt pas encara cambiar son motor principal : o poirà aprèp lo reaviament que ven."
+
+#: extension/world/settings-panel.js:1347
+msgid "This Stage can't choose the second engine this way yet: it can after its next restart."
+msgstr "Aqueste Stage pòt pas encara causir lo segond motor atal : o poirà aprèp lo reaviament que ven."
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/world/settings-panel.js:1354
+msgid "API key"
+msgstr "Clau d’API"
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/world/settings-panel.js:1354
+msgid "Custom endpoint"
+msgstr "Punt d’accès personalizat"
+
+#. how an AI engine answers: through a subscription plan, a provider's API key, a custom endpoint, or a model on this computer
+#: extension/world/settings-panel.js:1354
+msgid "Local model"
+msgstr "Modèl local"
+
+#: extension/world/settings-panel.js:1363
+msgid "The second engine is off"
+msgstr "Lo segond motor es desactivat"
+
+#: extension/world/settings-panel.js:1363
+msgid "A message waits for the main engine when it can't answer."
+msgstr "Un messatge espèra lo motor principal quand pòt pas respondre."
+
+#: extension/world/settings-panel.js:1369
+msgid "This is the main engine too: it can't stand in for itself. Choose another one."
+msgstr "Es tanben lo motor principal : pòt pas se remplaçar el meteis. Causissètz-ne un autre."
+
+#: extension/world/settings-panel.js:1375
+msgid "Signed in with your plan"
+msgstr "Connectat amb vòstre abonament"
+
+#: extension/world/settings-panel.js:1375
+#, stage-format
+msgid "Signed in with {method}"
+msgstr "Connectat amb {method}"
+
+#: extension/world/settings-panel.js:1376
+msgid "Not signed in"
+msgstr "Pas connectat"
+
+#: extension/world/settings-panel.js:1376
+msgid "Sign-in not known"
+msgstr "Connexion desconeguda"
+
+#. a tag, in capitals: this engine or model is the one in use
+#: extension/world/settings-panel.js:1379 extension/world/settings-panel.js:1419 extension/world/settings-panel.js:1435 extension/world/settings-panel.js:1569
+msgid "IN USE"
+msgstr "EN UTILIZACION"
+
+#. a button: use this engine or model
+#: extension/world/settings-panel.js:1381 extension/world/settings-panel.js:1419 extension/world/settings-panel.js:1435 extension/world/settings-panel.js:1571
+msgid "Use"
+msgstr "Utilizar"
+
+#. a button: use this engine or model
+#: extension/world/settings-panel.js:1381 extension/world/settings-panel.js:1417 extension/world/settings-panel.js:1419 extension/world/settings-panel.js:1571
+#, stage-format
+msgid "Use {name}"
+msgstr "Utilizar {name}"
+
+#: extension/world/settings-panel.js:1383
+msgid "Sign in"
+msgstr "Se connectar"
+
+#: extension/world/settings-panel.js:1384
+#, stage-format
+msgid "Sign in to {name}"
+msgstr "Se connectar a {name}"
+
+#. a button: it opens the Codex sign-in page
+#: extension/world/settings-panel.js:1392
+msgid "Open the Codex sign-in page"
+msgstr "Dobrir la pagina de connexion Codex"
+
+#. {code} is a code to type on the sign-in page at {url}
+#: extension/world/settings-panel.js:1395
+#, stage-format
+msgid "Codex sign-in: enter {code}"
+msgstr "Connexion Codex : picatz {code}"
+
+#. {code} is a code to type on the sign-in page at {url}
+#: extension/world/settings-panel.js:1395
+#, stage-format
+msgid "at {url}"
+msgstr "a {url}"
+
+#: extension/world/settings-panel.js:1397
+#, stage-format
+msgid "Codex sign-in did not work: {reason}"
+msgstr "La connexion Codex a pas foncionat : {reason}"
+
+#. a heading, in capitals: the AI model to use
+#: extension/world/settings-panel.js:1401 extension/world/settings-panel.js:1412
+msgid "MODEL"
+msgstr "MODÈL"
+
+#. a heading, in capitals: the API providers to choose from and how many there are
+#: extension/world/settings-panel.js:1407
+#, stage-format
+msgid "PROVIDER · {n} AVAILABLE"
+msgid_plural "PROVIDER · {n} AVAILABLE"
+msgstr[0] "PROVESIDOR · {n} DISPONIBLE"
+msgstr[1] "PROVESIDORS · {n} DISPONIBLES"
+
+#. a note beside an API provider: its API key is saved on this computer
+#: extension/world/settings-panel.js:1409
+msgid "key saved"
+msgstr "clau enregistrada"
+
+#. a note beside an API provider: its API key is saved on this computer
+#: extension/world/settings-panel.js:1409
+msgid "Provider"
+msgstr "Provesidor"
+
+#: extension/world/settings-panel.js:1411
+#, stage-format
+msgid "{provider} API key"
+msgstr "Clau d’API {provider}"
+
+#: extension/world/settings-panel.js:1416
+#, stage-format
+msgid "Mantiq answers through {provider}"
+msgstr "Mantiq respond via {provider}"
+
+#: extension/world/settings-panel.js:1417
+#, stage-format
+msgid "Use {name} · {model}"
+msgstr "Utilizar {name} · {model}"
+
+#: extension/world/settings-panel.js:1418
+msgid "Save the key first."
+msgstr "Enregistratz d’en primièr la clau."
+
+#: extension/world/settings-panel.js:1418
+msgid "Choose a model first."
+msgstr "Causissètz d’en primièr un modèl."
+
+#: extension/world/settings-panel.js:1418 extension/world/settings-panel.js:1434
+msgid "Mantiq switches now; the conversation starts fresh."
+msgstr "Mantiq cambia ara ; la conversacion torna començar."
+
+#. a heading, in capitals: a custom AI endpoint's address
+#: extension/world/settings-panel.js:1425
+msgid "ENDPOINT"
+msgstr "PUNT D’ACCÈS"
+
+#. the hint in the endpoint address field; keep the two addresses as they are
+#: extension/world/settings-panel.js:1427
+msgid "https://…/v1  (or http://127.0.0.1:… on this laptop)"
+msgstr "https://…/v1  (o http://127.0.0.1:… sus aqueste portable)"
+
+#. the hint in the endpoint address field; keep the two addresses as they are
+#: extension/world/settings-panel.js:1427
+msgid "Endpoint address"
+msgstr "Adreça del punt d’accès"
+
+#. a row: which API the custom endpoint speaks (Anthropic's or OpenAI Responses)
+#: extension/world/settings-panel.js:1429
+msgid "It speaks"
+msgstr "Parla"
+
+#. a row: which API the custom endpoint speaks (Anthropic's or OpenAI Responses)
+#: extension/world/settings-panel.js:1429
+msgid "Claude Code runs an Anthropic-style endpoint; Codex runs an OpenAI Responses one."
+msgstr "Claude Code utiliza un punt d’accès d’estil Anthropic ; Codex ne utiliza un d’OpenAI Responses."
+
+#: extension/world/settings-panel.js:1431
+msgid "Model name, e.g. qwen3-coder"
+msgstr "Nom del modèl, per exemple qwen3-coder"
+
+#: extension/world/settings-panel.js:1431 extension/world/settings-panel.js:1522 extension/world/settings-panel.js:1522
+msgid "Model name"
+msgstr "Nom del modèl"
+
+#: extension/world/settings-panel.js:1432
+msgid "Endpoint key (if it needs one)"
+msgstr "Clau del punt d’accès (se n’i cal una)"
+
+#: extension/world/settings-panel.js:1434
+msgid "Mantiq answers through this endpoint"
+msgstr "Mantiq respond via aqueste punt d’accès"
+
+#: extension/world/settings-panel.js:1434 extension/world/settings-panel.js:1435
+msgid "Use this endpoint"
+msgstr "Utilizar aqueste punt d’accès"
+
+#: extension/world/settings-panel.js:1508
+msgid "Saved. Paste a new key to replace it"
+msgstr "Enregistrat. Pegatz una clau novèla per la remplaçar"
+
+#: extension/world/settings-panel.js:1508
+msgid "Paste the key"
+msgstr "Pegatz la clau"
+
+#: extension/world/settings-panel.js:1515
+#, stage-format
+msgid "Remove the {name}"
+msgstr "Suprimir lo {name}"
+
+#: extension/world/settings-panel.js:1516
+msgid "Stored on this laptop only. Billed per token by the provider."
+msgstr "Gardada sonque sus aqueste portable. Facturada al token pel provesidor."
+
+#: extension/world/settings-panel.js:1532
+#, stage-format
+msgid "Asking {provider} for its models…"
+msgstr "Demanda dels modèls a {provider}…"
+
+#. a model's size in gigabytes, e.g. "4.7 GB"
+#: extension/world/settings-panel.js:1552
+#, stage-format
+msgid "{size} GB"
+msgstr "{size} Go"
+
+#: extension/world/settings-panel.js:1553
+msgid "Runs on this laptop through Ollama: nothing leaves it. A small model is slower and less sure than a plan or a provider."
+msgstr "Fonciona sus aqueste portable amb Ollama : res ne sortís pas. Un pichon modèl es mai lent e mens segur qu’un abonament o un provesidor."
+
+#: extension/world/settings-panel.js:1561
+msgid "MODELS ON THIS LAPTOP"
+msgstr "MODÈLS SUS AQUESTE PORTABLE"
+
+#. keep the command (systemctl --user start ollama) as it is
+#: extension/world/settings-panel.js:1564
+msgid "Ollama is not running"
+msgstr "Ollama es pas lançat"
+
+#. keep the command (systemctl --user start ollama) as it is
+#: extension/world/settings-panel.js:1564
+msgid "It runs as your user: systemctl --user start ollama"
+msgstr "S’executa amb vòstre utilizaire : systemctl --user start ollama"
+
+#: extension/world/settings-panel.js:1566
+msgid "No model yet"
+msgstr "Pas encara de modèl"
+
+#: extension/world/settings-panel.js:1566
+msgid "Find one below and download it."
+msgstr "Trobatz-ne un çaijós e telecargatz-lo."
+
+#: extension/world/settings-panel.js:1580
+#, stage-format
+msgid "Downloading {name}"
+msgstr "Telecargament de {name}"
+
+#: extension/world/settings-panel.js:1580
+#, stage-format
+msgid "Failed: {reason}"
+msgstr "Fracàs : {reason}"
+
+#. a model's download; {status} is Ollama's own word for the step
+#: extension/world/settings-panel.js:1582
+#, stage-format
+msgid "{status} · {pct}% of {size}"
+msgstr "{status} · {pct}% de {size}"
+
+#: extension/world/settings-panel.js:1593
+msgid "FIND A MODEL"
+msgstr "TROBAR UN MODÈL"
+
+#: extension/world/settings-panel.js:1595
+msgid "Search models, e.g. qwen, llama, gemma"
+msgstr "Cercar de modèls, per ex. qwen, llama, gemma"
+
+#: extension/world/settings-panel.js:1603
+msgid "Searching ollama.com…"
+msgstr "Recèrca sus ollama.com…"
+
+#: extension/world/settings-panel.js:1604
+#, stage-format
+msgid "Search did not work: {reason}"
+msgstr "La recèrca a pas foncionat : {reason}"
+
+#: extension/world/settings-panel.js:1605
+msgid "Nothing found."
+msgstr "Res trobat."
+
+#. tags on a model found on ollama.com: no size of it fits this laptop / it comes in one size only
+#: extension/world/settings-panel.js:1610
+msgid "too big for this laptop"
+msgstr "tròp gròs per aqueste portable"
+
+#. tags on a model found on ollama.com: no size of it fits this laptop / it comes in one size only
+#: extension/world/settings-panel.js:1610
+msgid "one size"
+msgstr "una sola talha"
+
+#: extension/world/settings-panel.js:1613 extension/world/settings-panel.js:1617
+#, stage-format
+msgid "Download {name}"
+msgstr "Telecargar {name}"
+
+#: extension/world/settings-panel.js:1642
+msgid "Up to date."
+msgstr "A jorn."
+
+#. a card for a newer Stage OS; {version} is its number ("1.2.31")
+#: extension/world/settings-panel.js:1646 extension/world/settings-panel.js:1668 extension/world/world.js:1188
+#, stage-format
+msgid "Stage OS {version} is available"
+msgstr "Stage OS {version} es disponible"
+
+#: extension/world/settings-panel.js:1649 extension/world/settings-panel.js:1671
+#, stage-format
+msgid "Download Stage OS {version}"
+msgstr "Telecargar Stage OS {version}"
+
+#: extension/world/settings-panel.js:1652
+msgid "Open the downloaded file to install it, then log out and back in."
+msgstr "Dobrissètz lo fichièr telecargat per l’installar, puèi desconnectatz-vos e tornatz-vos connectar."
+
+#: extension/world/settings-panel.js:1660
+msgid "What Stage OS sends from this computer. Nothing, unless you turn it on here."
+msgstr "Çò que Stage OS manda dempuèi aqueste ordinator. Res, levat se o activatz aicí."
+
+#: extension/world/settings-panel.js:1662
+msgid "Updates"
+msgstr "Mesas a jorn"
+
+#: extension/world/settings-panel.js:1663 extension/world/settings-panel.js:1665
+msgid "Check for Stage OS updates"
+msgstr "Verificar las mesas a jorn de Stage OS"
+
+#: extension/world/settings-panel.js:1664
+msgid "Once a day, ask account.invoxity.com for the newest Stage OS version number. Nothing about you is sent. Stage OS never installs anything by itself."
+msgstr "Un còp per jorn, demandar a account.invoxity.com lo numèro de la darrièra version de Stage OS. Res sus vos es pas mandat. Stage OS installa pas jamai res el meteis."
+
+#: extension/world/settings-panel.js:1668
+msgid "Stage OS updates"
+msgstr "Mesas a jorn de Stage OS"
+
+#: extension/world/settings-panel.js:1669
+msgid "Download it, open the downloaded file to install it, then log out and back in."
+msgstr "Telecargatz-la, dobrissètz lo fichièr per l’installar, puèi desconnectatz-vos e tornatz-vos connectar."
+
+#: extension/world/settings-panel.js:1670
+#, stage-format
+msgid "This is Stage OS {version}."
+msgstr "Aquò es Stage OS {version}."
+
+#: extension/world/settings-panel.js:1670
+msgid "This is Stage OS."
+msgstr "Aquò es Stage OS."
+
+#. a button in Settings › Privacy: ask now whether a newer Stage OS is out
+#: extension/world/settings-panel.js:1674
+msgid "Check now"
+msgstr "Verificar ara"
+
+#. a button in Settings › Privacy: ask now whether a newer Stage OS is out
+#: extension/world/settings-panel.js:1674
+msgid "Check for a newer Stage OS now"
+msgstr "Verificar ara se i a un Stage OS mai recent"
+
+#: extension/world/settings-panel.js:1679 extension/world/settings-panel.js:1681
+msgid "Beta testing"
+msgstr "Tèsts beta"
+
+#: extension/world/settings-panel.js:1680
+msgid "Get new Stage OS versions before everyone else. They may have bugs. Turn it off to go back to the releases with the next update."
+msgstr "Recebètz las versions novèlas de Stage OS abans tot lo monde. Pòdon aver d’errors. Desactivatz per tornar a las versions oficialas amb la mesa a jorn que ven."
+
+#: extension/world/settings-panel.js:1682
+msgid "Errors"
+msgstr "Errors"
+
+#: extension/world/settings-panel.js:1683 extension/world/settings-panel.js:1685
+msgid "Send error reports"
+msgstr "Mandar de rapòrts d’error"
+
+#: extension/world/settings-panel.js:1684
+msgid "When Stage OS fails, send the kind of error and where in Stage OS's own code it happened, and once per version which version runs here. No files, messages or names."
+msgstr "Quand Stage OS fracassa, mandar lo tipe d’error e ont dins lo còdi de Stage OS s’es produsida, e un còp per version quina version vira aicí. Cap de fichièr, de messatge ni de nom."
+
+#: extension/world/settings-panel.js:1689
+msgid "Three fingers. Off, GNOME's own swipes come back."
+msgstr "Tres dets. Desactivat, los gestes de GNOME tornan."
+
+#: extension/world/settings-panel.js:1692 extension/world/settings-panel.js:1693
+msgid "Three-finger swipes"
+msgstr "Gestes de tres dets"
+
+#: extension/world/settings-panel.js:1692
+msgid "Stage OS reads them, on the desktop and in the world."
+msgstr "Stage OS los legís, sul burèu e dins lo mond."
+
+#: extension/world/settings-panel.js:1695
+msgid "Each swipe"
+msgstr "Cada gèst"
+
+#: extension/world/settings-panel.js:1713
+msgid "The Stage lives on the main display. Others hold their own apps."
+msgstr "Lo Stage viu sus l’ecran principal. Los autres an lors aplicacions."
+
+#: extension/world/settings-panel.js:1716
+msgid "Your displays"
+msgstr "Vòstres ecrans"
+
+#. a display's number on the drawing of the displays; main: the main display
+#: extension/world/settings-panel.js:1727
+#, stage-format
+msgid "{n} · main"
+msgstr "{n} · principal"
+
+#. tags under a display, in capitals: it holds the Stage and apps / only apps
+#: extension/world/settings-panel.js:1732 extension/world/settings-panel.js:1740
+msgid "STAGE + APPS"
+msgstr "STAGE + APLIS"
+
+#. tags under a display, in capitals: it holds the Stage and apps / only apps
+#: extension/world/settings-panel.js:1732 extension/world/settings-panel.js:1740
+msgid "APPS"
+msgstr "APLIS"
+
+#: extension/world/settings-panel.js:1740
+#, stage-format
+msgid "Display {n} · main"
+msgstr "Ecran {n} · principal"
+
+#. a tag on a window shown from another screen; {n} is the screen's number
+#: extension/world/settings-panel.js:1740 extension/world/world.js:850
+#, stage-format
+msgid "Display {n}"
+msgstr "Ecran {n}"
+
+#: extension/world/settings-panel.js:1742
+msgid "Main display"
+msgstr "Ecran principal"
+
+#: extension/world/settings-panel.js:1742
+msgid "Choose it in GNOME Settings › Displays."
+msgstr "Causissètz-lo dins Paramètres de GNOME › Ecrans."
+
+#: extension/world/settings-panel.js:1744
+msgid "Other displays"
+msgstr "Autres ecrans"
+
+#. ALWAYS is a tag, in capitals: the other displays always have this bar
+#: extension/world/settings-panel.js:1746
+msgid "Their bar"
+msgstr "Lor barra"
+
+#. ALWAYS is a tag, in capitals: the other displays always have this bar
+#: extension/world/settings-panel.js:1746
+msgid "One bar at the bottom centre: Applications, then the apps open there."
+msgstr "Una barra en bas al centre : Aplicacions, puèi las aplicacions dobèrtas aquí."
+
+#. ALWAYS is a tag, in capitals: the other displays always have this bar
+#: extension/world/settings-panel.js:1746
+msgid "ALWAYS"
+msgstr "TOTJORN"
+
+#: extension/world/settings-panel.js:1751
+msgid "An add-on brings a place to the world, a widget on Home, or a row in Now."
+msgstr "Una extension apòrta un luòc al mond, un widget a l’acuèlh, o una linha dins Ara."
+
+#. a card in Settings › Add-ons: the add-ons that work now
+#: extension/world/settings-panel.js:1754
+msgid "Ready"
+msgstr "Prèstas"
+
+#: extension/world/settings-panel.js:1760
+msgid "Coming later"
+msgstr "Venon mai tard"
+
+#. a tag, in capitals: this add-on comes in a later version
+#: extension/world/settings-panel.js:1763
+msgid "LATER"
+msgstr "MAI TARD"
+
+#. beside the Stage's three numbers over the world (3 needs you · 2 in motion · 5 done today)
+#: extension/world/topbar.js:57
+msgid "in motion"
+msgstr "en movement"
+
+#. beside the Stage's three numbers over the world (3 needs you · 2 in motion · 5 done today)
+#: extension/world/topbar.js:57
+msgid "done today"
+msgstr "acabat uèi"
+
+#. starts a new conversation with Mantiq (the cards stay)
+#: extension/world/topbar.js:74 extension/world/topbar.js:283 extension/world/topbar.js:289
+msgid "New conversation"
+msgstr "Conversacion novèla"
+
+#. one of the Stage's three numbers over the world, read out; a click flies there
+#: extension/world/topbar.js:226
+#, stage-format
+msgid "{n} need you. Go there"
+msgid_plural "{n} need you. Go there"
+msgstr[0] "{n} vos espèra. I anar"
+msgstr[1] "{n} vos espèran. I anar"
+
+#: extension/world/topbar.js:227
+#, stage-format
+msgid "{n} in motion. Go there"
+msgid_plural "{n} in motion. Go there"
+msgstr[0] "{n} en movement. I anar"
+msgstr[1] "{n} en movement. I anar"
+
+#: extension/world/topbar.js:228
+#, stage-format
+msgid "{n} done today. Go there"
+msgid_plural "{n} done today. Go there"
+msgstr[0] "{n} acabat uèi. I anar"
+msgstr[1] "{n} acabats uèi. I anar"
+
+#: extension/world/topbar.js:279
+msgid "Click again to start fresh"
+msgstr "Clicatz tornamai per tornar començar"
+
+#. sections of Mantiq's panel (Mantiq is a name: keep it)
+#: extension/world/topbar.js:336
+msgid "Promises"
+msgstr "Promessas"
+
+#: extension/world/topbar.js:337
+msgid "Nothing promised right now."
+msgstr "Res de promés pel moment."
+
+#. under a promise in Mantiq's panel that waits on the user, not on Mantiq
+#: extension/world/topbar.js:346
+msgid "waits on you"
+msgstr "vos espèra"
+
+#: extension/world/topbar.js:350
+msgid "How Mantiq is doing · measured"
+msgstr "Cossí Mantiq fa · mesurat"
+
+#: extension/world/topbar.js:351
+msgid "Not measured yet."
+msgstr "Pas encara mesurat."
+
+#: extension/world/topbar.js:367
+msgid "Learned about you"
+msgstr "Après sus vos"
+
+#: extension/world/topbar.js:368
+msgid "Not enough yet."
+msgstr "Pas encara pro."
+
+#. buttons under what Mantiq learned about the user: it is right, or correct it
+#: extension/world/topbar.js:375
+msgid "That's right"
+msgstr "Es just"
+
+#: extension/world/topbar.js:380
+msgid "Correct it"
+msgstr "Corregir"
+
+#: extension/world/world.js:96
+msgid "Say or type anything."
+msgstr "Disètz o picatz çò que volètz."
+
+#: extension/world/world.js:103
+msgid "Stage: return Home"
+msgstr "Stage : tornar a l’Acuèlh"
+
+#. where the view is, after "Stage ›" at the top left: Stage's home view
+#: extension/world/world.js:109 extension/world/world.js:318
+msgid "Home"
+msgstr "Acuèlh"
+
+#. a chip at the top: the whole world (every place) at once
+#: extension/world/world.js:112 extension/world/world.js:251 extension/world/world.js:318
+msgid "World"
+msgstr "Mond"
+
+#. a card in Needs you: an app's window asks for attention; {app} is the app's name
+#: extension/world/world.js:715
+#, stage-format
+msgid "{app} needs you"
+msgstr "{app} vos espèra"
+
+#: extension/world/world.js:716
+msgid "Open its place to see the window asking for you."
+msgstr "Dobrissètz son luòc per veire la fenèstra que vos demanda."
+
+#. a place in the world for this computer (its system monitor card); the card's title
+#: extension/world/world.js:749 extension/world/world.js:756
+msgid "This laptop"
+msgstr "Aqueste portable"
+
+#. the system monitor card's state, small at its top right: its numbers are live
+#: extension/world/world.js:751
+msgid "live"
+msgstr "en dirècte"
+
+#: extension/world/world.js:1034
+msgid "Enter licence key"
+msgstr "Sasir la clau de licéncia"
+
+#: extension/world/world.js:1035
+msgid "Enter Mantiq key"
+msgstr "Sasir la clau Mantiq"
+
+#. a line at the top of the screen; {reason} says why (from the system); Stage OS tries again by itself
+#: extension/world/world.js:1056
+#, stage-format
+msgid "Mantiq's Stage is not reached: {reason} · tried again by itself"
+msgstr "Lo Stage de Mantiq es pas jonhable : {reason} · se torna ensajar tot sol"
+
+#: extension/world/world.js:1057
+msgid "Mantiq's Stage is not reached · tried again by itself"
+msgstr "Lo Stage de Mantiq es pas jonhable · se torna ensajar tot sol"
+
+#. the user's question over Mantiq's answer, in quotation marks; use the language's own marks
+#: extension/world/world.js:1086
+#, stage-format
+msgid "“{words}”"
+msgstr "« {words} »"
+
+#: extension/world/world.js:1088
+msgid "Mantiq is thinking…"
+msgstr "Mantiq reflechís…"
+
+#. under Mantiq's answer: what it checked for it ({what}: a list), and the time ({time}) it answered
+#: extension/world/world.js:1107
+#, stage-format
+msgid "Checked: {what} · {time}"
+msgstr "Verificat : {what} · {time}"
+
+#. under Mantiq's answer: the time ({time}) it answered
+#: extension/world/world.js:1109
+#, stage-format
+msgid "Said {time}"
+msgstr "Dich a {time}"
+
+#. buttons under Mantiq's answer: keep it as a card in the world; show more or less of it
+#: extension/world/world.js:1122
+msgid "Keep on stage"
+msgstr "Gardar sus la scèna"
+
+#: extension/world/world.js:1126
+msgid "Read all"
+msgstr "Tot legir"
+
+#. the state of the card for a newer Stage OS, small at its top right
+#: extension/world/world.js:1190
+msgid "update"
+msgstr "mesa a jorn"
+
+#: extension/world/world.js:1191
+msgid "Open the downloaded file to install it."
+msgstr "Dobrissètz lo fichièr telecargat per l’installar."
+
+#: extension/world/world.js:1191
+msgid "Then log out and back in."
+msgstr "Puèi desconnectatz-vos e tornatz-vos connectar."
+
+#: extension/world/world.js:1477
+msgid "Loading project…"
+msgstr "Cargament del projècte…"
+
+#. lines in a project's card: an email ({subject}), a card ({title}) and a promise ({words}) of it
+#: extension/world/world.js:1483
+#, stage-format
+msgid "Mail: {subject}"
+msgstr "Corrièl : {subject}"
+
+#: extension/world/world.js:1484
+#, stage-format
+msgid "Card: {title}"
+msgstr "Carta : {title}"
+
+#: extension/world/world.js:1484
+#, stage-format
+msgid "Promise: {words}"
+msgstr "Promessa : {words}"
+
+#: extension/world/world.js:1490
+msgid "Project details are not reachable right now."
+msgstr "Los detalhs del projècte son pas accessibles pel moment."

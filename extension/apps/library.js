@@ -14,6 +14,7 @@ import {iconSizes} from '../lib/bar.js';
 import {AppsSearch} from './search.js';
 import {appIcon,button,hbox,label,openAppMenu,ResultsList,vbox} from './widgets.js';
 import {guard} from '../lib/guard.js';
+import {_, ngettext, fmt} from '../lib/i18n.js';
 const CLICKS=St.ButtonMask.ONE|St.ButtonMask.TWO|St.ButtonMask.THREE;
 const adjustment=scroll=>scroll.get_vadjustment?.()??scroll.vadjustment;
 
@@ -27,9 +28,9 @@ class StageAppsLibrary extends St.BoxLayout {
         const top=hbox('stage-apps-top stage-library-top',{x_expand:true});
         const heading=vbox('stage-library-heading',{y_align:Clutter.ActorAlign.CENTER});
         heading.add_child(label('STAGE OS','stage-library-brand'));
-        heading.add_child(label('Applications','stage-library-title'));top.add_child(heading);
+        heading.add_child(label(_('Applications'),'stage-library-title'));top.add_child(heading);
         this.entry=new St.Entry({style_class:'stage-apps-search stage-library-search',can_focus:true,x_expand:true,
-            hint_text:'Find an app, a file or a setting',y_align:Clutter.ActorAlign.CENTER,
+            hint_text:_('Find an app, a file or a setting'),y_align:Clutter.ActorAlign.CENTER,
             primary_icon:new St.Icon({icon_name:'system-search-symbolic',icon_size:16})});
         this.entry.clutter_text.connect('text-changed',guard('apps/library', ()=>this._search.set(this.entry.get_text())));
         this.entry.clutter_text.connect('key-press-event',guard('apps/library', (_actor,event)=>this._onKey(event)));
@@ -46,7 +47,8 @@ class StageAppsLibrary extends St.BoxLayout {
             hscrollbar_policy:St.PolicyType.NEVER,vscrollbar_policy:St.PolicyType.AUTOMATIC,overlay_scrollbars:true});
         this._allScroll.set_child(this._content);this._main.add_child(this._allScroll);
         const footer=hbox('stage-library-footer',{x_expand:true});
-        footer.add_child(label('Type to search · Enter to open','stage-library-secondary',{expand:true}));
+        // Translators: the hint at the foot of Applications; Enter is the key on the keyboard
+        footer.add_child(label(_('Type to search · Enter to open'),'stage-library-secondary',{expand:true}));
         this._total=label('','stage-library-secondary');footer.add_child(this._total);
         this._main.add_child(footer);this._body.add_child(this._main);this.add_child(this._body);
         this._left=this._content;this._right=this._allScroll;
@@ -101,7 +103,7 @@ class StageAppsLibrary extends St.BoxLayout {
             kind:this._cat.entry(r.id)?.kind??'Other'})).filter(r=>r.windows.length);
         this.model=libraryModel({entries:this._cat.entries,pinned:this._cat.pinned.map(a=>a.get_id()),running:this._running,
             category:this.category,sort:this.sort,launches:this._cat.launches,rows:this._cat.rows(),learning:this._cat.learning});
-        this.category=this.model.category;this._paintNav();this._paintContent();this._total.text=`${this.model.count} applications`;
+        this.category=this.model.category;this._paintNav();this._paintContent();this._total.text=fmt(ngettext('{n} application','{n} applications',this.model.count),{n:this.model.count});
         if(this.searching)this._search.refresh();
     }
     refreshIfDirty(){if(this._dirty)this.refresh();}
@@ -144,7 +146,7 @@ class StageAppsLibrary extends St.BoxLayout {
             box.add_child(label(category.label,'stage-library-nav-label',{expand:true}));
             if(index<3)box.add_child(label(String(category.count),'stage-library-count'));
             const nav=new St.Button({style_class:'stage-library-nav',child:box,can_focus:true,reactive:true,
-                track_hover:true,accessible_name:`Category: ${category.label}`,x_expand:true});
+                track_hover:true,accessible_name:fmt(_('Category: {name}'),{name:category.label}),x_expand:true});
             nav.checked=category.id===this.category;nav._libraryCategory=category.id;
             nav.connect('clicked',guard('apps/library', ()=>this.setCategory(category.id)));this._sidebar.add_child(nav);this.navButtons.set(category.id,nav);
         }
@@ -176,7 +178,7 @@ class StageAppsLibrary extends St.BoxLayout {
         const launch=this._appButton(entry,cell,list?'stage-library-list-button':'stage-library-app-button');
         launch.set({x:0,y:0,width,height});tile.add_child(launch);
         const more=new St.Button({style_class:'stage-library-more',can_focus:true,reactive:true,track_hover:true,
-            accessible_name:`Options for ${entry.name}`,x:width-26,y:list?13:0,width:24,height:24,
+            accessible_name:fmt(_('Options for {app}'),{app:entry.name}),x:width-26,y:list?13:0,width:24,height:24,
             child:new St.Icon({icon_name:'view-more-symbolic',icon_size:14})});
         more.connect('clicked',guard('apps/library', ()=>openAppMenu(this._ctl,entry,more)));tile.add_child(more);return tile;
     }
@@ -193,18 +195,18 @@ class StageAppsLibrary extends St.BoxLayout {
             if(section.id==='catalog') {
                 const sorts=this.category==='all'||this.category.startsWith('kind:')?SORTS:[];
                 for(const [id,text] of sorts) {
-                    const sort=button(text,'stage-library-sort',()=>{this.sort=id;this.refresh();});
+                    const sort=button(_(text),'stage-library-sort',()=>{this.sort=id;this.refresh();});
                     sort.checked=this.sort===id;head.add_child(sort);
                 }
                 for(const [id,icon] of [['grid','view-grid-symbolic'],['list','view-list-symbolic']]) {
                     const view=new St.Button({style_class:'stage-library-view',can_focus:true,
-                        accessible_name:`${id==='grid'?'Grid':'List'} view`,checked:this.display===id,
+                        accessible_name:id==='grid'?_('Grid view'):_('List view'),checked:this.display===id,
                         child:new St.Icon({icon_name:icon,icon_size:16})});
                     view.connect('clicked',guard('apps/library', ()=>this.setDisplay(id)));head.add_child(view);
                 }
             }
             box.add_child(head);
-            if(!section.apps.length)box.add_child(label('No apps here yet.','stage-library-secondary'));
+            if(!section.apps.length)box.add_child(label(_('No apps here yet.'),'stage-library-secondary'));
             else {
                 const columns=this.display==='list'?Math.max(1,Math.floor(this.columns/2)):this.columns;
                 const grid=new St.Widget({layout_manager:new Clutter.GridLayout(),x_expand:true,style_class:'stage-library-grid'});
@@ -225,8 +227,12 @@ class StageAppsLibrary extends St.BoxLayout {
     _paintRunning() {
         const card=this._runningCard;if(!card)return;
         card.destroy_all_children();const run=this._running??[];card.visible=run.length>0;if(!run.length)return;
-        const head=hbox('stage-library-section-head');head.add_child(label('Running','stage-library-section-title'));
-        head.add_child(label(`${run.length} apps · ${run.reduce((n,r)=>n+r.windows.length,0)} windows`,'stage-library-secondary'));
+        const head=hbox('stage-library-section-head');// Translators: a heading in Applications: the apps that have windows open now
+        head.add_child(label(_('Running'),'stage-library-section-title'));
+        const windows=run.reduce((n,r)=>n+r.windows.length,0);
+        // Translators: under Running in Applications: "3 apps · 5 windows"; {apps} and {windows} are the two counts
+        head.add_child(label(fmt(_('{apps} · {windows}'),{apps:fmt(ngettext('{n} app','{n} apps',run.length),{n:run.length}),
+            windows:fmt(ngettext('{n} window','{n} windows',windows),{n:windows})}),'stage-library-secondary'));
         card.add_child(head);
         const grid=new St.Widget({layout_manager:new Clutter.GridLayout(),x_expand:true});
         const layout=grid.layout_manager;layout.set_column_spacing(8);layout.set_row_spacing(8);

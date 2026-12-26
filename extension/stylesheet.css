@@ -1191,10 +1191,59 @@
 .stage-apps-fact-k { font-size: 13px; color: #7C7C88; }
 .stage-apps-fact-v { font-size: 13px; color: #B4B4BE; }
 
-/* the device chip beside the time (only while a removable drive is mounted) */
-.stage-device-box { spacing: 6px; padding: 0 4px; }
-.stage-device-name { font-size: 13px; font-weight: 500; }
-.stage-device-head { font-weight: 600; }
+/* the drives button beside the time (only while a removable drive is mounted): an icon only, like the
+   Other extensions button; its panel is drawn like that one's (22 Dec 2026) */
+#panel.stage-bar.stage-e.stage-status-part .stage-device-chip { -natural-hpadding: 6px; -minimum-hpadding: 4px; }
+.stage-device-icon { icon-size: 16px; color: #C9C9D3; }
+#panel.stage-bar.stage-e.stage-status-part .stage-device-chip:hover .stage-device-icon,
+#panel.stage-bar.stage-e.stage-status-part .stage-device-chip:checked .stage-device-icon { color: #EDEDF0; }
+.popup-menu-content.stage-drive-pop { background-color: #16161D; border-radius: 14px; padding: 10px 8px 10px; spacing: 6px; min-width: 260px; }
+.stage-drive-head { font-size: 12px; font-weight: 600; color: #8A8A96; padding: 0 8px; }
+.stage-drive-pop .stage-drive-item { spacing: 8px; min-height: 40px; padding: 4px 4px 4px 2px; border-radius: 10px; }
+.stage-drive-pop .stage-drive-item:hover, .stage-drive-pop .stage-drive-item:focus { background-color: rgba(255, 255, 255, 0.06); }
+.stage-drive-icons { min-width: 34px; }
+/* an app's menu by its icon in the bar or the strip (right click): as the drives panel */
+.stage-app-menu .popup-menu-content { background-color: #16161D; border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 14px; padding: 8px 6px; min-width: 200px; }
+.stage-app-menu .popup-menu-item { border-radius: 10px; padding: 7px 12px; color: #EDEDF0; font-size: 13px; }
+.stage-app-menu .popup-menu-item:hover, .stage-app-menu .popup-menu-item:focus { background-color: rgba(255, 255, 255, 0.06); }
+.stage-app-menu .stage-app-menu-head { font-size: 12px; font-weight: 600; color: #8A8A96; padding: 2px 12px 4px; }
+.stage-app-menu .popup-separator-menu-item-separator { background-color: rgba(255, 255, 255, 0.08); }
+/* the welcome or what's-new card (takeover/welcome-card.js): over the dimmed screen, a picture, words, dots, buttons */
+.stage-welcome-shade { background-color: rgba(5, 5, 8, 0.6); }
+.stage-welcome { background-color: #16161D; border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 20px; width: 680px; box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6); }
+.stage-welcome-top { border-radius: 20px 20px 0 0; }
+.stage-welcome-pic { background-color: #101016; background-size: cover; border-radius: 20px 20px 0 0; border-bottom: 1px solid rgba(255, 255, 255, 0.06); }
+.stage-welcome-tag { font-family: IBM Plex Mono, monospace; font-size: 11px; color: #EDEDF0; background-color: rgba(10, 10, 15, 0.72); border-radius: 8px; padding: 4px 8px; }
+.stage-welcome-words { padding: 24px 32px 0; spacing: 10px; min-height: 112px; }
+.stage-welcome-title { font-size: 24px; font-weight: 600; color: #EDEDF0; }
+.stage-welcome-text { font-size: 15px; color: #B9B9C5; }
+.stage-welcome-foot { padding: 20px 32px 26px; spacing: 10px; }
+.stage-welcome-dots { spacing: 8px; }
+.stage-welcome-dot { width: 8px; height: 8px; border-radius: 99px; background-color: rgba(255, 255, 255, 0.2); }
+.stage-welcome-dot.on { width: 22px; background-color: #EDEDF0; }
+.stage-welcome-button { font-size: 14px; font-weight: 600; border-radius: 12px; padding: 0 20px; height: 44px; min-width: 64px; background-color: #26262F; color: #EDEDF0; }
+.stage-welcome-button:hover { background-color: #30303A; }
+.stage-welcome-button:focus { box-shadow: inset 0 0 0 2px #FF8A3D; }
+.stage-welcome-button.primary { background-color: #EDEDF0; color: #14141B; }
+.stage-welcome-button.primary:hover { background-color: #FFFFFF; }
+/* the windows of an app as pictures, by its icon (the pointer resting on it) */
+.stage-win-previews { background-color: #16161D; border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 14px; padding: 8px; spacing: 6px; }
+.stage-win-preview { border-radius: 10px; padding: 6px 8px 8px; border: 1px solid transparent; }
+.stage-win-preview:hover, .stage-win-preview:focus { background-color: rgba(255, 255, 255, 0.06); }
+.stage-win-preview.on { border: 1px solid rgba(255, 255, 255, 0.16); }
+.stage-win-preview-head { spacing: 6px; padding-bottom: 6px; max-width: 220px; }
+.stage-win-preview-title { font-size: 12px; color: #D6D6DE; }
+.stage-win-preview-close { border-radius: 99px; padding: 3px; color: #9A9AA8; }
+.stage-win-preview-close:hover, .stage-win-preview-close:focus { background-color: rgba(255, 255, 255, 0.1); color: #EDEDF0; }
+.stage-win-preview-frame { border-radius: 6px; background-color: rgba(255, 255, 255, 0.03); }
+.stage-drive-icon { icon-size: 16px; color: #C9C9D3; }
+.stage-drive-name { font-size: 13px; color: #EDEDF0; }
+.stage-drive-free { font-size: 11.5px; color: #8A8A96; }
+.stage-drive-eject { width: 28px; height: 28px; border-radius: 8px; background-color: transparent; }
+.stage-drive-eject-icon { icon-size: 14px; color: #8A8A96; }
+.stage-drive-eject:hover, .stage-drive-eject:focus { background-color: rgba(255, 255, 255, 0.08); }
+.stage-drive-eject:hover .stage-drive-eject-icon, .stage-drive-eject:focus .stage-drive-eject-icon { color: #EDEDF0; }
+.stage-drive-foot { font-size: 11.5px; color: #8A8A96; padding: 0 8px; }
 
 #uiGroup { font-family: Ubuntu Sans, Noto Nastaliq Urdu, Noto Sans Arabic, sans-serif; }
 #uiGroup.stage-plain-urdu { font-family: Ubuntu Sans, sans-serif; }
@@ -1689,6 +1738,32 @@
 .stage-light .stage-apps-facts { border-top: 1px solid #dcdce4; }
 .stage-light .stage-apps-fact-k { color: #6a6a78; }
 .stage-light .stage-apps-fact-v { color: #383845; }
+.stage-light .stage-device-icon { color: #383845; }
+.stage-light #panel.stage-bar.stage-e.stage-status-part .stage-device-chip:hover .stage-device-icon, .stage-light #panel.stage-bar.stage-e.stage-status-part .stage-device-chip:checked .stage-device-icon { color: #14141b; }
+.stage-light .popup-menu-content.stage-drive-pop { background-color: #ffffff; }
+.stage-light .stage-drive-pop .stage-drive-item:hover, .stage-light .stage-drive-pop .stage-drive-item:focus { background-color: rgba(20, 20, 27, 0.06); }
+.stage-light .stage-app-menu .popup-menu-content { background-color: #ffffff; border: 1px solid rgba(20, 20, 27, 0.08); }
+.stage-light .stage-app-menu .popup-menu-item { color: #14141b; }
+.stage-light .stage-app-menu .popup-menu-item:hover, .stage-light .stage-app-menu .popup-menu-item:focus { background-color: rgba(20, 20, 27, 0.06); }
+.stage-light .stage-app-menu .popup-separator-menu-item-separator { background-color: rgba(20, 20, 27, 0.08); }
+.stage-light .stage-welcome { background-color: #ffffff; border: 1px solid rgba(20, 20, 27, 0.08); box-shadow: 0 30px 80px rgba(20, 20, 30, 0.18); }
+.stage-light .stage-welcome-pic { border-bottom: 1px solid rgba(20, 20, 27, 0.06); }
+.stage-light .stage-welcome-tag { color: #14141b; }
+.stage-light .stage-welcome-title { color: #14141b; }
+.stage-light .stage-welcome-dot { background-color: rgba(20, 20, 27, 0.2); }
+.stage-light .stage-welcome-dot.on { background-color: #14141b; }
+.stage-light .stage-welcome-button { color: #14141b; }
+.stage-light .stage-welcome-button.primary { background-color: #14141b; }
+.stage-light .stage-win-previews { background-color: #ffffff; border: 1px solid rgba(20, 20, 27, 0.08); }
+.stage-light .stage-win-preview:hover, .stage-light .stage-win-preview:focus { background-color: rgba(20, 20, 27, 0.06); }
+.stage-light .stage-win-preview.on { border: 1px solid rgba(20, 20, 27, 0.16); }
+.stage-light .stage-win-preview-close { color: #5f5f6d; }
+.stage-light .stage-win-preview-close:hover, .stage-light .stage-win-preview-close:focus { background-color: rgba(20, 20, 27, 0.1); color: #14141b; }
+.stage-light .stage-win-preview-frame { background-color: rgba(20, 20, 27, 0.03); }
+.stage-light .stage-drive-icon { color: #383845; }
+.stage-light .stage-drive-name { color: #14141b; }
+.stage-light .stage-drive-eject:hover, .stage-light .stage-drive-eject:focus { background-color: rgba(20, 20, 27, 0.08); }
+.stage-light .stage-drive-eject:hover .stage-drive-eject-icon, .stage-light .stage-drive-eject:focus .stage-drive-eject-icon { color: #14141b; }
 .stage-light .popup-menu-content.stage-cal { background-color: #ffffff; border: 1px solid rgba(20, 20, 27, 0.08); }
 .stage-light .stage-cal-panel { color: #14141b; }
 .stage-light .stage-cal-weekday { color: #14141b; }
@@ -1734,6 +1809,16 @@
 /* ===== light: end of the generated rules ===== */
 
 /* ===== light: by hand (what the generated twins can't say) ===== */
+.stage-light .stage-welcome-pic { background-color: #F1F1F4; }
+.stage-light .stage-welcome-tag { background-color: rgba(255, 255, 255, 0.85); }
+.stage-light .stage-welcome-text { color: #4A4A56; }
+.stage-light .stage-welcome-button { background-color: #EDEDF2; }
+.stage-light .stage-welcome-button:hover { background-color: #E2E2E8; }
+.stage-light .stage-welcome-button.primary, .stage-light .stage-welcome-button.primary:hover { background-color: #14141B; color: #FFFFFF; }
+.stage-light .popup-menu-content.stage-drive-pop { border: 1px solid rgba(20, 20, 27, 0.08); }
+.stage-light .stage-drive-free, .stage-light .stage-drive-head, .stage-light .stage-drive-foot, .stage-light .stage-drive-eject-icon { color: #5F5F6D; }
+.stage-light .stage-app-menu .stage-app-menu-head { color: #5F5F6D; }
+.stage-light .stage-win-preview-title { color: #383845; }
 .stage-light .stage-ext-count, .stage-light #panel.stage-bar .panel-button .stage-ext-count { color: #FFFFFF; }
 .stage-light .stage-ext-pin:checked .stage-ext-pin-icon { color: #FFFFFF; }
 .stage-light .stage-ext-item.pinned .stage-ext-name { color: #6A6A76; }
@@ -3284,6 +3369,7 @@
 .stage-light.stage-accent-blue .stage-world-mantiq.working { color: #14141b; }
 .stage-light.stage-accent-blue .stage-world-mantiq.amber { color: #0B5CAD; border-color: #A9CFF5; }
 .stage-light.stage-accent-blue .stage-world-mantiq.offline { color: #383845; border-color: #bdbdc9; }
+.stage-light.stage-accent-blue .stage-welcome-dot.on { background-color: #14141b; }
 .stage-light.stage-accent-blue #panel.stage-bar.stage-e .stage-chip.stage-chip-needs { color: #0B5CAD; }
 .stage-light.stage-accent-blue #panel.stage-bar.stage-e .stage-chip.stage-chip-needs:hover { background-color: #D3E7FD; }
 .stage-light.stage-accent-blue .stage-card.imp-high { border-color: #BF8300; }
@@ -3550,6 +3636,7 @@
 .stage-light.stage-accent-green .stage-world-mantiq.working { color: #14141b; }
 .stage-light.stage-accent-green .stage-world-mantiq.amber { color: #0E7A47; border-color: #A6E3C4; }
 .stage-light.stage-accent-green .stage-world-mantiq.offline { color: #383845; border-color: #bdbdc9; }
+.stage-light.stage-accent-green .stage-welcome-dot.on { background-color: #14141b; }
 .stage-light.stage-accent-green #panel.stage-bar.stage-e .stage-chip.stage-chip-needs { color: #0E7A47; }
 .stage-light.stage-accent-green #panel.stage-bar.stage-e .stage-chip.stage-chip-needs:hover { background-color: #CDEFDD; }
 .stage-light.stage-accent-green .stage-card.imp-high { border-color: #BF8300; }
@@ -3816,6 +3903,7 @@
 .stage-light.stage-accent-violet .stage-world-mantiq.working { color: #14141b; }
 .stage-light.stage-accent-violet .stage-world-mantiq.amber { color: #5B3FC4; border-color: #CFC2F7; }
 .stage-light.stage-accent-violet .stage-world-mantiq.offline { color: #383845; border-color: #bdbdc9; }
+.stage-light.stage-accent-violet .stage-welcome-dot.on { background-color: #14141b; }
 .stage-light.stage-accent-violet #panel.stage-bar.stage-e .stage-chip.stage-chip-needs { color: #5B3FC4; }
 .stage-light.stage-accent-violet #panel.stage-bar.stage-e .stage-chip.stage-chip-needs:hover { background-color: #E3DBFD; }
 .stage-light.stage-accent-violet .stage-card.imp-high { border-color: #BF8300; }
@@ -4082,6 +4170,7 @@
 .stage-light.stage-accent-pink .stage-world-mantiq.working { color: #14141b; }
 .stage-light.stage-accent-pink .stage-world-mantiq.amber { color: #A3155F; border-color: #F5B8D8; }
 .stage-light.stage-accent-pink .stage-world-mantiq.offline { color: #383845; border-color: #bdbdc9; }
+.stage-light.stage-accent-pink .stage-welcome-dot.on { background-color: #14141b; }
 .stage-light.stage-accent-pink #panel.stage-bar.stage-e .stage-chip.stage-chip-needs { color: #A3155F; }
 .stage-light.stage-accent-pink #panel.stage-bar.stage-e .stage-chip.stage-chip-needs:hover { background-color: #F9D3E7; }
 .stage-light.stage-accent-pink .stage-card.imp-high { border-color: #BF8300; }
@@ -4348,6 +4437,7 @@
 .stage-light.stage-accent-teal .stage-world-mantiq.working { color: #14141b; }
 .stage-light.stage-accent-teal .stage-world-mantiq.amber { color: #0F766E; border-color: #A3E5DB; }
 .stage-light.stage-accent-teal .stage-world-mantiq.offline { color: #383845; border-color: #bdbdc9; }
+.stage-light.stage-accent-teal .stage-welcome-dot.on { background-color: #14141b; }
 .stage-light.stage-accent-teal #panel.stage-bar.stage-e .stage-chip.stage-chip-needs { color: #0F766E; }
 .stage-light.stage-accent-teal #panel.stage-bar.stage-e .stage-chip.stage-chip-needs:hover { background-color: #C9F0E9; }
 .stage-light.stage-accent-teal .stage-card.imp-high { border-color: #BF8300; }
@@ -4682,6 +4772,37 @@
 #panel.stage-bar.stage-e .stage-pill-battery.critical { color: #E5484D; }
 .stage-light #panel.stage-bar.stage-e .stage-pill-battery { color: #383845; }
 .stage-light #panel.stage-bar.stage-e .stage-pill-battery.critical { color: #D7263D; }
+
+/* Scripts whose letters join (Arabic, Indic, Thai, …): no spaced-out captions, and a sans font for them (the monospace
+   fallback, FreeMono, draws Urdu letters unjoined); the class comes with the takeover */
+.stage-joined .stage-memory-heading,
+.stage-joined .stage-welcome-tag,
+.stage-joined .stage-region-label,
+.stage-joined .stage-region-count,
+.stage-joined .stage-dock-earlier-label,
+.stage-joined .stage-now-caption,
+.stage-joined .stage-composer-group,
+.stage-joined .stage-card-eye-text,
+.stage-joined .stage-now-apps-title,
+.stage-joined .stage-apps-cap,
+.stage-joined .stage-apps-fold,
+.stage-joined .stage-cal-caption,
+.stage-joined .stage-library-brand,
+.stage-joined .stage-card-footer .stage-card-eye-text,
+.stage-joined .stage-top-now-label,
+.stage-joined .stage-top-panel-section,
+.stage-joined .stage-history-who,
+.stage-joined .stage-now-section,
+.stage-joined #panel.stage-bar.stage-e.stage-status-part .stage-bar-clock,
+.stage-joined .stage-settings-eyebrow,
+.stage-joined .stage-settings-caption,
+.stage-joined .stage-settings-tag,
+.stage-joined .stage-settings-later,
+.stage-joined .stage-settings-fromname,
+.stage-joined .stage-settings-cardtitle,
+.stage-joined .stage-dropdown-note,
+.stage-joined .stage-sys-tag,
+.stage-joined .stage-history-sep { letter-spacing: 0; font-family: Ubuntu Sans, Noto Sans Arabic, sans-serif; }
 
 /* ===== transparent: generated by tools/clear.py; do not edit (run it again) ===== */
 /* dark */

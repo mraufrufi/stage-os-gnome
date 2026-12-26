@@ -9,6 +9,7 @@ import Meta from 'gi://Meta';
 import St from 'gi://St';
 
 import {pastedName, withFiles} from '../lib/attach.js';
+import {_} from '../lib/i18n.js';
 
 export {withFiles};
 
@@ -88,7 +89,8 @@ export class Attachments {
     async pickFile() {
         const path = this.chooser ? await this.chooser() : await new Promise(resolve => {
             try {
-                const p = Gio.Subprocess.new(['zenity', '--file-selection', '--title=Attach for Mantiq'],
+                // Translators: the title of the file chooser that picks a file to send to Mantiq
+                const p = Gio.Subprocess.new(['zenity', '--file-selection', '--title=' + _('Attach for Mantiq')],
                     Gio.SubprocessFlags.STDOUT_PIPE | Gio.SubprocessFlags.STDERR_SILENCE);
                 p.communicate_utf8_async(null, null, (proc, res) => {
                     try {

@@ -295,6 +295,99 @@ async function main() {
         }
     });
 
+    await check('an app\'s windows as pictures on hover (two or more), a click on one brings it forward; its menu (right click): Pin, Unpin, Close its windows', async () => {
+        const TE = 'org.gnome.TextEditor.desktop';
+        const before = await S.shell(`return global.settings.get_strv('favorite-apps')`);
+        const B = `ext.takeover.bar.apps`;
+        const centre = a => S.shell(`const a = ${a}; const [x, y] = a.get_transformed_position(), [w, h] = a.get_transformed_size(); return {x: x + w / 2, y: y + h / 2}`);
+        const button = `${B}.get_children().find(b => b._app.get_id() === '${TE}')`;
+        const here = `(() => { const ws = global.workspace_manager.get_active_workspace();
+            return (imports.gi.Shell.AppSystem.get_default().lookup_app('${TE}')?.get_windows() ?? []).filter(w => w.get_workspace() === ws); })()`;
+        try {
+            await S.shell(`global.settings.set_strv('favorite-apps', ${JSON.stringify(before.filter(x => x !== TE))}); return 1`);
+            S.launch('gnome-text-editor', '--new-window');
+            await S.waitFor(() => S.shell(`return ${here}.length >= 1`), {timeout: 20000, what: 'a Text Editor window'});
+            S.launch('gnome-text-editor', '--new-window');
+            await S.waitFor(() => S.shell(`return ${here}.length >= 2 && !!${button}`), {timeout: 20000, what: 'two Text Editor windows and their button'});
+            // two windows: the pictures, beside the icon, one per window, live (the pointer comes from elsewhere: the check
+            // before may have left it where this icon now is)
+            const mon = await S.shell(`const m = Main.layoutManager.primaryMonitor; return {x: m.x + m.width / 2, y: m.y + m.height / 2}`);
+            await S.input.move(mon.x, mon.y);
+            await S.sleep(300);
+            // as many as are open here (Text Editor may bring back drafts of an earlier run as windows of their own)
+            const n = await S.shell(`return ${here}.length`);
+            let c = await centre(button);
+            await S.input.move(c.x, c.y);
+            try {await S.waitFor(() => S.shell(`return ${B}.previews.shown?.windows.length === ${n}`), {timeout: 4000, what: 'the pictures'});}
+            catch (e) {
+                S.screenshot('bar-previews-fail');
+                throw new Error(e.message + ' ' + JSON.stringify(await S.shell(`const b = ${button}; const [px, py] = global.get_pointer();
+                    const a = global.stage.get_actor_at_pos(imports.gi.Clutter.PickMode.REACTIVE, px, py);
+                    return {c: ${JSON.stringify(c)}, ptr: [px, py], at: (a?.constructor?.name ?? '') + ' ' + (a?.style_class ?? ''), hover: b.hover,
+                        mine: ${B}._mine(b._app).length, here: ${here}.length, shown: ${B}.previews.shown, menu: !!${B}.menu, world: world.state}`)));
+            }
+            const r = await S.shell(`const P = ${B}.previews.actor, b = ${button};
+                const rect = a => { const [x, y] = a.get_transformed_position(), [w, h] = a.get_transformed_size(); return {x, y, w, h}; };
+                const clones = P.get_children().map(c => { let n = 0; const walk = x => { if (x instanceof imports.gi.Clutter.Clone) n++; for (const k of x.get_children()) walk(k); }; walk(c); return n; });
+                const m = Main.layoutManager.findMonitorForActor(b);
+                return {p: rect(P), b: rect(b), vertical: ${B}.orientation === imports.gi.Clutter.Orientation.VERTICAL, clones,
+                    m: {x: m.x, y: m.y, w: m.width, h: m.height}, titles: P.get_children().map(c => c._title.text), min: P.get_children().map(c => c._window.minimized)}`);
+            const beside = r.vertical ? (r.p.x >= r.b.x + r.b.w || r.p.x + r.p.w <= r.b.x) : (r.p.y + r.p.h <= r.b.y || r.p.y >= r.b.y + r.b.h);
+            const onMonitor = r.p.x >= r.m.x && r.p.y >= r.m.y && r.p.x + r.p.w <= r.m.x + r.m.w && r.p.y + r.p.h <= r.m.y + r.m.h;
+            assert(beside && onMonitor && r.clones.every((k, i) => k === (r.min[i] ? 0 : 1)) && r.titles.length === n, JSON.stringify(r));
+            S.screenshot('bar-previews');
+            // a click on the picture of the window that is not in front: that window comes forward, the pictures go
+            const t = await S.shell(`const f = global.display.focus_window; const c = ${B}.previews.actor.get_children().find(c => c._window !== f);
+                const [x, y] = c.get_transformed_position(), [w, h] = c.get_transformed_size(); return {x: x + w / 2, y: y + h / 2 + 10, seq: c._window.get_stable_sequence()}`);
+            await S.input.click(t.x, t.y);
+            await S.waitFor(() => S.shell(`return global.display.focus_window?.get_stable_sequence() === ${t.seq} && !${B}.previews.shown`),
+                {timeout: 5000, what: 'the chosen window in front'});
+            // the pointer leaves: they go
+            c = await centre(button);
+            await S.input.move(c.x, c.y);
+            await S.waitFor(() => S.shell(`return !!${B}.previews.shown`), {timeout: 4000, what: 'the pictures again'});
+            await S.input.move(r.m.x + r.m.w / 2, r.m.y + r.m.h / 2);
+            await S.waitFor(() => S.shell(`return !${B}.previews.shown`), {timeout: 4000, what: 'the pictures gone'});
+            // the menu: its name, Pin, and Close its windows
+            const items = () => S.shell(`const m = ${B}.menu?.menu; return m?.isOpen ? m._getMenuItems().filter(i => i.label?.text).map(i => i.label.text) : null`);
+            const pick = async label => {
+                const p = await S.shell(`const i = ${B}.menu.menu._getMenuItems().find(i => i.label?.text === ${JSON.stringify(label)});
+                    const [x, y] = i.get_transformed_position(), [w, h] = i.get_transformed_size(); return {x: x + w / 2, y: y + h / 2}`);
+                await S.input.click(p.x, p.y);
+                await S.waitFor(() => S.shell(`return !${B}.menu`), {timeout: 3000, what: 'the menu closed'});
+            };
+            const menu = async () => {
+                const p = await centre(button);
+                await S.input.click(p.x, p.y, 3);
+                await S.waitFor(async () => !!(await items()), {timeout: 3000, what: 'the app\'s menu'});
+                return items();
+            };
+            let m = await menu();
+            assert(JSON.stringify(m) === JSON.stringify(['Text Editor', 'Pin', `Close ${n} windows`]) && !(await S.shell(`return !!${B}.previews.shown`)), JSON.stringify(m));
+            S.screenshot('bar-app-menu');
+            await pick('Pin');
+            assert(await S.shell(`return global.settings.get_strv('favorite-apps').includes('${TE}')`), 'not pinned');
+            m = await menu();
+            assert(m.includes('Unpin'), JSON.stringify(m));
+            await pick('Unpin');
+            assert(!(await S.shell(`return global.settings.get_strv('favorite-apps').includes('${TE}')`)), 'still pinned');
+            await menu();
+            await pick(`Close ${n} windows`);
+            await S.waitFor(() => S.shell(`return ${here}.length === 0 && !${button}`), {timeout: 10000, what: 'both windows closed and the button gone'});
+        } finally {
+            await S.shell(`for (const w of imports.gi.Shell.AppSystem.get_default().lookup_app('${TE}')?.get_windows() ?? []) w.delete(global.get_current_time());
+                ${B}._closeMenu(); ${B}.previews.hide(); global.settings.set_strv('favorite-apps', ${JSON.stringify(before)}); return 1`);
+            await S.sleep(500);
+            // as the next checks expect it: the world's last place home, another app in front, the world closed
+            await S.shell(`await world.open(); await world.flyHome(0); await new Promise(r => setTimeout(r, 300)); return 1`).catch(() => {});
+            await S.shell(`const T = imports.gi.Shell.WindowTracker.get_default();
+                const w = global.display.get_tab_list(imports.gi.Meta.TabList.NORMAL, global.workspace_manager.get_active_workspace())
+                    .find(x => T.get_window_app(x)?.get_id() !== '${TE}');
+                if (w) Main.activateWindow(w); return 1`);
+            await S.waitFor(() => S.shell(`return world.state === 'closed'`), {timeout: 10000, what: 'an app in front again'}).catch(() => {});
+        }
+    });
+
     await check('the mark opens the world; the search field opens the composer', async () => {
         const centre = a => S.shell(`const a = ${a}; const [x, y] = a.get_transformed_position(), [w, h] = a.get_transformed_size(); return {x: x + w / 2, y: y + h / 2}`);
         const m = await centre('ext.takeover.bar.mark');
@@ -306,7 +399,9 @@ async function main() {
         await S.sleep(await S.shell(`return imports.gi.Clutter.Settings.get_default().double_click_time`) + 600);
         const m2 = await centre('ext.takeover.bar.mark');
         await S.input.click(m2.x, m2.y);
-        await S.waitFor(() => S.shell(`return world.state === 'open' && world._place === 'home'`), {what: 'Super keeps Stage home open'});
+        try {await S.waitFor(() => S.shell(`return world.state === 'open' && world._place === 'home'`), {what: 'Super keeps Stage home open'});}
+        catch (e) {throw new Error(e.message + ' ' + JSON.stringify(await S.shell(`return {state: world.state, place: world._place, m: ${JSON.stringify(m)}, m2: ${JSON.stringify(m2)},
+            focus: global.display.focus_window?.get_title() ?? null, grab: !!global.stage.get_grab_actor?.()}`)));}
         await S.shell('world.closeNow();return 1');
         const c = await centre('ext.takeover.bar.composer');
         await S.input.click(c.x, c.y);

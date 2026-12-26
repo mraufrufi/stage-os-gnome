@@ -14,6 +14,7 @@ import {displayKey,monitorAt,moveFrame} from '../lib/displays.js';
 import * as Cam from '../lib/camera.js';
 import {placeWindow} from '../windows/views.js';
 import {guard} from '../lib/guard.js';
+import {_, fmt} from '../lib/i18n.js';
 
 export const DisplayWorlds=GObject.registerClass({Signals:{
     opened:{},closed:{},'camera-changed':{},regrouped:{},'active-changed':{},'displays-changed':{},
@@ -188,7 +189,7 @@ export const DisplayWorlds=GObject.registerClass({Signals:{
         menu.actor.connect('destroy',guard('world/displays', ()=>{if(this._moveMenu===menu)this._moveMenu=null;}));
         Main.uiGroup.add_child(menu.actor);menu.actor.hide();
         const manager=this._menuManager=new PopupMenu.PopupMenuManager(lens);manager.addMenu(menu);
-        for(const [index] of this.lenses)if(index!==w.get_monitor())menu.addAction(index===lens.displayMonitor.index?'Move to this display':`Move to display ${index+1}`,()=>{
+        for(const [index] of this.lenses)if(index!==w.get_monitor())menu.addAction(index===lens.displayMonitor.index?_('Move to this display'):fmt(_('Move to display {n}'),{n:index+1}),()=>{
             const id=GLib.idle_add(GLib.PRIORITY_DEFAULT,guard('world/displays', ()=>{
                 this._createdIds.delete(id);if(!this._gone){this.moveWindow(w,index);this.focusWindow(w);}return GLib.SOURCE_REMOVE;
             }));this._createdIds.add(id);

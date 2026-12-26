@@ -5,6 +5,8 @@
 // easy to fake); this only decides what Stage OS shows. Behind the switch mantiq-licence, on since Mantiq's
 // contract v1 (17 Dec). Pure: tested in test/unit.
 
+import {_} from './i18n.js';
+
 export const CONTRACT = 1;              // the contract version this Stage OS knows
 export const KEEP_MS = 24 * 3600e3;     // the last answer counts for a day: a Stage restart does not hide Mantiq
 
@@ -62,14 +64,14 @@ export const GET_MANTIQ = 'https://account.invoxity.com/app/mantiq';
 export function mantiqView(state) {
     switch (state) {
     case 'unlicensed':
-        return {shown: false, writes: false, line: "Mantiq isn't set up on this computer", link: GET_MANTIQ,
-            refusal: "Mantiq isn't set up on this computer."};
+        return {shown: false, writes: false, line: _("Mantiq isn't set up on this computer"), link: GET_MANTIQ,
+            refusal: _("Mantiq isn't set up on this computer.")};
     case 'needs-key':
-        return {shown: false, writes: false, line: 'Mantiq needs its licence key', action: 'licence',
-            refusal: 'Mantiq needs its licence key: enter it in Settings › Licence.'};
+        return {shown: false, writes: false, line: _('Mantiq needs its licence key'), action: 'licence',
+            refusal: _('Mantiq needs its licence key: enter it in Settings › Licence.')};
     case 'too-new':
-        return {shown: true, writes: false, line: 'Mantiq is newer than this Stage OS · update needed',
-            refusal: 'Mantiq is newer than this Stage OS: update Stage OS to answer here.'};
+        return {shown: true, writes: false, line: _('Mantiq is newer than this Stage OS · update needed'),
+            refusal: _('Mantiq is newer than this Stage OS: update Stage OS to answer here.')};
     default:
         return {shown: true, writes: true, line: null, refusal: null};
     }

@@ -23,7 +23,8 @@ import * as Main from 'resource:///org/gnome/shell/ui/main.js';
 import * as SystemActions from 'resource:///org/gnome/shell/misc/systemActions.js';
 import {ensureActorVisibleInScrollView} from 'resource:///org/gnome/shell/misc/animationUtils.js';
 
-import {compose, defaultRow, isHelp, oneLine, remoteGroup, searchable} from '../lib/composer.js';
+import {compose, defaultRow, groupLabel, isHelp, oneLine, remoteGroup, searchable} from '../lib/composer.js';
+import {_, N_, fmt} from '../lib/i18n.js';
 import {Undo} from '../lib/undo.js';
 import {isWorldWindow} from '../world/world.js';
 import {openStage} from '../chip.js';
@@ -35,8 +36,10 @@ const DOCK_W = 940;
 const INLINE_MAX_H = 240;   // the bar's field grows upward to at most this (about nine lines), then its words scroll
 const PARTIAL_MS = 1800;    // how often the recording so far is heard again while the user speaks     // Mantiq's panel (the Stage's #dock): at most this wide, 16 px from the screen's sides
 const EARLIER = 5;      // the last questions shown as Earlier chips
-const HINTS = [[['Enter'], 'send'], [['Shift', '+', 'Enter'], 'new line'], [['Esc'], 'back out'],
-    [['drag', 'scroll'], 'move']];
+// Translators: the key hints under Mantiq's panel: keys on the keyboard (Enter, Shift, Esc) and what they do
+const HINTS = [[[N_('Enter')], N_('send')], [[N_('Shift'), '+', N_('Enter')], N_('new line')], [[N_('Esc')], N_('back out')],
+    // Translators: the key hints under Mantiq's panel: drag or scroll (with the mouse) moves the panel's words
+    [[N_('drag'), N_('scroll')], N_('move')]];
 const REMOTE_DELAY_MS = 120;   // let a few letters arrive before asking the providers
 const PER_PROVIDER = 5;
 const PROVIDER_BUDGET_MS = 3000;   // a provider that has not answered by then is left out of this search
@@ -183,8 +186,8 @@ export class Composer {
             return b;
         };
         const tools = new St.BoxLayout({style_class: 'stage-inline-tools', ...end});
-        tools.add_child(round('mail-attachment-symbolic', 'Attach a picture or file for Mantiq', () => this.pickFile()));
-        this._imic = round('audio-input-microphone-symbolic', 'Talk to Mantiq', () => this._talkToggle());
+        tools.add_child(round('mail-attachment-symbolic', _('Attach a picture or file for Mantiq'), () => this.pickFile()));
+        this._imic = round('audio-input-microphone-symbolic', _('Talk to Mantiq'), () => this._talkToggle());
         tools.add_child(this._imic);
         box.add_child(tools);
         this.actor.add_child(box);
@@ -214,14 +217,15 @@ export class Composer {
         this._recTime = new St.Label({style_class: 'stage-rec-time', ...mid});
         rec.add_child(this._recTime);
         const cancel = new St.Button({style_class: 'stage-rec-cancel', can_focus: true, reactive: true, track_hover: true,
-            accessible_name: 'Cancel: nothing is sent', ...mid, child: new St.Icon({icon_name: 'window-close-symbolic', style_class: 'stage-rec-cancel-icon'})});
+            accessible_name: _('Cancel: nothing is sent'), ...mid, child: new St.Icon({icon_name: 'window-close-symbolic', style_class: 'stage-rec-cancel-icon'})});
         cancel.connect('clicked', guard('composer/composer', () => this._stopListening()));
         rec.add_child(cancel);
         const doneBox = new St.BoxLayout({...mid});
         doneBox.add_child(new St.Widget({style_class: 'stage-rec-done-mark', ...mid}));
-        doneBox.add_child(new St.Label({text: 'Done', ...mid}));
+        // Translators: the button that ends the recording and sends what was heard to Mantiq
+        doneBox.add_child(new St.Label({text: _('Done'), ...mid}));
         this._recDone = new St.Button({style_class: 'stage-rec-done', can_focus: true, reactive: true, track_hover: true,
-            accessible_name: 'Done: send what was heard to Mantiq', ...mid, child: doneBox});
+            accessible_name: _('Done: send what was heard to Mantiq'), ...mid, child: doneBox});
         this._recDone.connect('clicked', guard('composer/composer', () => this._talkToggle()));
         rec.add_child(this._recDone);
         this.actor.add_child(rec);
@@ -232,7 +236,8 @@ export class Composer {
         const esc = t => GLib.markup_escape_text(t, -1);
         const words = this._heard.split(/\s+/).filter(Boolean);
         if (!words.length) {
-            this._recWords.clutter_text.set_markup(`<span fgalpha="55%">Listening…</span>`);
+            const listening = esc(_('Listening…'));
+            this._recWords.clutter_text.set_markup(`<span fgalpha="55%">${listening}</span>`);
             return;
         }
         const last = words.pop();
@@ -344,8 +349,9 @@ export class Composer {
         work.add_child(chip);
         this._wline = new St.Label({style_class: 'stage-dock-wline', ...mid});
         work.add_child(this._wline);
-        this._stop = new St.Button({style_class: 'stage-dock-stop', label: 'Stop', can_focus: true, ...mid,
-            accessible_name: 'Stop listening'});
+        // Translators: the button that stops the microphone
+        this._stop = new St.Button({style_class: 'stage-dock-stop', label: _('Stop'), can_focus: true, ...mid,
+            accessible_name: _('Stop listening')});
         this._stop.connect('clicked', guard('composer/composer', () => this._stopListening()));
         work.add_child(this._stop);
         d.add_child(work);
@@ -360,9 +366,9 @@ export class Composer {
             b.connect('clicked', guard('composer/composer', () => fn()));
             return b;
         };
-        this._dclip = round('mail-attachment-symbolic', 'stage-dock-round', 'Attach a picture or file for Mantiq',
+        this._dclip = round('mail-attachment-symbolic', 'stage-dock-round', _('Attach a picture or file for Mantiq'),
             () => this.pickFile());
-        this._dmic = round('audio-input-microphone-symbolic', 'stage-dock-mic', 'Talk to Mantiq', () => this._talkToggle());
+        this._dmic = round('audio-input-microphone-symbolic', 'stage-dock-mic', _('Talk to Mantiq'), () => this._talkToggle());
         this._waves = [-1, 1].map(side => this._wave(side));
         voice.add_child(this._dclip);
         voice.add_child(this._waves[0]);
@@ -375,11 +381,12 @@ export class Composer {
         for (const [keys, what] of HINTS) {
             const it = new St.BoxLayout({style_class: 'stage-dock-hint-item'});
             for (const k of keys)
-                it.add_child(new St.Label({text: k, style_class: k === '+' ? 'stage-dock-plus' : 'stage-dock-kbd', ...mid}));
-            it.add_child(new St.Label({text: what, ...mid}));
+                it.add_child(new St.Label({text: k === '+' ? k : _(k), style_class: k === '+' ? 'stage-dock-plus' : 'stage-dock-kbd', ...mid}));
+            it.add_child(new St.Label({text: _(what), ...mid}));
             hint.add_child(it);
         }
-        this._send = new St.Button({style_class: 'stage-dock-send', label: 'Send', can_focus: true, visible: false, ...mid});
+        // Translators: the button that sends the words to Mantiq
+        this._send = new St.Button({style_class: 'stage-dock-send', label: _('Send'), can_focus: true, visible: false, ...mid});
         this._send.connect('clicked', guard('composer/composer', () => this.run()));
         hint.add_child(this._send);
         d.add_child(hint);
@@ -433,7 +440,7 @@ export class Composer {
             // the words went to Mantiq: the panel shrinks back (the answer shows in the world)
             if (r) this.close();
             else {
-                this._note = 'I did not hear anything. Tap the mic and try again.';
+                this._note = _('I did not hear anything. Tap the mic and try again.');
                 if (this._kind === 'inline') this._entry.hint_text = this._note;
                 this._sync();
             }
@@ -468,10 +475,11 @@ export class Composer {
         const online = this._online();
         const st = listening ? 'listen' : online ? 'ready' : 'offline';
         this._wdot.style_class = `stage-dock-wdot ${st}`;
-        this._wname.text = listening ? 'Listening' : 'Mantiq';
-        this._wline.text = listening ? 'Mantiq is writing down what you say'
-            : this._note || (!online ? 'The Stage is not reached: your words wait here'
-                : this.text.trim() ? 'Enter sends it to Mantiq' : 'ready · type, or tap the mic');
+        // Translators: Mantiq's panel while the microphone is on
+        this._wname.text = listening ? _('Listening') : 'Mantiq';
+        this._wline.text = listening ? _('Mantiq is writing down what you say')
+            : this._note || (!online ? _('The Stage is not reached: your words wait here')
+                : this.text.trim() ? _('Enter sends it to Mantiq') : _('ready · type, or tap the mic'));
         this._stop.visible = listening;
         if (listening) this._dmic.add_style_pseudo_class('checked');
         else this._dmic.remove_style_pseudo_class('checked');
@@ -490,13 +498,14 @@ export class Composer {
         box.destroy_all_children();
         box.visible = this.earlier.length > 0;
         if (!box.visible) return;
-        box.add_child(new St.Label({text: 'EARLIER', style_class: 'stage-dock-earlier-label',
+        // Translators: a heading over the questions asked before (shown in capitals)
+        box.add_child(new St.Label({text: _('Earlier').toUpperCase(), style_class: 'stage-dock-earlier-label',
             y_align: Clutter.ActorAlign.CENTER}));
         for (const q of this.earlier) {
             const l = new St.Label({text: q, y_align: Clutter.ActorAlign.CENTER});
             l.clutter_text.ellipsize = 3;   // END
             const b = new St.Button({style_class: 'stage-dock-ech', child: l, can_focus: true,
-                accessible_name: `Earlier: ${q}`, y_align: Clutter.ActorAlign.CENTER});
+                accessible_name: fmt(_('Earlier: {question}'), {question: q}), y_align: Clutter.ActorAlign.CENTER});
             b.connect('clicked', guard('composer/composer', () => {
                 this.text = q;
                 this._entry.grab_key_focus();
@@ -674,7 +683,7 @@ export class Composer {
             e.set_secondary_icon(null);
             e.set_position(0, 0);
             e.set_size(-1, -1);
-            e.hint_text = 'Type anywhere, or tap the mic';
+            e.hint_text = _('Type anywhere, or tap the mic');
             e.clutter_text.single_line_mode = false;
             e.clutter_text.line_wrap = true;
             e.clutter_text.line_alignment = Pango.Alignment.CENTER;
@@ -879,7 +888,7 @@ export class Composer {
         this._rows.forEach((r, i) => {
             if (r.group !== group) {
                 group = r.group;
-                this._list.add_child(new St.Label({text: group.toUpperCase(), style_class: 'stage-composer-group'}));
+                this._list.add_child(new St.Label({text: groupLabel(group).toUpperCase(), style_class: 'stage-composer-group'}));
             }
             this._list.add_child(this._row(r, i));
         });
@@ -888,7 +897,8 @@ export class Composer {
 
     _row(r, i) {
         const b = new St.Button({style_class: 'stage-composer-row', x_expand: true, can_focus: false,
-            reactive: true, track_hover: true, accessible_name: `${r.group}: ${oneLine(r.label, 90)}`});
+            // Translators: a result's name for screen readers: its group (Apps, Files, …) and its words
+            reactive: true, track_hover: true, accessible_name: fmt(_('{group}: {label}'), {group: groupLabel(r.group), label: oneLine(r.label, 90)})});
         const box = new St.BoxLayout({x_expand: true, style_class: 'stage-composer-row-box'});
         const icon = new St.Bin({style_class: 'stage-composer-row-icon', y_align: Clutter.ActorAlign.CENTER});
         icon.set_child(this._icon(r));
@@ -901,7 +911,8 @@ export class Composer {
         words.add_child(title);
         words.add_child(sub);
         box.add_child(words);
-        const kbd = new St.Label({text: 'Enter', style_class: 'stage-composer-kbd', y_align: Clutter.ActorAlign.CENTER,
+        // Translators: the Enter key, shown on the chosen result
+        const kbd = new St.Label({text: _('Enter'), style_class: 'stage-composer-kbd', y_align: Clutter.ActorAlign.CENTER,
             visible: false});
         box.add_child(kbd);
         b.set_child(box);
@@ -975,14 +986,14 @@ export class Composer {
             chip.add_child(new St.Label({text: a.name, style_class: 'stage-composer-attach-name',
                 y_align: Clutter.ActorAlign.CENTER}));
             const x = new St.Button({label: '×', style_class: 'stage-composer-attach-remove', can_focus: true,
-                accessible_name: `Remove ${a.name}`});
+                accessible_name: fmt(_('Remove {name}'), {name: a.name})});
             x.connect('clicked', guard('composer/composer', () => this._attach.remove(i)));
             chip.add_child(x);
             chip.removeButton = x;
             box.add_child(chip);
         });
         box.visible = list.length > 0;
-        if (list.length && !this._entry.text) this._entry.hint_text = 'Say something about it, or press Enter to send';
+        if (list.length && !this._entry.text) this._entry.hint_text = _('Say something about it, or press Enter to send');
         else this._entry.hint_text = this._searchHint();
     }
 
@@ -1081,14 +1092,15 @@ export class Composer {
             r.provider.activateResult(r.id, remote?.terms ?? []);
             break;
         case 'copy':
-            this._copy(r.id, `Copied ${r.id}`);
+            // Translators: a message on screen: {value} (a calculator's answer) is on the clipboard
+            this._copy(r.id, fmt(_('Copied {value}'), {value: r.id}));
             break;
         case 'web':
             this.openUri(r.id);
             break;
         case 'ask':
             // read-only: the Stage opens and the question waits on the clipboard; nothing is typed for you
-            this._copy(r.id, 'Your question is copied: paste it in the Stage');
+            this._copy(r.id, _('Your question is copied: paste it in the Stage'));
             this.openStage();
             break;
         case 'action':
@@ -1158,11 +1170,12 @@ export class Composer {
 
     // what the panel shows, for the tests
     _askHint() {
-        return this._mantiq() ? 'Ask Mantiq, or search apps and files' : 'Search apps and files';
+        return this._mantiq() ? _('Ask Mantiq, or search apps and files') : _('Search apps and files');
     }
 
     _searchHint() {
-        return this._mantiq() ? 'Search apps, files, settings, or ask Mantiq  ( ? for help )' : 'Search apps, files and settings  ( ? for help )';
+        // Translators: the hint in the search field; typing ? shows the help
+        return this._mantiq() ? _('Search apps, files, settings, or ask Mantiq  ( ? for help )') : _('Search apps, files and settings  ( ? for help )');
     }
 
     get rows() {
